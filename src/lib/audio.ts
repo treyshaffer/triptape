@@ -20,10 +20,15 @@ function ensureEl(): HTMLAudioElement {
     el = new Audio();
     el.addEventListener('ended', () => {
       // Trip-radio: fall through to the next queued preview, if any.
-      const next = queue.shift() ?? null;
+      // toggle() clears the queue (manual actions cancel radio), so stash
+      // the remainder and restore it after advancing.
+      const rest = [...queue];
+      const next = rest.shift() ?? null;
       currentUrl = null;
-      if (next) player.toggle(next);
-      else emit();
+      if (next) {
+        player.toggle(next);
+        queue = rest;
+      } else emit();
     });
   }
   return el;

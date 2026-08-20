@@ -139,6 +139,15 @@ export default function ComboPlaylistView({
                         <span aria-hidden="true">⌁</span> bridge
                       </span>
                     )}
+
+                    {stop.via === 'translated' && (
+                      <span
+                        className="shrink-0 cursor-help rounded-full border border-slate-700 bg-slate-950/60 px-2 py-0.5 text-[10px] font-medium tracking-wide text-slate-400"
+                        title="no native match for your lens — the city's closest genre stands in"
+                      >
+                        ≈ closest match here
+                      </span>
+                    )}
                   </div>
 
                   <div

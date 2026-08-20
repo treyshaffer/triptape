@@ -1,0 +1,68 @@
+// Core domain types. These are the contract between the data layer, the
+// combo-playlist engine, and the UI — keep changes here deliberate.
+
+/** One genre as heard in a specific city (from everynoise city listening data). */
+export interface CityGenre {
+  slug: string;
+  name: string;
+  /** 0..1 affinity: how distinctively this city listens to this genre. */
+  score: number;
+  /** everynoise sonic color for the genre (hex). */
+  color: string;
+  /** 30s preview mp3 (real Spotify CDN url), null if unknown. */
+  previewUrl: string | null;
+  /** Example track, e.g. `KeBlack "LAISSE MOI"`. */
+  example: string | null;
+  popularity: number | null;
+}
+
+export interface City {
+  name: string;
+  /** Unique id, pre-deduplicated (e.g. "london-england" vs "london-ontario"). */
+  slug: string;
+  fullName: string;
+  region: string;
+  country: string;
+  /** Sorted by score, descending. May have as few as ONE entry. */
+  genres: CityGenre[];
+}
+
+/** Full genre map entry (all 6,291 genres, not just city-linked ones). */
+export interface GenreInfo {
+  name: string;
+  color: string;
+  /** Position in the everynoise 2D similarity embedding (px). */
+  x: number;
+  y: number;
+  popularity: number;
+  previewUrl: string;
+  example: string;
+}
+
+/** A playable track resolved by a MusicProvider. */
+export interface Track {
+  title: string;
+  artist: string;
+  previewUrl: string;
+  genreSlug: string;
+  source: 'local' | 'deezer';
+}
+
+/** One stop in a generated trip playlist. */
+export interface TripStop {
+  legIndex: number;
+  citySlug: string;
+  cityName: string;
+  genre: CityGenre;
+  /** Spotify playlist id for the no-auth embed, if known. */
+  playlistId: string | null;
+  /** True if this stop was chosen to smooth the seam between two legs. */
+  isBridge: boolean;
+}
+
+export interface ComboOptions {
+  /** Max stops contributed per leg (default 5). */
+  perLegLimit?: number;
+  /** RNG seed; same seed + same trip => identical playlist. */
+  seed?: number;
+}

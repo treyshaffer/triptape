@@ -1,5 +1,6 @@
 import type { TripStop } from '../lib/types';
-import { alpha, ink, spectrum } from './tint';
+import { alpha, ink } from './tint';
+import { btnIcon, btnPrimary } from './styles';
 
 export interface CityMixProps {
   cityName: string;
@@ -31,7 +32,9 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
   }
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-100">
+    // Translucent, not opaque: the wash still reads through the card, but the
+    // rows get a light surface so track titles stay crisp over it.
+    <section className="overflow-hidden rounded-2xl border border-slate-200/70 bg-white/75 backdrop-blur-[2px]">
       {/* Hoisted and deduped by React 19, so the three cards in the carousel
           share one copy. Reduced motion drops the animation entirely rather
           than shortening it. */}
@@ -45,12 +48,6 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
           .triptape-deal { animation: none; }
         }
       `}</style>
-      {/* Same palette as the city header, tying the playlist to its city. */}
-      <div
-        aria-hidden="true"
-        className="h-[3px] w-full"
-        style={{ background: spectrum(stops.map(s => s.genre.color)) }}
-      />
       <header className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-slate-50 px-5 py-4">
         <div className="min-w-0">
           <h3 className="font-medium text-slate-900">The Sound of {cityName}</h3>
@@ -62,7 +59,7 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
           type="button"
           onClick={() => (anyPlaying ? onPlay(null) : onPlayAll())}
           disabled={playable === 0}
-          className="shrink-0 cursor-pointer rounded-full bg-slate-900 px-5 py-2 text-sm text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+          className={`${btnPrimary} shrink-0`}
         >
           <span aria-hidden="true">{anyPlaying ? '⏹' : '▶'}</span>{' '}
           {anyPlaying ? 'Stop' : 'Play'}
@@ -103,7 +100,7 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
                 disabled={!genre.previewUrl}
                 aria-label={`${playing ? 'Stop' : 'Play'} ${genre.name}`}
                 title={genre.previewUrl ? undefined : 'No preview available'}
-                className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border text-[10px] transition duration-200 disabled:cursor-not-allowed disabled:opacity-25"
+                className={`${btnIcon(8)} border text-[10px] disabled:opacity-25`}
                 style={{
                   color,
                   borderColor: alpha(genre.color, playing ? 0.6 : 0.25),

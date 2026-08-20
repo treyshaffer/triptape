@@ -3,12 +3,14 @@ import { describe, expect, it } from 'vitest';
 import type { CityTape } from '../types';
 
 /**
- * QA-CORE: City Tape preview urls must still be playable.
+ * QA-CORE: City Tape previews must not be able to rot.
  *
- * scripts/build-city-tapes.ts bakes Deezer CDN urls into static JSON, and those
- * urls are Akamai-signed with a short-lived `hdnea` token (`exp=<unix>`).
- * Once it lapses the tape is silent — no error in the UI, just nothing playing.
- * Spotify genre previews (p.scdn.co) are unsigned and are NOT affected.
+ * scripts/build-city-tapes.ts sources previews from Deezer, whose CDN urls are
+ * Akamai-signed with a short-lived `hdnea` token (`exp=<unix>`) — they died
+ * ~12 minutes after the build, silently, with nothing playing and no error.
+ * scripts/localize-tape-previews.mjs now downloads them into public/ so the
+ * tape plays from static files. These tests keep it that way.
+ * Spotify genre previews (p.scdn.co) are unsigned and were never affected.
  */
 
 const DIR = 'public/data/cityplaylists';
@@ -42,18 +44,26 @@ describe('city tape preview urls', () => {
     ).toEqual([]);
   });
 
-  it('still have a usable lifetime, not one measured in minutes', () => {
-    const now = Math.floor(Date.now() / 1000);
+  it('carry no expiring signature at all', () => {
     const signed = tapes.flatMap(({ file, tape }) =>
-      tape.tracks.map(t => ({ file, exp: expiryOf(t.previewUrl) })).filter(x => x.exp !== null),
+      tape.tracks.filter(t => expiryOf(t.previewUrl) !== null).map(t => `${file}: ${t.artist} – ${t.title}`),
     );
-    if (signed.length === 0) return; // urls are no longer signed — the durable fix landed
-    const soonest = Math.min(...signed.map(x => x.exp!));
     expect(
-      (soonest - now) / 3600,
-      `the soonest tape preview expires in ${Math.round((soonest - now) / 60)} minutes — ` +
-      `baking signed CDN urls into static JSON cannot survive a demo slot`,
-    ).toBeGreaterThan(6);
+      signed,
+      `${signed.length} preview(s) are signed CDN urls again — they will expire minutes after build.\n` +
+      `Run: node scripts/localize-tape-previews.mjs`,
+    ).toEqual([]);
+  });
+
+  it('are served from our own static files, not a third-party CDN', () => {
+    for (const { file, tape } of tapes) {
+      for (const t of tape.tracks) {
+        expect(
+          t.previewUrl.startsWith('/data/cityplaylists/audio/'),
+          `${file}: "${t.title}" still points at ${t.previewUrl.slice(0, 60)}… — run scripts/localize-tape-previews.mjs`,
+        ).toBe(true);
+      }
+    }
   });
 
   it('keeps every track re-resolvable, so a fix has something to work with', () => {

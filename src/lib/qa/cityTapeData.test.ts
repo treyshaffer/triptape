@@ -1,4 +1,5 @@
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { indexData } from '../data';
 import type { City, CityTape, GenreInfo } from '../types';
@@ -25,6 +26,7 @@ const tapes: Array<{ file: string; slug: string; tape: CityTape }> = files.map(f
 }));
 
 const MAX_PER_ARTIST = 2;
+const LOCAL_PREFIX = '/data/cityplaylists/audio/';
 const normArtist = (s: string) => s.trim().toLowerCase();
 const songKey = (t: { artist: string; title: string }) => `${normArtist(t.artist)}|${t.title.trim().toLowerCase()}`;
 
@@ -47,7 +49,9 @@ describe('generated city tapes', () => {
     for (const { file, tape } of tapes) {
       expect(tape.tracks.length, `${file} is short`).toBeGreaterThanOrEqual(15);
       for (const t of tape.tracks) {
-        expect(t.previewUrl?.startsWith('https://'), `${file} :: ${t.title} preview`).toBe(true);
+        // Previews are localized to public/ by scripts/localize-tape-previews.mjs
+        // so they cannot expire; a remote url here is a regression.
+        expect(t.previewUrl?.startsWith(LOCAL_PREFIX), `${file} :: ${t.title} preview is not localized`).toBe(true);
         expect(t.title.trim().length, `${file} :: empty title`).toBeGreaterThan(0);
         expect(t.artist.trim().length, `${file} :: empty artist`).toBeGreaterThan(0);
         expect(['exemplar', 'related', 'search'], `${file} :: ${t.title} why`).toContain(t.why);
@@ -95,6 +99,25 @@ describe('generated city tapes', () => {
       const firstAppearance = [...new Set(tape.tracks.map(t => t.genreSlug))].map(s => rank.get(s)!);
       expect(firstAppearance, `${file} chapters are out of affinity order`)
         .toEqual([...firstAppearance].sort((a, b) => a - b));
+    }
+  });
+
+  it('back every preview with a real audio file on disk', () => {
+    for (const { file, tape } of tapes) {
+      for (const t of tape.tracks) {
+        const path = join('public', t.previewUrl);
+        expect(existsSync(path), `${file} :: ${t.title} points at missing ${path}`).toBe(true);
+        // A 30s 128kbps preview is ~450KB; anything tiny is a truncated download.
+        expect(statSync(path).size, `${file} :: ${t.title} audio looks truncated`).toBeGreaterThan(50_000);
+      }
+    }
+  });
+
+  it('leaves every track re-resolvable if a preview ever needs rebuilding', () => {
+    for (const { file, tape } of tapes) {
+      for (const t of tape.tracks) {
+        expect(t.deezerUrl, `${file} :: ${t.title}`).toMatch(/^https:\/\/www\.deezer\.com\/track\/\d+$/);
+      }
     }
   });
 

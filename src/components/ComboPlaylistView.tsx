@@ -60,7 +60,7 @@ export default function ComboPlaylistView({
             onClick={onRemix}
             className="cursor-pointer rounded-full border border-slate-700 px-4 py-2 text-sm font-medium text-slate-300 transition duration-200 hover:border-slate-500 hover:bg-slate-800 hover:text-slate-100"
           >
-            <span aria-hidden="true">🎲</span> Remix
+            Remix
           </button>
           <button
             type="button"

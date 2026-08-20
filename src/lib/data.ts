@@ -1,4 +1,4 @@
-import type { City, GenreInfo } from './types';
+import type { City, CityTape, GenreInfo } from './types';
 
 /** Everything the app needs, loaded once at startup. */
 export interface AppData {
@@ -58,4 +58,15 @@ export function searchCities(cities: City[], query: string, limit = 8): City[] {
     if (rank !== null) scored.push([rank * 1000 - c.genres.length, c]);
   }
   return scored.sort((a, b) => a[0] - b[0]).slice(0, limit).map(([, c]) => c);
+}
+
+/** Generated City Tape, if one has been built for this city (404 -> null). */
+export async function loadCityTape(slug: string): Promise<CityTape | null> {
+  try {
+    const res = await fetch(`/data/cityplaylists/${slug}.json`);
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
 }

@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { loadData, type AppData } from './lib/data';
+import { loadCityTape, loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
-import type { City, TripStop } from './lib/types';
+import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
@@ -16,11 +16,20 @@ export default function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [legs, setLegs] = useState<string[]>([]);
   const [seed, setSeed] = useState(1);
+  const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const playingUrl = useNowPlaying();
 
   useEffect(() => {
     loadData().then(setData).catch(err => console.error('data load failed', err));
   }, []);
+
+  useEffect(() => {
+    let alive = true;
+    Promise.all(legs.map(async slug => [slug, await loadCityTape(slug)] as const)).then(entries => {
+      if (alive) setTapes(new Map(entries));
+    });
+    return () => { alive = false; };
+  }, [legs]);
 
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
@@ -70,7 +79,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-950 pb-24 text-slate-100">
       <header className="mx-auto max-w-5xl px-6 pt-10 pb-6">
         <h1 className="text-3xl font-bold tracking-tight">
-          TripTape <span aria-hidden>🎧✈️</span>
+          TripTape
         </h1>
         <p className="mt-1 text-slate-400">
           Hear your trip before you take it — soundtracks built from what locals actually listen to.
@@ -106,6 +115,10 @@ export default function App() {
                 cityMix={cityMixes.get(c.slug) ?? []}
                 onPlayCityMix={() =>
                   player.playAll((cityMixes.get(c.slug) ?? []).map(s => s.genre.previewUrl))
+                }
+                tape={tapes.get(c.slug) ?? null}
+                onPlayTape={() =>
+                  player.playAll((tapes.get(c.slug)?.tracks ?? []).map(t => t.previewUrl))
                 }
               />
             ))}

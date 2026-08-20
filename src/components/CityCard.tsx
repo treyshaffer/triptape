@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import type { City, TripStop } from '../lib/types';
+import type { City, CityTape, TripStop } from '../lib/types';
+import CityTapePanel from './CityTapePanel';
 import GenreChip from './GenreChip';
 import SpotifyEmbed from './SpotifyEmbed';
 import { alpha, lift } from './tint';
@@ -26,6 +27,10 @@ export interface CityCardProps {
   cityMix?: TripStop[];
   /** Start the sampler radio (auto-advances through cityMix previews). */
   onPlayCityMix?(): void;
+  /** Generated City Tape for this city, if one has been built. */
+  tape?: CityTape | null;
+  /** Play the whole tape (radio). */
+  onPlayTape?(): void;
 }
 
 /**
@@ -36,9 +41,13 @@ export interface CityCardProps {
  * collapses past 8 and the column scrolls rather than pushing the embed off
  * screen.
  */
-export default function CityCard({ city, playingUrl, onPlay, playlistIdFor, cityMix = [], onPlayCityMix }: CityCardProps) {
+export default function CityCard({ city, playingUrl, onPlay, playlistIdFor, cityMix = [], onPlayCityMix, tape, onPlayTape }: CityCardProps) {
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [showAll, setShowAll] = useState(false);
+  // null = no explicit choice; default to the tape once it exists (it loads async).
+  const [userTab, setUserTab] = useState<'tape' | 'playlist' | null>(null);
+  const rightTab: 'tape' | 'playlist' = userTab ?? (tape ? 'tape' : 'playlist');
+  const showTape = rightTab === 'tape' && !!tape;
 
   // Falling back to genres[0] when the slug isn't found also self-heals when the
   // `city` prop swaps out from under us — no effect needed.
@@ -129,19 +138,48 @@ export default function CityCard({ city, playingUrl, onPlay, playlistIdFor, city
         </div>
 
         <div className="min-w-0">
-          <p className="mb-2 flex items-baseline gap-2 text-[10px] font-semibold tracking-[0.2em] text-slate-500 uppercase">
-            Now sampling
-            <span
-              className="truncate text-xs font-semibold normal-case tracking-normal"
-              style={{ color: lift(selected.color) }}
-            >
-              {selected.name}
-            </span>
-          </p>
-          <SpotifyEmbed
-            playlistId={playlistIdFor(selected.slug)}
-            genreName={selected.name}
-          />
+          <div className="mb-2 flex items-baseline justify-between gap-2">
+            {tape ? (
+              <div className="flex gap-1 rounded-full border border-slate-800 bg-slate-950/50 p-0.5 text-[10px] font-semibold tracking-wide uppercase">
+                {(['tape', 'playlist'] as const).map(t => (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => setUserTab(t)}
+                    className={`cursor-pointer rounded-full px-2.5 py-1 transition duration-200 ${
+                      rightTab === t ? 'bg-slate-700 text-slate-100' : 'text-slate-500 hover:text-slate-300'
+                    }`}
+                  >
+                    {t === 'tape' ? '✦ City Tape' : 'Spotify playlist'}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <p className="text-[10px] font-semibold tracking-[0.2em] text-slate-500 uppercase">Now sampling</p>
+            )}
+            {!showTape && (
+              <span
+                className="truncate text-xs font-semibold"
+                style={{ color: lift(selected.color) }}
+              >
+                {selected.name}
+              </span>
+            )}
+          </div>
+          {showTape && tape ? (
+            <CityTapePanel
+              tape={tape}
+              genreColors={Object.fromEntries(city.genres.map(g => [g.slug, g.color]))}
+              playingUrl={playingUrl}
+              onPlay={onPlay}
+              onPlayAll={() => onPlayTape?.()}
+            />
+          ) : (
+            <SpotifyEmbed
+              playlistId={playlistIdFor(selected.slug)}
+              genreName={selected.name}
+            />
+          )}
         </div>
       </div>
     </section>

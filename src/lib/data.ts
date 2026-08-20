@@ -1,0 +1,56 @@
+import type { City, GenreInfo } from './types';
+
+/** Everything the app needs, loaded once at startup. */
+export interface AppData {
+  cities: City[];
+  cityBySlug: Map<string, City>;
+  genres: Record<string, GenreInfo>;
+  /** genre slug -> "The Sound of X" Spotify playlist id */
+  playlists: Record<string, string>;
+}
+
+export function indexData(
+  cities: City[],
+  genres: Record<string, GenreInfo>,
+  rawPlaylists: Record<string, { sound: string }>,
+): AppData {
+  const playlists: Record<string, string> = {};
+  for (const [slug, p] of Object.entries(rawPlaylists)) playlists[slug] = p.sound;
+  return {
+    cities,
+    cityBySlug: new Map(cities.map(c => [c.slug, c])),
+    genres,
+    playlists,
+  };
+}
+
+export async function loadData(): Promise<AppData> {
+  const [cities, genres, playlists] = await Promise.all([
+    fetch('/data/cities.json').then(r => r.json()),
+    fetch('/data/genres.json').then(r => r.json()),
+    fetch('/data/playlists.json').then(r => r.json()),
+  ]);
+  return indexData(cities, genres, playlists);
+}
+
+/**
+ * Rank cities for the itinerary typeahead.
+ * name-prefix beats word-prefix beats substring; country matches rank last.
+ * Ties break by genre richness so the interesting cities surface first.
+ */
+export function searchCities(cities: City[], query: string, limit = 8): City[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const scored: Array<[number, City]> = [];
+  for (const c of cities) {
+    const name = c.name.toLowerCase();
+    const country = c.country.toLowerCase();
+    let rank: number | null = null;
+    if (name.startsWith(q)) rank = 0;
+    else if (name.split(/\s+/).some(w => w.startsWith(q))) rank = 1;
+    else if (name.includes(q)) rank = 2;
+    else if (country.startsWith(q)) rank = 3;
+    if (rank !== null) scored.push([rank * 1000 - c.genres.length, c]);
+  }
+  return scored.sort((a, b) => a[0] - b[0]).slice(0, limit).map(([, c]) => c);
+}

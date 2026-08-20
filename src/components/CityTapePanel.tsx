@@ -10,7 +10,7 @@ export interface CityTapePanelProps {
   onPlayAll(): void;
 }
 
-const WHY_LABEL = { exemplar: 'scene artist', related: 'related artist', search: 'genre match' } as const;
+const WHY_LABEL = { exemplar: 'scene artist', related: 'related artist', search: 'genre match', preview: 'genre preview' } as const;
 
 /**
  * The generated City Tape: OUR playlist for this city, assembled from its

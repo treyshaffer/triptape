@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadCityTape, loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
+import { buildTripTape, type TripTapeEntry } from './lib/tripTape';
 import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
@@ -9,6 +10,7 @@ import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import TripMap from './components/TripMap';
+import TripTapeView from './components/TripTapeView';
 import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
@@ -68,6 +70,17 @@ export default function App() {
     () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
     [data, legCities, seed],
   );
+  const tripTape = useMemo(
+    () => (data && legCities.length ? buildTripTape(legCities, tapes, data.genres, { seed }) : []),
+    [data, legCities, tapes, seed],
+  );
+  const entryMeta = (e: TripTapeEntry) => ({
+    title: e.track.title,
+    subtitle: `${e.track.artist} · ${e.cityName}`,
+    cover: e.track.cover,
+    color: data?.genres[e.track.genreSlug]?.color,
+  });
+
   /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
   const cityMixes = useMemo(() => {
     const m = new Map<string, TripStop[]>();
@@ -154,6 +167,17 @@ export default function App() {
               />
             ))}
           </TripCarousel>
+        )}
+
+        {tripTape.length > 0 && (
+          <TripTapeView
+            entries={tripTape}
+            seed={seed}
+            playingUrl={playingUrl}
+            onPlay={e => player.toggle(e.track.previewUrl === playingUrl ? null : e.track.previewUrl, entryMeta(e))}
+            onPlayAll={() => player.playAll(tripTape.map(e => ({ url: e.track.previewUrl, meta: entryMeta(e) })))}
+            onRemix={() => setSeed(s => s + 1)}
+          />
         )}
 
         {stops.length > 0 && (

@@ -18,7 +18,7 @@ import type { CityGenre, CityTape, TapeTrack } from './types';
  *     slots to the next genres, seeded tie-breaks for reproducible remixes.
  */
 
-export const CHANNEL_WEIGHT = { exemplar: 1.0, related: 0.8, search: 0.6 } as const;
+export const CHANNEL_WEIGHT = { exemplar: 1.0, related: 0.8, search: 0.6, preview: 0.3 } as const;
 
 /** A sourced track before selection: a TapeTrack whose `why` is its channel. */
 export type TapeCandidate = TapeTrack;

@@ -1,0 +1,74 @@
+/**
+ * Shared realistic props for the component render tests, built from the SHIPPING
+ * data in public/data/ rather than hand-written mocks — the components are
+ * props-driven, so the only interesting inputs are the ones production feeds them.
+ *
+ * Loaded via `import.meta.glob` (vite resolves it, and it typechecks under the
+ * app tsconfig, which has no node types and no resolveJsonModule).
+ */
+import type { City, CityGenre, GenreInfo, TripStop } from '../../lib/types';
+
+const data = import.meta.glob('../../../public/data/*.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, unknown>;
+
+export const cities = data['../../../public/data/cities.json'] as City[];
+/** Keyed by genre slug — all 6,291 everynoise genres, not just city-linked ones. */
+export const genres = data['../../../public/data/genres.json'] as Record<string, GenreInfo>;
+export const playlists = data['../../../public/data/playlists.json'] as Record<
+  string,
+  { sound: string; all: string[] }
+>;
+
+export function city(slug: string): City {
+  const found = cities.find(c => c.slug === slug);
+  if (!found) throw new Error(`fixture city "${slug}" missing from cities.json`);
+  return found;
+}
+
+/** playlistIdFor as the integrator is told to wire it (keyed by GENRE slug). */
+export const playlistIdFor = (slug: string): string | null => playlists[slug]?.sound ?? null;
+
+/** A real genre with previewUrl forced to null — the data has none, the type allows it. */
+export function withoutPreview(genre: CityGenre): CityGenre {
+  return { ...genre, previewUrl: null };
+}
+
+export function stop(
+  c: City,
+  legIndex: number,
+  genreIndex: number,
+  extra: Partial<TripStop> = {},
+): TripStop {
+  const genre = c.genres[genreIndex];
+  return {
+    legIndex,
+    citySlug: c.slug,
+    cityName: c.name,
+    genre,
+    playlistId: playlists[genre.slug]?.sound ?? null,
+    isBridge: false,
+    ...extra,
+  };
+}
+
+/** Paris → Amsterdam → Berlin, with a bridge stop on the Amsterdam leg. */
+export function parisAmsterdamBerlinStops(): TripStop[] {
+  const [p, a, b] = [city('paris'), city('amsterdam'), city('berlin')];
+  return [
+    stop(p, 0, 0),
+    stop(p, 0, 1),
+    stop(a, 1, 0),
+    stop(a, 1, 3, { isBridge: true }),
+    stop(b, 2, 0),
+    stop(b, 2, 2),
+  ];
+}
+
+export const itineraryCities = cities.map(c => ({
+  slug: c.slug,
+  name: c.name,
+  country: c.country,
+  genreCount: c.genres.length,
+}));

@@ -1,0 +1,158 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { buildTripTape } from '../tripTape';
+import { indexData } from '../data';
+import type { City, CityTape, GenreInfo } from '../types';
+
+/**
+ * QA-CORE: the Trip Tape, exercised against the REAL city tapes and the real
+ * genre map — including the fallback path, which is what 311 of the 314 cities
+ * actually use today (only paris/amsterdam/berlin have generated tapes).
+ */
+
+const cities: City[] = JSON.parse(readFileSync('public/data/cities.json', 'utf8'));
+const genreMap: Record<string, GenreInfo> = JSON.parse(readFileSync('public/data/genres.json', 'utf8'));
+const rawPlaylists = JSON.parse(readFileSync('public/data/playlists.json', 'utf8'));
+const data = indexData(cities, genreMap, rawPlaylists);
+const by = (slug: string) => data.cityBySlug.get(slug)!;
+
+const TAPE_DIR = 'public/data/cityplaylists';
+const realTapes = new Map<string, CityTape | null>(
+  readdirSync(TAPE_DIR)
+    .filter(f => f.endsWith('.json'))
+    .map(f => [f.replace(/\.json$/, ''), JSON.parse(readFileSync(`${TAPE_DIR}/${f}`, 'utf8')) as CityTape]),
+);
+
+const DEMO = [by('paris'), by('amsterdam'), by('berlin')];
+/** Cities with no generated tape — the fallback path. */
+const TAPELESS = [by('tokyo'), by('saopaulo'), by('london-england'), by('mexicocity')];
+
+describe('buildTripTape — journey shape', () => {
+  it('splits the budget evenly and keeps legs in order', () => {
+    for (const seed of [1, 2, 3, 9]) {
+      const entries = buildTripTape(DEMO, realTapes, genreMap, { total: 24, seed });
+      expect(entries.map(e => e.legIndex)).toEqual([...entries.map(e => e.legIndex)].sort((a, b) => a - b));
+      for (let i = 0; i < DEMO.length; i++) {
+        expect(entries.filter(e => e.legIndex === i).length, `seed ${seed} leg ${i}`).toBe(8);
+      }
+    }
+  });
+
+  it('never repeats an artist or a song across the whole trip', () => {
+    for (const seed of [1, 2, 3, 7, 21]) {
+      const entries = buildTripTape([...DEMO, ...TAPELESS], realTapes, genreMap, { total: 30, seed });
+      const artists = entries.map(e => e.track.artist.trim().toLowerCase());
+      const songs = entries.map(e => `${e.track.artist.trim().toLowerCase()}|${e.track.title.trim().toLowerCase()}`);
+      expect(new Set(artists).size, `seed ${seed} repeats an artist`).toBe(artists.length);
+      expect(new Set(songs).size, `seed ${seed} repeats a song`).toBe(songs.length);
+    }
+  });
+
+  it('flags no bridge on leg 0 and at most one, always first, on later legs', () => {
+    for (const seed of [1, 4, 11]) {
+      const entries = buildTripTape(DEMO, realTapes, genreMap, { total: 24, seed });
+      DEMO.forEach((_, i) => {
+        const chapter = entries.filter(e => e.legIndex === i);
+        const bridges = chapter.filter(e => e.isBridge);
+        expect(bridges.length, `seed ${seed} leg ${i}`).toBeLessThanOrEqual(i === 0 ? 0 : 1);
+        if (bridges.length) expect(chapter[0].isBridge, `seed ${seed} leg ${i} bridge not first`).toBe(true);
+      });
+    }
+  });
+
+  it('is reproducible from its seed', () => {
+    for (const seed of [1, 5, 99]) {
+      expect(buildTripTape(DEMO, realTapes, genreMap, { total: 24, seed }))
+        .toEqual(buildTripTape(DEMO, realTapes, genreMap, { total: 24, seed }));
+    }
+  });
+
+  it('attributes every entry to the leg it came from', () => {
+    const entries = buildTripTape([...DEMO, ...TAPELESS], realTapes, genreMap, { total: 28, seed: 3 });
+    const legs = [...DEMO, ...TAPELESS];
+    for (const e of entries) {
+      expect(e.citySlug).toBe(legs[e.legIndex].slug);
+      expect(e.cityName).toBe(legs[e.legIndex].name);
+    }
+  });
+});
+
+describe('buildTripTape — tape-less legs read like real tracks', () => {
+  it('splits the everynoise example into title and artist, never the raw string', () => {
+    // Regression: fallback rows used to render title="Susumu Yokota "Kirakiraboshi""
+    // with artist="japanese electronic" — the raw example and the genre name.
+    const entries = buildTripTape(TAPELESS, new Map(), genreMap, { total: 20, seed: 1 });
+    expect(entries.length).toBeGreaterThan(0);
+    for (const e of entries) {
+      expect(e.track.why).toBe('preview');
+      expect(e.track.title, `title still contains the raw example: ${e.track.title}`).not.toMatch(/^.+ ".*"$/);
+      expect(e.track.title.trim().length).toBeGreaterThan(0);
+      expect(e.track.artist.trim().length).toBeGreaterThan(0);
+      // The artist must not simply be the genre's display name.
+      expect(e.track.artist, `${e.track.artist} is a genre name, not an artist`)
+        .not.toBe(genreMap[e.track.genreSlug]?.name);
+    }
+  });
+
+  it('matches what LocalProvider resolves for the same genre', () => {
+    const entries = buildTripTape([by('tokyo')], new Map(), genreMap, { total: 4, seed: 1 });
+    for (const e of entries) {
+      const example = genreMap[e.track.genreSlug].example;
+      const m = /^(.*?) "(.*)"$/.exec(example);
+      expect(e.track.artist, e.track.genreSlug).toBe(m![1]);
+      expect(e.track.title, e.track.genreSlug).toBe(m![2]);
+    }
+  });
+
+  it('keeps every fallback track playable', () => {
+    for (const city of TAPELESS) {
+      const entries = buildTripTape([city], new Map(), genreMap, { total: 6, seed: 2 });
+      expect(entries.length, `${city.slug} produced nothing`).toBeGreaterThan(0);
+      for (const e of entries) {
+        expect(e.track.previewUrl?.startsWith('https://'), `${city.slug} :: ${e.track.title}`).toBe(true);
+      }
+    }
+  });
+
+  it('mixes tape-backed and fallback legs in one trip without collision', () => {
+    const entries = buildTripTape([by('paris'), by('tokyo')], realTapes, genreMap, { total: 12, seed: 1 });
+    const whys = new Set(entries.map(e => e.track.why));
+    expect(whys.has('preview'), 'no fallback leg present').toBe(true);
+    expect([...whys].some(w => w !== 'preview'), 'no tape-backed leg present').toBe(true);
+    const artists = entries.map(e => e.track.artist.toLowerCase());
+    expect(new Set(artists).size).toBe(artists.length);
+  });
+});
+
+describe('buildTripTape — edge cases', () => {
+  it('returns nothing for an empty itinerary or a zero budget', () => {
+    expect(buildTripTape([], realTapes, genreMap, { total: 24 })).toEqual([]);
+    expect(buildTripTape(DEMO, realTapes, genreMap, { total: 0 })).toEqual([]);
+  });
+
+  it('gives the earliest legs the remainder when the budget does not divide', () => {
+    const entries = buildTripTape(DEMO, realTapes, genreMap, { total: 10, seed: 1 });
+    const perLeg = DEMO.map((_, i) => entries.filter(e => e.legIndex === i).length);
+    expect(perLeg.reduce((a, b) => a + b, 0)).toBe(10);
+    expect(perLeg).toEqual([4, 3, 3]);
+  });
+
+  it('drops legs it has no budget for rather than throwing', () => {
+    const entries = buildTripTape(DEMO, realTapes, genreMap, { total: 2, seed: 1 });
+    expect(entries).toHaveLength(2);
+    expect(entries.map(e => e.legIndex)).toEqual([0, 1]);
+  });
+
+  it('survives a genre map with nothing in it', () => {
+    const entries = buildTripTape(DEMO, realTapes, {}, { total: 12, seed: 1 });
+    expect(entries).toHaveLength(12);
+    expect(entries.some(e => e.isBridge), 'bridged with no embedding to bridge on').toBe(false);
+  });
+
+  it('survives a city whose tape is explicitly null', () => {
+    const nulled = new Map<string, CityTape | null>([['paris', null]]);
+    const entries = buildTripTape([by('paris')], nulled, genreMap, { total: 5, seed: 1 });
+    expect(entries).toHaveLength(5);
+    expect(entries.every(e => e.track.why === 'preview')).toBe(true);
+  });
+});

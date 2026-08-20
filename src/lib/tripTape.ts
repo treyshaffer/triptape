@@ -1,3 +1,4 @@
+import { parseExample } from './cityTape';
 import { mulberry32, weightedPick } from './random';
 import type { City, CityTape, GenreInfo, TapeTrack } from './types';
 
@@ -53,15 +54,21 @@ export function buildTripTape(
       tapes.get(city.slug)?.tracks ??
       city.genres
         .filter(g => g.previewUrl)
-        .map(g => ({
-          title: g.example ?? g.name,
-          artist: g.name,
-          previewUrl: g.previewUrl!,
-          deezerUrl: null,
-          cover: null,
-          genreSlug: g.slug,
-          why: 'preview' as const,
-        }));
+        .map(g => {
+          // `example` is the everynoise `Artist "Title"` string — split it the
+          // same way LocalProvider does, so a fallback row reads like a track
+          // rather than showing the raw string with the genre as its artist.
+          const ex = parseExample(g.example);
+          return {
+            title: ex?.title ?? g.name,
+            artist: ex?.artist ?? 'Unknown artist',
+            previewUrl: g.previewUrl!,
+            deezerUrl: null,
+            cover: null,
+            genreSlug: g.slug,
+            why: 'preview' as const,
+          };
+        });
     const pool = source.slice(0, budgets[i] * 2).map((t, rank) => ({ item: { t, rank }, w: 1 / (1 + rank) }));
     const picked: Array<{ t: TapeTrack; rank: number }> = [];
     while (picked.length < budgets[i] && pool.length > 0) {

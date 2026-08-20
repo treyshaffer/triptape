@@ -21,7 +21,9 @@ const playlists = Object.fromEntries(
 );
 const supers = classifySuperGenres(genres);
 const tapes = new Map<string, CityTape | null>(
-  readdirSync('public/data/cityplaylists').map(f => [
+  // .json only — the directory also holds audio/ and covers/ subdirectories
+  // of localized media, and readdirSync would hand those back as entries.
+  readdirSync('public/data/cityplaylists').filter(f => f.endsWith('.json')).map(f => [
     f.replace('.json', ''),
     JSON.parse(readFileSync(`public/data/cityplaylists/${f}`, 'utf8')),
   ]),

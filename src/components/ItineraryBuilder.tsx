@@ -63,8 +63,6 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
     return found.every(Boolean) ? (found as ItineraryCity[]) : null;
   }, [bySlug]);
 
-  useEffect(() => setHighlight(0), [query]);
-
   // Keep the highlighted option inside the scrollable dropdown.
   useEffect(() => {
     listRef.current?.children[highlight]?.scrollIntoView({ block: 'nearest' });
@@ -130,6 +128,9 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
           placeholder="Search a city — Paris, Tokyo, São Paulo…"
           onChange={e => {
             setQuery(e.target.value);
+            // Reset here rather than in an effect on `query`: a new query means a
+            // new result list, and the first row should be the Enter target.
+            setHighlight(0);
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}

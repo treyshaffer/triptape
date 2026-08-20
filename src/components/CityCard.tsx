@@ -91,6 +91,16 @@ export default function CityCard({ city, playingUrl, onPlay, playlistIdFor }: Ci
             ))}
           </div>
 
+          {city.genres.length <= 2 && (
+            // Okinawa charts exactly one genre. Without this the column reads as
+            // a loading state next to the 352px embed rather than a finished card.
+            <p className="mt-3 rounded-xl border border-slate-800/70 bg-slate-950/40 px-3 py-2.5 text-xs leading-relaxed text-slate-500">
+              {city.name} only charts {city.genres.length === 1 ? 'one' : 'two'} distinctive{' '}
+              {city.genres.length === 1 ? 'genre' : 'genres'} in the listening data — that is the
+              whole local sound, not a truncated list.
+            </p>
+          )}
+
           {hidden > 0 && (
             <button
               type="button"

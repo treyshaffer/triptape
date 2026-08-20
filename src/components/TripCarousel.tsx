@@ -27,7 +27,10 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
   const items = Children.toArray(children);
   const trackRef = useRef<HTMLDivElement>(null);
   const sectionRefs = useRef<(HTMLElement | null)[]>([]);
-  const [active, setActive] = useState(0);
+  const [activeRaw, setActive] = useState(0);
+  // Derived, not an effect: removing the last leg can leave the stored index
+  // past the end of the list, and clamping during render avoids a second pass.
+  const active = Math.max(0, Math.min(items.length - 1, activeRaw));
 
   const syncActive = useCallback(() => {
     const track = trackRef.current;
@@ -43,15 +46,32 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
     return () => track.removeEventListener('scroll', syncActive);
   }, [syncActive]);
 
-  // A leg removed from the end can leave `active` past the end of the list.
-  useEffect(() => {
-    setActive(a => Math.max(0, Math.min(items.length - 1, a)));
-  }, [items.length]);
-
   const goTo = useCallback((i: number) => {
+    const track = trackRef.current;
     const target = sectionRefs.current[i];
-    // block:'nearest' keeps the page from jumping vertically as we pan across.
-    target?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+    const first = sectionRefs.current[0];
+    if (!track || !target || !first) return;
+    // Scrolling the track itself rather than target.scrollIntoView(): scrollIntoView
+    // also walks up and scrolls the *page*, which yanks the whole gallery around,
+    // and Chrome drops it entirely on a snap-mandatory nested scroller. Sections
+    // share an offsetParent, so the delta is exact even if widths ever diverge.
+    const left = target.offsetLeft - first.offsetLeft;
+    const from = track.scrollLeft;
+
+    // Move the indicator now instead of waiting for the scroll to settle: the
+    // dots and the leg label respond on click, and `syncActive` reconciles
+    // afterwards for wheel/swipe. It also means arrow nav does not depend on
+    // programmatic scrolls firing scroll events, which some environments skip.
+    setActive(i);
+    track.scrollTo({ left, behavior: 'smooth' });
+
+    // Some environments (reduced-motion settings, automation profiles) silently
+    // no-op smooth scrolling. Chrome moves within a frame when it honours it, so
+    // if nothing has budged after 120ms, jump — never leave the arrows dead.
+    // `scrollLeft === from` also means the user hasn't scrolled away themselves.
+    window.setTimeout(() => {
+      if (track.scrollLeft === from && from !== left) track.scrollLeft = left;
+    }, 120);
   }, []);
 
   if (items.length === 0) return null;

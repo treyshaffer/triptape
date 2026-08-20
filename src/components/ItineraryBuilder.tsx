@@ -10,12 +10,12 @@ export interface ItineraryCity {
 
 export interface ItineraryBuilderProps {
   cities: ItineraryCity[];
-  /** Ordered city slugs. Starts empty — nothing is preloaded. */
+  /** Ordered city slugs. */
   legs: string[];
   onChange(legs: string[]): void;
 }
 
-const MAX_RESULTS = 7;
+const MAX_RESULTS = 8;
 const SUGGESTED = ['paris', 'amsterdam', 'berlin'];
 
 /**
@@ -23,7 +23,8 @@ const SUGGESTED = ['paris', 'amsterdam', 'berlin'];
  * parent, so the ranking is duplicated from `lib/data.ts#searchCities`
  * (name-prefix > word-prefix > substring > country-prefix, ties broken by
  * genre richness). If you would rather have one implementation, change the prop
- * to accept `search(query): ItineraryCity[]` and delete `rank()` below.
+ * to accept `search(query): ItineraryCity[]` and delete `rank()` below —
+ * happy either way, just did not want to widen types.ts unilaterally.
  */
 function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
   const q = query.trim().toLowerCase();
@@ -46,12 +47,6 @@ function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
     .map(([, c]) => c);
 }
 
-/**
- * The whole landing experience: one box, type a city, hit enter.
- *
- * Chosen cities read back as the trip itself — Paris → Amsterdam → Berlin —
- * rather than as a list of form rows.
- */
 export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBuilderProps) {
   const [query, setQuery] = useState('');
   const [highlight, setHighlight] = useState(0);
@@ -67,6 +62,8 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
     const found = SUGGESTED.map(s => bySlug.get(s));
     return found.every(Boolean) ? (found as ItineraryCity[]) : null;
   }, [bySlug]);
+
+  useEffect(() => setHighlight(0), [query]);
 
   // Keep the highlighted option inside the scrollable dropdown.
   useEffect(() => {
@@ -95,8 +92,30 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const showList = open && query.trim().length > 0;
 
   return (
-    <div className="relative">
-      <div className="relative">
+    <section className="rounded-2xl border border-slate-800 bg-slate-900 p-5 sm:p-6">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h2 className="text-lg font-semibold tracking-tight text-slate-100">Your itinerary</h2>
+        {legs.length > 0 && (
+          <button
+            type="button"
+            onClick={() => onChange([])}
+            className="cursor-pointer text-xs font-medium text-slate-500 transition duration-200 hover:text-slate-300"
+          >
+            Clear all
+          </button>
+        )}
+      </div>
+      <p className="mt-0.5 text-sm text-slate-400">
+        Add the cities you are travelling through, in order.
+      </p>
+
+      <div className="relative mt-4">
+        <span
+          className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-slate-500"
+          aria-hidden="true"
+        >
+          ⌕
+        </span>
         <input
           ref={inputRef}
           type="text"
@@ -105,16 +124,12 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
           aria-expanded={showList}
           aria-controls="itinerary-city-results"
           aria-autocomplete="list"
-          aria-label="Search for a city"
           aria-activedescendant={
             showList && results[highlight] ? `city-opt-${results[highlight].slug}` : undefined
           }
-          placeholder="Add a city"
+          placeholder="Search a city — Paris, Tokyo, São Paulo…"
           onChange={e => {
             setQuery(e.target.value);
-            // Reset here rather than in an effect on `query`: a new query means a
-            // new result list, and the first row should be the Enter target.
-            setHighlight(0);
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
@@ -138,14 +153,8 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
               removeAt(legs.length - 1);
             }
           }}
-          className="w-full rounded-full border border-slate-200 bg-white py-4 pr-5 pl-14 text-lg text-slate-900 shadow-sm outline-none transition duration-200 placeholder:text-slate-400 hover:shadow-md focus:border-slate-300 focus:shadow-md"
+          className="w-full rounded-xl border border-slate-700 bg-slate-950 py-3 pr-4 pl-10 text-sm text-slate-100 outline-none transition duration-200 placeholder:text-slate-600 focus:border-emerald-500/60 focus:ring-2 focus:ring-emerald-500/20"
         />
-        <span
-          className="pointer-events-none absolute top-1/2 left-5 -translate-y-1/2 text-xl text-slate-300"
-          aria-hidden="true"
-        >
-          ⌕
-        </span>
 
         {showList && (
           <ul
@@ -153,11 +162,11 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
             id="itinerary-city-results"
             role="listbox"
             aria-label="City results"
-            className="absolute inset-x-0 top-full z-30 mt-2 max-h-80 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-1.5 shadow-xl shadow-slate-900/5"
+            className="absolute inset-x-0 top-full z-30 mt-2 max-h-72 overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-1 shadow-2xl shadow-black/60"
           >
             {results.length === 0 && (
-              <li className="px-4 py-3 text-sm text-slate-400">
-                Nothing matches “{query.trim()}”.
+              <li className="px-3 py-3 text-sm text-slate-500">
+                No city matches “{query.trim()}”.
               </li>
             )}
             {results.map((c, i) => (
@@ -171,14 +180,19 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                   onMouseDown={e => e.preventDefault()}
                   onMouseEnter={() => setHighlight(i)}
                   onClick={() => add(c.slug)}
-                  className={`flex w-full cursor-pointer items-baseline gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
-                    i === highlight ? 'bg-slate-50' : ''
+                  className={`flex w-full cursor-pointer items-baseline gap-2 rounded-lg px-3 py-2 text-left transition duration-200 ${
+                    i === highlight ? 'bg-slate-800' : 'hover:bg-slate-800/60'
                   }`}
                 >
-                  <span className="truncate text-slate-900">{c.name}</span>
-                  <span className="shrink-0 text-sm text-slate-400">{c.country}</span>
+                  <span className="truncate text-sm font-medium text-slate-100">{c.name}</span>
+                  <span className="shrink-0 text-sm text-slate-500">— {c.country}</span>
+                  <span className="ml-auto shrink-0 font-mono text-[11px] tabular-nums text-slate-500">
+                    {c.genreCount} {c.genreCount === 1 ? 'genre' : 'genres'}
+                  </span>
                   {legs.includes(c.slug) && (
-                    <span className="ml-auto shrink-0 text-xs text-slate-300">added</span>
+                    <span className="shrink-0 rounded-full border border-slate-700 px-1.5 py-0.5 text-[10px] text-slate-500">
+                      added
+                    </span>
                   )}
                 </button>
               </li>
@@ -187,70 +201,69 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
         )}
       </div>
 
-      {legs.length === 0
-        ? suggestion && (
-            <p className="mt-5 text-center text-sm text-slate-400">
-              or{' '}
-              <button
-                type="button"
-                onClick={() => onChange(SUGGESTED)}
-                className="cursor-pointer text-slate-500 underline decoration-slate-200 underline-offset-4 transition duration-200 hover:text-slate-900 hover:decoration-slate-400"
+      {legs.length === 0 ? (
+        <div className="mt-4 rounded-xl border border-dashed border-slate-800 px-4 py-6 text-center">
+          <p className="text-sm text-slate-500">No stops yet.</p>
+          {suggestion && (
+            <button
+              type="button"
+              onClick={() => onChange(SUGGESTED)}
+              className="mt-3 cursor-pointer rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-sm font-medium text-emerald-300 transition duration-200 hover:border-emerald-400 hover:bg-emerald-500/20"
+            >
+              Try: {suggestion.map(c => c.name).join(' → ')}
+            </button>
+          )}
+        </div>
+      ) : (
+        <ol className="mt-4 flex flex-wrap items-center gap-2">
+          {legs.map((slug, i) => {
+            const c = bySlug.get(slug);
+            return (
+              <li
+                key={`${slug}-${i}`}
+                className="flex items-center gap-1 rounded-full border border-slate-700 bg-slate-950 py-1 pr-1 pl-3 transition duration-200 hover:border-slate-600"
               >
-                {suggestion.map(c => c.name).join(' → ')}
-              </button>
-            </p>
-          )
-        : (
-          <ol className="mt-6 flex flex-wrap items-center justify-center gap-x-1 gap-y-2">
-            {legs.map((slug, i) => {
-              const c = bySlug.get(slug);
-              return (
-                <li key={`${slug}-${i}`} className="flex items-center gap-1">
-                  {i > 0 && (
-                    <span className="px-1 text-slate-300" aria-hidden="true">
-                      →
-                    </span>
-                  )}
-                  <span className="group flex items-center gap-1 rounded-full bg-slate-100 py-1.5 pr-1.5 pl-3.5 transition duration-200 hover:bg-slate-200/70">
-                    <span className="max-w-44 truncate text-sm text-slate-900">
-                      {c?.name ?? slug}
-                    </span>
+                <span className="font-mono text-[10px] text-slate-600">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span className="max-w-40 truncate text-sm font-medium text-slate-100">
+                  {c?.name ?? slug}
+                </span>
+                {c && <span className="text-xs text-slate-500">{c.country}</span>}
 
-                    <span className="flex items-center opacity-0 transition duration-200 group-hover:opacity-100 focus-within:opacity-100">
-                      <button
-                        type="button"
-                        onClick={() => move(i, -1)}
-                        disabled={i === 0}
-                        aria-label={`Move ${c?.name ?? slug} earlier`}
-                        className="flex size-5 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-white hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
-                      >
-                        <span aria-hidden="true">←</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => move(i, 1)}
-                        disabled={i === legs.length - 1}
-                        aria-label={`Move ${c?.name ?? slug} later`}
-                        className="flex size-5 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-white hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
-                      >
-                        <span aria-hidden="true">→</span>
-                      </button>
-                    </span>
-
-                    <button
-                      type="button"
-                      onClick={() => removeAt(i)}
-                      aria-label={`Remove ${c?.name ?? slug}`}
-                      className="flex size-5 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-white hover:text-slate-900"
-                    >
-                      <span aria-hidden="true">✕</span>
-                    </button>
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-        )}
-    </div>
+                <span className="ml-1 flex items-center">
+                  <button
+                    type="button"
+                    onClick={() => move(i, -1)}
+                    disabled={i === 0}
+                    aria-label={`Move ${c?.name ?? slug} earlier`}
+                    className="flex size-6 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-slate-800 hover:text-slate-200 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
+                  >
+                    <span aria-hidden="true">◀</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => move(i, 1)}
+                    disabled={i === legs.length - 1}
+                    aria-label={`Move ${c?.name ?? slug} later`}
+                    className="flex size-6 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-slate-800 hover:text-slate-200 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
+                  >
+                    <span aria-hidden="true">▶</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => removeAt(i)}
+                    aria-label={`Remove ${c?.name ?? slug}`}
+                    className="flex size-6 cursor-pointer items-center justify-center rounded-full text-xs text-slate-500 transition duration-200 hover:bg-rose-500/15 hover:text-rose-300"
+                  >
+                    <span aria-hidden="true">✕</span>
+                  </button>
+                </span>
+              </li>
+            );
+          })}
+        </ol>
+      )}
+    </section>
   );
 }

@@ -1,56 +1,100 @@
 import type { CityGenre } from '../lib/types';
-import { alpha, ink } from './tint';
+import { alpha, lift } from './tint';
 
 export interface GenreChipProps {
   genre: CityGenre;
+  selected: boolean;
   playing: boolean;
-  /** Toggles the 30s preview. */
+  /** Clicking the genre name selects it (drives the city's Spotify embed). */
+  onSelect(): void;
+  /** Clicking ▶/⏸ toggles the 30s preview. */
   onPlay(): void;
 }
 
 /**
- * A genre as a tag, sitting next to the city name.
- *
- * CONTRACT CHANGE (was `{ genre, selected, playing, onSelect, onPlay }`):
- * `selected`/`onSelect` are gone. A city now has one playlist rather than one
- * per genre, so there is nothing to select — a genre is a label you can
- * optionally listen to. The whole pill is the play toggle.
+ * One genre as heard in one city: name tinted with the everynoise sonic color,
+ * a score bar showing how distinctively the city listens to it, and a preview
+ * toggle. Selection and playback are deliberately separate actions — you can
+ * audition a genre without swapping the embed underneath you.
  */
-export default function GenreChip({ genre, playing, onPlay }: GenreChipProps) {
-  const color = ink(genre.color);
+export default function GenreChip({
+  genre,
+  selected,
+  playing,
+  onSelect,
+  onPlay,
+}: GenreChipProps) {
+  const color = lift(genre.color);
   const hasPreview = Boolean(genre.previewUrl);
 
   return (
-    <button
-      type="button"
-      onClick={onPlay}
-      disabled={!hasPreview}
-      title={genre.example ?? undefined}
-      aria-label={
-        hasPreview
-          ? `${playing ? 'Stop' : 'Play'} a preview of ${genre.name}`
-          : `${genre.name} — no preview available`
-      }
-      className="group inline-flex max-w-full items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition duration-200 disabled:cursor-default enabled:cursor-pointer enabled:hover:shadow-sm"
+    <div
+      className="group flex items-center gap-3 rounded-xl border px-3 py-2.5 transition duration-200"
       style={{
-        color,
-        borderColor: alpha(genre.color, playing ? 0.55 : 0.28),
-        background: playing ? alpha(genre.color, 0.12) : 'transparent',
+        borderColor: selected ? alpha(genre.color, 0.45) : 'transparent',
+        background: selected ? alpha(genre.color, 0.09) : undefined,
+        boxShadow: selected ? `inset 0 0 0 1px ${alpha(genre.color, 0.15)}` : undefined,
       }}
     >
-      <span
-        aria-hidden="true"
-        className="grid size-3 shrink-0 place-items-center rounded-full text-[7px] leading-none text-white"
-        style={{ background: color }}
+      <button
+        type="button"
+        onClick={onPlay}
+        disabled={!hasPreview}
+        aria-label={
+          hasPreview
+            ? `${playing ? 'Stop' : 'Play'} 30 second preview of ${genre.name}`
+            : `No preview available for ${genre.name}`
+        }
+        title={hasPreview ? undefined : 'No preview available'}
+        className="flex size-9 shrink-0 items-center justify-center rounded-full border text-xs transition duration-200 disabled:cursor-not-allowed disabled:opacity-30"
+        style={{
+          borderColor: alpha(genre.color, playing ? 0.9 : 0.4),
+          background: alpha(genre.color, playing ? 0.28 : 0.1),
+          color,
+        }}
       >
-        {/* The dot doubles as the transport: it fills in with ▶/⏸ on hover. */}
-        {hasPreview && (
-          <span className={playing ? 'opacity-100' : 'opacity-0 transition duration-200 group-hover:opacity-100'}>
-            {playing ? '⏸' : '▶'}
+        <span aria-hidden="true">{playing ? '⏸' : '▶'}</span>
+      </button>
+
+      <button
+        type="button"
+        onClick={onSelect}
+        aria-pressed={selected}
+        className="min-w-0 flex-1 cursor-pointer text-left"
+      >
+        <div className="flex items-baseline gap-2">
+          <span
+            className="truncate text-sm font-semibold transition duration-200"
+            style={{ color }}
+          >
+            {genre.name}
           </span>
+          <span className="ml-auto shrink-0 font-mono text-[11px] tabular-nums text-slate-500">
+            {genre.score.toFixed(2)}
+          </span>
+        </div>
+
+        <div
+          className="mt-1.5 h-1 w-full overflow-hidden rounded-full"
+          style={{ background: alpha(genre.color, 0.14) }}
+          role="img"
+          aria-label={`Affinity score ${Math.round(genre.score * 100)} out of 100`}
+        >
+          <div
+            className="h-full rounded-full transition-[width] duration-200"
+            style={{
+              width: `${Math.max(2, Math.min(100, genre.score * 100))}%`,
+              background: color,
+            }}
+          />
+        </div>
+
+        {genre.example && (
+          <p className="mt-1.5 truncate text-xs text-slate-500 transition duration-200 group-hover:text-slate-400">
+            {genre.example}
+          </p>
         )}
-      </span>
-      <span className="truncate">{genre.name}</span>
-    </button>
+      </button>
+    </div>
   );
 }

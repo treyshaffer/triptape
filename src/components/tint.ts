@@ -1,13 +1,13 @@
 /**
  * Color helpers for everynoise genre colors.
  *
- * everynoise hexes span the full brightness range. On a white page the pale
- * ones (e.g. "#F5E8A0") vanish, so text uses `ink()` to cap luminance while
- * keeping the genre's hue — the color still identifies the genre, it just
- * stays legible.
+ * everynoise hexes span the full brightness range (some are near-black, e.g.
+ * "#1B0F5C"). On a slate-950 page those read as invisible, so text uses `lift()`
+ * to guarantee a minimum luminance while keeping the genre's hue — the color
+ * still identifies the genre, it just stays legible.
  */
 
-const FALLBACK: [number, number, number] = [100, 116, 139]; // slate-500
+const FALLBACK: [number, number, number] = [148, 163, 184]; // slate-400
 
 export function hexToRgb(hex: string): [number, number, number] {
   const m = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i.exec(hex?.trim() ?? '');
@@ -27,22 +27,22 @@ export function luminance(hex: string): number {
   return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
 }
 
-/** `rgba()` string for the genre color at a given alpha — for tints and washes. */
+/** `rgba()` string for the genre color at a given alpha — for tints and glows. */
 export function alpha(hex: string, a: number): string {
   const [r, g, b] = hexToRgb(hex);
   return `rgba(${r}, ${g}, ${b}, ${a})`;
 }
 
 /**
- * Same hue, darkened until it is readable on a white background.
- * Blends toward black just enough to come under `max` perceived brightness.
+ * Same hue, brightened until it is readable on a near-black background.
+ * Blends toward white just enough to clear `min` perceived brightness.
  */
-export function ink(hex: string, max = 0.5): string {
+export function lift(hex: string, min = 0.62): string {
   const [r, g, b] = hexToRgb(hex);
   const l = luminance(hex);
-  if (l <= max) return `rgb(${r}, ${g}, ${b})`;
-  // t = how far to blend toward black so that the result lands at `max`.
-  const t = l === 0 ? 0 : Math.min(1, 1 - max / l);
-  const mix = (c: number) => Math.round(c * (1 - t));
+  if (l >= min) return `rgb(${r}, ${g}, ${b})`;
+  // t = how far to blend toward white so that lerped brightness hits `min`.
+  const t = Math.min(1, (min - l) / (1 - l));
+  const mix = (c: number) => Math.round(c + (255 - c) * t);
   return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
 }

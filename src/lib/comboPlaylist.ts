@@ -28,16 +28,17 @@ export function buildTripMix(
   const rng = mulberry32(opts.seed ?? 1);
 
   // (4) Resolve cross-leg duplicates: the highest-scoring leg keeps the genre.
-  const owner = new Map<string, { leg: number; score: number }>();
-  legs.forEach((city, leg) => {
+  const owner = new Map<string, { citySlug: string; score: number }>();
+  legs.forEach(city => {
     for (const g of city.genres) {
       const cur = owner.get(g.slug);
-      if (!cur || cur.score < g.score) owner.set(g.slug, { leg, score: g.score });
+      if (!cur || cur.score < g.score) owner.set(g.slug, { citySlug: city.slug, score: g.score });
     }
   });
+  const spent = new Set<string>();
 
-  const chapters: CityGenre[][] = legs.map((city, i) => {
-    const candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
+  const chapters: CityGenre[][] = legs.map(city => {
+    const candidates = city.genres.filter(g => owner.get(g.slug)!.citySlug === city.slug && !spent.has(g.slug));
     // (2) Normalize within the leg so selection weights are comparable city-to-city.
     const max = candidates[0]?.score ?? 1;
     // (5) Weighted sample without replacement from the top 2×perLeg candidates.
@@ -45,6 +46,7 @@ export function buildTripMix(
     const picked: CityGenre[] = [];
     while (picked.length < perLeg && pool.length > 0) picked.push(weightedPick(pool, rng));
     picked.sort((a, b) => b.score - a.score); // chapters read strongest-first
+    for (const g of picked) spent.add(g.slug); // a revisit draws fresh genres
     return picked;
   });
 

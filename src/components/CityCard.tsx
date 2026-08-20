@@ -26,6 +26,12 @@ export interface CityCardProps {
   onPlay(url: string | null): void;
   /** Clicking a tag opens that genre on its own, in a drawer. */
   onOpenGenre(genre: CityGenre): void;
+  /**
+   * True for genres outside the active Taste Lens. Kept as a predicate rather
+   * than a lens id so this component never has to know what a super-genre is —
+   * the owner of the lens state answers the question.
+   */
+  isDimmed?(genre: CityGenre): boolean;
   /** The genre currently open in the drawer, if it belongs to this city. */
   openGenreSlug?: string | null;
 }
@@ -45,6 +51,7 @@ export default function CityCard({
   onPlay,
   onOpenGenre,
   openGenreSlug,
+  isDimmed,
 }: CityCardProps) {
   const [showAll, setShowAll] = useState(false);
 
@@ -85,6 +92,7 @@ export default function CityCard({
             genre={genre}
             selected={genre.slug === openGenreSlug}
             playing={Boolean(genre.previewUrl) && genre.previewUrl === playingUrl}
+            dimmed={isDimmed?.(genre)}
             onSelect={() => onOpenGenre(genre)}
           />
         ))}

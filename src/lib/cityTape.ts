@@ -1,5 +1,5 @@
 import { mulberry32 } from './random.ts';
-import type { CityGenre, CityTape, TapeTrack } from './types';
+import type { City, CityGenre, CityTape, TapeTrack } from './types';
 
 /**
  * City Tape assembly: turn a city's scored genre tags + pools of real candidate
@@ -127,3 +127,34 @@ export function assembleTape(
   return { citySlug, seed, tracks };
 }
 
+
+/**
+ * Fallback City Tape, built from the city's own genre preview clips.
+ *
+ * A generated tape is better — real tracks, multiple per genre — but there is
+ * only one for a handful of cities, and Deezer's signed preview urls expire
+ * minutes after the build. Rather than leave the other ~300 cities with no
+ * tape at all, assemble one from what the bundled dataset always has: each
+ * genre's example track and its unsigned Spotify preview, which never expires.
+ *
+ * Ordered by affinity like a generated tape, and city-specific by construction
+ * — 309 of the 314 cities have a top genre no other city shares.
+ */
+export function cityTapeFromGenres(city: City, total = 20): CityTape {
+  const tracks: TapeTrack[] = [];
+  for (const g of city.genres) {
+    if (tracks.length >= total) break;
+    if (!g.previewUrl) continue;
+    const ex = parseExample(g.example);
+    tracks.push({
+      title: ex?.title ?? g.name,
+      artist: ex?.artist ?? 'Unknown artist',
+      previewUrl: g.previewUrl,
+      deezerUrl: null,
+      cover: null,
+      genreSlug: g.slug,
+      why: 'preview',
+    });
+  }
+  return { citySlug: city.slug, seed: 0, tracks };
+}

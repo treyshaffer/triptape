@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadCityTape, loadData, type AppData } from './lib/data';
+import { cityTapeFromGenres } from './lib/cityTape.ts';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { buildJourney } from './lib/journey';
@@ -42,11 +43,20 @@ export default function App() {
 
   useEffect(() => {
     let alive = true;
-    Promise.all(legs.map(async slug => [slug, await loadCityTape(slug)] as const)).then(entries => {
+    Promise.all(
+      legs.map(async slug => {
+        // A generated tape wins; otherwise fall back to a tape built from the
+        // city's own genre previews, so every city has one. loadCityTape
+        // returns null when a tape's signed Deezer urls have expired.
+        const generated = await loadCityTape(slug);
+        const city = data?.cityBySlug.get(slug);
+        return [slug, generated ?? (city ? cityTapeFromGenres(city) : null)] as const;
+      }),
+    ).then(entries => {
       if (alive) setTapes(new Map(entries));
     });
     return () => { alive = false; };
-  }, [legs]);
+  }, [legs, data]);
 
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);

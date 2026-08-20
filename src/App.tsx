@@ -8,6 +8,7 @@ import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
+import TripMap from './components/TripMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
 export default function App() {
@@ -84,6 +85,15 @@ export default function App() {
               />
             ))}
           </TripCarousel>
+        )}
+
+        {stops.length > 0 && (
+          <TripMap
+            stops={stops}
+            genres={data.genres}
+            playingUrl={playingUrl}
+            onPlay={url => player.toggle(url)}
+          />
         )}
 
         {stops.length > 0 && (

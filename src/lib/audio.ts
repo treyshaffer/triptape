@@ -8,6 +8,7 @@ type Listener = () => void;
 
 let el: HTMLAudioElement | null = null;
 let currentUrl: string | null = null;
+let queue: string[] = [];
 const listeners = new Set<Listener>();
 
 function emit() {
@@ -18,15 +19,27 @@ function ensureEl(): HTMLAudioElement {
   if (!el) {
     el = new Audio();
     el.addEventListener('ended', () => {
+      // Trip-radio: fall through to the next queued preview, if any.
+      const next = queue.shift() ?? null;
       currentUrl = null;
-      emit();
+      if (next) player.toggle(next);
+      else emit();
     });
   }
   return el;
 }
 
 export const player = {
+  /** Play a list of urls back-to-back (used for "play the whole trip"). */
+  playAll(urls: Array<string | null>) {
+    const [first, ...rest] = urls.filter((u): u is string => !!u);
+    if (!first) return;
+    if (first === currentUrl) currentUrl = null; // force restart rather than toggle-off
+    player.toggle(first);
+    queue = rest; // set AFTER toggle (toggle clears any previous queue)
+  },
   toggle(url: string | null) {
+    queue = []; // manual action always cancels a running queue
     if (!url || url === currentUrl) return player.stop();
     const a = ensureEl();
     a.src = url;
@@ -39,6 +52,7 @@ export const player = {
     emit();
   },
   stop() {
+    queue = [];
     el?.pause();
     currentUrl = null;
     emit();

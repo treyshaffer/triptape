@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { loadData, searchCities, type AppData } from './lib/data';
-import { getProvider } from './lib/providers/MusicProvider';
+import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
 import type { City } from './lib/types';
@@ -18,7 +18,9 @@ export default function App() {
     loadData().then(setData).catch(err => console.error('data load failed', err));
   }, []);
 
-  const provider = useMemo(() => (data ? getProvider(data) : null), [data]);
+  const providerKind: ProviderKind =
+    new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
+  const provider = useMemo(() => (data ? getProvider(data, providerKind) : null), [data, providerKind]);
   const legCities = useMemo(
     () => (data ? legs.map(s => data.cityBySlug.get(s)).filter((c): c is City => !!c) : []),
     [data, legs],
@@ -91,6 +93,7 @@ export default function App() {
           <div className="mb-2 font-semibold">
             Trip Mix · seed {seed}
             <button className="ml-3 rounded bg-slate-700 px-2" onClick={() => setSeed(s => s + 1)}>🎲 remix</button>
+            <button className="ml-2 rounded bg-slate-700 px-2" onClick={() => player.playAll(stops.map(s => s.genre.previewUrl))}>▶ play trip</button>
           </div>
           {stops.map((s, i) => (
             <div key={i} className="text-sm">

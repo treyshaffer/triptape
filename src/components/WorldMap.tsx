@@ -2,14 +2,17 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { feature } from 'topojson-client';
 import type { Topology } from 'topojson-specification';
 import type { City } from '../lib/types';
-import { alpha, lift } from './tint';
+import { alpha, ink } from './tint';
 
 export interface WorldMapProps {
   cities: City[];
   geo: Record<string, { lat: number; lon: number }>;
+  /** Cities on the trip, in order — drawn as a numbered, connected route. */
+  tripSlugs: string[];
   playingUrl: string | null;
-  /** Click a dot: hear the city (its weighted sampler). */
-  onListen(city: City): void;
+  selectedSlug: string | null;
+  /** Click a dot: open the city. */
+  onSelect(city: City): void;
   /** Cmd/Ctrl-click a dot: add the city to the itinerary. */
   onAddToTrip(slug: string): void;
 }
@@ -25,14 +28,29 @@ const project = (lon: number, lat: number) => ({
   y: ((LAT_TOP - lat) / (LAT_TOP - LAT_BOT)) * H,
 });
 
-interface Dot { x: number; y: number; r: number; city: City }
+interface Dot {
+  x: number;
+  y: number;
+  r: number;
+  city: City;
+}
 
 /**
- * Every city in the dataset as a dot on a world map, colored by its top
- * genre's everynoise color and sized by how many distinctive genres it has.
- * Click = hear the city. Cmd/Ctrl-click = add it to the trip.
+ * Every city in the dataset as a dot, with the current trip drawn through it.
+ *
+ * Deliberately abstract: a flat land silhouette, no borders or labels. The
+ * geography is only there so the dots have somewhere to sit — the thing you
+ * are actually reading is where the sound is.
  */
-export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTrip }: WorldMapProps) {
+export default function WorldMap({
+  cities,
+  geo,
+  tripSlugs,
+  playingUrl,
+  selectedSlug,
+  onSelect,
+  onAddToTrip,
+}: WorldMapProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [land, setLand] = useState<GeoJSON.FeatureCollection | GeoJSON.Feature | null>(null);
   const [hover, setHover] = useState<Dot | null>(null);
@@ -50,11 +68,19 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
         .filter(c => geo[c.slug] && c.genres.length > 0)
         .map(c => {
           const { x, y } = project(geo[c.slug].lon, geo[c.slug].lat);
-          return { x, y, r: 2.5 + Math.log2(1 + c.genres.length), city: c };
+          return { x, y, r: 2 + Math.log2(1 + c.genres.length), city: c };
         })
         // Big hubs draw last (on top) so London isn't buried under its suburbs.
         .sort((a, b) => a.r - b.r),
     [cities, geo],
+  );
+
+  const route = useMemo(
+    () =>
+      tripSlugs
+        .filter(s => geo[s])
+        .map(s => ({ slug: s, ...project(geo[s].lon, geo[s].lat) })),
+    [tripSlugs, geo],
   );
 
   useEffect(() => {
@@ -67,9 +93,9 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
     ctx.scale(dpr, dpr);
     ctx.clearRect(0, 0, W, H);
 
-    // Land silhouette.
+    // Land silhouette — pale, so the dots carry all the contrast.
     if (land) {
-      ctx.fillStyle = 'rgba(51, 65, 85, 0.45)'; // slate-700-ish
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.06)'; // slate-900 at 6%
       ctx.beginPath();
       const geoms = 'features' in land ? land.features.map(f => f.geometry) : [land.geometry];
       for (const g of geoms) {
@@ -94,22 +120,54 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
       ctx.fill();
     }
 
-    // City dots.
+    // Cities not on the trip: quiet, so the route reads first.
+    const onTrip = new Set(tripSlugs);
     for (const d of dots) {
+      if (onTrip.has(d.city.slug)) continue;
       const playing = d.city.genres.some(g => g.previewUrl && g.previewUrl === playingUrl);
       const color = d.city.genres[0].color;
       if (playing || hover?.city.slug === d.city.slug) {
-        ctx.fillStyle = alpha(color, 0.3);
+        ctx.fillStyle = alpha(color, 0.25);
         ctx.beginPath();
         ctx.arc(d.x, d.y, d.r + 6, 0, Math.PI * 2);
         ctx.fill();
       }
       ctx.beginPath();
       ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-      ctx.fillStyle = alpha(lift(color), playing ? 1 : 0.85);
+      ctx.fillStyle = alpha(ink(color), playing || hover?.city.slug === d.city.slug ? 0.95 : 0.4);
       ctx.fill();
     }
-  }, [land, dots, playingUrl, hover]);
+
+    // The trip: a dashed line through the stops, in order.
+    if (route.length > 1) {
+      ctx.save();
+      ctx.setLineDash([5, 5]);
+      ctx.strokeStyle = 'rgba(15, 23, 42, 0.35)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      route.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // Trip stops on top, numbered.
+    route.forEach((p, i) => {
+      const isSelected = p.slug === selectedSlug;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, isSelected ? 13 : 10, 0, Math.PI * 2);
+      ctx.fillStyle = isSelected ? '#0f172a' : '#ffffff';
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#0f172a';
+      ctx.stroke();
+
+      ctx.fillStyle = isSelected ? '#ffffff' : '#0f172a';
+      ctx.font = '600 11px ui-sans-serif, system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(String(i + 1), p.x, p.y + 0.5);
+    });
+  }, [land, dots, route, playingUrl, hover, selectedSlug, tripSlugs]);
 
   const findHit = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -117,9 +175,12 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
     const my = ((e.clientY - rect.top) / rect.height) * H;
     let best: Dot | null = null;
     let bestD = Infinity;
+    const onTrip = new Set(tripSlugs);
     for (const d of dots) {
+      // Trip stops are drawn bigger, so give them a bigger hit target too.
+      const radius = onTrip.has(d.city.slug) ? 13 : Math.max(8, d.r + 3);
       const dist = Math.hypot(d.x - mx, d.y - my);
-      if (dist < Math.max(8, d.r + 3) && dist < bestD) {
+      if (dist < radius && dist < bestD) {
         best = d;
         bestD = dist;
       }
@@ -128,18 +189,7 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
   };
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
-      <header className="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-800 px-5 py-4 sm:px-6">
-        <div>
-          <h2 className="text-xl font-semibold tracking-tight">The world&apos;s listening map</h2>
-          <p className="mt-0.5 text-sm text-slate-400">
-            All {dots.length} cities, colored by their top genre and sized by sonic richness.
-          </p>
-        </div>
-        <p className="font-mono text-[11px] tracking-wide text-slate-500">
-          click · hear the city&ensp;⌘-click · add to trip
-        </p>
-      </header>
+    <div className="overflow-hidden rounded-2xl border border-slate-100 bg-white">
       <div className="relative">
         <canvas
           ref={canvasRef}
@@ -150,12 +200,12 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
             const d = findHit(e);
             if (!d) return;
             if (e.metaKey || e.ctrlKey) onAddToTrip(d.city.slug);
-            else onListen(d.city);
+            else onSelect(d.city);
           }}
         />
         {hover && (
           <div
-            className="pointer-events-none absolute z-10 rounded-lg border border-slate-700 bg-slate-950/95 px-3 py-2 text-xs shadow-lg"
+            className="pointer-events-none absolute z-10 rounded-xl border border-slate-100 bg-white/95 px-3 py-2 text-xs shadow-lg shadow-slate-900/5"
             style={{
               left: `${(hover.x / W) * 100}%`,
               top: `${(hover.y / H) * 100}%`,
@@ -163,19 +213,21 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
             }}
           >
             <div>
-              <span className="font-semibold text-slate-100">{hover.city.name}</span>
+              <span className="font-medium text-slate-900">{hover.city.name}</span>
               <span className="ml-2 text-slate-400">{hover.city.country}</span>
             </div>
             <div className="mt-0.5 text-slate-400">
               sounds like{' '}
-              <span style={{ color: lift(hover.city.genres[0].color) }}>
+              <span style={{ color: ink(hover.city.genres[0].color) }}>
                 {hover.city.genres[0].name}
               </span>
-              <span className="text-slate-500"> · {hover.city.genres.length} genres</span>
             </div>
           </div>
         )}
       </div>
-    </section>
+      <p className="border-t border-slate-50 px-5 py-2.5 text-xs text-slate-400">
+        Click a dot to open it · ⌘-click to add it to the trip
+      </p>
+    </div>
   );
 }

@@ -1,13 +1,16 @@
 /**
  * Color helpers for everynoise genre colors.
  *
- * everynoise hexes span the full brightness range. On a white page the pale
- * ones (e.g. "#F5E8A0") vanish, so text uses `ink()` to cap luminance while
- * keeping the genre's hue — the color still identifies the genre, it just
- * stays legible.
+ * everynoise hexes span the full brightness range, so a raw hex is unreadable
+ * on one background or the other. Both directions are kept because the app
+ * mixes surfaces: `ink()` darkens for the white UI, `lift()` brightens for the
+ * dark canvases (WorldMap, TripMap). Either way the hue survives, so the color
+ * still identifies the genre.
  */
 
-const FALLBACK: [number, number, number] = [100, 116, 139]; // slate-500
+const FALLBACK: [number, number, number] = [148, 163, 184]; // slate-400
+// Neutral enough for both surfaces: ink() darkens it for the white UI,
+// lift() leaves it alone on the dark canvases.
 
 export function hexToRgb(hex: string): [number, number, number] {
   const m = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i.exec(hex?.trim() ?? '');
@@ -44,5 +47,19 @@ export function ink(hex: string, max = 0.5): string {
   // t = how far to blend toward black so that the result lands at `max`.
   const t = l === 0 ? 0 : Math.min(1, 1 - max / l);
   const mix = (c: number) => Math.round(c * (1 - t));
+  return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
+}
+
+/**
+ * Same hue, brightened until it is readable on a dark background.
+ * Blends toward white just enough to clear `min` perceived brightness.
+ * Used by the canvas maps, which stay dark so the dots can glow.
+ */
+export function lift(hex: string, min = 0.62): string {
+  const [r, g, b] = hexToRgb(hex);
+  const l = luminance(hex);
+  if (l >= min) return `rgb(${r}, ${g}, ${b})`;
+  const t = Math.min(1, (min - l) / (1 - l));
+  const mix = (c: number) => Math.round(c + (255 - c) * t);
   return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
 }

@@ -1,4 +1,6 @@
-import type { TripStop } from '../lib/types';
+import { useState } from 'react';
+import type { Track, TripStop } from '../lib/types';
+import StopTracks from './StopTracks';
 import { alpha, ink } from './tint';
 
 /** Per-leg identity colors for the city badges. Cycles past 6 legs. */
@@ -14,6 +16,8 @@ export interface ComboPlaylistViewProps {
   onPlay(url: string | null): void;
   onRemix(): void;
   onPlayAll(): void;
+  /** When provided, stops can expand into provider-resolved track lists. */
+  loadTracks?(slug: string): Promise<Track[]>;
 }
 
 /**
@@ -30,7 +34,9 @@ export default function ComboPlaylistView({
   onPlay,
   onRemix,
   onPlayAll,
+  loadTracks,
 }: ComboPlaylistViewProps) {
+  const [expandedSlug, setExpandedSlug] = useState<string | null>(null);
   const playable = stops.filter(s => s.genre.previewUrl).length;
 
   return (
@@ -75,10 +81,8 @@ export default function ComboPlaylistView({
             const playing = Boolean(genre.previewUrl) && genre.previewUrl === playingUrl;
 
             return (
-              <li
-                key={`${stop.citySlug}-${genre.slug}-${i}`}
-                className="flex items-center gap-4 py-3 transition duration-200 hover:bg-slate-50/70"
-              >
+              <li key={`${stop.citySlug}-${genre.slug}-${i}`}>
+               <div className="flex items-center gap-4 py-3 transition duration-200 hover:bg-slate-50/70">
                 <span className="w-5 shrink-0 text-right text-xs text-slate-300 tabular-nums">
                   {i + 1}
                 </span>
@@ -122,6 +126,28 @@ export default function ComboPlaylistView({
                     <p className="mt-0.5 truncate text-xs text-slate-400">{genre.example}</p>
                   )}
                 </div>
+
+                {loadTracks && (
+                  <button
+                    type="button"
+                    onClick={() => setExpandedSlug(v => (v === genre.slug ? null : genre.slug))}
+                    aria-expanded={expandedSlug === genre.slug}
+                    className="shrink-0 cursor-pointer text-xs text-slate-300 transition duration-200 hover:text-slate-900"
+                  >
+                    tracks {expandedSlug === genre.slug ? '▴' : '▾'}
+                  </button>
+                )}
+               </div>
+
+                {loadTracks && expandedSlug === genre.slug && (
+                  <StopTracks
+                    genreSlug={genre.slug}
+                    genreColor={genre.color}
+                    loadTracks={loadTracks}
+                    playingUrl={playingUrl}
+                    onPlay={onPlay}
+                  />
+                )}
               </li>
             );
           })}

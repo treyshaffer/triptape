@@ -20,7 +20,7 @@ import NowPlayingBar from './components/NowPlayingBar';
 /** Trip + seed live in the URL so a reload (or a shared link) restores the demo. */
 function readUrlState(): { legs: string[]; seed: number } {
   const q = new URLSearchParams(window.location.search);
-  const legs = (q.get('trip') ?? '').split(',').filter(Boolean);
+  const legs = [...new Set((q.get('trip') ?? '').split(',').filter(Boolean))];
   const seed = Number(q.get('seed')) || 1;
   return { legs, seed };
 }

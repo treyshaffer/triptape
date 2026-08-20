@@ -55,7 +55,11 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const listRef = useRef<HTMLUListElement>(null);
 
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
-  const results = useMemo(() => rank(cities, query), [cities, query]);
+  // Cities already on the itinerary aren't offered again — legs are unique by construction.
+  const results = useMemo(
+    () => rank(cities, query).filter(c => !legs.includes(c.slug)),
+    [cities, query, legs],
+  );
 
   // The suggested trip only makes sense if all three cities exist in the data.
   const suggestion = useMemo(() => {

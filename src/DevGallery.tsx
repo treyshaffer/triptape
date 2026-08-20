@@ -8,9 +8,9 @@
  *
  * To view it, temporarily point src/App.tsx at this file. Do not commit that.
  */
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import type { City, TripStop } from './lib/types';
+import type { City, CityGenre, TripStop } from './lib/types';
 
 import TripTape from './components/TripTape';
 import ItineraryBuilder from './components/ItineraryBuilder';
@@ -631,6 +631,26 @@ function cityPlaylist(city: City): { playlistId: string | null; label: string } 
   return { playlistId: null, label: `the sound of ${city.genres[0]?.name ?? city.name}` };
 }
 
+function genrePlaylist(genre: CityGenre): { playlistId: string | null; label: string } {
+  return {
+    playlistId: FIXTURE_PLAYLISTS[genre.slug] ?? null,
+    label: `the sound of ${genre.name}`,
+  };
+}
+
+/**
+ * Fixture coordinates for the five gallery cities. The real app gets all 314
+ * from public/data/citygeo.json via the geo pipeline — this is only so the map
+ * has something to draw here.
+ */
+const FIXTURE_GEO: Record<string, { lat: number; lon: number }> = {
+  paris: { lat: 48.86, lon: 2.35 },
+  amsterdam: { lat: 52.37, lon: 4.9 },
+  berlin: { lat: 52.52, lon: 13.4 },
+  okinawa: { lat: 26.21, lon: 127.68 },
+  'london-england': { lat: 51.51, lon: -0.13 },
+};
+
 const CITY_BY_SLUG = new Map(FIXTURE_CITIES.map(c => [c.slug, c]));
 
 /** Stand-in for the combo engine — enough to exercise ComboPlaylistView. */
@@ -694,12 +714,11 @@ function CityCardDemo({
   playingUrl: string | null;
   onPlay(url: string | null): void;
 }) {
-  const { playlistId, label } = cityPlaylist(city);
   return (
     <CityCard
       city={city}
-      playlistId={playlistId}
-      playlistLabel={label}
+      cityPlaylist={cityPlaylist(city)}
+      genrePlaylist={genrePlaylist}
       playingUrl={playingUrl}
       onPlay={onPlay}
     />
@@ -710,6 +729,7 @@ function Components() {
   const [legs, setLegs] = useState<string[]>([]);
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [seed, setSeed] = useState(7);
+  const [chipSelected, setChipSelected] = useState<string | null>(null);
 
   const options = useMemo(
     () =>
@@ -769,14 +789,19 @@ function Components() {
             <GenreChip
               key={g.slug}
               genre={g}
+              selected={g.slug === chipSelected}
               playing={Boolean(g.previewUrl) && g.previewUrl === playingUrl}
-              onPlay={() => setPlayingUrl(g.previewUrl === playingUrl ? null : g.previewUrl)}
+              onSelect={() => {
+                setChipSelected(g.slug === chipSelected ? null : g.slug);
+                setPlayingUrl(g.previewUrl === playingUrl ? null : g.previewUrl);
+              }}
             />
           ))}
           <GenreChip
             genre={{ ...paris.genres[5], previewUrl: null }}
+            selected={false}
             playing={false}
-            onPlay={() => undefined}
+            onSelect={() => undefined}
           />
         </div>
       </Panel>
@@ -804,6 +829,46 @@ function Components() {
   );
 }
 
+/** TripTape with the fixture data wired to it — the app as it really runs. */
+function GalleryApp() {
+  const [legs, setLegs] = useState<string[]>([]);
+  const [playingUrl, setPlayingUrl] = useState<string | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    const a = (audioRef.current ??= new Audio());
+    const onEnd = () => setPlayingUrl(null);
+    a.addEventListener('ended', onEnd);
+    return () => {
+      a.removeEventListener('ended', onEnd);
+      a.pause();
+    };
+  }, []);
+
+  useEffect(() => {
+    const a = (audioRef.current ??= new Audio());
+    if (playingUrl) {
+      a.src = playingUrl;
+      void a.play().catch(() => undefined);
+    } else {
+      a.pause();
+    }
+  }, [playingUrl]);
+
+  return (
+    <TripTape
+      cities={FIXTURE_CITIES}
+      geo={FIXTURE_GEO}
+      legs={legs}
+      onLegsChange={setLegs}
+      playingUrl={playingUrl}
+      onPlay={setPlayingUrl}
+      cityPlaylist={cityPlaylist}
+      genrePlaylist={genrePlaylist}
+    />
+  );
+}
+
 export default function DevGallery() {
   const [tab, setTab] = useState<'app' | 'components'>('app');
 
@@ -825,7 +890,7 @@ export default function DevGallery() {
       </div>
 
       {tab === 'app' ? (
-        <TripTape cities={FIXTURE_CITIES} cityPlaylist={cityPlaylist} />
+        <GalleryApp />
       ) : (
         <Components />
       )}

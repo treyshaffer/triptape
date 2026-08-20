@@ -1,21 +1,22 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
-import type { City, TripStop } from './lib/types';
-import ItineraryBuilder from './components/ItineraryBuilder';
-import TripCarousel from './components/TripCarousel';
-import CityCard from './components/CityCard';
-import ComboPlaylistView from './components/ComboPlaylistView';
-import TripMap from './components/TripMap';
-import WorldMap from './components/WorldMap';
-import NowPlayingBar from './components/NowPlayingBar';
+import type { City, CityGenre } from './lib/types';
+import TripTape from './components/TripTape';
 
+/**
+ * Wiring only: load the data, hand the engine's seams to the UI.
+ *
+ * NOTE for the integrator — this replaced the earlier all-sections layout. The
+ * product is now the landing page (search → Go → the cities), so App just
+ * mounts TripTape. TripMap / ComboPlaylistView / StopTracks are still built and
+ * exercised in DevGallery; they are off the main flow, not deleted.
+ */
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [legs, setLegs] = useState<string[]>([]);
-  const [seed, setSeed] = useState(1);
   const playingUrl = useNowPlaying();
 
   useEffect(() => {
@@ -24,117 +25,60 @@ export default function App() {
 
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
-  const provider = useMemo(() => (data ? getProvider(data, providerKind) : null), [data, providerKind]);
-  const loadTracks = useCallback(
-    (slug: string) => provider!.tracksForGenre(slug, 5),
-    [provider],
+  const provider = useMemo(
+    () => (data ? getProvider(data, providerKind) : null),
+    [data, providerKind],
   );
 
-  const itineraryCities = useMemo(
-    () => data?.cities.map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length })) ?? [],
-    [data],
-  );
-  const legCities = useMemo(
-    () => (data ? legs.map(s => data.cityBySlug.get(s)).filter((c): c is City => !!c) : []),
-    [data, legs],
-  );
-  const stops = useMemo(
-    () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
-    [data, legCities, seed],
-  );
-  /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
-  const cityMixes = useMemo(() => {
-    const m = new Map<string, TripStop[]>();
-    if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
-    return m;
-  }, [data, legCities, seed]);
-  /** previewUrl -> "genre — Artist "Track"" for the transport bar. */
-  const nowPlayingLabel = useMemo(() => {
-    if (!playingUrl || !data) return null;
-    for (const c of legCities) {
-      const g = c.genres.find(g => g.previewUrl === playingUrl);
-      if (g) return `${g.name}${g.example ? ` — ${g.example}` : ''}`;
-    }
-    return 'preview';
-  }, [playingUrl, data, legCities]);
+  /** "The Sound of <city>" — a city card is just a one-leg trip mix. */
+  const cityMixFor = useMemo(() => {
+    if (!data) return undefined;
+    const cache = new Map<string, ReturnType<typeof buildTripMix>>();
+    return (city: City) => {
+      let mix = cache.get(city.slug);
+      if (!mix) {
+        mix = buildTripMix([city], data.genres, data.playlists, { seed: 1, perLegLimit: 8 });
+        cache.set(city.slug, mix);
+      }
+      return mix;
+    };
+  }, [data]);
 
   if (!data) {
     return (
-      <div className="grid min-h-screen place-items-center bg-slate-950 text-slate-400">
+      <div className="grid min-h-screen place-items-center bg-white text-slate-400">
         Loading the sounds of 314 cities…
       </div>
     );
   }
 
+  const genrePlaylist = (genre: CityGenre) => ({
+    playlistId: provider?.playlistForGenre(genre.slug) ?? null,
+    label: `the sound of ${genre.name}`,
+  });
+
   return (
-    <div className="min-h-screen bg-slate-950 pb-24 text-slate-100">
-      <header className="mx-auto max-w-5xl px-6 pt-10 pb-6">
-        <h1 className="text-3xl font-bold tracking-tight">
-          TripTape <span aria-hidden>🎧✈️</span>
-        </h1>
-        <p className="mt-1 text-slate-400">
-          Hear your trip before you take it — soundtracks built from what locals actually listen to.
-        </p>
-      </header>
-
-      <main className="mx-auto max-w-5xl space-y-8 px-6">
-        <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={setLegs} />
-
-        <WorldMap
-          cities={data.cities}
-          geo={data.geo}
-          playingUrl={playingUrl}
-          onListen={city =>
-            player.playAll(
-              buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(
-                s => s.genre.previewUrl,
-              ),
-            )
-          }
-          onAddToTrip={slug => setLegs(l => (l.includes(slug) ? l : [...l, slug]))}
-        />
-
-        {legCities.length > 0 && (
-          <TripCarousel legLabels={legCities.map(c => ({ city: c.name, country: c.country }))}>
-            {legCities.map(c => (
-              <CityCard
-                key={c.slug}
-                city={c}
-                playingUrl={playingUrl}
-                onPlay={url => player.toggle(url)}
-                playlistIdFor={slug => provider?.playlistForGenre(slug) ?? null}
-                cityMix={cityMixes.get(c.slug) ?? []}
-                onPlayCityMix={() =>
-                  player.playAll((cityMixes.get(c.slug) ?? []).map(s => s.genre.previewUrl))
-                }
-              />
-            ))}
-          </TripCarousel>
-        )}
-
-        {stops.length > 0 && (
-          <TripMap
-            stops={stops}
-            genres={data.genres}
-            playingUrl={playingUrl}
-            onPlay={url => player.toggle(url)}
-          />
-        )}
-
-        {stops.length > 0 && (
-          <ComboPlaylistView
-            stops={stops}
-            seed={seed}
-            playingUrl={playingUrl}
-            onPlay={url => player.toggle(url)}
-            onRemix={() => setSeed(s => s + 1)}
-            onPlayAll={() => player.playAll(stops.map(s => s.genre.previewUrl))}
-            loadTracks={provider ? loadTracks : undefined}
-          />
-        )}
-      </main>
-
-      <NowPlayingBar label={nowPlayingLabel} onStop={() => player.stop()} />
-    </div>
+    <TripTape
+      cities={data.cities}
+      geo={data.geo}
+      legs={legs}
+      onLegsChange={setLegs}
+      playingUrl={playingUrl}
+      onPlay={url => player.toggle(url)}
+      genrePlaylist={genrePlaylist}
+      // A city's own playlist is the Sound of its most distinctive genre that
+      // actually has one — see components/cityPlaylist.ts for the rule.
+      cityPlaylist={city => {
+        for (const g of city.genres) {
+          const id = provider?.playlistForGenre(g.slug);
+          if (id) return { playlistId: id, label: `the sound of ${g.name}` };
+        }
+        return { playlistId: null, label: `the sound of ${city.name}` };
+      }}
+      cityMixFor={cityMixFor}
+      onPlayCityMix={city =>
+        player.playAll((cityMixFor?.(city) ?? []).map(s => s.genre.previewUrl))
+      }
+    />
   );
 }

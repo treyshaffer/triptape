@@ -2,22 +2,33 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadCityTape, loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
-import { player, useNowPlaying } from './lib/audio';
+import { buildTripTape, type TripTapeEntry } from './lib/tripTape';
+import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import TripMap from './components/TripMap';
+import TripTapeView from './components/TripTapeView';
 import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
+/** Trip + seed live in the URL so a reload (or a shared link) restores the demo. */
+function readUrlState(): { legs: string[]; seed: number } {
+  const q = new URLSearchParams(window.location.search);
+  const legs = (q.get('trip') ?? '').split(',').filter(Boolean);
+  const seed = Number(q.get('seed')) || 1;
+  return { legs, seed };
+}
+
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
-  const [legs, setLegs] = useState<string[]>([]);
-  const [seed, setSeed] = useState(1);
+  const [legs, setLegs] = useState<string[]>(() => readUrlState().legs);
+  const [seed, setSeed] = useState(() => readUrlState().seed);
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const playingUrl = useNowPlaying();
+  const playerState = usePlayerState();
 
   useEffect(() => {
     loadData().then(setData).catch(err => console.error('data load failed', err));
@@ -30,6 +41,14 @@ export default function App() {
     });
     return () => { alive = false; };
   }, [legs]);
+
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    legs.length ? q.set('trip', legs.join(',')) : q.delete('trip');
+    seed !== 1 ? q.set('seed', String(seed)) : q.delete('seed');
+    const qs = q.toString();
+    window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
+  }, [legs, seed]);
 
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
@@ -51,21 +70,46 @@ export default function App() {
     () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
     [data, legCities, seed],
   );
+  const tripTape = useMemo(
+    () => (data && legCities.length ? buildTripTape(legCities, tapes, data.genres, { seed }) : []),
+    [data, legCities, tapes, seed],
+  );
+  const entryMeta = (e: TripTapeEntry) => ({
+    title: e.track.title,
+    subtitle: `${e.track.artist} · ${e.cityName}`,
+    cover: e.track.cover,
+    color: data?.genres[e.track.genreSlug]?.color,
+  });
+
   /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
   const cityMixes = useMemo(() => {
     const m = new Map<string, TripStop[]>();
     if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
     return m;
   }, [data, legCities, seed]);
-  /** previewUrl -> "genre — Artist "Track"" for the transport bar. */
-  const nowPlayingLabel = useMemo(() => {
-    if (!playingUrl || !data) return null;
-    for (const c of legCities) {
-      const g = c.genres.find(g => g.previewUrl === playingUrl);
-      if (g) return `${g.name}${g.example ? ` — ${g.example}` : ''}`;
-    }
-    return 'preview';
-  }, [playingUrl, data, legCities]);
+  useEffect(() => {
+    if (!data) return;
+    const genreByUrl = new Map(
+      Object.values(data.genres).filter(g => g.previewUrl).map(g => [g.previewUrl, g]),
+    );
+    const tapeTrackByUrl = new Map(
+      [...tapes.values()].flatMap(t => t?.tracks ?? []).map(t => [t.previewUrl, t]),
+    );
+    player.setResolver(url => {
+      const track = tapeTrackByUrl.get(url);
+      if (track) {
+        return {
+          title: track.title,
+          subtitle: track.artist,
+          cover: track.cover,
+          color: data.genres[track.genreSlug]?.color,
+        };
+      }
+      const g = genreByUrl.get(url);
+      if (g) return { title: g.name, subtitle: g.example ?? undefined, color: g.color };
+      return null;
+    });
+  }, [data, tapes]);
 
   if (!data) {
     return (
@@ -125,6 +169,17 @@ export default function App() {
           </TripCarousel>
         )}
 
+        {tripTape.length > 0 && (
+          <TripTapeView
+            entries={tripTape}
+            seed={seed}
+            playingUrl={playingUrl}
+            onPlay={e => player.toggle(e.track.previewUrl === playingUrl ? null : e.track.previewUrl, entryMeta(e))}
+            onPlayAll={() => player.playAll(tripTape.map(e => ({ url: e.track.previewUrl, meta: entryMeta(e) })))}
+            onRemix={() => setSeed(s => s + 1)}
+          />
+        )}
+
         {stops.length > 0 && (
           <TripMap
             stops={stops}
@@ -147,7 +202,11 @@ export default function App() {
         )}
       </main>
 
-      <NowPlayingBar label={nowPlayingLabel} onStop={() => player.stop()} />
+      <NowPlayingBar
+        state={playerState}
+        onPauseResume={() => player.pauseResume()}
+        onStop={() => player.stop()}
+      />
     </div>
   );
 }

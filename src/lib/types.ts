@@ -76,7 +76,7 @@ export interface TapeTrack {
   cover: string | null;
   genreSlug: string;
   /** Which sourcing channel found it — every track can answer "why me?". */
-  why: 'exemplar' | 'related' | 'search';
+  why: 'exemplar' | 'related' | 'search' | 'preview';
 }
 
 /** A generated per-city playlist (see src/lib/cityTape.ts + scripts/build-city-tapes.ts). */

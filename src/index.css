@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+/* Bottom-bar marquee: text drifts only when it overflows its window. */
+.marquee-window { display: flex; overflow: hidden; }
+.marquee-text { white-space: nowrap; min-width: 100%; animation: marquee 14s linear infinite; }
+.marquee-window:hover .marquee-text { animation-play-state: paused; }
+@keyframes marquee {
+  0%, 15% { transform: translateX(0); }
+  85%, 100% { transform: translateX(min(0px, calc(100% - 100cqw))); }
+}

@@ -706,7 +706,7 @@ export default function DevGallery() {
   const [emptyLegs, setEmptyLegs] = useState<string[]>([]);
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [seed, setSeed] = useState(7);
-  const [chipSelected, setChipSelected] = useState('frenchhiphop');
+  const [chipSelected, setChipSelected] = useState(() => CITY_BY_SLUG.get('paris')!.genres[0].slug);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -754,7 +754,7 @@ export default function DevGallery() {
   const okinawa = CITY_BY_SLUG.get('okinawa')!;
   const london = CITY_BY_SLUG.get('london-england')!;
   const demoGenre = paris.genres.find(g => g.slug === 'frenchhiphop') ?? paris.genres[0];
-  const noPreviewGenre: CityGenre = { ...paris.genres[2], previewUrl: null };
+  const noPreviewGenre: CityGenre = { ...paris.genres[3], previewUrl: null };
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">

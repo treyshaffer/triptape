@@ -12,10 +12,18 @@ import TripMap from './components/TripMap';
 import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
+/** Trip + seed live in the URL so a reload (or a shared link) restores the demo. */
+function readUrlState(): { legs: string[]; seed: number } {
+  const q = new URLSearchParams(window.location.search);
+  const legs = (q.get('trip') ?? '').split(',').filter(Boolean);
+  const seed = Number(q.get('seed')) || 1;
+  return { legs, seed };
+}
+
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
-  const [legs, setLegs] = useState<string[]>([]);
-  const [seed, setSeed] = useState(1);
+  const [legs, setLegs] = useState<string[]>(() => readUrlState().legs);
+  const [seed, setSeed] = useState(() => readUrlState().seed);
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const playingUrl = useNowPlaying();
 
@@ -30,6 +38,14 @@ export default function App() {
     });
     return () => { alive = false; };
   }, [legs]);
+
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    legs.length ? q.set('trip', legs.join(',')) : q.delete('trip');
+    seed !== 1 ? q.set('seed', String(seed)) : q.delete('seed');
+    const qs = q.toString();
+    window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
+  }, [legs, seed]);
 
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';

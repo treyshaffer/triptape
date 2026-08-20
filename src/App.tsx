@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadCityTape, loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
+import { buildJourney } from './lib/journey';
+import { SUPER_GENRES } from './lib/superGenres';
 import { buildTripTape, type TripTapeEntry } from './lib/tripTape';
 import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
@@ -9,6 +11,7 @@ import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
+import JourneyView from './components/JourneyView';
 import TripMap from './components/TripMap';
 import TripTapeView from './components/TripTapeView';
 import WorldMap from './components/WorldMap';
@@ -27,6 +30,9 @@ export default function App() {
   const [legs, setLegs] = useState<string[]>(() => readUrlState().legs);
   const [seed, setSeed] = useState(() => readUrlState().seed);
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
+  const [tripView, setTripView] = useState<'mix' | 'journey'>('mix');
+  // Taste Lens selection — the LensPicker (ui branch) binds its setter here.
+  const [lens] = useState<string[]>([]);
   const playingUrl = useNowPlaying();
   const playerState = usePlayerState();
 
@@ -67,9 +73,20 @@ export default function App() {
     [data, legs],
   );
   const stops = useMemo(
-    () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
-    [data, legCities, seed],
+    () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed, lens, supers: data.supers }) : []),
+    [data, legCities, seed, lens],
   );
+  const journey = useMemo(
+    () =>
+      data && legCities.length && tripView === 'journey'
+        ? buildJourney(legCities, data.genres, data.playlists, data.supers, { seed, lens, supers: data.supers })
+        : [],
+    [data, legCities, seed, lens, tripView],
+  );
+  const superLabelOf = useMemo(() => {
+    const labels = new Map(SUPER_GENRES.map(s => [s.id, s.label]));
+    return (slug: string) => labels.get(data?.supers[slug] ?? '') ?? 'other';
+  }, [data]);
   const tripTape = useMemo(
     () => (data && legCities.length ? buildTripTape(legCities, tapes, data.genres, { seed }) : []),
     [data, legCities, tapes, seed],
@@ -190,6 +207,42 @@ export default function App() {
         )}
 
         {stops.length > 0 && (
+          <div className="flex justify-end">
+            <div className="flex gap-1 rounded-full border border-slate-800 bg-slate-950/50 p-0.5 text-[10px] font-semibold tracking-wide uppercase">
+              {(['mix', 'journey'] as const).map(v => (
+                <button
+                  key={v}
+                  type="button"
+                  onClick={() => setTripView(v)}
+                  className={`cursor-pointer rounded-full px-2.5 py-1 transition duration-200 ${
+                    tripView === v ? 'bg-slate-700 text-slate-100' : 'text-slate-500 hover:text-slate-300'
+                  }`}
+                >
+                  {v === 'mix' ? 'Mix' : 'Journey'}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {tripView === 'journey' && journey.length > 0 && (
+          <JourneyView
+            items={journey}
+            seed={seed}
+            playingUrl={playingUrl}
+            onPlay={url => player.toggle(url)}
+            onPlayAll={() =>
+              player.playAll(
+                journey.map(i => (i.kind === 'stop' ? i.stop.genre.previewUrl : i.transit.previewUrl)),
+              )
+            }
+            onRemix={() => setSeed(s => s + 1)}
+            cityName={slug => data.cityBySlug.get(slug)?.name ?? slug}
+            superLabel={superLabelOf}
+          />
+        )}
+
+        {tripView === 'mix' && stops.length > 0 && (
           <ComboPlaylistView
             stops={stops}
             seed={seed}

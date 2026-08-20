@@ -58,6 +58,8 @@ export interface TripStop {
   playlistId: string | null;
   /** True if this stop was chosen to smooth the seam between two legs. */
   isBridge: boolean;
+  /** Set when a lens gap was filled with the city's nearest-to-lens genre. */
+  via?: 'translated';
 }
 
 export interface ComboOptions {

@@ -1,5 +1,5 @@
 import type { CityGenre } from '../lib/types';
-import { alpha, lift } from './tint';
+import { alpha, lift, PlayButton, ScoreBar } from '../ui';
 
 export interface GenreChipProps {
   genre: CityGenre;
@@ -36,25 +36,18 @@ export default function GenreChip({
         boxShadow: selected ? `inset 0 0 0 1px ${alpha(genre.color, 0.15)}` : undefined,
       }}
     >
-      <button
-        type="button"
-        onClick={onPlay}
+      <PlayButton
+        playing={playing}
+        color={genre.color}
         disabled={!hasPreview}
-        aria-label={
+        label={
           hasPreview
             ? `${playing ? 'Stop' : 'Play'} 30 second preview of ${genre.name}`
             : `No preview available for ${genre.name}`
         }
         title={hasPreview ? undefined : 'No preview available'}
-        className="flex size-9 shrink-0 items-center justify-center rounded-full border text-xs transition duration-200 disabled:cursor-not-allowed disabled:opacity-30"
-        style={{
-          borderColor: alpha(genre.color, playing ? 0.9 : 0.4),
-          background: alpha(genre.color, playing ? 0.28 : 0.1),
-          color,
-        }}
-      >
-        <span aria-hidden="true">{playing ? '⏸' : '▶'}</span>
-      </button>
+        onClick={onPlay}
+      />
 
       <button
         type="button"
@@ -74,20 +67,7 @@ export default function GenreChip({
           </span>
         </div>
 
-        <div
-          className="mt-1.5 h-1 w-full overflow-hidden rounded-full"
-          style={{ background: alpha(genre.color, 0.14) }}
-          role="img"
-          aria-label={`Affinity score ${Math.round(genre.score * 100)} out of 100`}
-        >
-          <div
-            className="h-full rounded-full transition-[width] duration-200"
-            style={{
-              width: `${Math.max(2, Math.min(100, genre.score * 100))}%`,
-              background: color,
-            }}
-          />
-        </div>
+        <ScoreBar score={genre.score} color={genre.color} className="mt-1.5" />
 
         {genre.example && (
           <p className="mt-1.5 truncate text-xs text-slate-500 transition duration-200 group-hover:text-slate-400">

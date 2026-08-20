@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useTripState } from './state/tripState';
 import { loadCityTape, loadData, loadLandOutline, searchCities, type AppData, type LandOutline } from './lib/data';
 import { cityTapeFromGenres } from './lib/cityTape.ts';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
@@ -19,25 +20,14 @@ import TripTapeView from './components/TripTapeView';
 import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
-/** Trip + seed + lens live in the URL so a reload (or a shared link) restores the demo. */
-function readUrlState(): { legs: string[]; seed: number; lens: string[] } {
-  const q = new URLSearchParams(window.location.search);
-  const legs = [...new Set((q.get('trip') ?? '').split(',').filter(Boolean))];
-  const seed = Number(q.get('seed')) || 1;
-  const known = new Set(SUPER_GENRES.map(s => s.id));
-  const lens = (q.get('lens') ?? '').split(',').filter(id => known.has(id));
-  return { legs, seed, lens };
-}
-
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
-  const [initialUrl] = useState(readUrlState);
-  const [legs, setLegs] = useState<string[]>(initialUrl.legs);
-  const [seed, setSeed] = useState(initialUrl.seed);
+  // Trip state (legs/seed/lens/view) is unified in one reducer with URL sync —
+  // see src/state/tripState.ts. Everything below reads state and dispatches.
+  const { state: trip, dispatch } = useTripState();
+  const { legs, seed, lens, view: tripView } = trip;
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const [land, setLand] = useState<LandOutline | null>(null);
-  const [tripView, setTripView] = useState<'mix' | 'journey'>('mix');
-  const [lens, setLens] = useState<string[]>(initialUrl.lens);
   const playingUrl = useNowPlaying();
   const playerState = usePlayerState();
 
@@ -65,15 +55,6 @@ export default function App() {
     });
     return () => { alive = false; };
   }, [legs, data]);
-
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    legs.length ? q.set('trip', legs.join(',')) : q.delete('trip');
-    seed !== 1 ? q.set('seed', String(seed)) : q.delete('seed');
-    lens.length ? q.set('lens', lens.join(',')) : q.delete('lens');
-    const qs = q.toString();
-    window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
-  }, [legs, seed, lens]);
 
   const providerKind: ProviderKind = useMemo(
     () => (new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local'),
@@ -187,9 +168,9 @@ export default function App() {
       </header>
 
       <main className="mx-auto max-w-5xl space-y-8 px-6">
-        <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={setLegs} />
+        <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={legs => dispatch({ type: 'set-legs', legs })} />
 
-        <LensPicker supers={SUPER_GENRES} selected={lens} onChange={setLens} />
+        <LensPicker supers={SUPER_GENRES} selected={lens} onChange={lens => dispatch({ type: 'set-lens', lens })} />
 
         <WorldMap
           cities={data.cities}
@@ -197,7 +178,7 @@ export default function App() {
           land={land}
           playingUrl={playingUrl}
           onListen={playCitySampler}
-          onAddToTrip={slug => setLegs(l => (l.includes(slug) ? l : [...l, slug]))}
+          onAddToTrip={slug => dispatch({ type: 'add-city', slug })}
         />
 
         {legCities.length > 0 && (
@@ -229,7 +210,7 @@ export default function App() {
             playingUrl={playingUrl}
             onPlay={e => player.toggle(e.track.previewUrl === playingUrl ? null : e.track.previewUrl, entryMeta(e))}
             onPlayAll={() => player.playAll(tripTape.map(e => ({ url: e.track.previewUrl, meta: entryMeta(e) })))}
-            onRemix={() => setSeed(s => s + 1)}
+            onRemix={() => dispatch({ type: 'remix' })}
           />
         )}
 
@@ -249,7 +230,7 @@ export default function App() {
                 <button
                   key={v}
                   type="button"
-                  onClick={() => setTripView(v)}
+                  onClick={() => dispatch({ type: 'set-view', view: v })}
                   className={`cursor-pointer rounded-full px-2.5 py-1 transition duration-200 ${
                     tripView === v ? 'bg-slate-700 text-slate-100' : 'text-slate-500 hover:text-slate-300'
                   }`}
@@ -272,7 +253,7 @@ export default function App() {
                 journey.map(i => (i.kind === 'stop' ? i.stop.genre.previewUrl : i.transit.previewUrl)),
               )
             }
-            onRemix={() => setSeed(s => s + 1)}
+            onRemix={() => dispatch({ type: 'remix' })}
             cityName={slug => data.cityBySlug.get(slug)?.name ?? slug}
             superLabel={superLabelOf}
           />
@@ -284,7 +265,7 @@ export default function App() {
             seed={seed}
             playingUrl={playingUrl}
             onPlay={url => player.toggle(url)}
-            onRemix={() => setSeed(s => s + 1)}
+            onRemix={() => dispatch({ type: 'remix' })}
             onPlayAll={() => player.playAll(stops.map(s => s.genre.previewUrl))}
             loadTracks={provider ? loadTracks : undefined}
           />

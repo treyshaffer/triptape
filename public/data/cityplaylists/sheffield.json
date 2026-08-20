@@ -1,0 +1,186 @@
+{
+ "citySlug": "sheffield",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Forming of a Fate",
+   "artist": "Milburn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/8/0/b782b35d0053680cb682a07688a0c964.mp3?hdnea=exp=1787252890~acl=/api/1/1/b/7/8/0/b782b35d0053680cb682a07688a0c964.mp3*~data=user_id=0,application_id=42~hmac=6606277ca168240bb998a30d7cdf917f6fc5334b590466ba019cbeb2ff57fe14",
+   "deezerUrl": "https://www.deezer.com/track/132196106",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/11dbb4e2b7db3459a84fa9a57575131c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "A.O.S.D.",
+   "artist": "Milburn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/3/0/ac31f3e55879f729a0ea96c94ec27769.mp3?hdnea=exp=1787252890~acl=/api/1/1/a/c/3/0/ac31f3e55879f729a0ea96c94ec27769.mp3*~data=user_id=0,application_id=42~hmac=215fb1bb039f89b0044e3c08be6886a53071cf2140f84eb9d5e2215989a9cf39",
+   "deezerUrl": "https://www.deezer.com/track/395743782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14ecdf82861ade5965e542e2f633ec1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Windows",
+   "artist": "DMA'S",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/4/0/eb4056aa3b5af5598e69eec05113e2cd.mp3?hdnea=exp=1787252891~acl=/api/1/1/e/b/4/0/eb4056aa3b5af5598e69eec05113e2cd.mp3*~data=user_id=0,application_id=42~hmac=86594b39f2d0c03a415304b126b98307652725f97dc2f42ee1c3ed94bf34f605",
+   "deezerUrl": "https://www.deezer.com/track/4123414231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faef4122137ef97b8b24fb8ced50c294/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "The Only One",
+   "artist": "Reverend And The Makers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/2/0/b72a036e08d926f3e0c2b1af923e5c23.mp3?hdnea=exp=1787252891~acl=/api/1/1/b/7/2/0/b72a036e08d926f3e0c2b1af923e5c23.mp3*~data=user_id=0,application_id=42~hmac=453b32da5cc566ced561f32e17f5cad2f3b2aa5004f37e306ff5e40a1bfe311d",
+   "deezerUrl": "https://www.deezer.com/track/3657867402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17d49121c3efbc55a8c92e2e119039f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "Tape Deck Sick",
+   "artist": "DMA'S",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/1/0/ce14a31467892c1bd7cb8ba3b7945de6.mp3?hdnea=exp=1787252891~acl=/api/1/1/c/e/1/0/ce14a31467892c1bd7cb8ba3b7945de6.mp3*~data=user_id=0,application_id=42~hmac=6d60e8f226e6b03cea82e8319ec07265e20d16de6eb2804bc017cd4c8676bbf4",
+   "deezerUrl": "https://www.deezer.com/track/3783332242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbba4c4d5367e27f8b42aec0ae93c1ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "I Found Out",
+   "artist": "The Pigeon Detectives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/6/0/b167c3d797c6eb5243863a7e183ad248.mp3?hdnea=exp=1787252891~acl=/api/1/1/b/1/6/0/b167c3d797c6eb5243863a7e183ad248.mp3*~data=user_id=0,application_id=42~hmac=c0a4d63ac59d8b4ef312fc56cf9d25b12aaf8cb016eb0a174214544c61f89e88",
+   "deezerUrl": "https://www.deezer.com/track/140008283",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/919c0d57901eaa4e9229280e6c32c75d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "Wait for Me",
+   "artist": "The Pigeon Detectives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/6/0/f36c99a2eefd5e3af863a5e813a223d7.mp3?hdnea=exp=1787252891~acl=/api/1/1/f/3/6/0/f36c99a2eefd5e3af863a5e813a223d7.mp3*~data=user_id=0,application_id=42~hmac=0dbe8d12a459be1b6bab8b8d2ef2088f131fc0a338b56548b24c31d0fd3b847b",
+   "deezerUrl": "https://www.deezer.com/track/140008301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/919c0d57901eaa4e9229280e6c32c75d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "Mr Glassalfempty",
+   "artist": "Reverend And The Makers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/2/0/032a47f83b665751c92a2cc53776fb05.mp3?hdnea=exp=1787252891~acl=/api/1/1/0/3/2/0/032a47f83b665751c92a2cc53776fb05.mp3*~data=user_id=0,application_id=42~hmac=bb57d4e23fa39ba1308d302825105fbd01e310803160e796f427cfaa505ca01c",
+   "deezerUrl": "https://www.deezer.com/track/3994475061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1173bd54dceda697ae5db0a0dddd0250/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "A Thousand Lies",
+   "artist": "DJ HEARTSTRING",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/0/0/6a05b36c28031306cddcb690521b6624.mp3?hdnea=exp=1787252891~acl=/api/1/1/6/a/0/0/6a05b36c28031306cddcb690521b6624.mp3*~data=user_id=0,application_id=42~hmac=99dc6eaa1aff9486ac040d565736c62bca5ea5bf6e97584460109aa130cd8fca",
+   "deezerUrl": "https://www.deezer.com/track/3983490391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ea23df39c8ecc74eca9eeb6485c6a83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "related"
+  },
+  {
+   "title": "Be Careful What You Ask For",
+   "artist": "Bill Sheffield",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/1/0/8e12431c388099f42137428fc35023c4.mp3?hdnea=exp=1787252891~acl=/api/1/1/8/e/1/0/8e12431c388099f42137428fc35023c4.mp3*~data=user_id=0,application_id=42~hmac=11e52c58a2a1f8012e23d0689d839a4db120c53e22f04aa9a9cddb628141fba8",
+   "deezerUrl": "https://www.deezer.com/track/127577369",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9c52314cba24ed04e2810f92f7999de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sheffieldindie",
+   "why": "search"
+  },
+  {
+   "title": "West Side Story",
+   "artist": "LFO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25cb1d00f09540658ec15889fada993a.mp3?hdnea=exp=1787252892~acl=/api/1/1/2/5/c/0/25cb1d00f09540658ec15889fada993a.mp3*~data=user_id=0,application_id=42~hmac=f15c3f2d6a5774dadf5ab8f3a0fe7055f90ad876be2bb84fee939072a2908e93",
+   "deezerUrl": "https://www.deezer.com/track/969164",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24f96efcfedd8331e359c7730b26400c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bleeptechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Don't Wanna Kiss You Goodnight",
+   "artist": "LFO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/b/0/bbbba257cffdf973e3af7541cdbb4eb9.mp3?hdnea=exp=1787252892~acl=/api/1/1/b/b/b/0/bbbba257cffdf973e3af7541cdbb4eb9.mp3*~data=user_id=0,application_id=42~hmac=014e437d7129cfd6eb0c9268ca54c20716b19edf36f711f836212d2ecf3f95b4",
+   "deezerUrl": "https://www.deezer.com/track/969163",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24f96efcfedd8331e359c7730b26400c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bleeptechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "With You",
+   "artist": "Jessica Simpson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/1/0/a310ef7826d2047a14a5a91fc6345c37.mp3?hdnea=exp=1787252892~acl=/api/1/1/a/3/1/0/a310ef7826d2047a14a5a91fc6345c37.mp3*~data=user_id=0,application_id=42~hmac=f0fba4442c80ffb6a2f87884fa6225a0844d7d3c8313ce096c6ecf92d675206b",
+   "deezerUrl": "https://www.deezer.com/track/610326",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3497e82a687ead70fa9761ca75fe281d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bleeptechno",
+   "why": "related"
+  },
+  {
+   "title": "Cool with You",
+   "artist": "Jennifer Love Hewitt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa0a50888555934e7081cdfd0290b00e.mp3?hdnea=exp=1787252893~acl=/api/1/1/f/a/0/0/fa0a50888555934e7081cdfd0290b00e.mp3*~data=user_id=0,application_id=42~hmac=cb997cc1a39a693d950495a97b459505adf5e4a2ddb7cbf1ced729c88002bdf2",
+   "deezerUrl": "https://www.deezer.com/track/846068",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4ac6030e1061a9865e3435fd91af6bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bleeptechno",
+   "why": "related"
+  },
+  {
+   "title": "Speak Truth To Power",
+   "artist": "Test Dept",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/c/0/0ac04d6013884d2881e4cf1ac99a7003.mp3?hdnea=exp=1787252893~acl=/api/1/1/0/a/c/0/0ac04d6013884d2881e4cf1ac99a7003.mp3*~data=user_id=0,application_id=42~hmac=c882fadec9948ddbb6d41371f48739d163dbdd964363d13dba9179e56cb250cb",
+   "deezerUrl": "https://www.deezer.com/track/3455864371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6da864c4659b6517b731def51974f049/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishindustrial",
+   "why": "exemplar"
+  },
+  {
+   "title": "Current Affairs",
+   "artist": "Test Dept",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/4/0/b4455c98031916ec11284f5d7181d663.mp3?hdnea=exp=1787252893~acl=/api/1/1/b/4/4/0/b4455c98031916ec11284f5d7181d663.mp3*~data=user_id=0,application_id=42~hmac=2e5a967ace4884e154610cefa978655877f899ace65d59a926e6941d1a518847",
+   "deezerUrl": "https://www.deezer.com/track/3451963331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81112da895ee8f0a7146df4c6258618b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishindustrial",
+   "why": "exemplar"
+  },
+  {
+   "title": "Рижская",
+   "artist": "Янка",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/5/0/375a2695ccfc7851e9ecde9bf7c5378d.mp3?hdnea=exp=1787252894~acl=/api/1/1/3/7/5/0/375a2695ccfc7851e9ecde9bf7c5378d.mp3*~data=user_id=0,application_id=42~hmac=c1ac846d6b63f4ea4b5985e9f5aa4c987b77839c129b257ea4de9669fffed9d2",
+   "deezerUrl": "https://www.deezer.com/track/1038729452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4dc567cc22c3128ddb5542bd5d8f946a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishindustrial",
+   "why": "related"
+  },
+  {
+   "title": "Poison Arrow",
+   "artist": "ABC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/2/0/5727cad9ccc95f04f913cd8249aa0bf5.mp3?hdnea=exp=1787252895~acl=/api/1/1/5/7/2/0/5727cad9ccc95f04f913cd8249aa0bf5.mp3*~data=user_id=0,application_id=42~hmac=9a86379681b7d702995e7db2aa41c342e13bbd9445dfc2caa0b5ea5dd31e840d",
+   "deezerUrl": "https://www.deezer.com/track/1174010",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d2f98b343bdcdc8229a636066759ac7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sophistipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Be Near Me",
+   "artist": "ABC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/c/0/69c27a347523bcecd67936c60ffb99f0.mp3?hdnea=exp=1787252895~acl=/api/1/1/6/9/c/0/69c27a347523bcecd67936c60ffb99f0.mp3*~data=user_id=0,application_id=42~hmac=02f50993e7967a787925ab68f3633febcce33e027ae660bf7f7b0e229c5f1686",
+   "deezerUrl": "https://www.deezer.com/track/1174020",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d2f98b343bdcdc8229a636066759ac7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sophistipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gas Tank",
+   "artist": "Monxx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/9/0/5890bd3f988f3a37d29917ff9b370951.mp3?hdnea=exp=1787252896~acl=/api/1/1/5/8/9/0/5890bd3f988f3a37d29917ff9b370951.mp3*~data=user_id=0,application_id=42~hmac=a4d1ab14a607afba80909d4bd048048eacd670621336645c35569454c431bbc5",
+   "deezerUrl": "https://www.deezer.com/track/1255353012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afc3454f1d9f5189992956d032b42c8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolbassline",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "volendam",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Kermis",
+   "artist": "John Tana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/4/0/d94d455a2af6b696cd0f76d322072e6c.mp3?hdnea=exp=1787253032~acl=/api/1/1/d/9/4/0/d94d455a2af6b696cd0f76d322072e6c.mp3*~data=user_id=0,application_id=42~hmac=36a90d4216881cf6720abbfe27ba435058911e0adb2d3d80ecf995c8bf9c6cb6",
+   "deezerUrl": "https://www.deezer.com/track/2835337052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/397e6c118fa25cc33d9d21773f3a2d78/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Het Leven Is Een Kermis",
+   "artist": "Marco Kanters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/f/0/13f98bd49deaf278e215224f48dced3d.mp3?hdnea=exp=1787253032~acl=/api/1/1/1/3/f/0/13f98bd49deaf278e215224f48dced3d.mp3*~data=user_id=0,application_id=42~hmac=a7c71be0e67e436eb1353451cffc856b7011a165bc7291a3e8deac824547edf8",
+   "deezerUrl": "https://www.deezer.com/track/3066431331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1377dddedd11fe8c54b3cc89b554f0af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Kermis in de stad",
+   "artist": "De Wannebiezz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/6/0/6c60edcc9afd34339170e0de5ec1601b.mp3?hdnea=exp=1787253032~acl=/api/1/1/6/c/6/0/6c60edcc9afd34339170e0de5ec1601b.mp3*~data=user_id=0,application_id=42~hmac=e19be391642b75339122b00ff11c7ab5d5d3bb7f4a5e7c55dba70db869162147",
+   "deezerUrl": "https://www.deezer.com/track/682419512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f8b7323c9d8f5637e1fd076f4e61bc0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Op De Kermis",
+   "artist": "K3",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/8/0/90809757dd952042fcfb92d504a87928.mp3?hdnea=exp=1787253032~acl=/api/1/1/9/0/8/0/90809757dd952042fcfb92d504a87928.mp3*~data=user_id=0,application_id=42~hmac=2760631143d5c553e339a86f2c323b3f9fd29c627ea09d947232847ec5ba1295",
+   "deezerUrl": "https://www.deezer.com/track/81778758",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44dd2885db8d90aabb23a12fa13b6d68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Voorleesverhaal: Kermis In Het Dorp",
+   "artist": "Samson & Gert",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/1/0/ad1be746a31bfd4e17397e2fed820c20.mp3?hdnea=exp=1787253032~acl=/api/1/1/a/d/1/0/ad1be746a31bfd4e17397e2fed820c20.mp3*~data=user_id=0,application_id=42~hmac=dac9ecde5407d7f30c3ed8d9d526fd372b7d34845f65d2d1a50f894d4a87b695",
+   "deezerUrl": "https://www.deezer.com/track/504180812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5eb22f1c5b8cb2d501ea115fad30190/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Een Echte Kermisman (Frans Stuy)",
+   "artist": "Frank Van Etten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/f/0/0df7e133425845d5d8027c3aa777dc28.mp3?hdnea=exp=1787253032~acl=/api/1/1/0/d/f/0/0df7e133425845d5d8027c3aa777dc28.mp3*~data=user_id=0,application_id=42~hmac=9fcb9c7acacb178b4dfd640d5b9518754be943a8a5dcd122e62d73acf613cb5a",
+   "deezerUrl": "https://www.deezer.com/track/2871726642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d310c5074c41c4eae5317e6d0863ea2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Kermis jingles",
+   "artist": "Benno van Vugt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/3/0/c9347686eeb941f5c4c3b2785c6a41cd.mp3?hdnea=exp=1787253032~acl=/api/1/1/c/9/3/0/c9347686eeb941f5c4c3b2785c6a41cd.mp3*~data=user_id=0,application_id=42~hmac=36a7802dfcdaeb529a46cd5e33dbdc1493f1bdcecd8a01312e1ded252aea621c",
+   "deezerUrl": "https://www.deezer.com/track/653234532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eea8cae52da7236b6ec5d75c2626c0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Kermis",
+   "artist": "Samson & Gert",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/5/0/de57c78376108da7b4c8a067388a5c06.mp3?hdnea=exp=1787253032~acl=/api/1/1/d/e/5/0/de57c78376108da7b4c8a067388a5c06.mp3*~data=user_id=0,application_id=42~hmac=5dc9988d2e8ebcdb1ddeccee1cd52a6fcc07fecc55eb5f7673cae7636b658587",
+   "deezerUrl": "https://www.deezer.com/track/81779364",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71b6208901925edd63f138414f52fc16/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Please release me",
+   "artist": "Die Kirmesmusikanten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/1/0/f515439e99403c499ca76fd898acf1f0.mp3?hdnea=exp=1787253032~acl=/api/1/1/f/5/1/0/f515439e99403c499ca76fd898acf1f0.mp3*~data=user_id=0,application_id=42~hmac=8c1c5d9496b0b3af936cb0415b7326d94a914353e5f023846f0c0bbb2e4a490e",
+   "deezerUrl": "https://www.deezer.com/track/2040878627",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa7fa02ef1ce41b5e85edbf52889e821/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Naar De Kermis",
+   "artist": "Ronnie Tober",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/7/0/88758b0d34c4b3fa9067f7ec1773c71d.mp3?hdnea=exp=1787253032~acl=/api/1/1/8/8/7/0/88758b0d34c4b3fa9067f7ec1773c71d.mp3*~data=user_id=0,application_id=42~hmac=64d66598339a4c9e322436bb9eee3b4a5accb8225ae49b2dc3a86a59b5379af7",
+   "deezerUrl": "https://www.deezer.com/track/110690550",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ad54b293d55c0fabd79ac67e7ff614e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Zwei Herzen Im Dreivierteltakt - Im Prater Blühn Wieder Die Bäume - Ob Blond, Ob Braun, Ich Liebe Alle Frau'n - Adieu Mein Kleiner (Robert Stolz Medley)",
+   "artist": "de Kermisklanten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/b/0/70b0e866e4f6bb03ea69ee7c3a2237c0.mp3?hdnea=exp=1787253032~acl=/api/1/1/7/0/b/0/70b0e866e4f6bb03ea69ee7c3a2237c0.mp3*~data=user_id=0,application_id=42~hmac=45933781cb8b2a321cfb66e28270aa7cf7fc819cbc5b164ab90b4ca2c5e0f813",
+   "deezerUrl": "https://www.deezer.com/track/1137556512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e34995537088715edb5f393c6b5bb8d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Kermis",
+   "artist": "Moacir Santos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/b/0/0fb9b9aff2b25504a2643c0962ec3741.mp3?hdnea=exp=1787253032~acl=/api/1/1/0/f/b/0/0fb9b9aff2b25504a2643c0962ec3741.mp3*~data=user_id=0,application_id=42~hmac=1d9e75bab0a9a4ad11d9167d0afda527d29b8576119629573e80f76158b0edf9",
+   "deezerUrl": "https://www.deezer.com/track/672199712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99107375a94590b600014d765bb596ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "De kermis",
+   "artist": "Woezel & Pip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/5/0/f05a80c2b27d064d56e43e2f391bd30f.mp3?hdnea=exp=1787253032~acl=/api/1/1/f/0/5/0/f05a80c2b27d064d56e43e2f391bd30f.mp3*~data=user_id=0,application_id=42~hmac=160549c5470647f2ad5c24b03509d84ea13006c56415483266bf16d012156cee",
+   "deezerUrl": "https://www.deezer.com/track/1634921222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb5b4f1d04f953943d93d851613e2538/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Koude Kermis",
+   "artist": "MEROL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/d/0/e9ddb75d878a6e8bbb232ee9e8946cfa.mp3?hdnea=exp=1787253032~acl=/api/1/1/e/9/d/0/e9ddb75d878a6e8bbb232ee9e8946cfa.mp3*~data=user_id=0,application_id=42~hmac=d4b342832f0cbe82ce7cec3633c02a8aaf50788662f4c72c63534f1255ef7fe8",
+   "deezerUrl": "https://www.deezer.com/track/2854935152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa92e833f6a5d8a62faf5297c1e1ca15/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kermis",
+   "why": "search"
+  },
+  {
+   "title": "Naar De Maan",
+   "artist": "Maan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/c/0/7dc418bdd7cf7abcb25ecfa9d792b647.mp3?hdnea=exp=1787252774~acl=/api/1/1/7/d/c/0/7dc418bdd7cf7abcb25ecfa9d792b647.mp3*~data=user_id=0,application_id=42~hmac=d826ac1da7140e656b296969bd63597c4b16c5e21292f7a81c17198bad624818",
+   "deezerUrl": "https://www.deezer.com/track/1873266517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb891bf2f9a889a91f44122a5bbb916d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stiekem",
+   "artist": "Maan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/0/0/5a0204f3c78eedd9e1af7023698b354a.mp3?hdnea=exp=1787252774~acl=/api/1/1/5/a/0/0/5a0204f3c78eedd9e1af7023698b354a.mp3*~data=user_id=0,application_id=42~hmac=fb28c5bfade22b09e3d8809640c116b8d91d1d57060e1f874e716c94d460b900",
+   "deezerUrl": "https://www.deezer.com/track/3606658082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9543d8f2c03dff86f6adac1c09349ee3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blijven Slapen",
+   "artist": "Snelle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/f/0/b1f5e94b464fbe0bcd2c8ef30be95677.mp3?hdnea=exp=1787252774~acl=/api/1/1/b/1/f/0/b1f5e94b464fbe0bcd2c8ef30be95677.mp3*~data=user_id=0,application_id=42~hmac=6935b4330438f8ec96734f3b3e4101eedee498d9e48692a5bb8c40ba21bc205a",
+   "deezerUrl": "https://www.deezer.com/track/3571500871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91f24196b3fc6abdcdb144943420cb96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Weekend",
+   "artist": "Earth & Fire",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/d/0/97d7fa00d2ae21b22d6a3bca5947bf0f.mp3?hdnea=exp=1787252773~acl=/api/1/1/9/7/d/0/97d7fa00d2ae21b22d6a3bca5947bf0f.mp3*~data=user_id=0,application_id=42~hmac=10534358aedc1dc9ec8d22f288f68dab2333b5cec1cab2753f50bf22544154d0",
+   "deezerUrl": "https://www.deezer.com/track/60703926",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b25e97b47d5fc1a664fdd13198cae501/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nederpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Invitation",
+   "artist": "Earth & Fire",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/6/0/3d61e4fcbab3cf6e6ed69f73d08f9087.mp3?hdnea=exp=1787252773~acl=/api/1/1/3/d/6/0/3d61e4fcbab3cf6e6ed69f73d08f9087.mp3*~data=user_id=0,application_id=42~hmac=420a9197847363dc28f6bc3e36ea0e3174f3f438d55e7256fe2aed592cdf1f8b",
+   "deezerUrl": "https://www.deezer.com/track/613523712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff5e7bc97bab391446448a5d28ecb3be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nederpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Als Ik Je Weer Zie",
+   "artist": "Thomas Acda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/c/0/7bc1438e538382a03129a7361980e24e.mp3?hdnea=exp=1787252774~acl=/api/1/1/7/b/c/0/7bc1438e538382a03129a7361980e24e.mp3*~data=user_id=0,application_id=42~hmac=8580cb036b369dcd112e544b7b33375810231bda9795c1337327e02a9143174a",
+   "deezerUrl": "https://www.deezer.com/track/1195567772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/839728fe6265867b724343e60428b78b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  }
+ ]
+}

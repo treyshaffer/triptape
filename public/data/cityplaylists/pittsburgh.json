@@ -1,0 +1,186 @@
+{
+ "citySlug": "pittsburgh",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ram It Down",
+   "artist": "Lady Beast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/5/0/9a573be09d1c18aec45c9fe51ee1ecd4.mp3?hdnea=exp=1787252740~acl=/api/1/1/9/a/5/0/9a573be09d1c18aec45c9fe51ee1ecd4.mp3*~data=user_id=0,application_id=42~hmac=7159adb25053776a35025c9dc891edb6ff39d08ad40dd30c5cd41e9375d00b75",
+   "deezerUrl": "https://www.deezer.com/track/753940132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cc7d53b5e10f2ffe47685f75218267f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Witch Light",
+   "artist": "Lady Beast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/b/0/41b8bd2253354215739106fc6fbe5811.mp3?hdnea=exp=1787252740~acl=/api/1/1/4/1/b/0/41b8bd2253354215739106fc6fbe5811.mp3*~data=user_id=0,application_id=42~hmac=0974480e79591c874bd2af99e6ba9f9e5bf77924a77e8432af06f712141c4bf4",
+   "deezerUrl": "https://www.deezer.com/track/3163729811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cda6bb7d7f7ad9ba41d2c4fa2ff948f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aether",
+   "artist": "Valhalore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/f/0/6cf6e4d417a81a27305a19e10e4fc84a.mp3?hdnea=exp=1787252741~acl=/api/1/1/6/c/f/0/6cf6e4d417a81a27305a19e10e4fc84a.mp3*~data=user_id=0,application_id=42~hmac=b00d26d274f0b943abf073f0682991e9b8d5121fa874e97d710deced0590e1b1",
+   "deezerUrl": "https://www.deezer.com/track/3182703701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/217e4bdd7489955eb066a6d4181343bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "related"
+  },
+  {
+   "title": "Wayfinder",
+   "artist": "Valhalore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/6/0/4f6cdd5085e855e3ea376064d2e9aeb8.mp3?hdnea=exp=1787252741~acl=/api/1/1/4/f/6/0/4f6cdd5085e855e3ea376064d2e9aeb8.mp3*~data=user_id=0,application_id=42~hmac=d3cc75d15d36e02c1b9d8d8d378e35940892912c84453522fe391bbce7a69419",
+   "deezerUrl": "https://www.deezer.com/track/3182703661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/217e4bdd7489955eb066a6d4181343bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "related"
+  },
+  {
+   "title": "Away in India (Live in Pittsburgh, May 2, 1970)",
+   "artist": "The Doors",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/2/0/9923a7d1dec3255da52e6dce3a8dcb25.mp3?hdnea=exp=1787252741~acl=/api/1/1/9/9/2/0/9923a7d1dec3255da52e6dce3a8dcb25.mp3*~data=user_id=0,application_id=42~hmac=fd57bcb2e670b127159d70e96d9b2a213ef9adfe8357a969d479db431f575c25",
+   "deezerUrl": "https://www.deezer.com/track/808819",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfb1d2f802b5f0dfc0b2732e9ba8bd60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghindie",
+   "why": "search"
+  },
+  {
+   "title": "Chickenman (Live at the A.J. Palumbo Center, Pittsburgh, PA - October 1994)",
+   "artist": "Indigo Girls",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/f/0/19f20445f391d1f11b7e55a4945edfb9.mp3?hdnea=exp=1787252741~acl=/api/1/1/1/9/f/0/19f20445f391d1f11b7e55a4945edfb9.mp3*~data=user_id=0,application_id=42~hmac=e391ac4e25771e3e590814e2bc7623043b671f82a7f98ffca49a29790c0f261d",
+   "deezerUrl": "https://www.deezer.com/track/82494532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3707dd3479d3ee9b182582adec15ed10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghindie",
+   "why": "search"
+  },
+  {
+   "title": "Martyr",
+   "artist": "Rusted Root",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/7/0/837f8f20ee3057ae6ddd691f290b52f4.mp3?hdnea=exp=1787252742~acl=/api/1/1/8/3/7/0/837f8f20ee3057ae6ddd691f290b52f4.mp3*~data=user_id=0,application_id=42~hmac=6565c721a7bf15b545a7d7df01f835172f6afc2dd98dc3a1db9819e72d747540",
+   "deezerUrl": "https://www.deezer.com/track/7375719",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e8fd32272251e705703ee1695a21fcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "You Can't Always Get What You Want",
+   "artist": "Rusted Root",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/6/0/bc60726341680bd7cec43afd7cbb44d6.mp3?hdnea=exp=1787252742~acl=/api/1/1/b/c/6/0/bc60726341680bd7cec43afd7cbb44d6.mp3*~data=user_id=0,application_id=42~hmac=d3ed84c1665ac0b88896524a9ab091772bab8198ff8157eb04a223d0b94c6e6d",
+   "deezerUrl": "https://www.deezer.com/track/7375761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0806cf6d69e08e859175f045b224cc00/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'm Gonna Make You Love Me (Album Version)",
+   "artist": "The Jayhawks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/c/0/a9ca07ecd46f1b45af47cebeeec6bf8c.mp3?hdnea=exp=1787252742~acl=/api/1/1/a/9/c/0/a9ca07ecd46f1b45af47cebeeec6bf8c.mp3*~data=user_id=0,application_id=42~hmac=daa238ed469fc17efefed83b61fd3662ae92589a66934ca097a64a5092e0f4bd",
+   "deezerUrl": "https://www.deezer.com/track/65707296",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33a192f62d9b8444c38a145dbf180c65/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrock",
+   "why": "related"
+  },
+  {
+   "title": "Rap It Up",
+   "artist": "DJ VOsel the GRANDMASTER V",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/5/0/425a907e5f720689a97c4c085efdea1b.mp3?hdnea=exp=1787252744~acl=/api/1/1/4/2/5/0/425a907e5f720689a97c4c085efdea1b.mp3*~data=user_id=0,application_id=42~hmac=96b314a2751ba532fdc29fc2123ca9cc182757a26d7c4532e0cc0eb7db14c3c8",
+   "deezerUrl": "https://www.deezer.com/track/72751909",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7dde3dc60b53a92d971b8aefac2d3ee9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrap",
+   "why": "search"
+  },
+  {
+   "title": "Violin Concerto in D Minor, Op. 47: III. Allegro ma non tanto",
+   "artist": "Lorin Maazel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/6/0/6a6273b76d6b58d71af81f1418950708.mp3?hdnea=exp=1787252744~acl=/api/1/1/6/a/6/0/6a6273b76d6b58d71af81f1418950708.mp3*~data=user_id=0,application_id=42~hmac=2c457f04b5678ac2295be6ac250a46e889238fb2f95a930b24bd295f89e51b96",
+   "deezerUrl": "https://www.deezer.com/track/855644",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb61b13849a6ad738123796f87320d01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrap",
+   "why": "search"
+  },
+  {
+   "title": "En saga, Op. 9",
+   "artist": "Lorin Maazel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/e/0/07e47308d2d73a5bfeec1a37e4b2d25d.mp3?hdnea=exp=1787252744~acl=/api/1/1/0/7/e/0/07e47308d2d73a5bfeec1a37e4b2d25d.mp3*~data=user_id=0,application_id=42~hmac=76cc65ff63177018dcddfbc572ea69e7c28d832fa1c2aa3afcadf2099845c64f",
+   "deezerUrl": "https://www.deezer.com/track/855656",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb61b13849a6ad738123796f87320d01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghrap",
+   "why": "search"
+  },
+  {
+   "title": "Reno Nevada, January 2020",
+   "artist": "Short Fictions",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/6/0/fe64e6911a444058cb68318d031feee0.mp3?hdnea=exp=1787252744~acl=/api/1/1/f/e/6/0/fe64e6911a444058cb68318d031feee0.mp3*~data=user_id=0,application_id=42~hmac=8e04cceb46a39da64e467f537e975ec5fa3db14559cbd489361d8967398f4174",
+   "deezerUrl": "https://www.deezer.com/track/2285186767",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/003dbd0d4c5df840900caec2c1636c3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Really Like You",
+   "artist": "Short Fictions",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/9/0/469a5934fb7c03c76bb7985eeaa64e5c.mp3?hdnea=exp=1787252744~acl=/api/1/1/4/6/9/0/469a5934fb7c03c76bb7985eeaa64e5c.mp3*~data=user_id=0,application_id=42~hmac=9215feb0071757738776f0c70a7f8ec947f870133af34ad4826c67d20c9b0a57",
+   "deezerUrl": "https://www.deezer.com/track/2358872405",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3d9deebdc678e2ece5b3116a693c899/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "barracks upgraded to level 12",
+   "artist": "Empty Parking Lot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/7/0/587af54136e81153537d28499742fe02.mp3?hdnea=exp=1787252745~acl=/api/1/1/5/8/7/0/587af54136e81153537d28499742fe02.mp3*~data=user_id=0,application_id=42~hmac=0f59694187f4af262560a2b7d69299577f2ccc7b674dcba009cc9cf7a6520876",
+   "deezerUrl": "https://www.deezer.com/track/3281333831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a6a1cbe8be3815fcf1ab443773cb358/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghindierock",
+   "why": "related"
+  },
+  {
+   "title": "The Thought of Killing You",
+   "artist": "Enemy Mind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/d/0/a4d0cd75cb578a2cc9fbe7e1b38fcfb6.mp3?hdnea=exp=1787252534~acl=/api/1/1/a/4/d/0/a4d0cd75cb578a2cc9fbe7e1b38fcfb6.mp3*~data=user_id=0,application_id=42~hmac=c3b56527523116e9396849aaed04cf68b89b919fd1cabb87150907d96359bc4f",
+   "deezerUrl": "https://www.deezer.com/track/646566862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b038eeb45d373eb579ee60b041a3f48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pennsylvaniahardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Watch Yourself (feat. Jason Hominsky)",
+   "artist": "Enemy Mind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/8/0/5a80265e4e42a6b2fdb2a627c3c6f933.mp3?hdnea=exp=1787252534~acl=/api/1/1/5/a/8/0/5a80265e4e42a6b2fdb2a627c3c6f933.mp3*~data=user_id=0,application_id=42~hmac=859e414e3ebf822399e5446bb344b0c35e733ab0d3920f04df5a1718730ac2b8",
+   "deezerUrl": "https://www.deezer.com/track/661721882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d66010815e998e015f89a9c6502b463/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pennsylvaniahardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fat Judy",
+   "artist": "Big John Patton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/6/0/046e32a7367f4f230dc4c2b55ee6f76c.mp3?hdnea=exp=1787252746~acl=/api/1/1/0/4/6/0/046e32a7367f4f230dc4c2b55ee6f76c.mp3*~data=user_id=0,application_id=42~hmac=79553130b23f14e5863a229d99e1fb63ebd39ca21729653367cb3aa1ba27ea98",
+   "deezerUrl": "https://www.deezer.com/track/568123162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1a2e8fb8756c747106126418b351ffb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "souljazz",
+   "why": "exemplar"
+  },
+  {
+   "title": "Plunder & Steel",
+   "artist": "AQuilla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/9/0/3690c4740f87cf17592ccae69353bb35.mp3?hdnea=exp=1787252740~acl=/api/1/1/3/6/9/0/3690c4740f87cf17592ccae69353bb35.mp3*~data=user_id=0,application_id=42~hmac=535c9aedbda4ffb8ca79f5378400796f6b1084be6dafa93232d855c0a4747395",
+   "deezerUrl": "https://www.deezer.com/track/3507106621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63ad541512279dfa88f2b0cc42e802d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "related"
+  },
+  {
+   "title": "The Curse of Mercurion",
+   "artist": "AQuilla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/6/0/bc6a4fe468a0d3fe4c4e240d9178230d.mp3?hdnea=exp=1787252740~acl=/api/1/1/b/c/6/0/bc6a4fe468a0d3fe4c4e240d9178230d.mp3*~data=user_id=0,application_id=42~hmac=f49ef9ea3926e94d94980680ad5980f6cd764dd3ab3db5564752fabe39ba79ea",
+   "deezerUrl": "https://www.deezer.com/track/3507106651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63ad541512279dfa88f2b0cc42e802d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pittsburghmetal",
+   "why": "related"
+  }
+ ]
+}

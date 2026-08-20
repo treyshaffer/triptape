@@ -1,0 +1,186 @@
+{
+ "citySlug": "munich",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Slavonic Dances, Op. 72, B. 147 : Dvořák: Slavonic Dances, Op. 72, B. 147: No. 2 in E Minor. Mazurka. Allegretto grazioso",
+   "artist": "Symphonieorchester des Bayerischen Rundfunks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/0/0/6a08ee670b9a26885f7acfb66296625c.mp3?hdnea=exp=1787252666~acl=/api/1/1/6/a/0/0/6a08ee670b9a26885f7acfb66296625c.mp3*~data=user_id=0,application_id=42~hmac=6daf69289823e2d32c3834cb1b047b0639236a22900abdd93a36c5b59263a9dc",
+   "deezerUrl": "https://www.deezer.com/track/4121744",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dcba20d463c5a19c38d1808d0fa20c5d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Symphony No. 1 in D Major : Mahler: Symphony No. 1 in D Major: III. Feierlich und gemessen, ohne zu schleppen",
+   "artist": "Symphonieorchester des Bayerischen Rundfunks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/0/0/c60fed27a8bf72090de2d5d07a090eed.mp3?hdnea=exp=1787252666~acl=/api/1/1/c/6/0/0/c60fed27a8bf72090de2d5d07a090eed.mp3*~data=user_id=0,application_id=42~hmac=cca2eea5210a1bc9efb86a26c850736f5913602315d38814bcf1f5a4f6ce7b2f",
+   "deezerUrl": "https://www.deezer.com/track/68280477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8648f6eed943f60f81d76a8bdae2608d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Stabat Mater, Op. 58, B. 71: No. 4, Fac, ut ardeat cor meum",
+   "artist": "Liang Li",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/f/0/f6f8ee5e23c0eff910ccbe80f9509d34.mp3?hdnea=exp=1787252666~acl=/api/1/1/f/6/f/0/f6f8ee5e23c0eff910ccbe80f9509d34.mp3*~data=user_id=0,application_id=42~hmac=69771cc3c42bfb311985f53e85dc458ff7f60158dbb6fd97ad4bb596a66ba9bc",
+   "deezerUrl": "https://www.deezer.com/track/2803000382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fb57ae0b217d125192c9230a54723c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Stabat Mater, Op. 58, B. 71: No. 6, Fac me tecum flere",
+   "artist": "Christian Elsner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/b/0/45bf35d35ec030899659d98d7f1a62d0.mp3?hdnea=exp=1787252666~acl=/api/1/1/4/5/b/0/45bf35d35ec030899659d98d7f1a62d0.mp3*~data=user_id=0,application_id=42~hmac=73a13d58c6cce25f978ed828139bfd9f02b9f26f2f176adce7b3d7e15166160d",
+   "deezerUrl": "https://www.deezer.com/track/2803000402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fb57ae0b217d125192c9230a54723c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Violin Concerto No. 1 in A minor, BWV 1041 : J.S. Bach: Violin Concerto No. 1 in A minor, BWV 1041: III. Allegro assai",
+   "artist": "Daniel Lozakovich",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/3/0/b43e4aa91e5a5a9eaa97279d41373ebc.mp3?hdnea=exp=1787252666~acl=/api/1/1/b/4/3/0/b43e4aa91e5a5a9eaa97279d41373ebc.mp3*~data=user_id=0,application_id=42~hmac=03c9a0997188ac2c0f14cb08c1564e1ba617d4e4d02710ddbb4bad5f1dd25e2e",
+   "deezerUrl": "https://www.deezer.com/track/508365032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/770ab31eb15e877834a001817466622b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Violin Concerto No. 2 In E Major, BWV 1042 : J.S. Bach: Violin Concerto No. 2 In E Major, BWV 1042: II. Adagio",
+   "artist": "Daniel Lozakovich",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/7/0/a17509d4c06e25e4fce0cc1f05b36896.mp3?hdnea=exp=1787252666~acl=/api/1/1/a/1/7/0/a17509d4c06e25e4fce0cc1f05b36896.mp3*~data=user_id=0,application_id=42~hmac=d8b8d36f6c07759fd6df0a07b190eab0d156d1b6c556bfc9f7d3716a58a7e802",
+   "deezerUrl": "https://www.deezer.com/track/508364992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/770ab31eb15e877834a001817466622b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayerischerrap",
+   "why": "search"
+  },
+  {
+   "title": "Heidi",
+   "artist": "Django 3000",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/d/0/58d64de9a2c4630ef7fa7e872e96bd32.mp3?hdnea=exp=1787252667~acl=/api/1/1/5/8/d/0/58d64de9a2c4630ef7fa7e872e96bd32.mp3*~data=user_id=0,application_id=42~hmac=88678f7469241d560d57a71857419e29e0a55e103317b60d92db3d2ab6b57ead",
+   "deezerUrl": "https://www.deezer.com/track/770288112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a885a1a9bc475d49628193c5d40a77a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volkspop",
+   "why": "related"
+  },
+  {
+   "title": "Natalie",
+   "artist": "LaBrassBanda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/0/0/b00b948a908592f466804119126f157b.mp3?hdnea=exp=1787252666~acl=/api/1/1/b/0/0/0/b00b948a908592f466804119126f157b.mp3*~data=user_id=0,application_id=42~hmac=77545ee59ccc8d3c27a1ec3b7b026a8766ea3bd6b98a018498637d22b82bd814",
+   "deezerUrl": "https://www.deezer.com/track/66190985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71f48da8e2f702f360013cbb8c19ffad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volkspop",
+   "why": "related"
+  },
+  {
+   "title": "Lieblingsdepp",
+   "artist": "Oimara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/0/0/bc01a1e27b9935aaf6e609ac0bf0b25f.mp3?hdnea=exp=1787252667~acl=/api/1/1/b/c/0/0/bc01a1e27b9935aaf6e609ac0bf0b25f.mp3*~data=user_id=0,application_id=42~hmac=ea928a6ba4bd742f35f12ecb869ddd2c410f0029d77a6cfa363dad1e410b9067",
+   "deezerUrl": "https://www.deezer.com/track/1234795582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/654515a60db885622d24c122be046e25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volkspop",
+   "why": "related"
+  },
+  {
+   "title": "Alarm",
+   "artist": "LaBrassBanda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/1/0/821a42609f342d0df2a39a0357a9612b.mp3?hdnea=exp=1787252666~acl=/api/1/1/8/2/1/0/821a42609f342d0df2a39a0357a9612b.mp3*~data=user_id=0,application_id=42~hmac=d398a7f239822577c2c1ec16ae20c15437e9683b4cd9c9a83919da97b850e4ab",
+   "deezerUrl": "https://www.deezer.com/track/142335357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/996d0f7273a4d1f98b712be78ffa7283/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volkspop",
+   "why": "related"
+  },
+  {
+   "title": "Gardasee (Endlich über'n Brenner!)",
+   "artist": "Ringlstetter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/9/0/9d9d77c7aee595283c6962ae68146957.mp3?hdnea=exp=1787252667~acl=/api/1/1/9/d/9/0/9d9d77c7aee595283c6962ae68146957.mp3*~data=user_id=0,application_id=42~hmac=7974c8c57cc42007b881d1ace7460c2918d474d4cf94e9418def3221bcd46764",
+   "deezerUrl": "https://www.deezer.com/track/2261179557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8956f08fff7c74628d1ac589826e297f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volkspop",
+   "why": "related"
+  },
+  {
+   "title": "Allure (Original Mix)",
+   "artist": "Julian Wassermann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/7/0/9e738e2e27ccc8a94353c1c08bb31ec3.mp3?hdnea=exp=1787252667~acl=/api/1/1/9/e/7/0/9e738e2e27ccc8a94353c1c08bb31ec3.mp3*~data=user_id=0,application_id=42~hmac=2898302f373cb4f75ec2c09a9b08c7f41358aba7e723ba19122b7381b69c5e0f",
+   "deezerUrl": "https://www.deezer.com/track/2877562942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f5e1e34beed59538ffa0ba393765611/250x250-000000-80-0-0.jpg",
+   "genreSlug": "munichelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vesta",
+   "artist": "Julian Wassermann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/7/0/1178b02e77e89262cf38444460a0125a.mp3?hdnea=exp=1787252667~acl=/api/1/1/1/1/7/0/1178b02e77e89262cf38444460a0125a.mp3*~data=user_id=0,application_id=42~hmac=9aca473761084f501d27f1e73ad23b02bd61a1249348269ee6e74ae4303200fc",
+   "deezerUrl": "https://www.deezer.com/track/947475782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2910343e3bd3d742b15ef67b83600250/250x250-000000-80-0-0.jpg",
+   "genreSlug": "munichelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Off Gerlach",
+   "artist": "Rodriguez Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/c/0/2fc3907181a2a0fcb52c3c247131f38c.mp3?hdnea=exp=1787252668~acl=/api/1/1/2/f/c/0/2fc3907181a2a0fcb52c3c247131f38c.mp3*~data=user_id=0,application_id=42~hmac=f70640c71c329ada2102951044976f41f81675b679866dd9e1df1206c8220a9c",
+   "deezerUrl": "https://www.deezer.com/track/4122448261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4da9a9f8353e0a911fe89b78b13580a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "munichelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Medusa",
+   "artist": "Razz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/c/0/a4c39a2118c071a2e3ba4b4b047d7d45.mp3?hdnea=exp=1787252669~acl=/api/1/1/a/4/c/0/a4c39a2118c071a2e3ba4b4b047d7d45.mp3*~data=user_id=0,application_id=42~hmac=2f27d11879a9788c7afcfdc7a595c9d8c8481a9b6da1c11a49472f2673061313",
+   "deezerUrl": "https://www.deezer.com/track/3912269011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fcce66c1c6088ab10dd712c40661073/250x250-000000-80-0-0.jpg",
+   "genreSlug": "munichindie",
+   "why": "related"
+  },
+  {
+   "title": "Liminal",
+   "artist": "Razz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/1/0/441ef855927526e09f3a2c89ea23e355.mp3?hdnea=exp=1787252669~acl=/api/1/1/4/4/1/0/441ef855927526e09f3a2c89ea23e355.mp3*~data=user_id=0,application_id=42~hmac=4964f54807dd32c8833965ef6448e153be332d726263b0dd8a0af4219d208b0d",
+   "deezerUrl": "https://www.deezer.com/track/4130216771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/129eeec35e02e28ba44e3701a7d859d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "munichindie",
+   "why": "related"
+  },
+  {
+   "title": "Theater",
+   "artist": "Katja Ebstein",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/4/0/bc42fb53c3ed18898b5a1af34886e73e.mp3?hdnea=exp=1787252669~acl=/api/1/1/b/c/4/0/bc42fb53c3ed18898b5a1af34886e73e.mp3*~data=user_id=0,application_id=42~hmac=203e0d37eedf09e45636c08dee870a82b241bbf683d4823070a275ed8403f0bb",
+   "deezerUrl": "https://www.deezer.com/track/1059732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71731caccd39db3aa2ccfe3bcc5de8d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicschlager",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rot sind die Rosen",
+   "artist": "Alpentrio Tirol",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/4/0/6f46c52725493bd8fb860b5ee81f1b84.mp3?hdnea=exp=1787252670~acl=/api/1/1/6/f/4/0/6f46c52725493bd8fb860b5ee81f1b84.mp3*~data=user_id=0,application_id=42~hmac=b666878ca08948d3e776931fce33e3a2e20879b051e488f4a8233e7cb4f979df",
+   "deezerUrl": "https://www.deezer.com/track/6125530",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21eeb41eab281530f71dd67105f68424/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "exemplar"
+  },
+  {
+   "title": "Das kann ich ab",
+   "artist": "Christin Stark",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/b/0/d3b1d27242197f0a20e8d3ba98f9ed04.mp3?hdnea=exp=1787252672~acl=/api/1/1/d/3/b/0/d3b1d27242197f0a20e8d3ba98f9ed04.mp3*~data=user_id=0,application_id=42~hmac=4751f3318fb71259e6254323805de6124fdf386c1c61057941636c0003c26047",
+   "deezerUrl": "https://www.deezer.com/track/964220502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c421bbbe4e22a92a7ec70debbc86bda/250x250-000000-80-0-0.jpg",
+   "genreSlug": "schlager",
+   "why": "exemplar"
+  },
+  {
+   "title": "Was ist Kabarett, Teil 1",
+   "artist": "Sebastian Pufpaff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/3/0/c13252119eba9295f5838d04e58d7b75.mp3?hdnea=exp=1787252674~acl=/api/1/1/c/1/3/0/c13252119eba9295f5838d04e58d7b75.mp3*~data=user_id=0,application_id=42~hmac=f69acae89a5ff0a299a9b6b4a1309616e1fc9c105a0ec66de057453f990b8a7f",
+   "deezerUrl": "https://www.deezer.com/track/557358692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/637831038c61e69b0bfbc594871cf823/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kabarett",
+   "why": "search"
+  }
+ ]
+}

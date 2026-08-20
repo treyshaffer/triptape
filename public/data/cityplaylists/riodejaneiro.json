@@ -1,0 +1,186 @@
+{
+ "citySlug": "riodejaneiro",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Manjar do Oriente",
+   "artist": "Ava Rocha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79c3862f1eadc628b3831ab7cf392ada.mp3?hdnea=exp=1787252164~acl=/api/1/1/7/9/c/0/79c3862f1eadc628b3831ab7cf392ada.mp3*~data=user_id=0,application_id=42~hmac=21d52a680582c4827210509aec0e2baa34f25300f651b676f8f3c54d4cdbf90c",
+   "deezerUrl": "https://www.deezer.com/track/2579949472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3655c9e898dfc1189b28e40a0ee0cdae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicacarioca",
+   "why": "exemplar"
+  },
+  {
+   "title": "Anjo do Bem",
+   "artist": "Ava Rocha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/f/0/28fad5903bacf20a3279408c891b2078.mp3?hdnea=exp=1787252164~acl=/api/1/1/2/8/f/0/28fad5903bacf20a3279408c891b2078.mp3*~data=user_id=0,application_id=42~hmac=1f0d73e451025244940dc77489685a90c8d27bdc577afb8be352ed1875ebc434",
+   "deezerUrl": "https://www.deezer.com/track/2579949492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3655c9e898dfc1189b28e40a0ee0cdae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicacarioca",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cine Invisível",
+   "artist": "Lu Faccini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/c/0/5ac10b57a3f47a42fcb55d1b866345bb.mp3?hdnea=exp=1787252164~acl=/api/1/1/5/a/c/0/5ac10b57a3f47a42fcb55d1b866345bb.mp3*~data=user_id=0,application_id=42~hmac=208077cd7ae5ea77a9a4103768e14f4e9bbb3b3aedf9c2843eb075162207bdf1",
+   "deezerUrl": "https://www.deezer.com/track/4009965891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0100b955bb332a9b4cae92cf43ce787c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicacarioca",
+   "why": "exemplar"
+  },
+  {
+   "title": "Silêncio De Bamba",
+   "artist": "Wilson Moreira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/d/0/d7d4aa74856f2b4bdb4f86a52f7a5893.mp3?hdnea=exp=1787252165~acl=/api/1/1/d/7/d/0/d7d4aa74856f2b4bdb4f86a52f7a5893.mp3*~data=user_id=0,application_id=42~hmac=6d487b4dc31167f4fba47d98d3417fe85cab22b9694960475da47c3ee8161ea4",
+   "deezerUrl": "https://www.deezer.com/track/1118131152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/010b2c5cc1af561179afb1fb589dfb93/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rodadesamba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Judia De Mim (Ao Vivo)",
+   "artist": "Wilson Moreira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/6/0/13635f0f5d982d1eb671ce745d028e84.mp3?hdnea=exp=1787252165~acl=/api/1/1/1/3/6/0/13635f0f5d982d1eb671ce745d028e84.mp3*~data=user_id=0,application_id=42~hmac=3ebc4ee137470f239db5e69931fc232b5c4d1379448f041e06e71acb4fa57e28",
+   "deezerUrl": "https://www.deezer.com/track/1386481382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d350473c400d4dd903913a4f0bb9ab95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rodadesamba",
+   "why": "exemplar"
+  },
+  {
+   "title": "O Show Tem Que Continuar",
+   "artist": "Luiz Carlos Da Vila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/a/0/84abd608edb4e2ba487b111945652172.mp3?hdnea=exp=1787252165~acl=/api/1/1/8/4/a/0/84abd608edb4e2ba487b111945652172.mp3*~data=user_id=0,application_id=42~hmac=38e6f7efdd4a32c2b0004394be8c6fc2e49ccdaf7553bb28a57f3e5d67fbeb9b",
+   "deezerUrl": "https://www.deezer.com/track/96218844",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73d83ebc41ecc6c24317bfa7a1e99e04/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rodadesamba",
+   "why": "related"
+  },
+  {
+   "title": "Meus Tempos de Criança",
+   "artist": "Ataulfo Alves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/0/0/51058f9364126492eb69c5e2af035c44.mp3?hdnea=exp=1787252166~acl=/api/1/1/5/1/0/0/51058f9364126492eb69c5e2af035c44.mp3*~data=user_id=0,application_id=42~hmac=179e13152a9671ddf7e3917af0845a1a9e4568ee6278272fd5c7f4799c3b142a",
+   "deezerUrl": "https://www.deezer.com/track/68871025",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d07cd98cbee93c33efbe03f70780eb9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "velhaguarda",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ai! Que Saudades de Amélia",
+   "artist": "Ataulfo Alves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/2/0/0329208db6d44a394013955523fc130e.mp3?hdnea=exp=1787252166~acl=/api/1/1/0/3/2/0/0329208db6d44a394013955523fc130e.mp3*~data=user_id=0,application_id=42~hmac=15a7b2061096bafa1900275a93f006ba1179c5ee8173e56467a8d253e94050a4",
+   "deezerUrl": "https://www.deezer.com/track/68871901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b87a2fa5a6b0ce7a2bd91d1be008491/250x250-000000-80-0-0.jpg",
+   "genreSlug": "velhaguarda",
+   "why": "exemplar"
+  },
+  {
+   "title": "Meu Pecado",
+   "artist": "Moreira da Silva",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/8/0/4782973e575c012f4f79c3dec866d52c.mp3?hdnea=exp=1787252166~acl=/api/1/1/4/7/8/0/4782973e575c012f4f79c3dec866d52c.mp3*~data=user_id=0,application_id=42~hmac=282cd3be8ac7581c0ff57dff44765473151bc9dd352a16eef3c933d78f6254bc",
+   "deezerUrl": "https://www.deezer.com/track/82244414",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/619a35789a88e0a94df4830ccc308008/250x250-000000-80-0-0.jpg",
+   "genreSlug": "velhaguarda",
+   "why": "related"
+  },
+  {
+   "title": "Dj Márcio Não Namora Só Cancela Cpf",
+   "artist": "DJ YURI CHAGAS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/4/0/43473a9a43fbc5c4285048a6b2951fbb.mp3?hdnea=exp=1787252167~acl=/api/1/1/4/3/4/0/43473a9a43fbc5c4285048a6b2951fbb.mp3*~data=user_id=0,application_id=42~hmac=c5b586a82cc5244995a1e606e8cd83c71a56d4f3895b21a8375269318c478b18",
+   "deezerUrl": "https://www.deezer.com/track/1824433707",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cf4f07f0a556e43abcbdc087f5714c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkrj",
+   "why": "exemplar"
+  },
+  {
+   "title": "É o Pombo, É o Neymar, Vinícius Jr E Paquetá (Copa do Mundo 2022)",
+   "artist": "Dj Dollynho da Lapa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/a/0/dca368dd949704848c8bf3e14419fdcc.mp3?hdnea=exp=1787252167~acl=/api/1/1/d/c/a/0/dca368dd949704848c8bf3e14419fdcc.mp3*~data=user_id=0,application_id=42~hmac=19142a7302534c357b2b9956d26e5e7d00d0295ae1bc21ebbd968e499142ea23",
+   "deezerUrl": "https://www.deezer.com/track/2069847727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2845ba68e4b495398f236cfd46f2ddd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkrj",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vapo Vapo na Tcheca Tcheca",
+   "artist": "DJ Lafon Do Md",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/6/0/ce6c9200697de7c8666ef2874c5bdb8a.mp3?hdnea=exp=1787252167~acl=/api/1/1/c/e/6/0/ce6c9200697de7c8666ef2874c5bdb8a.mp3*~data=user_id=0,application_id=42~hmac=c7c246ef4f7b5de5de9483c63b6a68c874a78f91c5113e682a95f145072a4851",
+   "deezerUrl": "https://www.deezer.com/track/1556964282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53c101252bdc4cc8c042dcb9e14f6a94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkrj",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rei do Baile",
+   "artist": "MC Sapão",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/7/0/b976779d5586f7671e247eb2d1275118.mp3?hdnea=exp=1787252169~acl=/api/1/1/b/9/7/0/b976779d5586f7671e247eb2d1275118.mp3*~data=user_id=0,application_id=42~hmac=3eccdb1da1dcd6bfa79de15866bca64ee451073ee488925596c43c3cb02787e9",
+   "deezerUrl": "https://www.deezer.com/track/101282756",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/493da82685d8bbdeb9b10bab892d63e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkdasantigas",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dança Do Ice",
+   "artist": "MC Leozinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/0/0/3205c97cc9023d50682c1acf322afe5a.mp3?hdnea=exp=1787252169~acl=/api/1/1/3/2/0/0/3205c97cc9023d50682c1acf322afe5a.mp3*~data=user_id=0,application_id=42~hmac=ab9ce8f0c791efea2cc7dd3a65a9fffe48711610fabffb3be4b2bdcae339dad2",
+   "deezerUrl": "https://www.deezer.com/track/51641601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d08d99552a22eac9292d50d0f9ac44ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkdasantigas",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tudo é Festa",
+   "artist": "MC Marcinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/4/0/714218ac5b22e677b770d944f42043bc.mp3?hdnea=exp=1787252170~acl=/api/1/1/7/1/4/0/714218ac5b22e677b770d944f42043bc.mp3*~data=user_id=0,application_id=42~hmac=ec97126d818decf241559d87b2e95be772df3ef04dc041dad6f1e6a253c4b707",
+   "deezerUrl": "https://www.deezer.com/track/1757176547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/355d9d97e1266ce4a1d95096efde40c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkmelody",
+   "why": "exemplar"
+  },
+  {
+   "title": "Catucar",
+   "artist": "MC Marcinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/f/0/3bfafe989faf4ea4580be7bfe1619837.mp3?hdnea=exp=1787252170~acl=/api/1/1/3/b/f/0/3bfafe989faf4ea4580be7bfe1619837.mp3*~data=user_id=0,application_id=42~hmac=9902fafcdbe30976338f78392863023e5fdb21a0811c89e277a506d8282af1ff",
+   "deezerUrl": "https://www.deezer.com/track/553853842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e2ee257853cb9e6197177c494e47357/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkmelody",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ciúme Doentio",
+   "artist": "Nelson Sargento",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/3/0/a9365877623017ff2d823e8a2248f92b.mp3?hdnea=exp=1787252171~acl=/api/1/1/a/9/3/0/a9365877623017ff2d823e8a2248f92b.mp3*~data=user_id=0,application_id=42~hmac=24326f46859f2d598c2ac714f813c76cf17ea2b1083ec2ee4b5031f26eb5795a",
+   "deezerUrl": "https://www.deezer.com/track/11129521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b9cdada25fb6b9242eccd7cf5dfa99d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "samba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sinfonia Imortal",
+   "artist": "Nelson Sargento",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/2/0/da27f4daa59b68082f3bc9b43bd8a81c.mp3?hdnea=exp=1787252171~acl=/api/1/1/d/a/2/0/da27f4daa59b68082f3bc9b43bd8a81c.mp3*~data=user_id=0,application_id=42~hmac=e5cffdb29523e71ad2ea709cdc9d96bb42b73ced06a00b9923dc496cf1823494",
+   "deezerUrl": "https://www.deezer.com/track/11129519",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b9cdada25fb6b9242eccd7cf5dfa99d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "samba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Água de Chuva no Mar",
+   "artist": "Nei Lopes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/4/0/204580202cb2de5e75a99645d4f1af8d.mp3?hdnea=exp=1787252172~acl=/api/1/1/2/0/4/0/204580202cb2de5e75a99645d4f1af8d.mp3*~data=user_id=0,application_id=42~hmac=96e90e841593d05e6389abacff0e3fc2469edb3f53b16823c68afe939add5b6e",
+   "deezerUrl": "https://www.deezer.com/track/1103977092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f4864e3920a3b2a6d461ab63372b572/250x250-000000-80-0-0.jpg",
+   "genreSlug": "partidoalto",
+   "why": "exemplar"
+  },
+  {
+   "title": "Só Chora Quem Ama (Ao Vivo)",
+   "artist": "Zeca Pagodinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/1/0/6f1fb15ed6e9f1ce6dcb19a44116cf44.mp3?hdnea=exp=1787252172~acl=/api/1/1/6/f/1/0/6f1fb15ed6e9f1ce6dcb19a44116cf44.mp3*~data=user_id=0,application_id=42~hmac=1b933b4d79ddead5174dfbba9683a3bf35b877f81ae7635c12aa73d158572555",
+   "deezerUrl": "https://www.deezer.com/track/487049012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/207f2828501235f217cfd49625835380/250x250-000000-80-0-0.jpg",
+   "genreSlug": "partidoalto",
+   "why": "exemplar"
+  }
+ ]
+}

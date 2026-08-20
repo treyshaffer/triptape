@@ -1,0 +1,114 @@
+{
+ "citySlug": "bangkok",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dis Moi Je T'aime",
+   "artist": "Indira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/1/0/2916070dae085e54629ee397cba1da9c.mp3?hdnea=exp=1787253154~acl=/api/1/1/2/9/1/0/2916070dae085e54629ee397cba1da9c.mp3*~data=user_id=0,application_id=42~hmac=a19a733315a04b6ca5c3fc16c9a4880c6f49066f06ec39a77e077941b69bea09",
+   "deezerUrl": "https://www.deezer.com/track/1144498902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afc00e905080a46faa9b7cea55152d51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Vidas Indígenas Importam",
+   "artist": "Boi Bumbá Caprichoso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/0/0/aa0d27fc2e27676e0ebc7c858d36587f.mp3?hdnea=exp=1787253154~acl=/api/1/1/a/a/0/0/aa0d27fc2e27676e0ebc7c858d36587f.mp3*~data=user_id=0,application_id=42~hmac=0cd7f49d80a18e672e664533b215d10c12b03f0f86cd2e1aa27d172fa9968ef1",
+   "deezerUrl": "https://www.deezer.com/track/2254318067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f246ddce31bd8eb910bb8144beb47d0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "India Chia Muay (Thai Boxing Re-Fix)",
+   "artist": "The Paradise Bangkok Molam International Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/d/0/49d1e4cfd075b430b923c1d096c79936.mp3?hdnea=exp=1787253154~acl=/api/1/1/4/9/d/0/49d1e4cfd075b430b923c1d096c79936.mp3*~data=user_id=0,application_id=42~hmac=3fd2d5f67a389a03f5575c726e9831c0eb28b57558b729272b6e94e716cd1615",
+   "deezerUrl": "https://www.deezer.com/track/3024691781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85d71fdc4a7c2babd40e860ade9aa802/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Seigneur Jesus je t'aime",
+   "artist": "Indira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/4/0/d2435f6cda619b627cfd8f175fdeb519.mp3?hdnea=exp=1787253154~acl=/api/1/1/d/2/4/0/d2435f6cda619b627cfd8f175fdeb519.mp3*~data=user_id=0,application_id=42~hmac=83878fadfce98435a553a0e19c11decd69d31719146b9dd245a84015bb33fc7c",
+   "deezerUrl": "https://www.deezer.com/track/854000412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7030ffa02100a3f16d7da435390c8ed5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Boy (Thai Indie Pop)",
+   "artist": "Inhae",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/6/0/1963b7df3077bef66df99e22f3f822ec.mp3?hdnea=exp=1787253154~acl=/api/1/1/1/9/6/0/1963b7df3077bef66df99e22f3f822ec.mp3*~data=user_id=0,application_id=42~hmac=4c5e27718360b2357f59c6ab52b4d83ab821c3042666ee4ae543c8e1f5025db2",
+   "deezerUrl": "https://www.deezer.com/track/4084791091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4616cfa779a8a85328b58a68a6a4279b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "MUAY THAI",
+   "artist": "Índio na voz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/5/0/1a56dc318a44bac05c2a476d46611d28.mp3?hdnea=exp=1787253154~acl=/api/1/1/1/a/5/0/1a56dc318a44bac05c2a476d46611d28.mp3*~data=user_id=0,application_id=42~hmac=0301e9a987e38bd050abfc53a49c0b70c2399bc2f81676ba3f9a3a6759b04c75",
+   "deezerUrl": "https://www.deezer.com/track/4024186771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ddf08999465072aca399c453ffd61c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Rap do Muay Thai (Speedup)",
+   "artist": "Índio na voz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/5/0/7b575b9ee7d94c660c13f59cab8d30ce.mp3?hdnea=exp=1787253154~acl=/api/1/1/7/b/5/0/7b575b9ee7d94c660c13f59cab8d30ce.mp3*~data=user_id=0,application_id=42~hmac=13c21b87f6f53b7ec0f935fb09eed9e0797f10db95a13d9cfddc509f67f97228",
+   "deezerUrl": "https://www.deezer.com/track/2896087241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/304b83d05745f32ac62f93841bfe5f2e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "THAINÁ THAINÁ",
+   "artist": "Mc Nito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/1/0/8414fba0248be908e6ff31be60c70cdd.mp3?hdnea=exp=1787253154~acl=/api/1/1/8/4/1/0/8414fba0248be908e6ff31be60c70cdd.mp3*~data=user_id=0,application_id=42~hmac=4feaa310f7506a77c9e9290966df2bc7e17914d9582103bd1b91f379d718a63c",
+   "deezerUrl": "https://www.deezer.com/track/4007510381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d60531ee407a69b22f925b1a8256e672/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Je t'aime",
+   "artist": "Indiens d Amerique pour Relaxation et Méditation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/a/0/9eaec36eb10b81dee1588163c0c98c71.mp3?hdnea=exp=1787253154~acl=/api/1/1/9/e/a/0/9eaec36eb10b81dee1588163c0c98c71.mp3*~data=user_id=0,application_id=42~hmac=7b2933114605249de6cc9ea3d62188e3c9f846e54af358a723c022de1a9a860a",
+   "deezerUrl": "https://www.deezer.com/track/463903582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ad3c2fa1943f16a7d50280c31d9b79d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "Hatik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/6/0/2560d5b73c02f6936ecef2d229b28a35.mp3?hdnea=exp=1787253154~acl=/api/1/1/2/5/6/0/2560d5b73c02f6936ecef2d229b28a35.mp3*~data=user_id=0,application_id=42~hmac=319477a00eabc26c4deab68fa206a43696624409e4977d991c5a50377e86a9ea",
+   "deezerUrl": "https://www.deezer.com/track/3713169232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68632a01042debe83e67a0b829b44986/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "TOMMY EGAN",
+   "artist": "Legendes Industries",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/6/0/2e6fbc6742eeb67d55fa345268229294.mp3?hdnea=exp=1787253154~acl=/api/1/1/2/e/6/0/2e6fbc6742eeb67d55fa345268229294.mp3*~data=user_id=0,application_id=42~hmac=3370bc7fbac2771f916f6ec47fb73a7649c11895d3b246a066fbf0a0ef5c2bfa",
+   "deezerUrl": "https://www.deezer.com/track/3160009821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/877e5e3969a8be8478a258c44c10f15d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  },
+  {
+   "title": "KURT",
+   "artist": "Legendes Industries",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/d/0/0ad3bf1618640746028f34f84c02ad5b.mp3?hdnea=exp=1787253154~acl=/api/1/1/0/a/d/0/0ad3bf1618640746028f34f84c02ad5b.mp3*~data=user_id=0,application_id=42~hmac=afb3e36fcd20893fc1a5884adf0897e4da129ad0d724abf8943ac3aa20e7ac5d",
+   "deezerUrl": "https://www.deezer.com/track/3160009831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/877e5e3969a8be8478a258c44c10f15d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "thaiindie",
+   "why": "search"
+  }
+ ]
+}

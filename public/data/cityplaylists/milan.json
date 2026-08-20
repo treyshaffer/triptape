@@ -1,0 +1,186 @@
+{
+ "citySlug": "milan",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Paura di - A COLORS ENCORE",
+   "artist": "Generic Animal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/4/0/074dc97e8b18c5d1edcd643934ae78f3.mp3?hdnea=exp=1787252612~acl=/api/1/1/0/7/4/0/074dc97e8b18c5d1edcd643934ae78f3.mp3*~data=user_id=0,application_id=42~hmac=b39a8176bc5dc4a8d12f589b456dad3f9f42d6fd7b47c7e275f14f82942f1b72",
+   "deezerUrl": "https://www.deezer.com/track/1431363112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06b42469a472a956fdec98b4fc61723e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Eric (Che fai?)",
+   "artist": "Generic Animal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/a/0/c0a3fd281a8fd70626b8a91b40a40ed9.mp3?hdnea=exp=1787252612~acl=/api/1/1/c/0/a/0/c0a3fd281a8fd70626b8a91b40a40ed9.mp3*~data=user_id=0,application_id=42~hmac=3391083d12062d743d14302fa44d0a98ff5ba8e9cdc788d213b80336651dbe3e",
+   "deezerUrl": "https://www.deezer.com/track/2970005411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f0d86ce9e2f533c0db9d41864cf24ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cuíca Malandra / Cuíca Encantada",
+   "artist": "Índio da Cuíca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/2/0/8b221782850c2d1734b073aab978196f.mp3?hdnea=exp=1787252612~acl=/api/1/1/8/b/2/0/8b221782850c2d1734b073aab978196f.mp3*~data=user_id=0,application_id=42~hmac=df7d68adc4afd08cc5de14ac141c6f526125fe08e99c828bbae2b00c2d3d5d11",
+   "deezerUrl": "https://www.deezer.com/track/2101729857",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7dd2c652486beb5b1a8ad6872624edbd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "search"
+  },
+  {
+   "title": "Jogo de Malandro",
+   "artist": "Índio da Cuíca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/a/0/bea9edd4041b83f33424e49e90194db5.mp3?hdnea=exp=1787252612~acl=/api/1/1/b/e/a/0/bea9edd4041b83f33424e49e90194db5.mp3*~data=user_id=0,application_id=42~hmac=9b91a9ad249bcb2310e7f7c4b906eb74359b1cb4e46f61ab78ad463a9582bab0",
+   "deezerUrl": "https://www.deezer.com/track/2101729877",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7dd2c652486beb5b1a8ad6872624edbd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "search"
+  },
+  {
+   "title": "R&B italiano",
+   "artist": "Zest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/c/0/62c5d78435f3cef1da38ee7a24f04663.mp3?hdnea=exp=1787252613~acl=/api/1/1/6/2/c/0/62c5d78435f3cef1da38ee7a24f04663.mp3*~data=user_id=0,application_id=42~hmac=8804cb48ae19c70605f6d5242c86c1dfc9cd00fe9ba5a7f247cb52ae9ed8dce1",
+   "deezerUrl": "https://www.deezer.com/track/1557067992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca898eede58897c24760b8666ff5bd8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rbitaliano",
+   "why": "search"
+  },
+  {
+   "title": "Tutto Chiede Salvezza",
+   "artist": "Side Baby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/c/0/62ca90f4b4e91f8f3f2f98956d204f9d.mp3?hdnea=exp=1787252613~acl=/api/1/1/6/2/c/0/62ca90f4b4e91f8f3f2f98956d204f9d.mp3*~data=user_id=0,application_id=42~hmac=0a541261955b41d39582ef556531b38ece415c247fb146d91c6c5e5ceac84cc2",
+   "deezerUrl": "https://www.deezer.com/track/1957666677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/971ecd6b5320cec47ba1395fc4231ea0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapitaliana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rip RMX",
+   "artist": "Side Baby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/6/0/8c63356e1354d843158f949cadb685c2.mp3?hdnea=exp=1787252613~acl=/api/1/1/8/c/6/0/8c63356e1354d843158f949cadb685c2.mp3*~data=user_id=0,application_id=42~hmac=2c6a9dbf20bdd82987c172a789a1a02c2e6792818656802ec789fad162b4b995",
+   "deezerUrl": "https://www.deezer.com/track/697475852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/406bf7707318e2e98858fb63bc0f45f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapitaliana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Solo Dio sa",
+   "artist": "Night Skinny",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/7/0/287d3714db5097ae45ba977fd0cb6e6b.mp3?hdnea=exp=1787252614~acl=/api/1/1/2/8/7/0/287d3714db5097ae45ba977fd0cb6e6b.mp3*~data=user_id=0,application_id=42~hmac=0020c90a927f178c6110372eb2ff2ef6ce8d0bcd92feee7e94e6c9a234f48b01",
+   "deezerUrl": "https://www.deezer.com/track/3140378221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69b7e46cf643db7083aa738105a6862f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapitaliana",
+   "why": "related"
+  },
+  {
+   "title": "Divento ingegnere",
+   "artist": "Nicolò Carnesi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/7/0/f27d3354c94c200a2d61f68cf6ecd191.mp3?hdnea=exp=1787252615~acl=/api/1/1/f/2/7/0/f27d3354c94c200a2d61f68cf6ecd191.mp3*~data=user_id=0,application_id=42~hmac=f9cfafc98736d5a8a929873b661e76cd3b2d95a9a6d9d064ed687cb7a220e023",
+   "deezerUrl": "https://www.deezer.com/track/1743848157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f3e08c5f1b10e9893f3c1bbe81112e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Io sono gli altri",
+   "artist": "CIMINI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/1/0/7c19bef2f1aba1dbbfca59b097e0f924.mp3?hdnea=exp=1787252615~acl=/api/1/1/7/c/1/0/7c19bef2f1aba1dbbfca59b097e0f924.mp3*~data=user_id=0,application_id=42~hmac=43b70b14d310b3e26e0c3c03ac032f4253e08ff705d6917278814706bcc13253",
+   "deezerUrl": "https://www.deezer.com/track/3571446871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/54fee0aa5b3bafacade3e3d3e6534716/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Una ragazza in due (Down Comes the Rain)",
+   "artist": "I Giganti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/7/0/697171e1815975040e8185920b126d08.mp3?hdnea=exp=1787252616~acl=/api/1/1/6/9/7/0/697171e1815975040e8185920b126d08.mp3*~data=user_id=0,application_id=42~hmac=1a655c6564ca8a070f6b0d570dd81ec1f38892df9285b6e58030b217d1061ebb",
+   "deezerUrl": "https://www.deezer.com/track/1296584942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1efee66e64ba01463a58a577c39c4952/250x250-000000-80-0-0.jpg",
+   "genreSlug": "beatitaliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rimbalzello compiacente - Ossessivo ma non troppo - Fine",
+   "artist": "I Giganti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/c/0/0ac43e6c57063a0814f0fe6a8150a290.mp3?hdnea=exp=1787252616~acl=/api/1/1/0/a/c/0/0ac43e6c57063a0814f0fe6a8150a290.mp3*~data=user_id=0,application_id=42~hmac=cf57af36f454a260b0d2908996e210bbeb232ea2dd535ae7d39838f70f2365e0",
+   "deezerUrl": "https://www.deezer.com/track/1326728172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21cee20e236b2c9be2cdd3ffe8f1eca3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "beatitaliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Manhattan",
+   "artist": "Tedua",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/8/0/1e80a236d327245036dfc137e2451414.mp3?hdnea=exp=1787252382~acl=/api/1/1/1/e/8/0/1e80a236d327245036dfc137e2451414.mp3*~data=user_id=0,application_id=42~hmac=ff072decd7e8d3e559d39b203d67f9a865e090e63d752a6df6d69c126394215a",
+   "deezerUrl": "https://www.deezer.com/track/974694722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93ee106f016858d14b66f0b99acfcea1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "ITALIAN ICE PICKS / Freestyle Hip Hop beat",
+   "artist": "Beat Clinic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/9/0/dc9bdcc96a5168ad64d376b9cf8a6c2f.mp3?hdnea=exp=1787252383~acl=/api/1/1/d/c/9/0/dc9bdcc96a5168ad64d376b9cf8a6c2f.mp3*~data=user_id=0,application_id=42~hmac=763bb97011e2b1c813e35c0636ac591d07f75f2f604c097380f0379ba3487b27",
+   "deezerUrl": "https://www.deezer.com/track/3447211501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/423c807fe4b0cb81bc63fd4f2104a42a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Arts District",
+   "artist": "Proudly People",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/7/0/f3724b7f3eb04526dce00a0ae60ef91d.mp3?hdnea=exp=1787252617~acl=/api/1/1/f/3/7/0/f3724b7f3eb04526dce00a0ae60ef91d.mp3*~data=user_id=0,application_id=42~hmac=dd39110b78fa36ae69b37d70d561b9371c4c9e48507c8eb0f338166361ca45b1",
+   "deezerUrl": "https://www.deezer.com/track/136303994",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f504c6f98bc63a01b40273f7d92fde61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italiantechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shift the Focus (Original Mix)",
+   "artist": "Proudly People",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/1/0/9e17e597b6dab32507689014bfcbec03.mp3?hdnea=exp=1787252617~acl=/api/1/1/9/e/1/0/9e17e597b6dab32507689014bfcbec03.mp3*~data=user_id=0,application_id=42~hmac=f1e091c5147e8638a2dc1dd5b2f836c6c0ef84bd952437898ca193d1fa4b752c",
+   "deezerUrl": "https://www.deezer.com/track/3414803171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/626aa7537eb5bfb81e6353dd6f341753/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italiantechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'unica (Festival di Sanremo 2014)",
+   "artist": "Perturbazione",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3?hdnea=exp=1787252618~acl=/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3*~data=user_id=0,application_id=42~hmac=c77c658c0177976e854ba717d85b77747eb58251a91e0fbc7d6a4d1f09210cfc",
+   "deezerUrl": "https://www.deezer.com/track/75543109",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0260ebbb6e9e62ecc2e5c7ecc86a0568/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "exemplar"
+  },
+  {
+   "title": "Viva",
+   "artist": "The Zen Circus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/8/0/5c8a8e57f0afc75d4bb0d31db1ca76ce.mp3?hdnea=exp=1787252618~acl=/api/1/1/5/c/8/0/5c8a8e57f0afc75d4bb0d31db1ca76ce.mp3*~data=user_id=0,application_id=42~hmac=cc35bfd791a4e6243e37995835655021baf7b7e98e8f1aa86361a2fd10592221",
+   "deezerUrl": "https://www.deezer.com/track/1256880662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4823327cf518bf2d98be989ca8d827f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "related"
+  },
+  {
+   "title": "Botate",
+   "artist": "Skarlet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/f/0/39f82ea4c2404c0e376fd7f2c2d65418.mp3?hdnea=exp=1787252612~acl=/api/1/1/3/9/f/0/39f82ea4c2404c0e376fd7f2c2d65418.mp3*~data=user_id=0,application_id=42~hmac=5a1e67bb96c61a6d68f20f9d8ad06dd7bd6f45e0618ad0b23088b0667768598d",
+   "deezerUrl": "https://www.deezer.com/track/2425171265",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7330f8b4531c5dc965f0a0445e441e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "search"
+  },
+  {
+   "title": "Yo No Te Pido",
+   "artist": "Pablo Milanés",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/a/0/71a969209e202ec38470acc32b3182b6.mp3?hdnea=exp=1787252612~acl=/api/1/1/7/1/a/0/71a969209e202ec38470acc32b3182b6.mp3*~data=user_id=0,application_id=42~hmac=f51468b44f018689b17fda809f3747929d2d8f1df1781f7b837606e2df950381",
+   "deezerUrl": "https://www.deezer.com/track/2290814035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c18daf15a5703e01126430dd8769094b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milanindie",
+   "why": "search"
+  }
+ ]
+}

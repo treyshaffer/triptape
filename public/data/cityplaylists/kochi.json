@@ -1,0 +1,60 @@
+{
+ "citySlug": "kochi",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cherupunjiri",
+   "artist": "Nikhil Mathew",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/2/0/63247502c7806efb3da6eb1646186445.mp3?hdnea=exp=1787253214~acl=/api/1/1/6/3/2/0/63247502c7806efb3da6eb1646186445.mp3*~data=user_id=0,application_id=42~hmac=2c2a86448eaaecb37784839dd9268b4a297b8a8246f5523766413f8480d5566a",
+   "deezerUrl": "https://www.deezer.com/track/118276560",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dad2fbacc002577e123dce6e34e853ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Boyz",
+   "artist": "Burai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/8/0/2a8f47b2794a0d51803cbe64cf030110.mp3?hdnea=exp=1787253214~acl=/api/1/1/2/a/8/0/2a8f47b2794a0d51803cbe64cf030110.mp3*~data=user_id=0,application_id=42~hmac=f8892efa194799666cbe66b838a4232ab7d5038586acae3bcfd414d629537902",
+   "deezerUrl": "https://www.deezer.com/track/4002679431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d269a6eac915ff94e3dd2212d8048dbd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "search"
+  },
+  {
+   "title": "DEKI",
+   "artist": "Vini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/8/0/ac83ae93edd106adb192919fa6a2488f.mp3?hdnea=exp=1787253214~acl=/api/1/1/a/c/8/0/ac83ae93edd106adb192919fa6a2488f.mp3*~data=user_id=0,application_id=42~hmac=7936fc9ce9f5917bf6bd53f971655e1181667e1b3e297cf44436bb8cea585e4f",
+   "deezerUrl": "https://www.deezer.com/track/3957688871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89e369ec63b36e1d02f8db4d9580edd9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "search"
+  },
+  {
+   "title": "AFTERPARTY (Bruno)",
+   "artist": "Bruno X Spacc",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/8/0/bc8f926601ee24657b4414628c3a1831.mp3?hdnea=exp=1787253214~acl=/api/1/1/b/c/8/0/bc8f926601ee24657b4414628c3a1831.mp3*~data=user_id=0,application_id=42~hmac=686efafc024d9ef2fefd44a17c8e12d94656ce8f1e2e49b6a4588859912f1f98",
+   "deezerUrl": "https://www.deezer.com/track/3559413111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/12f95e85ffc9e6e86aa38a7d184792f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "search"
+  },
+  {
+   "title": "Passenger Princess",
+   "artist": "Mollywood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/9/0/2f9c39c966bb82d40aceffabb4cef524.mp3?hdnea=exp=1787253214~acl=/api/1/1/2/f/9/0/2f9c39c966bb82d40aceffabb4cef524.mp3*~data=user_id=0,application_id=42~hmac=57d58558709931e0ba2a8f2df2c66aba9c0b94f5643fb7b29ddbeec7e9c5ea9e",
+   "deezerUrl": "https://www.deezer.com/track/3803760412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d55feb3346e4c66bc3fde52e53eaeb1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "search"
+  },
+  {
+   "title": "Inuyasha",
+   "artist": "Mollywood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/3/0/6a37556a3bf78deac8b9e8107498c345.mp3?hdnea=exp=1787253214~acl=/api/1/1/6/a/3/0/6a37556a3bf78deac8b9e8107498c345.mp3*~data=user_id=0,application_id=42~hmac=eacef1c965acf70420e108c60ee5ec16bbce481b9faaf9d13a56025eff317756",
+   "deezerUrl": "https://www.deezer.com/track/3210739501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99f1b341f93056b5b0a8443c3ee8e0a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mollywood",
+   "why": "search"
+  }
+ ]
+}

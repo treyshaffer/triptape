@@ -1,0 +1,186 @@
+{
+ "citySlug": "seattle",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Live It Up",
+   "artist": "Grynch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/c/0/f1cad741f151ca2a326924d43c0f118b.mp3?hdnea=exp=1787252546~acl=/api/1/1/f/1/c/0/f1cad741f151ca2a326924d43c0f118b.mp3*~data=user_id=0,application_id=42~hmac=801ee45064a421eda42f44a876a7e34ad99a17001d984c600153f8d748008aaf",
+   "deezerUrl": "https://www.deezer.com/track/4088670341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/169e3cfb9832dacb7065db4d4ba3a10e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Do It Again",
+   "artist": "Grieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/2/0/d22fe6fba799d4d68ec1ff9199f950f4.mp3?hdnea=exp=1787252546~acl=/api/1/1/d/2/2/0/d22fe6fba799d4d68ec1ff9199f950f4.mp3*~data=user_id=0,application_id=42~hmac=e0e10913dfa58c7e7c8f19dfa1681acd52b0c3d9b3cb9afac736ea92e4d43172",
+   "deezerUrl": "https://www.deezer.com/track/3040991121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a11ecff3cc6f09462d4b32dc9665456/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fine Wine",
+   "artist": "Grieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/8/0/ac8b59a1f49ba350718335d6be71ae9e.mp3?hdnea=exp=1787252546~acl=/api/1/1/a/c/8/0/ac8b59a1f49ba350718335d6be71ae9e.mp3*~data=user_id=0,application_id=42~hmac=3a67b019057fb36f1052118b723544b62d3b65f09604fb91e4dbc197359593fa",
+   "deezerUrl": "https://www.deezer.com/track/3040991091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a11ecff3cc6f09462d4b32dc9665456/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Q&A",
+   "artist": "Grynch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/0/0/9c076c93b91bc796300b0b8accf0570d.mp3?hdnea=exp=1787252546~acl=/api/1/1/9/c/0/0/9c076c93b91bc796300b0b8accf0570d.mp3*~data=user_id=0,application_id=42~hmac=7106db521e22b715835a62e71c5bd0803cf49566bd012bd4a5428173ec169e83",
+   "deezerUrl": "https://www.deezer.com/track/1713725047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7a0b9df8125bf247835e44bf524cc44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chump Chance",
+   "artist": "Big Business",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/4/0/6e4bbf01b077fe385957e1abcefa5c08.mp3?hdnea=exp=1787252547~acl=/api/1/1/6/e/4/0/6e4bbf01b077fe385957e1abcefa5c08.mp3*~data=user_id=0,application_id=42~hmac=b6f85ca18904868ad2ba7bfddae7a2ce302a3054e8f0ffa2130f0a87a64aeed7",
+   "deezerUrl": "https://www.deezer.com/track/531819361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc8fad2fa44d508ec3d056d4d280f3da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlemetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Grounds for Divorce",
+   "artist": "Big Business",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/4/0/3044a521f613201d066bd0a15e69de13.mp3?hdnea=exp=1787252547~acl=/api/1/1/3/0/4/0/3044a521f613201d066bd0a15e69de13.mp3*~data=user_id=0,application_id=42~hmac=6b9e349d1776203d8b0d6c112b9f0c842aee21bdf94f1c16d9103b53895de41d",
+   "deezerUrl": "https://www.deezer.com/track/531819771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6bfcf32bef4d68b6d6c89899c4bab36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlemetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Me and the Dog Die Together",
+   "artist": "16",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/7/0/d3797a21ee2a5bbadb65c6872af084a8.mp3?hdnea=exp=1787252547~acl=/api/1/1/d/3/7/0/d3797a21ee2a5bbadb65c6872af084a8.mp3*~data=user_id=0,application_id=42~hmac=b134c4175b3dafcfdd04f443b4e59fd7f72c5afafe1c082d9fde6596c833f2bc",
+   "deezerUrl": "https://www.deezer.com/track/897383832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48415f0f7ac820192f8eff2d8efd7e69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlemetal",
+   "why": "related"
+  },
+  {
+   "title": "Pump Fake",
+   "artist": "16",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/5/0/2a5341861847bc6585fc2bc9c0008f3d.mp3?hdnea=exp=1787252547~acl=/api/1/1/2/a/5/0/2a5341861847bc6585fc2bc9c0008f3d.mp3*~data=user_id=0,application_id=42~hmac=fb23904ce5fb86c8f412ebd51d6cb668f1e67351af2e1dc8055997b75f44b008",
+   "deezerUrl": "https://www.deezer.com/track/11476960",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7607a6574ea18e1de2351a506e4832b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattlemetal",
+   "why": "related"
+  },
+  {
+   "title": "Mr. Mines",
+   "artist": "The Black Tones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/b/0/06b1a84a48c98f14f3a8dc19d4c812a0.mp3?hdnea=exp=1787252548~acl=/api/1/1/0/6/b/0/06b1a84a48c98f14f3a8dc19d4c812a0.mp3*~data=user_id=0,application_id=42~hmac=8d4cfd28120aff7afe96f3b5812d7c8c9c25715be94e9751fca3ed400d364bae",
+   "deezerUrl": "https://www.deezer.com/track/1848485967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c254ce5a1411702ca2b38aa74a70983/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mama! There's a Spider in My Room",
+   "artist": "The Black Tones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/4/0/194769097f8008925fe906e929c656fc.mp3?hdnea=exp=1787252548~acl=/api/1/1/1/9/4/0/194769097f8008925fe906e929c656fc.mp3*~data=user_id=0,application_id=42~hmac=da9219afce36eb94739087ebb8f469e6d92081421af4026d8fbc8cc856f2cc6b",
+   "deezerUrl": "https://www.deezer.com/track/660877232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/875bc1868874c23b50f4433fa41b1b10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Carta Do Índio (Poema Do Cacique Seattle)",
+   "artist": "Erasmo Carlos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/e/0/e6ec83efb8dbb74ac469a7b120603e36.mp3?hdnea=exp=1787252549~acl=/api/1/1/e/6/e/0/e6ec83efb8dbb74ac469a7b120603e36.mp3*~data=user_id=0,application_id=42~hmac=c8f229002a541d1665f9aa3ddfc60792776448870344750adcd439cc7647dede",
+   "deezerUrl": "https://www.deezer.com/track/537426682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cd8723264e7b66e13aa0a7c205cf381/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattleindie",
+   "why": "search"
+  },
+  {
+   "title": "Live Forever",
+   "artist": "Seattle Sounds",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/f/0/57fd62af5c998e4a9819b8ef8cfda58e.mp3?hdnea=exp=1787252549~acl=/api/1/1/5/7/f/0/57fd62af5c998e4a9819b8ef8cfda58e.mp3*~data=user_id=0,application_id=42~hmac=4346daa67662963a229e0e7eea353e4e448405005fb1934d3fe64b26165634a1",
+   "deezerUrl": "https://www.deezer.com/track/3902891281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a461ccc4592ad799723f6aaf049d16e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "seattleindie",
+   "why": "search"
+  },
+  {
+   "title": "Generation Spokesmodel (2003 Remaster)",
+   "artist": "Mudhoney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/0/0/6e0843954f7b6af66fa3bbff2019ce80.mp3?hdnea=exp=1787252549~acl=/api/1/1/6/e/0/0/6e0843954f7b6af66fa3bbff2019ce80.mp3*~data=user_id=0,application_id=42~hmac=3f0c7fc12221d28eb9a66df5ac498c8d0d58b3bf190890ef2d4e97ad406daed7",
+   "deezerUrl": "https://www.deezer.com/track/3822364",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbcb88795178049fc9865fa919b91fa0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grunge",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Young Thing Ain't Sweet No More",
+   "artist": "Mudhoney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/b/0/28ba12f0937c592fa0e760e0a4ca69e7.mp3?hdnea=exp=1787252549~acl=/api/1/1/2/8/b/0/28ba12f0937c592fa0e760e0a4ca69e7.mp3*~data=user_id=0,application_id=42~hmac=b661ddc96e0f9574704fa89e25dbc0b50556418efacc376c858cac9b4f6c89f0",
+   "deezerUrl": "https://www.deezer.com/track/1137174422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4a122e78e70b9ef8ea1a2862171bcfa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grunge",
+   "why": "exemplar"
+  },
+  {
+   "title": "Son, Don't Brighten The Bear Creek Rhyolite",
+   "artist": "Barry Walker Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/8/0/ee8dcdd0955c1f26d2da563afb51db54.mp3?hdnea=exp=1787252508~acl=/api/1/1/e/e/8/0/ee8dcdd0955c1f26d2da563afb51db54.mp3*~data=user_id=0,application_id=42~hmac=44c505ef4a8f2fe55054a14de02a01800dddc9e999821a674574c341e60c526d",
+   "deezerUrl": "https://www.deezer.com/track/3890369421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a0bdbc181fe69924ea251e61af01c41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cascadiapsych",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Gum in Ash (Live Version)",
+   "artist": "Barry Walker Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/a/0/60ad62b4e4f02701e89a5528e80f8d22.mp3?hdnea=exp=1787252508~acl=/api/1/1/6/0/a/0/60ad62b4e4f02701e89a5528e80f8d22.mp3*~data=user_id=0,application_id=42~hmac=0a1a5b8d599bd6ac57ab4018ce41efeb8a7f723758c9be634a403d8fea4caab7",
+   "deezerUrl": "https://www.deezer.com/track/3424278541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afbd018e287c2e36fbe8ed3330b44c50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cascadiapsych",
+   "why": "exemplar"
+  },
+  {
+   "title": "Full of Stars",
+   "artist": "Death Cab For Cutie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/2/0/0826ec19d8ff0a8e45e104072d597b05.mp3?hdnea=exp=1787252551~acl=/api/1/1/0/8/2/0/0826ec19d8ff0a8e45e104072d597b05.mp3*~data=user_id=0,application_id=42~hmac=894558abc50a09bd41aba7f9c14e05c935caae6cf08ff86364497f48230565e8",
+   "deezerUrl": "https://www.deezer.com/track/4036719441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fd8d3a7a6c6d08410c6817bfe1b318b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "washingtonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Racked",
+   "artist": "Gruntruck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/0/0/f40c180642043f3259392fbe56ae31a1.mp3?hdnea=exp=1787252552~acl=/api/1/1/f/4/0/0/f40c180642043f3259392fbe56ae31a1.mp3*~data=user_id=0,application_id=42~hmac=4552bdc46e5ac7e5c3db8225dd7afcca65a50919cff69b08f12ec9191b231872",
+   "deezerUrl": "https://www.deezer.com/track/2693056",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be458d4dee09f8201b8f36e7cfbf2816/250x250-000000-80-0-0.jpg",
+   "genreSlug": "undergroundgrunge",
+   "why": "exemplar"
+  },
+  {
+   "title": "Warsaw or the First Breath You Take After You Give Up",
+   "artist": "Them Crooked Vultures",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/0/0/6f08906833cd7d15faeeeb7b147e1adc.mp3?hdnea=exp=1787252553~acl=/api/1/1/6/f/0/0/6f08906833cd7d15faeeeb7b147e1adc.mp3*~data=user_id=0,application_id=42~hmac=290abbfea18fc309fbfe9ef912d6dfb47b596e51817d27adc811d514a51c6bbc",
+   "deezerUrl": "https://www.deezer.com/track/363657181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa19a9dde9b211f404b27da095bd76fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "supergroup",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scumbag Blues",
+   "artist": "Them Crooked Vultures",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/f/0/40f9001274c7cf553122762c49cd1e92.mp3?hdnea=exp=1787252553~acl=/api/1/1/4/0/f/0/40f9001274c7cf553122762c49cd1e92.mp3*~data=user_id=0,application_id=42~hmac=32eb19300699c64200dcdfca3502db697b1f6f5d5ca2a902700fd85a6669f177",
+   "deezerUrl": "https://www.deezer.com/track/363657141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa19a9dde9b211f404b27da095bd76fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "supergroup",
+   "why": "exemplar"
+  }
+ ]
+}

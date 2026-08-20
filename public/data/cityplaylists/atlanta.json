@@ -1,0 +1,186 @@
+{
+ "citySlug": "atlanta",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Presidential Tha Remix (feat. Akon) (Tha Remix)",
+   "artist": "Youngbloodz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/f/0/8df97bdd1be66082229aaec8cd5074ab.mp3?hdnea=exp=1787252339~acl=/api/1/1/8/d/f/0/8df97bdd1be66082229aaec8cd5074ab.mp3*~data=user_id=0,application_id=42~hmac=009af40d508dee9fe756dfab1e4b13dfee26934cbd0a671335a2468a41749d54",
+   "deezerUrl": "https://www.deezer.com/track/15415582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66844449865ee758c5ae9ae70f562545/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlhiphop",
+   "why": "related"
+  },
+  {
+   "title": "N****, What's Up (feat. 50 Cent)",
+   "artist": "Lil Scrappy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/3/0/b33310cdfe80e41a0dda7346734e0b5e.mp3?hdnea=exp=1787252339~acl=/api/1/1/b/3/3/0/b33310cdfe80e41a0dda7346734e0b5e.mp3*~data=user_id=0,application_id=42~hmac=dc51fec923a6b8c207d7cd67a08712d2d5a63704e846b87cc8002912a4e05e9a",
+   "deezerUrl": "https://www.deezer.com/track/785620",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/437d04c79618e0a1ccf2afea02d57069/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Presidential (Main Version)",
+   "artist": "Youngbloodz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/7/0/087c4ae2ee4992ce80ffe47e4492817e.mp3?hdnea=exp=1787252339~acl=/api/1/1/0/8/7/0/087c4ae2ee4992ce80ffe47e4492817e.mp3*~data=user_id=0,application_id=42~hmac=52bcde85364a0990082670f7cda477a766a7cd86722ea99f904b76074d61ba68",
+   "deezerUrl": "https://www.deezer.com/track/13186816",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6afbff5b5a1dee4adb5b3fcc9bd8989d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Area Code 229 (Album Version Explicit)",
+   "artist": "Field Mob",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c9017b8a93f6335ba9ec0209028bea73.mp3?hdnea=exp=1787252340~acl=/api/1/1/c/9/0/0/c9017b8a93f6335ba9ec0209028bea73.mp3*~data=user_id=0,application_id=42~hmac=e81d515bb9cd25bec86edd5638be27e64b2c927ebe313ea2fc72775cc1f97d98",
+   "deezerUrl": "https://www.deezer.com/track/4676457",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/030b9fb5ab56d8c4e920c8ee239683bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolatlantahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sick Of Being Lonely (Dirty South Mix)",
+   "artist": "Field Mob",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/6/0/df632983aee06c6012b57f51114e2995.mp3?hdnea=exp=1787252340~acl=/api/1/1/d/f/6/0/df632983aee06c6012b57f51114e2995.mp3*~data=user_id=0,application_id=42~hmac=41d352b9416f6753bb10411b113ee37cf1691e39cf14acd49e5daa2868cdadbb",
+   "deezerUrl": "https://www.deezer.com/track/548855162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21a9909645caa5ad6cd0a450a5d9d943/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolatlantahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Slow Jamz (feat. Kanye West & Jamie Foxx)",
+   "artist": "Twista",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/8/0/4788bfe11482205320eceac3f67a7909.mp3?hdnea=exp=1787252341~acl=/api/1/1/4/7/8/0/4788bfe11482205320eceac3f67a7909.mp3*~data=user_id=0,application_id=42~hmac=18e0c1afe5f2be2c7105ea944d7c39ff0e8fd699bad6d92aefd960e742ba1936",
+   "deezerUrl": "https://www.deezer.com/track/661912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9636c9851c45fbd87352a4563b35d19e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolatlantahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Everything",
+   "artist": "Big Mirr",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/8/0/e28b0de88571aa11e0faf865f32a26e7.mp3?hdnea=exp=1787252342~acl=/api/1/1/e/2/8/0/e28b0de88571aa11e0faf865f32a26e7.mp3*~data=user_id=0,application_id=42~hmac=a78258febabe5aca2c2ff102d7ab5fe8e4e9c6adfd46da4b4e772c0586099cca",
+   "deezerUrl": "https://www.deezer.com/track/2887335702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9dd9a623b3abefa2d9a881a8d9f77af4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atltrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Churches Peppers",
+   "artist": "Guap Tarantino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/0/0/1f04f8c766bad212b27ebe6a3c2571f4.mp3?hdnea=exp=1787252342~acl=/api/1/1/1/f/0/0/1f04f8c766bad212b27ebe6a3c2571f4.mp3*~data=user_id=0,application_id=42~hmac=635cc4b287bd83ccf0c47c1c0ada270b8a44ef6de0e08ffc1731d6f1e7f0a175",
+   "deezerUrl": "https://www.deezer.com/track/714232192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a9814d599c807345de48ab1a16221e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atltrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Did It Myself",
+   "artist": "Guap Tarantino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/d/0/02d904115f20357fcd7443b43419340c.mp3?hdnea=exp=1787252342~acl=/api/1/1/0/2/d/0/02d904115f20357fcd7443b43419340c.mp3*~data=user_id=0,application_id=42~hmac=32cf4043b7290703096ccb85cf0250d15757a919fdda2e2af5adac06b959fed3",
+   "deezerUrl": "https://www.deezer.com/track/2325346785",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aefddc4146f7ba8aa5f64069227acfbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atltrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "NERD",
+   "artist": "Omni !",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/2/0/7a2bf00301013f30d424c4d72a7520c8.mp3?hdnea=exp=1787252342~acl=/api/1/1/7/a/2/0/7a2bf00301013f30d424c4d72a7520c8.mp3*~data=user_id=0,application_id=42~hmac=e813e4f99ec3f9aa944e88f8a544a521d849ccb866e45bc55823598525444411",
+   "deezerUrl": "https://www.deezer.com/track/1854119407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d99d6c56039f96c2ac9758d0ec6d3681/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indigo Passion",
+   "artist": "Atlanta Rhythm Section",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/4/0/234c24770d41a514cfb6623aca3453a4.mp3?hdnea=exp=1787252343~acl=/api/1/1/2/3/4/0/234c24770d41a514cfb6623aca3453a4.mp3*~data=user_id=0,application_id=42~hmac=f24b679cd0178a7b998df05c7eb2f8a0099f1a62c41a0921b522713004ce0c56",
+   "deezerUrl": "https://www.deezer.com/track/518458632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6f71dd271c8fa9b71b098c615dcb2ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantaindie",
+   "why": "search"
+  },
+  {
+   "title": "Alcantara",
+   "artist": "Indian Wells",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/a/0/8faa2030dfb7b7da914697abd8edd3cd.mp3?hdnea=exp=1787252343~acl=/api/1/1/8/f/a/0/8faa2030dfb7b7da914697abd8edd3cd.mp3*~data=user_id=0,application_id=42~hmac=d272d17dc27af18385c1bcfd6170156b32ee8d19c24f21e4055c9e1bc9726908",
+   "deezerUrl": "https://www.deezer.com/track/101265556",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77b1d154a79ad1bd27737ea3c3ba4767/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantaindie",
+   "why": "search"
+  },
+  {
+   "title": "Reverie / Harlequin Forest",
+   "artist": "Opeth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/2/0/762acf4bf43ad878918b3a65e735edff.mp3?hdnea=exp=1787252344~acl=/api/1/1/7/6/2/0/762acf4bf43ad878918b3a65e735edff.mp3*~data=user_id=0,application_id=42~hmac=8e149c93fe56d6460403f2d787a12d3f942f10a53d40020a9788550871083ad7",
+   "deezerUrl": "https://www.deezer.com/track/847134",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c90b84355cf73343658bf100ca2b26da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantametal",
+   "why": "related"
+  },
+  {
+   "title": "Ghost of Perdition",
+   "artist": "Opeth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/5/0/aa5940ef91715c78e0d1b763e5a3d1e0.mp3?hdnea=exp=1787252344~acl=/api/1/1/a/a/5/0/aa5940ef91715c78e0d1b763e5a3d1e0.mp3*~data=user_id=0,application_id=42~hmac=b81bd49aeae40724eb65af78526d3840b41448b5e33a6554690c0db0cf604a14",
+   "deezerUrl": "https://www.deezer.com/track/847130",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c90b84355cf73343658bf100ca2b26da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantametal",
+   "why": "related"
+  },
+  {
+   "title": "Party Like A Rock Star (Remix) feat. Chamillionaire & Lil Wayne (Remix)",
+   "artist": "Shop Boyz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/b/0/75b9d437b4c1ebe8b599aa157c2d438b.mp3?hdnea=exp=1787252345~acl=/api/1/1/7/5/b/0/75b9d437b4c1ebe8b599aa157c2d438b.mp3*~data=user_id=0,application_id=42~hmac=1fd417717fa6fe96c2ec3c55906a0d303f61a5bd00f5b34a57117c0a6fae2ff2",
+   "deezerUrl": "https://www.deezer.com/track/1761169327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77f58bc58df068b702a4235aa53e481/250x250-000000-80-0-0.jpg",
+   "genreSlug": "futuristicswag",
+   "why": "exemplar"
+  },
+  {
+   "title": "Party Like A Rock Star (Radio Edit)",
+   "artist": "Shop Boyz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/0/0/8b02441f2a58bf01695325d759636d1e.mp3?hdnea=exp=1787252345~acl=/api/1/1/8/b/0/0/8b02441f2a58bf01695325d759636d1e.mp3*~data=user_id=0,application_id=42~hmac=be73531a7b23ec1b03cb64b063f1b5695bc9fbf7baaf93c36c2f521cc6c20914",
+   "deezerUrl": "https://www.deezer.com/track/924410",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de07887d6edbbe6de222d4e18cf5a826/250x250-000000-80-0-0.jpg",
+   "genreSlug": "futuristicswag",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pay You P…y Bill",
+   "artist": "Raheem The Dream",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/9/0/849001e323a679ba69d1e9c3a487f0b2.mp3?hdnea=exp=1787252346~acl=/api/1/1/8/4/9/0/849001e323a679ba69d1e9c3a487f0b2.mp3*~data=user_id=0,application_id=42~hmac=0806cb8e14ef60bc388153af4446596cb9c2354386e16cb214ae1368cb8b8a2e",
+   "deezerUrl": "https://www.deezer.com/track/2323381915",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5348d08036548c62d2dc5081b276042d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantabass",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Most Beautiful Girl",
+   "artist": "Raheem The Dream",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/d/0/61d1d86806aa13c3309f3351aa49d2fe.mp3?hdnea=exp=1787252346~acl=/api/1/1/6/1/d/0/61d1d86806aa13c3309f3351aa49d2fe.mp3*~data=user_id=0,application_id=42~hmac=ff48ab726252b86c7056a151e01f7dd987a64da69f596e9d51c1243944d7d276",
+   "deezerUrl": "https://www.deezer.com/track/2323381825",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5348d08036548c62d2dc5081b276042d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantabass",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like That",
+   "artist": "Stand Atlantic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/4/0/b64f6f832265c626f5bfb9c4292773b3.mp3?hdnea=exp=1787252347~acl=/api/1/1/b/6/4/0/b64f6f832265c626f5bfb9c4292773b3.mp3*~data=user_id=0,application_id=42~hmac=2256b20f5908a270030e3f59e5fbf613eb3e59e753b01766968a8a053a2610c1",
+   "deezerUrl": "https://www.deezer.com/track/1002846622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8920f9a54065ba49f43120a807fa8d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantapunk",
+   "why": "search"
+  },
+  {
+   "title": "Wavelength",
+   "artist": "Stand Atlantic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/6/0/066b3bebe230cd0344624eb5e29a6041.mp3?hdnea=exp=1787252347~acl=/api/1/1/0/6/6/0/066b3bebe230cd0344624eb5e29a6041.mp3*~data=user_id=0,application_id=42~hmac=6cb4560a45b5fccb128ddf456c8398c2554e2a1f34444102a6dc5998cc8020eb",
+   "deezerUrl": "https://www.deezer.com/track/1002846672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8920f9a54065ba49f43120a807fa8d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantapunk",
+   "why": "search"
+  }
+ ]
+}

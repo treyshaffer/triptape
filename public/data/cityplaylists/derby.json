@@ -1,0 +1,51 @@
+{
+ "citySlug": "derby",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "No Accident",
+   "artist": "Holding Patterns",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/e/0/8de4ad4ad65c54f7f60f2df62a4aafca.mp3?hdnea=exp=1787253211~acl=/api/1/1/8/d/e/0/8de4ad4ad65c54f7f60f2df62a4aafca.mp3*~data=user_id=0,application_id=42~hmac=e9e9fbd0c308357aae3a014dac9d78992827750ac983e654cbb18e4e4802397f",
+   "deezerUrl": "https://www.deezer.com/track/667441352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2b9b4e021be3e06a90e6c0b1def5aca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "derbyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Passage West",
+   "artist": "Dervish",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/e/0/bceaf94c06f75c0d33a676227fa9265a.mp3?hdnea=exp=1787253212~acl=/api/1/1/b/c/e/0/bceaf94c06f75c0d33a676227fa9265a.mp3*~data=user_id=0,application_id=42~hmac=bf3c27b068e1b20b10a80fb9796a747169f3306a0a29f1a985a0343c96fa1994",
+   "deezerUrl": "https://www.deezer.com/track/3836062181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c694ed59bc3d476f6bf28dbcc7b12562/250x250-000000-80-0-0.jpg",
+   "genreSlug": "derbyindie",
+   "why": "search"
+  },
+  {
+   "title": "Merseyside Derby",
+   "artist": "Rene Petershagen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/5/0/5158006da4d5e7ef4dcc8470547771a6.mp3?hdnea=exp=1787253212~acl=/api/1/1/5/1/5/0/5158006da4d5e7ef4dcc8470547771a6.mp3*~data=user_id=0,application_id=42~hmac=38ab7d7502c8e1ac72713008a36ce49ac56efb6c2f693d0d2d56e771a1a30ba2",
+   "deezerUrl": "https://www.deezer.com/track/3346689421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce224fb83e7523340bb158e213f68b72/250x250-000000-80-0-0.jpg",
+   "genreSlug": "derbyindie",
+   "why": "search"
+  },
+  {
+   "title": "Bonnie e Clyde",
+   "artist": "Indie Space",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/c/0/0dc2ace44ed650b1edc7e3e38ebd66a5.mp3?hdnea=exp=1787253212~acl=/api/1/1/0/d/c/0/0dc2ace44ed650b1edc7e3e38ebd66a5.mp3*~data=user_id=0,application_id=42~hmac=7932f7d1ed01b0c0ef10b0dc9f6d9e6522db24134ac64efbe6b68f4356e3f227",
+   "deezerUrl": "https://www.deezer.com/track/1487952502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b31c106f456d38da59bb20bfeaf91947/250x250-000000-80-0-0.jpg",
+   "genreSlug": "derbyindie",
+   "why": "search"
+  },
+  {
+   "title": "Dernière danse",
+   "artist": "Indila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/2/0/8b2c4fe71965ccda0968b12b053f15cb.mp3?hdnea=exp=1787253212~acl=/api/1/1/8/b/2/0/8b2c4fe71965ccda0968b12b053f15cb.mp3*~data=user_id=0,application_id=42~hmac=5c7a5ef20701639235e2b2b6d3c12e02fc70c55f3c1eac61f2459825184ec845",
+   "deezerUrl": "https://www.deezer.com/track/74427067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6efb3506ac68e18e23d8f62d8b38ebfb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "derbyindie",
+   "why": "search"
+  }
+ ]
+}

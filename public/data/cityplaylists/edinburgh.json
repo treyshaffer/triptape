@@ -1,0 +1,186 @@
+{
+ "citySlug": "edinburgh",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Tigerblood",
+   "artist": "Vistas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/3/0/493d9b2de2ba984297ff64bcd19e35e9.mp3?hdnea=exp=1787252655~acl=/api/1/1/4/9/3/0/493d9b2de2ba984297ff64bcd19e35e9.mp3*~data=user_id=0,application_id=42~hmac=2f50e640679d1cfad3130fa08d7c831d525ec833c225d8ac57afcb333d386fce",
+   "deezerUrl": "https://www.deezer.com/track/1817759717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eaecc5576e8c52ee94b7a5e6b8863ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Eighteen",
+   "artist": "Vistas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/2/0/ad22be0bece441bc17e585b478710bb5.mp3?hdnea=exp=1787252655~acl=/api/1/1/a/d/2/0/ad22be0bece441bc17e585b478710bb5.mp3*~data=user_id=0,application_id=42~hmac=24bee7756cb1d9716901f5451079716234f96697f59db6b90011a75385bb770a",
+   "deezerUrl": "https://www.deezer.com/track/634129142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6681a29dbb953b3fb3a4065fdeec021/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Meet Me In Love",
+   "artist": "Blossoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/3/0/78316547b5e1a4fbd0d5955071b23171.mp3?hdnea=exp=1787252655~acl=/api/1/1/7/8/3/0/78316547b5e1a4fbd0d5955071b23171.mp3*~data=user_id=0,application_id=42~hmac=d8c5166d71c54959e0d1bceb6f201a30312d0a2ccc5f341fe6242b8917f89c89",
+   "deezerUrl": "https://www.deezer.com/track/4057500821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4470a98e1d2a6f379587e3e2f62ca738/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghindie",
+   "why": "related"
+  },
+  {
+   "title": "You & Me",
+   "artist": "The Hunna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/3/0/173ad33051a518cafcf4bdba5c471a29.mp3?hdnea=exp=1787252656~acl=/api/1/1/1/7/3/0/173ad33051a518cafcf4bdba5c471a29.mp3*~data=user_id=0,application_id=42~hmac=1cbdff4536a9fc4e77e510fd5010f42469bfd0d7db0d3d0f6201779f612a5966",
+   "deezerUrl": "https://www.deezer.com/track/121907054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8db296d9c679ab1cdc0dc03e69ed0800/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghindie",
+   "why": "related"
+  },
+  {
+   "title": "Your Girlfriend",
+   "artist": "Blossoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/9/0/fc97baf3a311323f89182b91c5f3a078.mp3?hdnea=exp=1787252655~acl=/api/1/1/f/c/9/0/fc97baf3a311323f89182b91c5f3a078.mp3*~data=user_id=0,application_id=42~hmac=a0e305cbd02c45aa1886ca46fc8cada010b4efecc5be782e51a459e0fa0d0724",
+   "deezerUrl": "https://www.deezer.com/track/860767672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/373ffb9694b1af13b58be5c97a24027a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghindie",
+   "why": "related"
+  },
+  {
+   "title": "Bridge Of Impressions (Live, The Nite Club, Edinburgh, 1981)",
+   "artist": "Holocaust",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/f/0/95ff87e9abb59ebcc87b6566b277191f.mp3?hdnea=exp=1787252657~acl=/api/1/1/9/5/f/0/95ff87e9abb59ebcc87b6566b277191f.mp3*~data=user_id=0,application_id=42~hmac=05e6e7ec65103373a831df6898e3985c15428a2fabe563cd06d00d0b3d69b8e3",
+   "deezerUrl": "https://www.deezer.com/track/2098890277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d79abee9c00a05b59de4aa3c5e469ba3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghmetal",
+   "why": "search"
+  },
+  {
+   "title": "Death Or Glory (Live, The Nite Club, Edinburgh, 1981)",
+   "artist": "Holocaust",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/a/0/69aff808a0cfe60bf7f831e4ee87577f.mp3?hdnea=exp=1787252657~acl=/api/1/1/6/9/a/0/69aff808a0cfe60bf7f831e4ee87577f.mp3*~data=user_id=0,application_id=42~hmac=f536668865c3b802e068f8b88a9f268ff6bc70232740c305215f2e41a7083091",
+   "deezerUrl": "https://www.deezer.com/track/2098890267",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d79abee9c00a05b59de4aa3c5e469ba3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghmetal",
+   "why": "search"
+  },
+  {
+   "title": "Modal Skies of Edinburgh",
+   "artist": "Rockcorner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/6/0/776d741f119e493b0b09f5514dac074d.mp3?hdnea=exp=1787252657~acl=/api/1/1/7/7/6/0/776d741f119e493b0b09f5514dac074d.mp3*~data=user_id=0,application_id=42~hmac=0bc269ae36d6a462ce55e1f63561f9478911dbc9647b3a737d09a3cd41e7f42a",
+   "deezerUrl": "https://www.deezer.com/track/3781889112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc4833b5a30779440038c55ae795147e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghmetal",
+   "why": "search"
+  },
+  {
+   "title": "Edinburgh",
+   "artist": "Weighted Metal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/e/0/8de1e074eb203c550fb5cc6621a4a615.mp3?hdnea=exp=1787252657~acl=/api/1/1/8/d/e/0/8de1e074eb203c550fb5cc6621a4a615.mp3*~data=user_id=0,application_id=42~hmac=149a15ce065a37a9e2fdf8f1d4df86d2c1d2680bbecc031cc5b0fbce280743cc",
+   "deezerUrl": "https://www.deezer.com/track/3489926971",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f1836919ff0e0e92310ac2d07dec389/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edinburghmetal",
+   "why": "search"
+  },
+  {
+   "title": "Love's Going out of Fashion",
+   "artist": "Biff Bang Pow!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/c/0/cac56c4bb0b12f8ebaf52fded2de52c2.mp3?hdnea=exp=1787252657~acl=/api/1/1/c/a/c/0/cac56c4bb0b12f8ebaf52fded2de52c2.mp3*~data=user_id=0,application_id=42~hmac=a6862d58d2c26da984ac4e6816c751526610e6ff80bb8ffa8bb1e9c3491818d3",
+   "deezerUrl": "https://www.deezer.com/track/1433850512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4254d5508413bf59ecf7f8cc1fa4e68c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Chocolate Elephant Man",
+   "artist": "Biff Bang Pow!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/5/0/0153a3631997f9f54ddf546e4155a726.mp3?hdnea=exp=1787252657~acl=/api/1/1/0/1/5/0/0153a3631997f9f54ddf546e4155a726.mp3*~data=user_id=0,application_id=42~hmac=82368f6c6887becc330a584d11faf87746ea0dd3ad1aeba0d62c44f833216853",
+   "deezerUrl": "https://www.deezer.com/track/1422211662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0cb7695664ee479c1cf90c4a361dc628/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "Can't Stop",
+   "artist": "That Petrol Emotion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/d/0/b7d5587081535a782c011940627727d5.mp3?hdnea=exp=1787252658~acl=/api/1/1/b/7/d/0/b7d5587081535a782c011940627727d5.mp3*~data=user_id=0,application_id=42~hmac=2bfc197d9f711c8b66cce892d54ec92a5a9709fb2ce37069eabe29c08fc2761c",
+   "deezerUrl": "https://www.deezer.com/track/1791253497",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f36b172be68479f7e9740068aaa0b5f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishnewwave",
+   "why": "related"
+  },
+  {
+   "title": "Melin Wynt",
+   "artist": "King Creosote",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/1/0/2c1269201ef2b84b5e712ee82d1e9081.mp3?hdnea=exp=1787252373~acl=/api/1/1/2/c/1/0/2c1269201ef2b84b5e712ee82d1e9081.mp3*~data=user_id=0,application_id=42~hmac=9c5f7ab6ccbdcec4ab0d517ee1f69d04ade78da0ca96c0a25c02f8c65f297fec",
+   "deezerUrl": "https://www.deezer.com/track/131141188",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/043cbff612b85496fcb76d96c7c7687e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "There's None Of That",
+   "artist": "King Creosote",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/b/0/5db3644c1fc6c7f4d9b8db8c3a6eb984.mp3?hdnea=exp=1787252373~acl=/api/1/1/5/d/b/0/5db3644c1fc6c7f4d9b8db8c3a6eb984.mp3*~data=user_id=0,application_id=42~hmac=74cdb3e8a958c9b8549ee3e1c81f951014bba784e89154b35740cb19cca234f0",
+   "deezerUrl": "https://www.deezer.com/track/2422046015",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f196962edcf9fa168f3c4923ecd76b28/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Different Kind Of Brave",
+   "artist": "Roseanne Reid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/3/0/413bf4fbab925b59d8601be0c47510a4.mp3?hdnea=exp=1787252658~acl=/api/1/1/4/1/3/0/413bf4fbab925b59d8601be0c47510a4.mp3*~data=user_id=0,application_id=42~hmac=5dc71a229f338afa6c561342306d147fc3c6357f07e47bebc29abe24cd019366",
+   "deezerUrl": "https://www.deezer.com/track/3554458431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/022d8f88e110e863abccd57d282fc1e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lawside",
+   "artist": "Roseanne Reid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/b/0/6db52bbe36c2de8545b67f2dac4a36f4.mp3?hdnea=exp=1787252658~acl=/api/1/1/6/d/b/0/6db52bbe36c2de8545b67f2dac4a36f4.mp3*~data=user_id=0,application_id=42~hmac=97fa1a27c4329a3401e52bea0ebc9269d7fc6e1faf0ca29ddfa95d2791025d67",
+   "deezerUrl": "https://www.deezer.com/track/2703831282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30fc0fd4e652fcc0e173d42e6b771367/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "It's a Bad World",
+   "artist": "Teenage Fanclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/8/0/c68190d9c6edee3923115f3619c97f77.mp3?hdnea=exp=1787252370~acl=/api/1/1/c/6/8/0/c68190d9c6edee3923115f3619c97f77.mp3*~data=user_id=0,application_id=42~hmac=4107d657560a3f88ef857f1817767cf1ff9f0460b0be269e7776c902189d8706",
+   "deezerUrl": "https://www.deezer.com/track/532085392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1914bcae280419425980290c3e4615c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fallin'",
+   "artist": "Teenage Fanclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/0/0/790d8526ab6fe44727f9bdb8d66f14ed.mp3?hdnea=exp=1787252370~acl=/api/1/1/7/9/0/0/790d8526ab6fe44727f9bdb8d66f14ed.mp3*~data=user_id=0,application_id=42~hmac=c69bc46a000997e9e711b384b19eaa8018b615a3eed3d60d2c77b19567fe9d8a",
+   "deezerUrl": "https://www.deezer.com/track/13254077",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58dffe1f75163951860197ce942ec47b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Head Rolls Off",
+   "artist": "Frightened Rabbit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/8/0/218eab442dfa167bb2035b3496dbc8cb.mp3?hdnea=exp=1787252371~acl=/api/1/1/2/1/8/0/218eab442dfa167bb2035b3496dbc8cb.mp3*~data=user_id=0,application_id=42~hmac=b939ac78fb354960563692051ca32ac8ae159e407f65f543985e33da430f9925",
+   "deezerUrl": "https://www.deezer.com/track/856484272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebe05c8606ddb23432722fea0bd47fee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Invocation, Op. 19, No. 2: Invocation for Cello and Orchestra, Op. 19/2",
+   "artist": "Tim Hugh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/8/0/348313971ddce2fbfedbff0a84c73d2e.mp3?hdnea=exp=1787252375~acl=/api/1/1/3/4/8/0/348313971ddce2fbfedbff0a84c73d2e.mp3*~data=user_id=0,application_id=42~hmac=1e57c105da9be640fb83c5b28e43ad3a746105411ee4bfc05540cf42d1068afe",
+   "deezerUrl": "https://www.deezer.com/track/3133206491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b91ea7eea580a7e0f35fe882a0eb2974/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishhush",
+   "why": "search"
+  }
+ ]
+}

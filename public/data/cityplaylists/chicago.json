@@ -1,0 +1,186 @@
+{
+ "citySlug": "chicago",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "War (Remix)",
+   "artist": "Edaï",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/d/0/3fde73f74478b80b8fd3a5249b2897a9.mp3?hdnea=exp=1787252258~acl=/api/1/1/3/f/d/0/3fde73f74478b80b8fd3a5249b2897a9.mp3*~data=user_id=0,application_id=42~hmac=25e41da33f3fd7fe2152606eca238cc93401695127668c7000933cb7aef868ec",
+   "deezerUrl": "https://www.deezer.com/track/93037248",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/110f791888b7a920aef6f9b66df44024/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagorap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oso's",
+   "artist": "Edaï",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/e/0/fce8c3a3b877994c0a9f7cf138c3cda7.mp3?hdnea=exp=1787252258~acl=/api/1/1/f/c/e/0/fce8c3a3b877994c0a9f7cf138c3cda7.mp3*~data=user_id=0,application_id=42~hmac=3c38aba3cb342b699b9ffed39b9d5fbb8fa43d7613496f0e5adf3cfa9be753b4",
+   "deezerUrl": "https://www.deezer.com/track/352425341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58e900c4f9d2e7addb2b6ab26f435ab3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagorap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mo Bamba",
+   "artist": "Sheck Wes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/4/0/30469f497220a266536d9352461892e6.mp3?hdnea=exp=1787252258~acl=/api/1/1/3/0/4/0/30469f497220a266536d9352461892e6.mp3*~data=user_id=0,application_id=42~hmac=8d1689c745a4a32a117595f90da921e67dfaac95206b4ccf579c479dd91cab84",
+   "deezerUrl": "https://www.deezer.com/track/563625982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a275a8f36c5b3a7a9cff36524fb0336/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagorap",
+   "why": "related"
+  },
+  {
+   "title": "The Arrivals - Volatile Molotov - 13 Simple Pleasures In America",
+   "artist": "The Arrivals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/d/0/92db8cc6868a0025095a97e6f123de61.mp3?hdnea=exp=1787252259~acl=/api/1/1/9/2/d/0/92db8cc6868a0025095a97e6f123de61.mp3*~data=user_id=0,application_id=42~hmac=040bb69a52cbcdc8425ebc8c42f5be9ed4552f68699ebb8faa3ebac1fb4c84db",
+   "deezerUrl": "https://www.deezer.com/track/3001267731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a48d6bf9ef230bc42d535481faf9391/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagopunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Wretched of the Earth: Guns, Germs, Steel",
+   "artist": "The Arrivals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/3/0/723e5b38f37a7f340518ccbe3c981414.mp3?hdnea=exp=1787252259~acl=/api/1/1/7/2/3/0/723e5b38f37a7f340518ccbe3c981414.mp3*~data=user_id=0,application_id=42~hmac=394e951ffd95a659988971e447bbb344eb209dcabee9dfaa5c436cb03dfeca7f",
+   "deezerUrl": "https://www.deezer.com/track/3776651682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da42caccdf5ae6e1d030142c335b8720/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagopunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Pink Panther Theme (Live, WKDX, Chicago, 27 October 1978) [2021 Remaster]",
+   "artist": "Al Stewart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/f/0/a7f379c8f8051db074eb6cbd7815bedf.mp3?hdnea=exp=1787252259~acl=/api/1/1/a/7/f/0/a7f379c8f8051db074eb6cbd7815bedf.mp3*~data=user_id=0,application_id=42~hmac=ef0feb20180c80c98eb790910278a3da9c8f8928ae8c33cb6bdaa0c7d23fe10d",
+   "deezerUrl": "https://www.deezer.com/track/1516680402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f013103d436418116836bb28702afea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagopunk",
+   "why": "search"
+  },
+  {
+   "title": "Bond",
+   "artist": "MH Chaos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/c/0/54c561a52c58743c551beed2db1f0547.mp3?hdnea=exp=1787252260~acl=/api/1/1/5/4/c/0/54c561a52c58743c551beed2db1f0547.mp3*~data=user_id=0,application_id=42~hmac=31f7a68d7b9d0f1cb065aa49728bc85a85dea98ebc3d1385be5a92ee7d4f6414",
+   "deezerUrl": "https://www.deezer.com/track/1477027402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39059ba1ffdb1682790912b72da3f8ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagohardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chaos Returns",
+   "artist": "MH Chaos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/8/0/4c875098f22106b7968ba7ba8e7f4e55.mp3?hdnea=exp=1787252260~acl=/api/1/1/4/c/8/0/4c875098f22106b7968ba7ba8e7f4e55.mp3*~data=user_id=0,application_id=42~hmac=e5ab6f438b9fe4ef11fdf8c0a7430bdbe42bbc63525b3dba920c5e83bb4814c0",
+   "deezerUrl": "https://www.deezer.com/track/1477027352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39059ba1ffdb1682790912b72da3f8ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagohardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Who Is She?",
+   "artist": "Lucky Laws",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/6/0/fc67e2a86f9a5022f82eadf10e78b6e3.mp3?hdnea=exp=1787252260~acl=/api/1/1/f/c/6/0/fc67e2a86f9a5022f82eadf10e78b6e3.mp3*~data=user_id=0,application_id=42~hmac=d9d089c8bfcf04e6c06569045d1b101d2b5a5f25812679bb9fef4cdb5d5aef25",
+   "deezerUrl": "https://www.deezer.com/track/62235381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9dd9310787649e938427d632730c0cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagohardcore",
+   "why": "search"
+  },
+  {
+   "title": "Have It All",
+   "artist": "Swagg Dinero",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/2/0/d524470f75726a59be8a64dac88e2158.mp3?hdnea=exp=1787252261~acl=/api/1/1/d/5/2/0/d524470f75726a59be8a64dac88e2158.mp3*~data=user_id=0,application_id=42~hmac=9c482ea12cbd25543a5eed509722fb1e03df6ad295225b1a0f8c826ddb2a4d9e",
+   "deezerUrl": "https://www.deezer.com/track/692576142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43feb06f02b2e8d89a288022be859ae2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagodrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chicago Drill",
+   "artist": "YG Pzz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/b/0/7bb5bf68122699ffd7acaeaf9e547340.mp3?hdnea=exp=1787252261~acl=/api/1/1/7/b/b/0/7bb5bf68122699ffd7acaeaf9e547340.mp3*~data=user_id=0,application_id=42~hmac=8ead006beb465cd0869348da341ac0ac572957ec3361957fb6c11bff42a76565",
+   "deezerUrl": "https://www.deezer.com/track/2343818165",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ed11c08a3bc1ff1072b96f4719740a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagodrill",
+   "why": "search"
+  },
+  {
+   "title": "HLD - DRILL CHICAGO 2",
+   "artist": "2SOCIETY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/6/0/836cb4f7e231ece144497890a8947f92.mp3?hdnea=exp=1787252261~acl=/api/1/1/8/3/6/0/836cb4f7e231ece144497890a8947f92.mp3*~data=user_id=0,application_id=42~hmac=f7360a692f4acce78e3f10553cff0ec1c1b1e1623c3ccd972111fb87d1fa077d",
+   "deezerUrl": "https://www.deezer.com/track/2139872507",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d38b8bb0b501195c546f18568e64cb0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagodrill",
+   "why": "search"
+  },
+  {
+   "title": "Hands Up In Da House (Kizawa Mashup)",
+   "artist": "Chicago Zone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/4/0/a34642e3ead6a6f69aec197d3a8e9769.mp3?hdnea=exp=1787252262~acl=/api/1/1/a/3/4/0/a34642e3ead6a6f69aec197d3a8e9769.mp3*~data=user_id=0,application_id=42~hmac=085ffe1caec996f2b11e076f94666ef80a6257d6c6b97fe0a08266a1c023bf34",
+   "deezerUrl": "https://www.deezer.com/track/4146641552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0842147f11def4bdea0a4ae0ca309a3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagohouse",
+   "why": "search"
+  },
+  {
+   "title": "Try (Live at the House of Blues, Chicago, Illinois, September 22, 2005)",
+   "artist": "John Mayer Trio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/c/0/d8c698bd81d067b72e23501399298b5a.mp3?hdnea=exp=1787252262~acl=/api/1/1/d/8/c/0/d8c698bd81d067b72e23501399298b5a.mp3*~data=user_id=0,application_id=42~hmac=7f1e429bf2b8e3db2137e0c4b67bd169ccb43c74b703ae57fdd0fbd46a33c463",
+   "deezerUrl": "https://www.deezer.com/track/575692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4a995a1c7652e3e012ef8be8044e357/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagohouse",
+   "why": "search"
+  },
+  {
+   "title": "Sleep",
+   "artist": "Tadoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/d/0/54d23bf7b0f75dc18926c678ffdf3da7.mp3?hdnea=exp=1787252262~acl=/api/1/1/5/4/d/0/54d23bf7b0f75dc18926c678ffdf3da7.mp3*~data=user_id=0,application_id=42~hmac=6a78fca8a6fbfc8075526c7ea95e8d888556f2c7bf4050d3dbdabff1c5888da7",
+   "deezerUrl": "https://www.deezer.com/track/490121022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/500349f0329302bca7ade452d8991a36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "drill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Go Forrest",
+   "artist": "Tadoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/d/0/05d111b4c61836086a5961ea353134ce.mp3?hdnea=exp=1787252262~acl=/api/1/1/0/5/d/0/05d111b4c61836086a5961ea353134ce.mp3*~data=user_id=0,application_id=42~hmac=bec981135ec56498373820b0452b43b8e1d63851e25525fc839cd77cf34c658e",
+   "deezerUrl": "https://www.deezer.com/track/490121092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/500349f0329302bca7ade452d8991a36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "drill",
+   "why": "exemplar"
+  },
+  {
+   "title": "West Chicago Indie",
+   "artist": "J glitch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/4/0/9f4a366000bfbcccb185a5e39110c6eb.mp3?hdnea=exp=1787252264~acl=/api/1/1/9/f/4/0/9f4a366000bfbcccb185a5e39110c6eb.mp3*~data=user_id=0,application_id=42~hmac=d1fba2ec288fe409cc10e8fdbbb21694bf352cdfd8cb07c5098cd251ec392e86",
+   "deezerUrl": "https://www.deezer.com/track/4057624691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08996f59967d9b87e10dbf5d8ceee0cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagoindie",
+   "why": "search"
+  },
+  {
+   "title": "Le barbier de Séville (Il barbiere di Siviglia): Ouverture",
+   "artist": "Chicago Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/9/0/c895cdfe76e1be0fe6d263e696f99451.mp3?hdnea=exp=1787252264~acl=/api/1/1/c/8/9/0/c895cdfe76e1be0fe6d263e696f99451.mp3*~data=user_id=0,application_id=42~hmac=2f868ee238dd77cb66a0ff138c4c8ea2a93053cd251863f56941cd14be5bb077",
+   "deezerUrl": "https://www.deezer.com/track/68469609",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de40dc1af250616f010327f34c0761fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagoindie",
+   "why": "search"
+  },
+  {
+   "title": "Intro",
+   "artist": "Lil Mouse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/c/0/27c0cb98de5c0abc480199b3c1ca28a5.mp3?hdnea=exp=1787252264~acl=/api/1/1/2/7/c/0/27c0cb98de5c0abc480199b3c1ca28a5.mp3*~data=user_id=0,application_id=42~hmac=8921bce6d0954baa0f1b7bc079d3674c3e18f1a37b6a71cfd0bc27ac29618c51",
+   "deezerUrl": "https://www.deezer.com/track/3726893612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/538b8020528ea613ec67bb3736686d6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagobop",
+   "why": "exemplar"
+  },
+  {
+   "title": "2012",
+   "artist": "Lil Mouse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/6/0/ad66fa72bcb82158aa6798fdd6c2d701.mp3?hdnea=exp=1787252264~acl=/api/1/1/a/d/6/0/ad66fa72bcb82158aa6798fdd6c2d701.mp3*~data=user_id=0,application_id=42~hmac=c140a25f88e94e4842f80f3c4e588b3cadb25df7e7600926cf6d712002af0b2b",
+   "deezerUrl": "https://www.deezer.com/track/2422704995",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d37bcba139e251d0cd5e7f2c08e3a195/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chicagobop",
+   "why": "exemplar"
+  }
+ ]
+}

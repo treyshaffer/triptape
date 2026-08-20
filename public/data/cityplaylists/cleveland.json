@@ -1,0 +1,186 @@
+{
+ "citySlug": "cleveland",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Metal",
+   "artist": "Brett Cleveland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/9/0/959eec9c41a62e5537b9c15e7658dd60.mp3?hdnea=exp=1787252908~acl=/api/1/1/9/5/9/0/959eec9c41a62e5537b9c15e7658dd60.mp3*~data=user_id=0,application_id=42~hmac=9b104e8a0fd4279bf50fa1cd9c2a12c9cc4138bdb7eca46d115dbaaba42c7e0c",
+   "deezerUrl": "https://www.deezer.com/track/1452692052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e1c1190ae528433ae8b10c3868b2341/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "Metal or Medal",
+   "artist": "I.L Cleveland Own",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/6/0/01620e2450a1bb4717400c6d42fd31ee.mp3?hdnea=exp=1787252908~acl=/api/1/1/0/1/6/0/01620e2450a1bb4717400c6d42fd31ee.mp3*~data=user_id=0,application_id=42~hmac=3e19d2494756465b767fb4daa406eebe6efc26de9100db1d6f8e7e84f2aa1b82",
+   "deezerUrl": "https://www.deezer.com/track/3677652762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d30c6ba1f3bf0f4d448f827facf9aa46/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "Cleveland Metal",
+   "artist": "Midnight",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/e/0/87eeaaeb025bee8dd6d1c2186fdd6c67.mp3?hdnea=exp=1787252908~acl=/api/1/1/8/7/e/0/87eeaaeb025bee8dd6d1c2186fdd6c67.mp3*~data=user_id=0,application_id=42~hmac=4e487fbe26452fa680f788ffea96a63ab093e745bcd48992727ceca1ae983d75",
+   "deezerUrl": "https://www.deezer.com/track/3234591301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f5148671ad61bdc64f4663d71f23e59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "Cleveland Steamer",
+   "artist": "GranDaddyPickle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/a/0/80a3f8a06e1b848c41e5599699a7c258.mp3?hdnea=exp=1787252908~acl=/api/1/1/8/0/a/0/80a3f8a06e1b848c41e5599699a7c258.mp3*~data=user_id=0,application_id=42~hmac=6b931916c7aa622d3a73e655e92dbe614541e1139c5435f342c35c3711afab71",
+   "deezerUrl": "https://www.deezer.com/track/4002571161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25d93d2f32723025283694a7183b5c74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "The Cleveland Show Metal",
+   "artist": "Wilfred Ebbon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/a/0/8aa2b0a3e6097ffef85ad128872335f9.mp3?hdnea=exp=1787252908~acl=/api/1/1/8/a/a/0/8aa2b0a3e6097ffef85ad128872335f9.mp3*~data=user_id=0,application_id=42~hmac=1ee6457b86dad5576bd8f5ffbe9b7bcee62caeca0fc2241fa5d032a19aeb5a68",
+   "deezerUrl": "https://www.deezer.com/track/1439783522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3890b53a73fa7b7092c2352cfdd3a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "Cleveland Cadence",
+   "artist": "Lovely Music Library",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/6/0/4867aefc79ab3a2977e5343aeb103f60.mp3?hdnea=exp=1787252908~acl=/api/1/1/4/8/6/0/4867aefc79ab3a2977e5343aeb103f60.mp3*~data=user_id=0,application_id=42~hmac=4c757568f30cf0752c074507902deecf679af8c37ec17fb1da93e4b527b8d168",
+   "deezerUrl": "https://www.deezer.com/track/770073882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/584a70375f24c0c4016af76716acf3a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "Victim of Changes (Live at the Agora Theatre, Cleveland, 1978)",
+   "artist": "Judas Priest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/c/0/f5c47c47dd5d8b473d07917a6f69ad19.mp3?hdnea=exp=1787252908~acl=/api/1/1/f/5/c/0/f5c47c47dd5d8b473d07917a6f69ad19.mp3*~data=user_id=0,application_id=42~hmac=40ef782cf9ed6378d0f501492a2a6c723b81382e9f75d04c0c12377b0e90bd50",
+   "deezerUrl": "https://www.deezer.com/track/1522113782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e99d95baca6902fcf935860db6cd17e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandmetal",
+   "why": "search"
+  },
+  {
+   "title": "(Try To) Pretend",
+   "artist": "The Modern Electric",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/8/0/a58dd6f5f06ea7e7d085eb0bf25b9502.mp3?hdnea=exp=1787252909~acl=/api/1/1/a/5/8/0/a58dd6f5f06ea7e7d085eb0bf25b9502.mp3*~data=user_id=0,application_id=42~hmac=ee409a1a812d318c14dde0a7e6a11ea0ba6ffcc85b9a4fe122fedce6382b5397",
+   "deezerUrl": "https://www.deezer.com/track/105477088",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bbe1ab5414889198b6b09d536cf509b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "All We Have Is Now",
+   "artist": "The Modern Electric",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/5/0/e85bc5331ff07cfc1fd78a8b19def2e4.mp3?hdnea=exp=1787252909~acl=/api/1/1/e/8/5/0/e85bc5331ff07cfc1fd78a8b19def2e4.mp3*~data=user_id=0,application_id=42~hmac=0e6714157d3c5f3438568544fef284e83c769097da847b765a29470167ce381e",
+   "deezerUrl": "https://www.deezer.com/track/105477086",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bbe1ab5414889198b6b09d536cf509b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Surrender",
+   "artist": "Ken Lewis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/4/0/024939eb6a0e0694219f96628ebfe34b.mp3?hdnea=exp=1787252909~acl=/api/1/1/0/2/4/0/024939eb6a0e0694219f96628ebfe34b.mp3*~data=user_id=0,application_id=42~hmac=b0793dcc88272e6ad3bec66f7baf800e75afa96dafc94a2c5d7da3fadd5e8c26",
+   "deezerUrl": "https://www.deezer.com/track/1278019602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e5194c405c538e28d70eac91ea4b31b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "search"
+  },
+  {
+   "title": "High Praise (Next Level)",
+   "artist": "Angie Cleveland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/7/0/fa7363415b4d000217c17b801b8c12f8.mp3?hdnea=exp=1787252909~acl=/api/1/1/f/a/7/0/fa7363415b4d000217c17b801b8c12f8.mp3*~data=user_id=0,application_id=42~hmac=4ea5ddda4ff52922f2ef5d7a670c4b72e4907cebacd58e7b37af29c38c616fbb",
+   "deezerUrl": "https://www.deezer.com/track/74295236",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c351003dbb467f1c33bf8f33dd849a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "search"
+  },
+  {
+   "title": "Time To Shine",
+   "artist": "David Cleveland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/8/0/5787d3ad1b15960fc9955447490bb897.mp3?hdnea=exp=1787252909~acl=/api/1/1/5/7/8/0/5787d3ad1b15960fc9955447490bb897.mp3*~data=user_id=0,application_id=42~hmac=0c3c37ff5ca478b9c9cc4b84e1a0f5d6203c1679efff4e029f81cab01991ff83",
+   "deezerUrl": "https://www.deezer.com/track/1695046397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20fb36253dbfb96019270005db81c657/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "search"
+  },
+  {
+   "title": "I Don't Play",
+   "artist": "Ken Lewis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/8/0/6e891be3f32272a15805cc2de3873831.mp3?hdnea=exp=1787252909~acl=/api/1/1/6/e/8/0/6e891be3f32272a15805cc2de3873831.mp3*~data=user_id=0,application_id=42~hmac=30ceb2db1b11efbd90db6ba14432efe40428527289e0fbca418d4dc83abb4a68",
+   "deezerUrl": "https://www.deezer.com/track/1278019622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e5194c405c538e28d70eac91ea4b31b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "clevelandindie",
+   "why": "search"
+  },
+  {
+   "title": "A Place",
+   "artist": "Layzie Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/c/0/a2c22d8d9a0b010c8ea2550fd3391d78.mp3?hdnea=exp=1787252910~acl=/api/1/1/a/2/c/0/a2c22d8d9a0b010c8ea2550fd3391d78.mp3*~data=user_id=0,application_id=42~hmac=e5036dcad257b085bb313a07ccb4782fab3abc3ed52273f12fc8b8216877bd5c",
+   "deezerUrl": "https://www.deezer.com/track/2572900432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06c29e82719f47ee06c07122dbbdcf3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Body Any Record",
+   "artist": "Layzie Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/6/0/7b69f5e3b0babaa802984d4d1f4691d5.mp3?hdnea=exp=1787252910~acl=/api/1/1/7/b/6/0/7b69f5e3b0babaa802984d4d1f4691d5.mp3*~data=user_id=0,application_id=42~hmac=7922960caf1ba6ec2ae4fb570710f41efc4da49dba1cb3da8ce3d83f0214eafd",
+   "deezerUrl": "https://www.deezer.com/track/4115759071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/febf6aac9b58c7f1bc730bfe0f4cc10d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Double U",
+   "artist": "Bizzy Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/7/0/9274fc2a0064fc91819a217d28d15cc1.mp3?hdnea=exp=1787252910~acl=/api/1/1/9/2/7/0/9274fc2a0064fc91819a217d28d15cc1.mp3*~data=user_id=0,application_id=42~hmac=507af816c87c2a5d75bce44d09e306bdd9f0b6e069d017d544025ec378cf6fe4",
+   "deezerUrl": "https://www.deezer.com/track/65980869",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2352166383e0d17cd0c993624e7e8a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aww Shit",
+   "artist": "Bone Thugs-N-Harmony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/d/0/f8dd5a85543f8958573c429efa2f435c.mp3?hdnea=exp=1787252910~acl=/api/1/1/f/8/d/0/f8dd5a85543f8958573c429efa2f435c.mp3*~data=user_id=0,application_id=42~hmac=153d46548a8d91b588d5a97e39e428a34291274df856e406185c337d54518c11",
+   "deezerUrl": "https://www.deezer.com/track/2888063612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8010731dfcc6e6c9fb2cb80d24d7ffa1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Punk, Rock, Hardcore Alto Jose Do Pinho",
+   "artist": "Devotos Do Odio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/c/0/bdc940a297fe8565268e8e36451d4736.mp3?hdnea=exp=1787252911~acl=/api/1/1/b/d/c/0/bdc940a297fe8565268e8e36451d4736.mp3*~data=user_id=0,application_id=42~hmac=3fd8885919caef4538c2bf0272d2ea9d27feb5f90d2917754e3427adea69059f",
+   "deezerUrl": "https://www.deezer.com/track/15024096",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1dffad53c39ae56116c72371c71b2073/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohardcore",
+   "why": "search"
+  },
+  {
+   "title": "i was harassed by a local hardcore band",
+   "artist": "The Grassman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/c/0/7dc7dcac0393dc94f260115efc45fb63.mp3?hdnea=exp=1787252911~acl=/api/1/1/7/d/c/0/7dc7dcac0393dc94f260115efc45fb63.mp3*~data=user_id=0,application_id=42~hmac=44d492e2fb498c966872037e5affb2e594cdd8ed413d791c048d7234d0ebba8f",
+   "deezerUrl": "https://www.deezer.com/track/2634599532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41443aa47fb3ea98db99acea970d173c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohardcore",
+   "why": "search"
+  },
+  {
+   "title": "Hardcore Actors (feat. F-Dot & J-Krice)",
+   "artist": "Ohio B.L.A.C.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/3/0/e53d0c051d487545f2270c29e7c4999f.mp3?hdnea=exp=1787252911~acl=/api/1/1/e/5/3/0/e53d0c051d487545f2270c29e7c4999f.mp3*~data=user_id=0,application_id=42~hmac=c82d3249aaf0377a6941df8d8c04494bb0c333ded0387556dbdea6f24be89471",
+   "deezerUrl": "https://www.deezer.com/track/2814550542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cee7c91847003cd67567333019be5b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohardcore",
+   "why": "search"
+  }
+ ]
+}

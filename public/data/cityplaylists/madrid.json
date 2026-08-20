@@ -1,0 +1,186 @@
+{
+ "citySlug": "madrid",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "tontipop",
+   "artist": "Candace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/c/0/07cb6690d91811589c3def17959488f9.mp3?hdnea=exp=1787252358~acl=/api/1/1/0/7/c/0/07cb6690d91811589c3def17959488f9.mp3*~data=user_id=0,application_id=42~hmac=ddd4a1086d0b8c1460a1fee0885aa7292dd323279a503249cff662f57af425ac",
+   "deezerUrl": "https://www.deezer.com/track/3397409511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/caf1d29b345f0d4c380264c9a5125e6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tontipop",
+   "why": "search"
+  },
+  {
+   "title": "Tontipop",
+   "artist": "Sin Señal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/5/0/145ebdd51b30ec41ee4162a0981af097.mp3?hdnea=exp=1787252358~acl=/api/1/1/1/4/5/0/145ebdd51b30ec41ee4162a0981af097.mp3*~data=user_id=0,application_id=42~hmac=9ecdbf6c607235b665aee5496b227b4adff5bed4caaee5d6ff5167893753d385",
+   "deezerUrl": "https://www.deezer.com/track/3605342512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/310336a13b927bf6dd67b6aeb0189bcc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tontipop",
+   "why": "search"
+  },
+  {
+   "title": "Lord Please",
+   "artist": "Flippin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/2/0/ba2b2c40f15188f547194e9884513370.mp3?hdnea=exp=1787252358~acl=/api/1/1/b/a/2/0/ba2b2c40f15188f547194e9884513370.mp3*~data=user_id=0,application_id=42~hmac=b54ce4ec6f966bde70beb975c2d9a0e5016f19f03f725b294f46585feacedcd9",
+   "deezerUrl": "https://www.deezer.com/track/1052025052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2f212889f7f623b870dbaef12fa3ed2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tontipop",
+   "why": "search"
+  },
+  {
+   "title": "La Madre de Jose",
+   "artist": "El Canto del Loco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/7/0/f0717a07af67658da80ae5b409ca7fdb.mp3?hdnea=exp=1787252359~acl=/api/1/1/f/0/7/0/f0717a07af67658da80ae5b409ca7fdb.mp3*~data=user_id=0,application_id=42~hmac=f9fbb4db596f9ec17da963c3f49916c9fad009034a3f4f5c1059d4690ea57340",
+   "deezerUrl": "https://www.deezer.com/track/2451653",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27a102cd2e835d9742a9f9d3642f679f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Contigo (feat. Natalia Lafourcade)",
+   "artist": "El Canto del Loco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/8/0/f186bb360fd4bb1f5017803c7c5de771.mp3?hdnea=exp=1787252359~acl=/api/1/1/f/1/8/0/f186bb360fd4bb1f5017803c7c5de771.mp3*~data=user_id=0,application_id=42~hmac=1c99fc5640aa099bcdc835e9ab34fdd47a75722b041a3e6cb8591f26fd1579c9",
+   "deezerUrl": "https://www.deezer.com/track/4761629",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b00b6461542e63f8a3a48e7562fb2e0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Si tú no lo vuelves",
+   "artist": "Amaral",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/d/0/4bd36feb37f9d7afed973587d238e08c.mp3?hdnea=exp=1787252359~acl=/api/1/1/4/b/d/0/4bd36feb37f9d7afed973587d238e08c.mp3*~data=user_id=0,application_id=42~hmac=971e38d7c58be5b5f13ba53c441740d7af37321569708b84aed8a84f87812702",
+   "deezerUrl": "https://www.deezer.com/track/2824555962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8be81b4859ffa9ae1b5d5d343fc895f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpop",
+   "why": "related"
+  },
+  {
+   "title": "Persecución",
+   "artist": "Pistones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/2/0/2f26fe2f9fc11e70cd138e6435fa2f2e.mp3?hdnea=exp=1787252360~acl=/api/1/1/2/f/2/0/2f26fe2f9fc11e70cd138e6435fa2f2e.mp3*~data=user_id=0,application_id=42~hmac=0b56e0104a53969d7d05741ed96f83da48e02924ed0ebd188ffc6e47572fc7e3",
+   "deezerUrl": "https://www.deezer.com/track/92644312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7746817ce15077d38adad98d864e34a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Pistolero",
+   "artist": "Pistones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/7/0/f57e95d67cc2a8830240e45e2fa0250c.mp3?hdnea=exp=1787252360~acl=/api/1/1/f/5/7/0/f57e95d67cc2a8830240e45e2fa0250c.mp3*~data=user_id=0,application_id=42~hmac=be7012bf6780525e76b5506205b1d407e401c0a4be0740dd380d32422af1eefd",
+   "deezerUrl": "https://www.deezer.com/track/92644328",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7746817ce15077d38adad98d864e34a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ojos de gata",
+   "artist": "Los Secretos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/0/0/9e08578fd4685278d39d920be90a5172.mp3?hdnea=exp=1787252360~acl=/api/1/1/9/e/0/0/9e08578fd4685278d39d920be90a5172.mp3*~data=user_id=0,application_id=42~hmac=ee8b194eae1497af04e7a623d7197169eace963b37f1dce5a0e5185d522493d0",
+   "deezerUrl": "https://www.deezer.com/track/693174",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fef9dc62ba8a03810e3382b0c1c5967/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishnewwave",
+   "why": "related"
+  },
+  {
+   "title": "Las 12",
+   "artist": "Soto Asa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/c/0/c1ce2cdddd103eb01480727dd854f6c6.mp3?hdnea=exp=1787252361~acl=/api/1/1/c/1/c/0/c1ce2cdddd103eb01480727dd854f6c6.mp3*~data=user_id=0,application_id=42~hmac=dc9dd5d28ff14a3b8e0e115d4e8e86bffc1d1cd0ae176e2d92cfd7c7c53aea5a",
+   "deezerUrl": "https://www.deezer.com/track/1697098697",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82e9e5b721186f249ce83ac45ef88d3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "urbanoespanol",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kiyaera",
+   "artist": "Soto Asa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/3/0/fe3b9eca12616e4f51204b9368ae4b24.mp3?hdnea=exp=1787252361~acl=/api/1/1/f/e/3/0/fe3b9eca12616e4f51204b9368ae4b24.mp3*~data=user_id=0,application_id=42~hmac=df36ab6fa2fb2932bc9e37e617d3ffc8885313b5c64471605cf08a8e7569a7a5",
+   "deezerUrl": "https://www.deezer.com/track/1162694742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b49a11885468f92443ddce92023b9079/250x250-000000-80-0-0.jpg",
+   "genreSlug": "urbanoespanol",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bonita",
+   "artist": "La Mafia del Amor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/1/0/a11af0468f5034a7d44f21b53c47019f.mp3?hdnea=exp=1787252362~acl=/api/1/1/a/1/1/0/a11af0468f5034a7d44f21b53c47019f.mp3*~data=user_id=0,application_id=42~hmac=0f8d54d838003026b86856d8e68c6343678d24d9f1b6d9a5d155e7d46ec4b3e8",
+   "deezerUrl": "https://www.deezer.com/track/682654882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/091fd479360c4de777de0afbf305d2db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "urbanoespanol",
+   "why": "related"
+  },
+  {
+   "title": "Juras de Amor",
+   "artist": "Pedro Guerra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/6/0/4d6a43435e7fa52c7dd2333c19e2a606.mp3?hdnea=exp=1787252362~acl=/api/1/1/4/d/6/0/4d6a43435e7fa52c7dd2333c19e2a606.mp3*~data=user_id=0,application_id=42~hmac=81efe9e1674331be6f4f949cf55443894e935eceb14423c3e748b84314226318",
+   "deezerUrl": "https://www.deezer.com/track/1478969472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/babf7bf046197b8f03e0dcef048eda84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantautor",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cantautore Piccolino (Live)",
+   "artist": "Sergio Cammariere",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/0/0/e208f4bd305a914272a8b52ae3f87302.mp3?hdnea=exp=1787252363~acl=/api/1/1/e/2/0/0/e208f4bd305a914272a8b52ae3f87302.mp3*~data=user_id=0,application_id=42~hmac=65d7ddce6fa23c878e6e2020971b0819f132973d94e35f154df61ab4a7d8b834",
+   "deezerUrl": "https://www.deezer.com/track/1551390212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8d9b352f45c033ea0cc8d4ebdeab2c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantautor",
+   "why": "search"
+  },
+  {
+   "title": "Pan Caliente",
+   "artist": "Capaz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/5/0/a55ea4efafbe2ac433fb18f5e3735dbf.mp3?hdnea=exp=1787252363~acl=/api/1/1/a/5/5/0/a55ea4efafbe2ac433fb18f5e3735dbf.mp3*~data=user_id=0,application_id=42~hmac=0b1236a62c3ce8277a498fe8755669fc110f6e2c361d42c8f7df074267450160",
+   "deezerUrl": "https://www.deezer.com/track/3219509061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/efa9273a3fef4c01980a6d4c5303ae03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dando la Nota",
+   "artist": "Capaz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/4/0/334bd65a5bab09d6c5a0c81c976e835b.mp3?hdnea=exp=1787252363~acl=/api/1/1/3/3/4/0/334bd65a5bab09d6c5a0c81c976e835b.mp3*~data=user_id=0,application_id=42~hmac=c91ccc879b5bdf4a2db28f77c19c9bc349c7916b433e9048119904b2c6a77069",
+   "deezerUrl": "https://www.deezer.com/track/3237833801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2f90847ab12d6311b7c7108535e1597/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Part I (Original Mix)",
+   "artist": "Exium",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/1/0/11129ca9b106ac02f2ebd3189f581073.mp3?hdnea=exp=1787252365~acl=/api/1/1/1/1/1/0/11129ca9b106ac02f2ebd3189f581073.mp3*~data=user_id=0,application_id=42~hmac=b3662ae880bff509fbac4f1fdf2ad8a129822e6b9845b89166fdb0b6f8252b18",
+   "deezerUrl": "https://www.deezer.com/track/87095641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b29ea7f43f16f81d258f9225b94c35c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishtechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "SPANISH TECHNO (feat. AMENSE MC, MAJINSYG, JACK MCCRINDLE & KYLE)",
+   "artist": "Lugzy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/9/0/ad9d59a6bfc3ce25a591c324f1dfca10.mp3?hdnea=exp=1787252365~acl=/api/1/1/a/d/9/0/ad9d59a6bfc3ce25a591c324f1dfca10.mp3*~data=user_id=0,application_id=42~hmac=6fe6f5d21d5b5e90b05c2dbca843efa1dbd98eb9fddd3cbf6a02664a6df4d645",
+   "deezerUrl": "https://www.deezer.com/track/2920137981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abd67e20768eea085f89dd9ce20f9112/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishtechno",
+   "why": "search"
+  },
+  {
+   "title": "Flores (Meera NO Remix)",
+   "artist": "Emanuel Satie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/8/0/ab810d1968a7f4c2577f063ac58b78f4.mp3?hdnea=exp=1787252365~acl=/api/1/1/a/b/8/0/ab810d1968a7f4c2577f063ac58b78f4.mp3*~data=user_id=0,application_id=42~hmac=1a65c12cd622f7a5eb24b8bd2e06b3d9ee814d04844b8144b18ee5ca17d2c43e",
+   "deezerUrl": "https://www.deezer.com/track/2727108351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de967450334965e3a7bf61bbda8db8ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishmodernrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Animality",
+   "artist": "Jvla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/2/0/f32ac71bcc261d743d2b53e909243de6.mp3?hdnea=exp=1787252365~acl=/api/1/1/f/3/2/0/f32ac71bcc261d743d2b53e909243de6.mp3*~data=user_id=0,application_id=42~hmac=514bbb56325c289d091ff428d2dc95d7c06ebad595f61de2cc29c5e49a749c98",
+   "deezerUrl": "https://www.deezer.com/track/2309230145",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4139425a3ab3f5c2a8a9501b50ce3dbb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishmodernrock",
+   "why": "exemplar"
+  }
+ ]
+}

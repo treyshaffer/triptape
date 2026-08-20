@@ -1,0 +1,78 @@
+{
+ "citySlug": "howard",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sunsets and Car Crashes",
+   "artist": "The Spill Canvas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/9/0/c394062c057d95bfb2cbeb66918e3a5f.mp3?hdnea=exp=1787253215~acl=/api/1/1/c/3/9/0/c394062c057d95bfb2cbeb66918e3a5f.mp3*~data=user_id=0,application_id=42~hmac=15deb704246d30b3336182f7fc6769b6803791003157bcb6a459fa39dce4ecd4",
+   "deezerUrl": "https://www.deezer.com/track/14688677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cf08c3d7de97c12c35cdd6fa46df8da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Our Song",
+   "artist": "The Spill Canvas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/b/0/30bc3f78794c332467b723e107c0eeb0.mp3?hdnea=exp=1787253215~acl=/api/1/1/3/0/b/0/30bc3f78794c332467b723e107c0eeb0.mp3*~data=user_id=0,application_id=42~hmac=7d98c8e23ab19e198cd79e60d409aa9fb8477e1c679446da19756be79f9f2ce1",
+   "deezerUrl": "https://www.deezer.com/track/6715708",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/162f4b9f52df5256866b33801e2a4f83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Decade Under The Influence",
+   "artist": "Taking Back Sunday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/7/0/24740ff1c911151691b463c03a390a8a.mp3?hdnea=exp=1787253216~acl=/api/1/1/2/4/7/0/24740ff1c911151691b463c03a390a8a.mp3*~data=user_id=0,application_id=42~hmac=a6c68b55c3a94e7b5ea5c16cdb8ce5e7faed311db69081128ac8d4718036562d",
+   "deezerUrl": "https://www.deezer.com/track/388976681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d544dbedaf036c02cccae89b6d70af43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  },
+  {
+   "title": "New Beginnings (Album Version)",
+   "artist": "Finch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/6/0/fe689895c8d6edbb6b4d926059f7affc.mp3?hdnea=exp=1787253216~acl=/api/1/1/f/e/6/0/fe689895c8d6edbb6b4d926059f7affc.mp3*~data=user_id=0,application_id=42~hmac=4cd2510878ce2af7a1956f4770a17cf9e4bb09ac64d2a6014f8a8ef0e27e3638",
+   "deezerUrl": "https://www.deezer.com/track/2600955",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d3ee2c858174668f35d52a804d017e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  },
+  {
+   "title": "Cute Without The 'E' (Cut From The Team)",
+   "artist": "Taking Back Sunday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/4/0/40448cbda6bb4587f5632ad50c6805fc.mp3?hdnea=exp=1787253216~acl=/api/1/1/4/0/4/0/40448cbda6bb4587f5632ad50c6805fc.mp3*~data=user_id=0,application_id=42~hmac=9a360d2ed933e2ffa7dc9c6ce7a59aad2af1d45068bbc0d64bd95242078f933b",
+   "deezerUrl": "https://www.deezer.com/track/398515712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/581d9db1a107fcf5e5a1653634e06926/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  },
+  {
+   "title": "Jesus Christ",
+   "artist": "Brand New",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/c/0/a4cb526e5e5e9c066943d3480156e022.mp3?hdnea=exp=1787253215~acl=/api/1/1/a/4/c/0/a4cb526e5e5e9c066943d3480156e022.mp3*~data=user_id=0,application_id=42~hmac=5a2948d9186444b0631b93a1954a7695a7761647e2221944a8e5217e9f3f43e1",
+   "deezerUrl": "https://www.deezer.com/track/1573472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66636a3d457585927d42da1561be12ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  },
+  {
+   "title": "The Quiet Things That No One Ever Knows",
+   "artist": "Brand New",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/8/0/e882e8fc8e2a8720ac9f97fa9f85e941.mp3?hdnea=exp=1787253215~acl=/api/1/1/e/8/8/0/e882e8fc8e2a8720ac9f97fa9f85e941.mp3*~data=user_id=0,application_id=42~hmac=b1e9e7e6c265a68637002e2660bd4c99b018904c6fea1ed4f043991a1ddbdb27",
+   "deezerUrl": "https://www.deezer.com/track/1761787097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb5909bef6f2c4b1babb062029dbdf47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  },
+  {
+   "title": "What It Is To Burn",
+   "artist": "Finch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/b/0/04b2ee206a7ff0a3db0ab4bf706878eb.mp3?hdnea=exp=1787253216~acl=/api/1/1/0/4/b/0/04b2ee206a7ff0a3db0ab4bf706878eb.mp3*~data=user_id=0,application_id=42~hmac=666292d893b5a33a4a7436f2324ca2cf16723d34fd9b57df0cdc2c2cd413fc27",
+   "deezerUrl": "https://www.deezer.com/track/850736862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f6d803e488c78626ca3f6c936c3d440/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southdakotaindie",
+   "why": "related"
+  }
+ ]
+}

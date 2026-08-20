@@ -1,0 +1,186 @@
+{
+ "citySlug": "denver",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Starspawn",
+   "artist": "Blood Incantation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/5/0/605a0d0d9c344195886be0d8060e0c08.mp3?hdnea=exp=1787252855~acl=/api/1/1/6/0/5/0/605a0d0d9c344195886be0d8060e0c08.mp3*~data=user_id=0,application_id=42~hmac=823c434a8ab03171f568058f43660a63c7404938123d131fae3fc8ff9f3335e5",
+   "deezerUrl": "https://www.deezer.com/track/724605752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13651b1f4d3719c7b2692553c8ca95c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Message [Tablet II]",
+   "artist": "Blood Incantation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/7/0/a6797c0bfc0adec97b89dee8ae449a69.mp3?hdnea=exp=1787252855~acl=/api/1/1/a/6/7/0/a6797c0bfc0adec97b89dee8ae449a69.mp3*~data=user_id=0,application_id=42~hmac=c308a0b700b5a789027c526945e879b6f6f0df60b3e7a61711572735ff4a1b6c",
+   "deezerUrl": "https://www.deezer.com/track/2881345242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e6e6f462f2f12ababd26c89f9046c22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scared Of Everything And Nothing",
+   "artist": "Drain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/5/0/035908368241edf5348de7c40f84c98e.mp3?hdnea=exp=1787252855~acl=/api/1/1/0/3/5/0/035908368241edf5348de7c40f84c98e.mp3*~data=user_id=0,application_id=42~hmac=fdc0adf26b7c499ad16fbc93f4ef3ad1253f92445a6a897577c219bc9eb9fbdf",
+   "deezerUrl": "https://www.deezer.com/track/3379086411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/acc22d0e670d52670320bdef9c9c61fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "Evidence",
+   "artist": "Rivers Of Nihil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/3/0/153930b206947384378f844e2f7b192d.mp3?hdnea=exp=1787252856~acl=/api/1/1/1/5/3/0/153930b206947384378f844e2f7b192d.mp3*~data=user_id=0,application_id=42~hmac=b0390b5587f806b7092d6daa96355f4e12ad507c5ccad871240b2e6514088f48",
+   "deezerUrl": "https://www.deezer.com/track/3141781881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/117b876270e5580ad4b9c45fc95d9104/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "Feel the Pressure",
+   "artist": "Drain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/0/0/7a0821de0e459f980b8c76d256709a03.mp3?hdnea=exp=1787252855~acl=/api/1/1/7/a/0/0/7a0821de0e459f980b8c76d256709a03.mp3*~data=user_id=0,application_id=42~hmac=fda409f5adf11f493f71582990c41607c57416ca11b9daea374a39ac9a677ebc",
+   "deezerUrl": "https://www.deezer.com/track/904720552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cb9e7548b45a5c4141bf37b44dc6a6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "Oblivion",
+   "artist": "Gatecreeper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/7/0/a67cb3b0f35c2be6e7f0a44ca7e0f122.mp3?hdnea=exp=1787252855~acl=/api/1/1/a/6/7/0/a67cb3b0f35c2be6e7f0a44ca7e0f122.mp3*~data=user_id=0,application_id=42~hmac=6dad2e90d67aaa3e0464a3736197d2cf63e83565edb17ebb1e10f8e673f1398f",
+   "deezerUrl": "https://www.deezer.com/track/2659525022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed3f9214154da46b8e047a76b4477dee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "Everlasting",
+   "artist": "Gatecreeper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/3/0/60320b95cd3869d193bbbceb08aa0f9a.mp3?hdnea=exp=1787252855~acl=/api/1/1/6/0/3/0/60320b95cd3869d193bbbceb08aa0f9a.mp3*~data=user_id=0,application_id=42~hmac=3a495aa2b538ce77e7f72151867337760b0dd6f7815aeab5ab7d3e2e7872dbc2",
+   "deezerUrl": "https://www.deezer.com/track/707007822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/372014455e32d5e0e400d2d922321dc9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "House of Light",
+   "artist": "Rivers Of Nihil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/b/0/acbe2e5b93bfe7a1f85be35c19d2daad.mp3?hdnea=exp=1787252856~acl=/api/1/1/a/c/b/0/acbe2e5b93bfe7a1f85be35c19d2daad.mp3*~data=user_id=0,application_id=42~hmac=f1933564584493afae0ddd0cf264b713532395de4db6bcdf7d25063161a8b9da",
+   "deezerUrl": "https://www.deezer.com/track/3141781871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/117b876270e5580ad4b9c45fc95d9104/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denvermetal",
+   "why": "related"
+  },
+  {
+   "title": "New Year's",
+   "artist": "Wildermiss",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/1/0/7f16b4151acbfd1fea2baa8981be38fb.mp3?hdnea=exp=1787252856~acl=/api/1/1/7/f/1/0/7f16b4151acbfd1fea2baa8981be38fb.mp3*~data=user_id=0,application_id=42~hmac=7d720a95876398bac943a2bd2b78f96ece393243a850d53cae24fc2bc3021ee9",
+   "deezerUrl": "https://www.deezer.com/track/4021537011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b7851ced3654509f620d5c2fff35110/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sea In My Tea",
+   "artist": "Wildermiss",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/7/0/a971b1e81256964e9230f01537fb3c73.mp3?hdnea=exp=1787252856~acl=/api/1/1/a/9/7/0/a971b1e81256964e9230f01537fb3c73.mp3*~data=user_id=0,application_id=42~hmac=2c950dec1c19b5d1f1e681b6dc61e0e2b883cfab4926d573251762743530774a",
+   "deezerUrl": "https://www.deezer.com/track/4021537111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b7851ced3654509f620d5c2fff35110/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Beetlebugs",
+   "artist": "Nick Leng",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/7/0/d7752926f2b485ea74d9ec9d644ac81b.mp3?hdnea=exp=1787252857~acl=/api/1/1/d/7/7/0/d7752926f2b485ea74d9ec9d644ac81b.mp3*~data=user_id=0,application_id=42~hmac=321a6a538d7c5506881e2f1844466e8d05141db5af222f65a165d9e0622a8154",
+   "deezerUrl": "https://www.deezer.com/track/2894671001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b8bbfeaed1f0aa2ade45ad3faaf63b1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverindie",
+   "why": "related"
+  },
+  {
+   "title": "Games People Play",
+   "artist": "Sea Saint",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/0/0/e90bac1369d570ea84268bdc40cf3539.mp3?hdnea=exp=1787252857~acl=/api/1/1/e/9/0/0/e90bac1369d570ea84268bdc40cf3539.mp3*~data=user_id=0,application_id=42~hmac=0c94ce5e33bea027679ea101fd69aba75b688dcffe98f4149847675453bdd622",
+   "deezerUrl": "https://www.deezer.com/track/2940806581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e98711b1a12a551692ce3e53515ee0ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverindie",
+   "why": "related"
+  },
+  {
+   "title": "Feeling Ok",
+   "artist": "Best Coast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/b/0/73b76dac976d15f190a951b6ee0f26c3.mp3?hdnea=exp=1787252857~acl=/api/1/1/7/3/b/0/73b76dac976d15f190a951b6ee0f26c3.mp3*~data=user_id=0,application_id=42~hmac=f4822d2fdc719c191ddd5e34f292f690a498a5623c37989cd383ece17444218e",
+   "deezerUrl": "https://www.deezer.com/track/115357122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f51a0de2de0d9c621ac893fcf6c09e40/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverindie",
+   "why": "related"
+  },
+  {
+   "title": "Tied Up",
+   "artist": "Keenan TreVon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/7/0/707dfda43b800b940248a77f64e81259.mp3?hdnea=exp=1787252858~acl=/api/1/1/7/0/7/0/707dfda43b800b940248a77f64e81259.mp3*~data=user_id=0,application_id=42~hmac=ba6fe79f912aa43deb5031d6b001458fc7c9045ddb002b872a3938079abe9508",
+   "deezerUrl": "https://www.deezer.com/track/3652565822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9d2d69a12bc491169c5375101da110b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Personal",
+   "artist": "TheyCallHimAP",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/0/0/a20b9e0d1cea28fd487fee5744865fae.mp3?hdnea=exp=1787252858~acl=/api/1/1/a/2/0/0/a20b9e0d1cea28fd487fee5744865fae.mp3*~data=user_id=0,application_id=42~hmac=0beb4f44ce6433681f8ab8eb50a57444c0f9379a922d7012da37396efd605d17",
+   "deezerUrl": "https://www.deezer.com/track/3385676881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/057d796df0055f8af8f9967990849bab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Can’t’ Be Saved",
+   "artist": "TheyCallHimAP",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/6/0/c36bcce2187df94dd95043bce55223fa.mp3?hdnea=exp=1787252858~acl=/api/1/1/c/3/6/0/c36bcce2187df94dd95043bce55223fa.mp3*~data=user_id=0,application_id=42~hmac=e92c65cc3c7f11214b9df5042017465e050db949738c3acbb093bd2745036d12",
+   "deezerUrl": "https://www.deezer.com/track/3103942281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f242104717c9156ac641a9c17f99386/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "U&I (feat. Dia)",
+   "artist": "Flatbush Zombies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/4/0/304de23a697d28003b3bd740bec05eee.mp3?hdnea=exp=1787252858~acl=/api/1/1/3/0/4/0/304de23a697d28003b3bd740bec05eee.mp3*~data=user_id=0,application_id=42~hmac=0415efcedf5b3d3643c33052aa77dde99885006e31a8ec343f3c05d54ce09611",
+   "deezerUrl": "https://www.deezer.com/track/478881442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6739053faf6ab76bb0ce8c1f5d12cceb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "denverrap",
+   "why": "related"
+  },
+  {
+   "title": "Damnation Way",
+   "artist": "Strawfoot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/9/0/3e920da24def372568a7abf30a1593a6.mp3?hdnea=exp=1787252859~acl=/api/1/1/3/e/9/0/3e920da24def372568a7abf30a1593a6.mp3*~data=user_id=0,application_id=42~hmac=2d3bbade89f1d8e9c856b06f5f5142a552961cb991aff21e96d1bf40ca703e5c",
+   "deezerUrl": "https://www.deezer.com/track/8495033",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f55c73fdda46ab96dcad037ba9f81f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothicamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Achilles Heel",
+   "artist": "Strawfoot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/b/0/93ba4ae961d98ec2ccc34ea88cf480b6.mp3?hdnea=exp=1787252859~acl=/api/1/1/9/3/b/0/93ba4ae961d98ec2ccc34ea88cf480b6.mp3*~data=user_id=0,application_id=42~hmac=43f6d4551f46dcfab07abad0640958c1a717e12717d939b8d52e39d726b813b3",
+   "deezerUrl": "https://www.deezer.com/track/8495028",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f55c73fdda46ab96dcad037ba9f81f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothicamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stay",
+   "artist": "Sam Tsui",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/7/0/62788f9c4c4230c09fbf63f4c2b1f8b9.mp3?hdnea=exp=1787252860~acl=/api/1/1/6/2/7/0/62788f9c4c4230c09fbf63f4c2b1f8b9.mp3*~data=user_id=0,application_id=42~hmac=588b413a5fe2c8289ccc1353d45f6ff6b9f41f5db05d99f7cfc376b4713fce99",
+   "deezerUrl": "https://www.deezer.com/track/76554710",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7dbf3ceb5da43a80ed24e36c50595c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "viralpop",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "citySlug": "boise",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Poisonland Dream",
+   "artist": "Neocentrics",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/b/0/c9b48989d6631e29960b3824487227d1.mp3?hdnea=exp=1787253126~acl=/api/1/1/c/9/b/0/c9b48989d6631e29960b3824487227d1.mp3*~data=user_id=0,application_id=42~hmac=21181cede8226001620ab5ff28a76c5670813e58475b2853f145ad62565a0a17",
+   "deezerUrl": "https://www.deezer.com/track/1292927352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22ceffdc62e841c79f157550e880cd59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "idahoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Just Married, Just Died",
+   "artist": "The Pribata Idaho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/3/0/323e2f7e06830d29f4995409eb471bb2.mp3?hdnea=exp=1787253126~acl=/api/1/1/3/2/3/0/323e2f7e06830d29f4995409eb471bb2.mp3*~data=user_id=0,application_id=42~hmac=56482a016331f6cb8b1c889ebb6064fe3dc9fdcf529541675cee1702781405da",
+   "deezerUrl": "https://www.deezer.com/track/831980222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78cece52564587b9fe55dd1421a55f52/250x250-000000-80-0-0.jpg",
+   "genreSlug": "idahoindie",
+   "why": "search"
+  },
+  {
+   "title": "Idaho",
+   "artist": "In-spired Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/2/0/a923edb97dfb4bb96508e4246c6d42fc.mp3?hdnea=exp=1787253126~acl=/api/1/1/a/9/2/0/a923edb97dfb4bb96508e4246c6d42fc.mp3*~data=user_id=0,application_id=42~hmac=a15aa5ff291b2241fb8589cad1c1323c22a587c76fb6d3eab4173f66b61e227e",
+   "deezerUrl": "https://www.deezer.com/track/725876062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d6e1e1cd1dbc69a029bfece80b50f1a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "idahoindie",
+   "why": "search"
+  },
+  {
+   "title": "Resistiré",
+   "artist": "Resistiré 2020",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/1/0/4b18ee781a727e1eb203a641aeaa32e3.mp3?hdnea=exp=1787253126~acl=/api/1/1/4/b/1/0/4b18ee781a727e1eb203a641aeaa32e3.mp3*~data=user_id=0,application_id=42~hmac=5d4f2204fa9a3d2fa255a84fd79bdb1dd9f13846ab550bf048b5e403689d40ce",
+   "deezerUrl": "https://www.deezer.com/track/918980822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffb209f13c8d1b19cbcb0772032c9117/250x250-000000-80-0-0.jpg",
+   "genreSlug": "idahoindie",
+   "why": "search"
+  },
+  {
+   "title": "Himno A La Alegría",
+   "artist": "Aitana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3?hdnea=exp=1787253126~acl=/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3*~data=user_id=0,application_id=42~hmac=7e10f9f74387f08f3e7abd312c453b44dbcd47372a415d54b9e1f28da26ea195",
+   "deezerUrl": "https://www.deezer.com/track/1340888672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/522228204f8a58857fb53618c7285d5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "idahoindie",
+   "why": "search"
+  }
+ ]
+}

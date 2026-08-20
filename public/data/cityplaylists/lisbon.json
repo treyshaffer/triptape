@@ -1,0 +1,186 @@
+{
+ "citySlug": "lisbon",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Need This Girl",
+   "artist": "Virgul",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/d/0/f9dcf951550474f92d9dda2ff963c930.mp3?hdnea=exp=1787252402~acl=/api/1/1/f/9/d/0/f9dcf951550474f92d9dda2ff963c930.mp3*~data=user_id=0,application_id=42~hmac=a8e5c5f5b1493f413db56bcdf608c13405e64f7ddf86573cc1ddbb8e6470cce0",
+   "deezerUrl": "https://www.deezer.com/track/121255520",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28fddedbd954ebefd921084766444c6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portuguesepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Só eu sei",
+   "artist": "Virgul",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/1/0/641e662f7ef2c0a7ca853d9d818db341.mp3?hdnea=exp=1787252402~acl=/api/1/1/6/4/1/0/641e662f7ef2c0a7ca853d9d818db341.mp3*~data=user_id=0,application_id=42~hmac=5698d31321aafe7b0767d60e14140c95169c8c3a68ff98cd202bd0185946e6b2",
+   "deezerUrl": "https://www.deezer.com/track/135875334",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a59d33b9042a094d557ce55279da4fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portuguesepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Até Ao Fim",
+   "artist": "Agir",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/8/0/7e8020fbe5670c8b0803514f78ecc825.mp3?hdnea=exp=1787252402~acl=/api/1/1/7/e/8/0/7e8020fbe5670c8b0803514f78ecc825.mp3*~data=user_id=0,application_id=42~hmac=55b098bf263f0a99c58d6e3937da4f40ad3b85487fceea4964d8562c5a458f4a",
+   "deezerUrl": "https://www.deezer.com/track/457857832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7420e13b36b10cc21ab2edb464f3befe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portuguesepop",
+   "why": "related"
+  },
+  {
+   "title": "Mãos Cansadas",
+   "artist": "Maria Da Fé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/d/0/3ddfe071ceea5569f1b6e5d8c1e0beb9.mp3?hdnea=exp=1787252403~acl=/api/1/1/3/d/d/0/3ddfe071ceea5569f1b6e5d8c1e0beb9.mp3*~data=user_id=0,application_id=42~hmac=b8c7c345b4ec35d492867fb948e78c15e9969c0c758dfdbd1759ab7564d33217",
+   "deezerUrl": "https://www.deezer.com/track/1345968",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5316db312418bdd4bf2f3b1fb3b31237/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fado",
+   "why": "exemplar"
+  },
+  {
+   "title": "Estranha Forma de Vida",
+   "artist": "Amália Rodrigues",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/d/0/81d848677573cfc1dbf1451ed58235f6.mp3?hdnea=exp=1787252403~acl=/api/1/1/8/1/d/0/81d848677573cfc1dbf1451ed58235f6.mp3*~data=user_id=0,application_id=42~hmac=a9dc675a7341dabcf08d2e5631f73b8a70f4555a94c5bc795ac4b2152ec29c2c",
+   "deezerUrl": "https://www.deezer.com/track/110154658",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e4f78b1150344e8732532abbb8b1de7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fado",
+   "why": "related"
+  },
+  {
+   "title": "Voz do Vento",
+   "artist": "Katia Guerreiro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/a/0/84abdc60cd4f3ef961c42b56c8ef8da5.mp3?hdnea=exp=1787252404~acl=/api/1/1/8/4/a/0/84abdc60cd4f3ef961c42b56c8ef8da5.mp3*~data=user_id=0,application_id=42~hmac=5b657cb39c88dc3c813084a3a3a345e04f4fc7b6d7210c9a836630f47b7ec7a2",
+   "deezerUrl": "https://www.deezer.com/track/93809636",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/502e7905a3035c5f6f7d6f38042ec49d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fado",
+   "why": "related"
+  },
+  {
+   "title": "Tema de Ricky Zoom (Em Português do Brasil)",
+   "artist": "Reecover",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/1/0/6c1b2a50f7c844dfdabcbe0f2d303ca4.mp3?hdnea=exp=1787252405~acl=/api/1/1/6/c/1/0/6c1b2a50f7c844dfdabcbe0f2d303ca4.mp3*~data=user_id=0,application_id=42~hmac=dfeec0f67c63c22b081c3dc9f5ac18b2b711e549b45c8e8d92f3cbf80ab6ad76",
+   "deezerUrl": "https://www.deezer.com/track/2737412891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b91366a040695211545cb6c28c5be0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueserock",
+   "why": "search"
+  },
+  {
+   "title": "Dragon Ball daima Abertura em Português",
+   "artist": "Rick Covers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/6/0/d8639900e9eb201c5870973d6ba2583f.mp3?hdnea=exp=1787252405~acl=/api/1/1/d/8/6/0/d8639900e9eb201c5870973d6ba2583f.mp3*~data=user_id=0,application_id=42~hmac=69532a3d1bbd6179ce9f82f25557e27e42b4ddb8c741169eaa568ba96290a005",
+   "deezerUrl": "https://www.deezer.com/track/3147335841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e8be2299d24c6a073365f106ed3d9f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueserock",
+   "why": "search"
+  },
+  {
+   "title": "O Rock do Alfabeto",
+   "artist": "Lingokids em Português",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/f/0/44f07fbfde1f0e29aa0dd421b71f2cbc.mp3?hdnea=exp=1787252405~acl=/api/1/1/4/4/f/0/44f07fbfde1f0e29aa0dd421b71f2cbc.mp3*~data=user_id=0,application_id=42~hmac=91589701f741eb5cc3488c046c811f163912938c3d8b2c35024d11b1bd4f5e05",
+   "deezerUrl": "https://www.deezer.com/track/2932313331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23d7c4c0ee3d0a42e5f28b877ac124cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueserock",
+   "why": "search"
+  },
+  {
+   "title": "El Hijo De La Portuguesa",
+   "artist": "Sergio Pamies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/3/0/173dc3f09ffe792c685ea9edf875fe1f.mp3?hdnea=exp=1787252406~acl=/api/1/1/1/7/3/0/173dc3f09ffe792c685ea9edf875fe1f.mp3*~data=user_id=0,application_id=42~hmac=63406202ac34e715e55210b668babb5c5728c2ef69d8a5b35b6faac1c715e547",
+   "deezerUrl": "https://www.deezer.com/track/364836271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4c8ecc3ab585489ee7d4962ca390c82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueseindie",
+   "why": "search"
+  },
+  {
+   "title": "Indirizzo portoghese",
+   "artist": "Patrizia Laquidara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/2/0/d12e8ebc35933d08c73c8bdcaf1ae112.mp3?hdnea=exp=1787252406~acl=/api/1/1/d/1/2/0/d12e8ebc35933d08c73c8bdcaf1ae112.mp3*~data=user_id=0,application_id=42~hmac=f8e76499b6ecd19eb689e693d3a8a496dc1f73578ddfdbdef1522ad2eee18e41",
+   "deezerUrl": "https://www.deezer.com/track/16007528",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b4dd1936f05a8e80f120bec71a29f67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueseindie",
+   "why": "search"
+  },
+  {
+   "title": "Rumbas Portuguesas Indianas",
+   "artist": "Filipe Fonseca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/b/0/39b588e19953f2ec60e9eb45e2b71b32.mp3?hdnea=exp=1787252406~acl=/api/1/1/3/9/b/0/39b588e19953f2ec60e9eb45e2b71b32.mp3*~data=user_id=0,application_id=42~hmac=6538e29d6cb5222584b529be6fd799988d898e5b2c22622d443ce128bb25b0c1",
+   "deezerUrl": "https://www.deezer.com/track/2791117932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27af606196d9c2fc9701981ef17b5ad3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portugueseindie",
+   "why": "search"
+  },
+  {
+   "title": "Punk Mushi No Onna (2016 Remaster)",
+   "artist": "Jun Togawa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/d/0/60d2b57a05036abad36679a3adbbf66b.mp3?hdnea=exp=1787252406~acl=/api/1/1/6/0/d/0/60d2b57a05036abad36679a3adbbf66b.mp3*~data=user_id=0,application_id=42~hmac=597fbf8d58533a2348121feb4477ec5931b39e07da37edd9948fd2943b47be31",
+   "deezerUrl": "https://www.deezer.com/track/1048555932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75d03fc1b80e5787eb397af85ecce08d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punktuga",
+   "why": "search"
+  },
+  {
+   "title": "Oci pune tuge (Cover)",
+   "artist": "Uroš Živković",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/3/0/1f3001aea7759fc96068fa860b4ab0cc.mp3?hdnea=exp=1787252406~acl=/api/1/1/1/f/3/0/1f3001aea7759fc96068fa860b4ab0cc.mp3*~data=user_id=0,application_id=42~hmac=d79fb6a0f564b75d497f511b6518a80c09b4dd481acd185f6b58fc8233300b71",
+   "deezerUrl": "https://www.deezer.com/track/3046916591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/764a2cfbd46472716912cbabdf8b98e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punktuga",
+   "why": "search"
+  },
+  {
+   "title": "Forti Trabadja d'Alguém",
+   "artist": "Os Tubaroes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/e/0/1de579d9b758addb90cdfda680acdef6.mp3?hdnea=exp=1787252407~acl=/api/1/1/1/d/e/0/1de579d9b758addb90cdfda680acdef6.mp3*~data=user_id=0,application_id=42~hmac=20e6e1ae1a90d57fdcaad7b2957420a87ab138b94cf782d169d4976ef90206ec",
+   "deezerUrl": "https://www.deezer.com/track/116016434",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/529bea3278b6163f4eb3bd20593fd007/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traptuga",
+   "why": "search"
+  },
+  {
+   "title": "El Trailero",
+   "artist": "Los Tucanes De Tijuana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/5/0/1255ff8a2f6406aa6e6297f2a66f8fe2.mp3?hdnea=exp=1787252407~acl=/api/1/1/1/2/5/0/1255ff8a2f6406aa6e6297f2a66f8fe2.mp3*~data=user_id=0,application_id=42~hmac=361d267fa31811af52222ea1c763cec60cc231e5e6fafa9c962799ae70d561cc",
+   "deezerUrl": "https://www.deezer.com/track/892863932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ada0a528ffeaa16af845c35d37100249/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traptuga",
+   "why": "search"
+  },
+  {
+   "title": "Quando Escrevo",
+   "artist": "Xeg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/2/0/232ad622d00d19e745d2e2f0bc74d003.mp3?hdnea=exp=1787252407~acl=/api/1/1/2/3/2/0/232ad622d00d19e745d2e2f0bc74d003.mp3*~data=user_id=0,application_id=42~hmac=7370b6e457abf8bbaf17237973b14893bd77be550f5e90e22c1bdbe0b91860ac",
+   "deezerUrl": "https://www.deezer.com/track/1481270532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80d7d9b0f9ca76adaef888ee3be3768f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hiphoptuga",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fala-Me Bem",
+   "artist": "Xeg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/c/0/00cb50b6880337acb8de8038923ab9dc.mp3?hdnea=exp=1787252407~acl=/api/1/1/0/0/c/0/00cb50b6880337acb8de8038923ab9dc.mp3*~data=user_id=0,application_id=42~hmac=95badc314363f20caaaca5860e14769be6351bae42d6758a552c787a8598037c",
+   "deezerUrl": "https://www.deezer.com/track/144124876",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e7143fab48525d4bfecec26cc40bd8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hiphoptuga",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sabrosa Mi Tierra",
+   "artist": "Guy Barker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/e/0/dbe81aa1f8377dc866c057066876198f.mp3?hdnea=exp=1787252409~acl=/api/1/1/d/b/e/0/dbe81aa1f8377dc866c057066876198f.mp3*~data=user_id=0,application_id=42~hmac=60bbaa6b5b55ab073c74c10e02debfa70c5c9ad98957e433b8eca41d3eee3747",
+   "deezerUrl": "https://www.deezer.com/track/661049112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af61e1be1ed3c9d9c20433cb5029e77c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portuguesejazz",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gracias A La Vida",
+   "artist": "Carlos Do Carmo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/8/0/bc8f63bc853f6192c7fc4d3f7900d4f2.mp3?hdnea=exp=1787252409~acl=/api/1/1/b/c/8/0/bc8f63bc853f6192c7fc4d3f7900d4f2.mp3*~data=user_id=0,application_id=42~hmac=056258c11641bd635a963895986e84fb58b52dce0abb70077376046b5d2388ed",
+   "deezerUrl": "https://www.deezer.com/track/703011412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f1d5bb5591e1dcedb81edc8583226f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portuguesejazz",
+   "why": "exemplar"
+  }
+ ]
+}

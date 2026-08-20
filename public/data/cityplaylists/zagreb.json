@@ -1,0 +1,186 @@
+{
+ "citySlug": "zagreb",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Boboviscica",
+   "artist": "Valentino Bošković",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/1/0/ea10836060a61c007c6237f4365626db.mp3?hdnea=exp=1787253202~acl=/api/1/1/e/a/1/0/ea10836060a61c007c6237f4365626db.mp3*~data=user_id=0,application_id=42~hmac=72cad843eb155ddb9b8c7c898a75f8b154b7fd2c69f4a9cd68b57d0f6ea455fc",
+   "deezerUrl": "https://www.deezer.com/track/3093608471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d60118480856ca1cec050493cb0c557/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mala Praska",
+   "artist": "Valentino Bošković",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/4/0/b04d6fd3f6d32ee94681ad8d4c43c647.mp3?hdnea=exp=1787253202~acl=/api/1/1/b/0/4/0/b04d6fd3f6d32ee94681ad8d4c43c647.mp3*~data=user_id=0,application_id=42~hmac=c54b66642fc1613ea8d5f675e2e7bdcf3fbd30e5d83860c90bb83f0a5ddfc507",
+   "deezerUrl": "https://www.deezer.com/track/3093608511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d60118480856ca1cec050493cb0c557/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Opet Je Kiša",
+   "artist": "Elemental",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/f/0/82f09b890cc96234ca6146995893d70c.mp3?hdnea=exp=1787253203~acl=/api/1/1/8/2/f/0/82f09b890cc96234ca6146995893d70c.mp3*~data=user_id=0,application_id=42~hmac=ecfb0b6aa05acbb71529b65fc2b967fbab496b058c5a28b307c9621bcae8a518",
+   "deezerUrl": "https://www.deezer.com/track/118946518",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2caa5a21ed9543b13b7a2a91e56ddbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Još Jedan Krug",
+   "artist": "Mayales",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/9/0/bc960735e3baa378abba4925c746907b.mp3?hdnea=exp=1787253203~acl=/api/1/1/b/c/9/0/bc960735e3baa378abba4925c746907b.mp3*~data=user_id=0,application_id=42~hmac=9337ee1d3ae1531b26f0671f04d626e1b5f7a82b74539aa52382a10d396b1ba0",
+   "deezerUrl": "https://www.deezer.com/track/1297816152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6da2a23ac19d7613554c573621a2c467/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Goli I Bosi",
+   "artist": "Elemental",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/d/0/5cdc63b318bc5ee4ff2d41e62e7449c1.mp3?hdnea=exp=1787253203~acl=/api/1/1/5/c/d/0/5cdc63b318bc5ee4ff2d41e62e7449c1.mp3*~data=user_id=0,application_id=42~hmac=6676e3e1858c489339272fa9ac168f6bfffe6c0542d59d03bd94bffaf9b8fa9a",
+   "deezerUrl": "https://www.deezer.com/track/118946514",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2caa5a21ed9543b13b7a2a91e56ddbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Malena",
+   "artist": "Mayales",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/9/0/0c9543e1fdadc3ae45e3a0c76c46ed46.mp3?hdnea=exp=1787253203~acl=/api/1/1/0/c/9/0/0c9543e1fdadc3ae45e3a0c76c46ed46.mp3*~data=user_id=0,application_id=42~hmac=6535b73c697c6fce167dcf693bdc6a3c1ad5ced760d774cc02f7f543e70a5547",
+   "deezerUrl": "https://www.deezer.com/track/350259661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de2f8904b9f9177a4e7b26a306b1785f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Alone",
+   "artist": "Urban",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/a/0/9ca8e12c535e58bf03b130b4adea93a3.mp3?hdnea=exp=1787253203~acl=/api/1/1/9/c/a/0/9ca8e12c535e58bf03b130b4adea93a3.mp3*~data=user_id=0,application_id=42~hmac=906e4ea8947cea9a30cd576ad13a4ee2be9a4e10560ff7759a1ed29f7abe0d87",
+   "deezerUrl": "https://www.deezer.com/track/65750949",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a830dfaa7e3aad2ea134e464d595b8e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Tremolo",
+   "artist": "VATRA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/6/0/36604ca030fae39f5f08c7d0c2d9fc6a.mp3?hdnea=exp=1787253203~acl=/api/1/1/3/6/6/0/36604ca030fae39f5f08c7d0c2d9fc6a.mp3*~data=user_id=0,application_id=42~hmac=84e625e36d5d2029f775712d193a6e3668acae0c199836c3b4a9b305f484f2f3",
+   "deezerUrl": "https://www.deezer.com/track/99320034",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e05b7e69c720b953bf70656af145f23c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "Kažu Svi Da Izmišljam",
+   "artist": "Urban",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/8/0/f18da897a4b39b2034b97ee93bb5384e.mp3?hdnea=exp=1787253203~acl=/api/1/1/f/1/8/0/f18da897a4b39b2034b97ee93bb5384e.mp3*~data=user_id=0,application_id=42~hmac=d817154b75c53a027c9e70065467f6103222bbbb30f59c1fe322df3d3f62a6bd",
+   "deezerUrl": "https://www.deezer.com/track/2847006282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fb3025f3d45ceaca256cc1ca0bcafd8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "related"
+  },
+  {
+   "title": "India Song (Extrait de l'Atelier de Création radiophonique du même titre)",
+   "artist": "Marguerite Duras",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/e/0/6ae5242751fdd54865e320891c61f90f.mp3?hdnea=exp=1787253204~acl=/api/1/1/6/a/e/0/6ae5242751fdd54865e320891c61f90f.mp3*~data=user_id=0,application_id=42~hmac=c7b7ae5e0eb3ac3633c6eb73b9815e0deea4e313983a1e8a2610b6646686d1eb",
+   "deezerUrl": "https://www.deezer.com/track/120135168",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a64db99fd3784e0a1a4249567083daab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Namorar Nóis Não Namora (Cada Indireta) (Ao Vivo)",
+   "artist": "Felipe Araújo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/6/0/0363eb5a20bbebc7c399229d9cc6f452.mp3?hdnea=exp=1787253204~acl=/api/1/1/0/3/6/0/0363eb5a20bbebc7c399229d9cc6f452.mp3*~data=user_id=0,application_id=42~hmac=461a4e6d145884ceb70d1b583e06bdc293e959a43eeb4de37022b74927448180",
+   "deezerUrl": "https://www.deezer.com/track/616714302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c9bde49067bbe827937dd9955cf01c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Creation",
+   "artist": "G.S.Sachdev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/2/0/8e2ee1f90f050c8b8e471bfe1c2e3acc.mp3?hdnea=exp=1787253204~acl=/api/1/1/8/e/2/0/8e2ee1f90f050c8b8e471bfe1c2e3acc.mp3*~data=user_id=0,application_id=42~hmac=688f005cf5dc204ed028e238119a7436351fbd1e3ea9cc518a1f53bd07de9948",
+   "deezerUrl": "https://www.deezer.com/track/11703149",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e078e54469415870fa255ba38b85401/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiferença (Ao Vivo)",
+   "artist": "Felipe Araújo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/0/0/6708bb79efccfedccefe6ab48b0b074e.mp3?hdnea=exp=1787253204~acl=/api/1/1/6/7/0/0/6708bb79efccfedccefe6ab48b0b074e.mp3*~data=user_id=0,application_id=42~hmac=1bb3bb8bb6980854b507f35a0d40d0d4b1a29886d58143bac5f321e6b8f0b84c",
+   "deezerUrl": "https://www.deezer.com/track/499765972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/142d0bfafeaf1d70ccce47dd1954f05b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Susurro Indiscreto (Live Session 2022)",
+   "artist": "Luchito Muñoz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/c/0/2bcb06967b97878a83e4e2fc5ef64819.mp3?hdnea=exp=1787253204~acl=/api/1/1/2/b/c/0/2bcb06967b97878a83e4e2fc5ef64819.mp3*~data=user_id=0,application_id=42~hmac=87c1a57d288d2556aec90b0b552b85faa517fd103ed92b74036b79ecf00db4d8",
+   "deezerUrl": "https://www.deezer.com/track/2025065337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f281947f6cdbc76cc7dea364ccb4155b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indispensable",
+   "artist": "Original Poder Cristiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/3/0/d63c7d39644d1fe359c5446e59aeeb13.mp3?hdnea=exp=1787253204~acl=/api/1/1/d/6/3/0/d63c7d39644d1fe359c5446e59aeeb13.mp3*~data=user_id=0,application_id=42~hmac=54804da250dc6ce094b1fb8cc0a4d1c26a62c3f14b9ab57bee107ff354cfe2aa",
+   "deezerUrl": "https://www.deezer.com/track/1914204407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c916c6f1b15618d13da0cd2dc0a111cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer (Cristian Ketelaars Minimal Dub)",
+   "artist": "System F",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/3/0/a63f67239e513d2b89952d52c22abda2.mp3?hdnea=exp=1787253204~acl=/api/1/1/a/6/3/0/a63f67239e513d2b89952d52c22abda2.mp3*~data=user_id=0,application_id=42~hmac=b932f0785063b58512093500ca9ba50284b736dea7fb4868eaebf65966d2272c",
+   "deezerUrl": "https://www.deezer.com/track/1234033812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c8b9344c114b91ce9c0f2132ec1734f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Cojudo, Viejo y Peludo",
+   "artist": "Christian Herrera y Matacos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/f/0/d1ff70be03726bfa59fafc9793dbc150.mp3?hdnea=exp=1787253204~acl=/api/1/1/d/1/f/0/d1ff70be03726bfa59fafc9793dbc150.mp3*~data=user_id=0,application_id=42~hmac=4e1fb03a2527c6457415f854e28e6389831dd34b484b6e8d415c7d1b196a1f98",
+   "deezerUrl": "https://www.deezer.com/track/3452419971",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/084174470768e762ea7b3946fe48c2f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiferença",
+   "artist": "Cristiano Araújo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/3/0/3d3bebcdc77cd09361841604bdb74b95.mp3?hdnea=exp=1787253204~acl=/api/1/1/3/d/3/0/3d3bebcdc77cd09361841604bdb74b95.mp3*~data=user_id=0,application_id=42~hmac=5863d4b79ffc4e52db34b48a1407d29fad709514cd25efb75c6705717adebc7a",
+   "deezerUrl": "https://www.deezer.com/track/3766487032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8571f670b9a2b4fdd97d00fe581a327/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indispensable",
+   "artist": "Uriel Ríos y Su Grupo Poder Cristiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/4/0/fb4314e2f6cda047cb70e1b9aae12df5.mp3?hdnea=exp=1787253204~acl=/api/1/1/f/b/4/0/fb4314e2f6cda047cb70e1b9aae12df5.mp3*~data=user_id=0,application_id=42~hmac=5b7bf950ede15fa006d0d7b691b92030859c94ff04e783bdae0d10c8bf584286",
+   "deezerUrl": "https://www.deezer.com/track/356892411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a564e7b8745a6270e0851b112b6c24b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  },
+  {
+   "title": "Apaixonado Nela",
+   "artist": "Paulo Pires",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/c/0/dec3ee5284ac455d11c205ebe277b226.mp3?hdnea=exp=1787253204~acl=/api/1/1/d/e/c/0/dec3ee5284ac455d11c205ebe277b226.mp3*~data=user_id=0,application_id=42~hmac=6b8173765963632df60cf5c0941bf12a8cef062df308443318108e1ef463279d",
+   "deezerUrl": "https://www.deezer.com/track/3037719111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b986d2bb16392acea6ed7caf559b61d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "croatianindie",
+   "why": "search"
+  }
+ ]
+}

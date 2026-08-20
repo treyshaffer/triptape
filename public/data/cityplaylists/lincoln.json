@@ -1,0 +1,24 @@
+{
+ "citySlug": "lincoln",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "EVERYONEISTHESAME",
+   "artist": "Salt Creek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/4/0/6e4f763f44ca4632679caf1db5153b91.mp3?hdnea=exp=1787253110~acl=/api/1/1/6/e/4/0/6e4f763f44ca4632679caf1db5153b91.mp3*~data=user_id=0,application_id=42~hmac=746f39d33910823ab614f7cde67b5a73f67f91c31da206985e90e2a82db5b630",
+   "deezerUrl": "https://www.deezer.com/track/1434180332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0077bbe50ded1a55e3c35518dea1a1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lincolnneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Etna",
+   "artist": "Salt Creek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/5/0/aa54c126bcc2b8e1ec58ad8593633d9f.mp3?hdnea=exp=1787253110~acl=/api/1/1/a/a/5/0/aa54c126bcc2b8e1ec58ad8593633d9f.mp3*~data=user_id=0,application_id=42~hmac=4e0806e481a5793141d3b8a010fd48e6d826c2ab4e9135dbf6b3b40cc141bdaf",
+   "deezerUrl": "https://www.deezer.com/track/1434180372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0077bbe50ded1a55e3c35518dea1a1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lincolnneindie",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "norman",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Nc-17",
+   "artist": "Broncho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/8/0/4a81965c233937e8d6667aad33f68364.mp3?hdnea=exp=1787253078~acl=/api/1/1/4/a/8/0/4a81965c233937e8d6667aad33f68364.mp3*~data=user_id=0,application_id=42~hmac=7155957f02ed75dda089543a614dee16ffa9bed29c284f2674ae41521d14ad02",
+   "deezerUrl": "https://www.deezer.com/track/3019570861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f50389bbe4b99768cd7668acd47e483/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stay Loose",
+   "artist": "Broncho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/2/0/76293cefba20acb346234cf4264e8e06.mp3?hdnea=exp=1787253078~acl=/api/1/1/7/6/2/0/76293cefba20acb346234cf4264e8e06.mp3*~data=user_id=0,application_id=42~hmac=24004c0b2745cdfbce88eebb632484142b0ca3ca268f61dfab9f4e27725c1e6c",
+   "deezerUrl": "https://www.deezer.com/track/3019570851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f50389bbe4b99768cd7668acd47e483/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Family Tree",
+   "artist": "Black Lips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/c/0/a9ca37938b78198bc0d19810fc4c9fa8.mp3?hdnea=exp=1787253079~acl=/api/1/1/a/9/c/0/a9ca37938b78198bc0d19810fc4c9fa8.mp3*~data=user_id=0,application_id=42~hmac=f38cb6b313ad2d9c82592d272070c95bf60a6ab1ceca1ce816a87c1a6360b7b8",
+   "deezerUrl": "https://www.deezer.com/track/2125450657",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/231cd133c0a8bb384bddc526d6ef13a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Kingdom Come",
+   "artist": "Black Lips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/a/0/0ca903386245600192fefac3eeaf05a5.mp3?hdnea=exp=1787253079~acl=/api/1/1/0/c/a/0/0ca903386245600192fefac3eeaf05a5.mp3*~data=user_id=0,application_id=42~hmac=1c14125878fe3819e6b99e51cf6c7b5f97b2894d5c6120f0f4fca9b34108536f",
+   "deezerUrl": "https://www.deezer.com/track/4207951682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1953d8876900aaef753ad218720f31e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Monotonia",
+   "artist": "The Growlers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/d/0/fddcdff10864e360e825bdca1cd0f769.mp3?hdnea=exp=1787253079~acl=/api/1/1/f/d/d/0/fddcdff10864e360e825bdca1cd0f769.mp3*~data=user_id=0,application_id=42~hmac=6c580fa7fccef937963984d56856db0c176e705ddf15f3cc42b1790f7f218c8d",
+   "deezerUrl": "https://www.deezer.com/track/416525602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7c8cef595784f79b90ce0f245e2c726/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Night Ride",
+   "artist": "The Growlers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/b/0/77bab662e9e9a9860199f7b430eb853c.mp3?hdnea=exp=1787253079~acl=/api/1/1/7/7/b/0/77bab662e9e9a9860199f7b430eb853c.mp3*~data=user_id=0,application_id=42~hmac=f7c24c52a2648529d14e917ce092c7e6efbf1331044c3dd712ea7a3d7c2030f7",
+   "deezerUrl": "https://www.deezer.com/track/745918212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6f104b5f02e2fdd20c766cbe7c021c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Harmony Hall",
+   "artist": "Vampire Weekend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/7/0/767201734f270d16aadf6791322812ae.mp3?hdnea=exp=1787252268~acl=/api/1/1/7/6/7/0/767201734f270d16aadf6791322812ae.mp3*~data=user_id=0,application_id=42~hmac=15b4433f37bf908447287e1a2d623b4added63f9c5184ce84f3d336339edf8dc",
+   "deezerUrl": "https://www.deezer.com/track/622127052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cebd82cc6989fc54bafd4501486a3b20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Oxford Comma",
+   "artist": "Vampire Weekend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/f/0/fefc861e8b6ba02995cf60b7ba6689e8.mp3?hdnea=exp=1787252268~acl=/api/1/1/f/e/f/0/fefc861e8b6ba02995cf60b7ba6689e8.mp3*~data=user_id=0,application_id=42~hmac=d2f3b2c5cfb4b51fdc0ad550a9458be80bc954c62113bf00854e781685d3d562",
+   "deezerUrl": "https://www.deezer.com/track/66537483",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fc963e3e5bd489dd82b0e02c3122792/250x250-000000-80-0-0.jpg",
+   "genreSlug": "normanokindie",
+   "why": "related"
+  },
+  {
+   "title": "Heaven Sent",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/9/0/609efef9d568cc0636c31691a3533bf2.mp3?hdnea=exp=1787253074~acl=/api/1/1/6/0/9/0/609efef9d568cc0636c31691a3533bf2.mp3*~data=user_id=0,application_id=42~hmac=efe893dbfafa2df7289f4991513cdbe55cd14cd354da91b29984a1b66e9081cf",
+   "deezerUrl": "https://www.deezer.com/track/117645658",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d1e88eded4e5ff7c35b7a9207b63403/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Land of the Red Man",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3?hdnea=exp=1787253074~acl=/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3*~data=user_id=0,application_id=42~hmac=78e4dbb718b8c1c85d4d4e72e1d9d51664be9f103d70c1055ac2c9a77cea3daf",
+   "deezerUrl": "https://www.deezer.com/track/74606337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/686d16cd55e6308805dccb2857e796bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indie Cross (Indies)",
+   "artist": "eChevz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3?hdnea=exp=1787253075~acl=/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3*~data=user_id=0,application_id=42~hmac=0ba7ff4efb0452f4595b1fcf05c909758cfee1eaa664f48540ce344c4714b7a6",
+   "deezerUrl": "https://www.deezer.com/track/3944283761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a77353dfee6287adeeeec2db9a7ee50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Ok ab gehtz (Wir kommen wieder) (Mike Indigo Edit)",
+   "artist": "DJ Ostkurve",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/4/0/1446771c45ebca53e5143e7f3248156b.mp3?hdnea=exp=1787253075~acl=/api/1/1/1/4/4/0/1446771c45ebca53e5143e7f3248156b.mp3*~data=user_id=0,application_id=42~hmac=a40434d0e66320528d57d6632a153b1b20c062f401cd50e3aa216afd995a63be",
+   "deezerUrl": "https://www.deezer.com/track/71156878",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd9612ff2e7432080b8b15cc8e394e5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboy und Indianer",
+   "artist": "Oktoberfest Musik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3*~data=user_id=0,application_id=42~hmac=26d818282f64ddd13d0f7ea46785c47a992109529cbe44ccaf1c4d5ec1aa88c5",
+   "deezerUrl": "https://www.deezer.com/track/493602902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5940acb86ecd3e65f4b0ed684bb250e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "SAIK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3?hdnea=exp=1787253075~acl=/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3*~data=user_id=0,application_id=42~hmac=7a21e56e44549387557387eccd191ab69daf43f97064a7eb40ff597ce2631ae2",
+   "deezerUrl": "https://www.deezer.com/track/2338143985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1011a9fadd06e60a07046db6f86b789/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigest Dinner Music",
+   "artist": "Økapi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3*~data=user_id=0,application_id=42~hmac=da039484b6603d7ce2c3a1a59721be4c1ef7bf30e9d00ca19bb843e4a9de1921",
+   "deezerUrl": "https://www.deezer.com/track/2589177292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/360cd7b54de3978025d9e3c0d1a868fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboy und Indianer",
+   "artist": "Original Oktoberfest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/1/0/9b1b4e2665b66b044de94ea11b6b8259.mp3?hdnea=exp=1787253075~acl=/api/1/1/9/b/1/0/9b1b4e2665b66b044de94ea11b6b8259.mp3*~data=user_id=0,application_id=42~hmac=5e0c8805082d616cf28212f2da6704ec82184b63f5cad92136fcdfeb76b2c028",
+   "deezerUrl": "https://www.deezer.com/track/493997522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c50221981f7b5a75ef711794d71af7ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "LA REFE INDIE",
+   "artist": "Okelo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/5/0/4b58e4d6b5f21d9b2bfee3c5026ca4d0.mp3?hdnea=exp=1787253075~acl=/api/1/1/4/b/5/0/4b58e4d6b5f21d9b2bfee3c5026ca4d0.mp3*~data=user_id=0,application_id=42~hmac=0d716577e0b77050b4d072a779d95700947be293e0c8f54c7531702f66d9700d",
+   "deezerUrl": "https://www.deezer.com/track/3616007312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4767760f9ef63f74c145f9fcbf686d7d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "27 Okay",
+   "artist": "Fake Indians",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51d435aa96f00cfc12f547b7ed4b8043.mp3?hdnea=exp=1787253075~acl=/api/1/1/5/1/d/0/51d435aa96f00cfc12f547b7ed4b8043.mp3*~data=user_id=0,application_id=42~hmac=428ce3268a897a61b01ad68703695d9fa0b5c2e651d431045e8e037f9dbe133c",
+   "deezerUrl": "https://www.deezer.com/track/2213518037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5b07aca4a03ff29d8e55c347e90f706/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "East Indian Traffic",
+   "artist": "Okko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/c/0/48c0634b8dc667e2f329b0d62fd50d37.mp3?hdnea=exp=1787253075~acl=/api/1/1/4/8/c/0/48c0634b8dc667e2f329b0d62fd50d37.mp3*~data=user_id=0,application_id=42~hmac=505be14bb4a1daefeb5dec11a7f2fba1dd565a5841329c05b2a8d74ada300c85",
+   "deezerUrl": "https://www.deezer.com/track/15171219",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9709ae522639b6a4f23db289d6cab0c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Paixon Okultu",
+   "artist": "Djy Indiferente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3?hdnea=exp=1787253075~acl=/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3*~data=user_id=0,application_id=42~hmac=af65f8981fc77986b8ad230ee64408a06bf4e32017d9cecb5e719afc7487a778",
+   "deezerUrl": "https://www.deezer.com/track/1388069222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13da0a40bd5db181f17a64f7ca11221d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  }
+ ]
+}

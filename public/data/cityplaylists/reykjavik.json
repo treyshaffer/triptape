@@ -1,0 +1,186 @@
+{
+ "citySlug": "reykjavik",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ljósvíkingur",
+   "artist": "Hjálmar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/6/0/056ee6616105ded75043561117e862cd.mp3?hdnea=exp=1787252460~acl=/api/1/1/0/5/6/0/056ee6616105ded75043561117e862cd.mp3*~data=user_id=0,application_id=42~hmac=a367c4342af1cfb68a23aebc456b8dc464d38f835b0ad7cb684f79621a162333",
+   "deezerUrl": "https://www.deezer.com/track/3172512491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed32581649e77b3a582ba18aa6ae382c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hljóðlega af stað",
+   "artist": "Hjálmar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/b/0/f5b2e60895134318eeea25d8f0b38efb.mp3?hdnea=exp=1787252460~acl=/api/1/1/f/5/b/0/f5b2e60895134318eeea25d8f0b38efb.mp3*~data=user_id=0,application_id=42~hmac=ece9c15dbd308ba6308d56a00d5561087b0abbb10ca73027095429b7889e0d21",
+   "deezerUrl": "https://www.deezer.com/track/3172530231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b314f86549a65a5b8e417eb1d3030e95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ljós lífsins",
+   "artist": "Groupa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/8/0/208de3d9f5690babc4cd5f3beef8e4d5.mp3?hdnea=exp=1787252460~acl=/api/1/1/2/0/8/0/208de3d9f5690babc4cd5f3beef8e4d5.mp3*~data=user_id=0,application_id=42~hmac=242d28481b79d1a119e3a59a607d640f5036de9ce96655e60c042859c92d6e06",
+   "deezerUrl": "https://www.deezer.com/track/899709492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7bc86757277354f7c049ad3e3f3b4a67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicfolk",
+   "why": "search"
+  },
+  {
+   "title": "Með Svipur á Lofti",
+   "artist": "Misþyrming",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/7/0/8176ccf0966fd021bff7023f8dbb54e0.mp3?hdnea=exp=1787252461~acl=/api/1/1/8/1/7/0/8176ccf0966fd021bff7023f8dbb54e0.mp3*~data=user_id=0,application_id=42~hmac=2ccf0b4e520f5e5b618cd017fcc12b0d223b4405aed2a8c396ed30d6027fde80",
+   "deezerUrl": "https://www.deezer.com/track/677633132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/996702108b9e70a0fd0afb3afe3d0dbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Með harmi",
+   "artist": "Misþyrming",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/3/0/f6391dce727d586f026de14f60165759.mp3?hdnea=exp=1787252461~acl=/api/1/1/f/6/3/0/f6391dce727d586f026de14f60165759.mp3*~data=user_id=0,application_id=42~hmac=1ea8f11e8c26923228b99867cf4b447ea500626f54839f5a3e3969f1f054a428",
+   "deezerUrl": "https://www.deezer.com/track/2016084617",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43706200ab61a457a2b1b4b13a953b5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Djinn (Interwoven Session)",
+   "artist": "Uada",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/1/0/7c1d1e342d2f41efbf9687264f2e9c30.mp3?hdnea=exp=1787252462~acl=/api/1/1/7/c/1/0/7c1d1e342d2f41efbf9687264f2e9c30.mp3*~data=user_id=0,application_id=42~hmac=f196861c489955268c9d3b803f4bbae4443d93142124af9db9e9ca3beb3eb249",
+   "deezerUrl": "https://www.deezer.com/track/3809892162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c67d7d15d79ddfdf76f6e6932d919471/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicmetal",
+   "why": "related"
+  },
+  {
+   "title": "Birta",
+   "artist": "Friðrik Dór",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/f/0/e9fd0491a14cf7d2ad8350ff75a08665.mp3?hdnea=exp=1787252462~acl=/api/1/1/e/9/f/0/e9fd0491a14cf7d2ad8350ff75a08665.mp3*~data=user_id=0,application_id=42~hmac=2dffb2857160bcb550d7a6709271528cb679da815c083839be3810bd59249054",
+   "deezerUrl": "https://www.deezer.com/track/2617127702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cf6757847478ad51f6017e1945cafab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kvöldin í bænum",
+   "artist": "Friðrik Dór",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/e/0/5be2a1a29dc94b836c6a904875c68c00.mp3?hdnea=exp=1787252462~acl=/api/1/1/5/b/e/0/5be2a1a29dc94b836c6a904875c68c00.mp3*~data=user_id=0,application_id=42~hmac=a2a4a5dd99e00ee5eb47768171c81e856ee3768de2238b110752473624bf7cba",
+   "deezerUrl": "https://www.deezer.com/track/1744936787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23c2073e65f46cb8512f78397cb28187/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "We Are",
+   "artist": "HAEVN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/8/0/4d8b85f67810c1c07f78f2baf55d3711.mp3?hdnea=exp=1787252463~acl=/api/1/1/4/d/8/0/4d8b85f67810c1c07f78f2baf55d3711.mp3*~data=user_id=0,application_id=42~hmac=e55f2dac5a6bb10417e471ed8cffad71c84b852de90ef2ecf8dd25362cb5a495",
+   "deezerUrl": "https://www.deezer.com/track/2814429842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a334c5f61e30c5367c82a5bec73e06e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicpop",
+   "why": "related"
+  },
+  {
+   "title": "Biðstöð",
+   "artist": "Botnleðja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/f/0/66f7ff68d60732e1ac279413ee32089e.mp3?hdnea=exp=1787252464~acl=/api/1/1/6/6/f/0/66f7ff68d60732e1ac279413ee32089e.mp3*~data=user_id=0,application_id=42~hmac=ce2b799582fdf1d659b371eb9f0f0a02870509c88930445794cba801a8ebe467",
+   "deezerUrl": "https://www.deezer.com/track/571487882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30113c064698408ae4f8ac4016984923/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fade away",
+   "artist": "Maryland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/d/0/84d0f27e8ef637722a48e897ec2f4b9c.mp3?hdnea=exp=1787252464~acl=/api/1/1/8/4/d/0/84d0f27e8ef637722a48e897ec2f4b9c.mp3*~data=user_id=0,application_id=42~hmac=19fd44d7697548c22249bfb490e5af3832bb212b64fd441604aa2566d36a4bb4",
+   "deezerUrl": "https://www.deezer.com/track/2032824117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a16e2ba0b935be75aa5301657e84d9b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicrock",
+   "why": "search"
+  },
+  {
+   "title": "Haze",
+   "artist": "Vínyll",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/f/0/21f49d447f7aef7a8e42e9bfe7598ad7.mp3?hdnea=exp=1787252464~acl=/api/1/1/2/1/f/0/21f49d447f7aef7a8e42e9bfe7598ad7.mp3*~data=user_id=0,application_id=42~hmac=f37d492008e79d9af28376cee7914f9d73d78c2888caed4d9e59c57b157840b0",
+   "deezerUrl": "https://www.deezer.com/track/2032824097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a16e2ba0b935be75aa5301657e84d9b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicrock",
+   "why": "search"
+  },
+  {
+   "title": "Mountains of Quivering Bones",
+   "artist": "Sinmara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/4/0/a648c31b4005c98808ee95c40f77d5d2.mp3?hdnea=exp=1787252464~acl=/api/1/1/a/6/4/0/a648c31b4005c98808ee95c40f77d5d2.mp3*~data=user_id=0,application_id=42~hmac=c62ad3bb0fbc7e05bfdd272e0f06ae59ccae3204473ed03fc28dee892a996766",
+   "deezerUrl": "https://www.deezer.com/track/645501852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fac8e91bf521c26c326d0a4e7f56b9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stygian Voyage",
+   "artist": "Sinmara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/1/0/491ae78e87d5b022cc462787fd5ffe6b.mp3?hdnea=exp=1787252464~acl=/api/1/1/4/9/1/0/491ae78e87d5b022cc462787fd5ffe6b.mp3*~data=user_id=0,application_id=42~hmac=f80a7ea8b125da11c20354196c619090ebfafc4692c49521e88178d5deee25de",
+   "deezerUrl": "https://www.deezer.com/track/645501822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fac8e91bf521c26c326d0a4e7f56b9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Midnight's Crown",
+   "artist": "Nightbringer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/3/0/ff31eb42aea63b550d133e7b2a35ecb6.mp3?hdnea=exp=1787252465~acl=/api/1/1/f/f/3/0/ff31eb42aea63b550d133e7b2a35ecb6.mp3*~data=user_id=0,application_id=42~hmac=2c2bf6e923eeb354c1a0ed080c9e27dd4b3e7347733beb3cf47b266a8c3130b8",
+   "deezerUrl": "https://www.deezer.com/track/140737337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84f2dc6d24fa135edfbf93394dafa5eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicblackmetal",
+   "why": "related"
+  },
+  {
+   "title": "Yfirgefinn",
+   "artist": "Valdimar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/9/0/cb9e7097ba082d219da68a599dd1c377.mp3?hdnea=exp=1787252466~acl=/api/1/1/c/b/9/0/cb9e7097ba082d219da68a599dd1c377.mp3*~data=user_id=0,application_id=42~hmac=7265e6e86daa76249626b3379397a0cc9c5ee771af825bb24a89e6c977043880",
+   "deezerUrl": "https://www.deezer.com/track/90475409",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97c059cedfbd65f2a750a3ef5ee4524f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Of seint",
+   "artist": "Valdimar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/e/0/8ae72fc66d67a628c2a8e26a18307d9e.mp3?hdnea=exp=1787252466~acl=/api/1/1/8/a/e/0/8ae72fc66d67a628c2a8e26a18307d9e.mp3*~data=user_id=0,application_id=42~hmac=ba6be70bcb37b96a8be73443eee599dcd4591e6c1910df0d4f44ae45a7f5919a",
+   "deezerUrl": "https://www.deezer.com/track/1812803367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82b7a70c1feb39d28cdf36819aa9da1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bokurano Let It Be",
+   "artist": "KK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/e/0/54ef550e22f11f0f87959f862247da64.mp3?hdnea=exp=1787252466~acl=/api/1/1/5/4/e/0/54ef550e22f11f0f87959f862247da64.mp3*~data=user_id=0,application_id=42~hmac=a24d46ee58a3f093fec3b259e3e5bebf17d7a5bdf3e5bb1026f79b4c55d81481",
+   "deezerUrl": "https://www.deezer.com/track/3002639711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/577511535b34becf52a5b55e8c8fdba5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicindie",
+   "why": "related"
+  },
+  {
+   "title": "Ást no. 2",
+   "artist": "Purrkur Pillnikk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/f/0/56f842ce7b674373e14adf378925bea4.mp3?hdnea=exp=1787252467~acl=/api/1/1/5/6/f/0/56f842ce7b674373e14adf378925bea4.mp3*~data=user_id=0,application_id=42~hmac=54921a585fbab93103e6f8724ca2c19df6126efc349923e6d0d7b2650f2bff18",
+   "deezerUrl": "https://www.deezer.com/track/2044989027",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff28fe58227d2c8a9b572036145a53a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lík-ami",
+   "artist": "Purrkur Pillnikk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/8/0/428116c571245dc169de77ed2eabef2a.mp3?hdnea=exp=1787252467~acl=/api/1/1/4/2/8/0/428116c571245dc169de77ed2eabef2a.mp3*~data=user_id=0,application_id=42~hmac=f759627c0358d210780c41267e97183264417a1dcf1e9cf85513faec3ca98685",
+   "deezerUrl": "https://www.deezer.com/track/2044989127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff28fe58227d2c8a9b572036145a53a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "icelandicpostpunk",
+   "why": "exemplar"
+  }
+ ]
+}

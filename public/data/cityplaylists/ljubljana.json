@@ -1,0 +1,186 @@
+{
+ "citySlug": "ljubljana",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sonja Se Sanka",
+   "artist": "ZMELKOOW",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/8/0/438b90752ed9a1d01b2a9ab77a6f4b15.mp3?hdnea=exp=1787252920~acl=/api/1/1/4/3/8/0/438b90752ed9a1d01b2a9ab77a6f4b15.mp3*~data=user_id=0,application_id=42~hmac=ca2a7fb429cf9390f8e8d2754bb90e9ede7f0d78162ad19035dc1ffd4e56f498",
+   "deezerUrl": "https://www.deezer.com/track/1708724127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22c98cfced3bd86f3be7b1eb367e73b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ljubo doma, mi pa pri ljubotu",
+   "artist": "ZMELKOOW",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/3/0/38320f448333aa247b558b28f1bdf10f.mp3?hdnea=exp=1787252920~acl=/api/1/1/3/8/3/0/38320f448333aa247b558b28f1bdf10f.mp3*~data=user_id=0,application_id=42~hmac=99617ee206d4a64e65070d7b701663e220c17f0368d2de249cfa04dd2ced3400",
+   "deezerUrl": "https://www.deezer.com/track/1830961547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39708226119bd0794ede12f15a21c16c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mal Premal",
+   "artist": "Big Foot Mama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/4/0/2144d4f417280465d38102f20c655ebc.mp3?hdnea=exp=1787252921~acl=/api/1/1/2/1/4/0/2144d4f417280465d38102f20c655ebc.mp3*~data=user_id=0,application_id=42~hmac=fadc5e89f13d72e9526db69b0014fb9429a35232724413214e3f15f773fa7441",
+   "deezerUrl": "https://www.deezer.com/track/97698058",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7c0010a2bd223520d13b796e280f163/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Brez obzalovanj (Live)",
+   "artist": "Mi2",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/f/0/62f9e14b20126fcfb6ddb0b6fdf89300.mp3?hdnea=exp=1787252921~acl=/api/1/1/6/2/f/0/62f9e14b20126fcfb6ddb0b6fdf89300.mp3*~data=user_id=0,application_id=42~hmac=04c384607dbd9a6667a01985955aff6b5fd767338be79edb1d1b3e84ec3d1e4f",
+   "deezerUrl": "https://www.deezer.com/track/80294632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a05c5d13a64c0020c65140755ee74162/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Neki sladkega",
+   "artist": "Big Foot Mama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/2/0/4524bbf19111224432c57dd33d939528.mp3?hdnea=exp=1787252921~acl=/api/1/1/4/5/2/0/4524bbf19111224432c57dd33d939528.mp3*~data=user_id=0,application_id=42~hmac=1c3e4e5a0f083158727b9e8ff9f2dbed530e47fa990185efd20b5bb2b044fabf",
+   "deezerUrl": "https://www.deezer.com/track/1405738432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84d127ea2808439268bb249d9641d447/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Cakal sn te ko kreten (Live)",
+   "artist": "Mi2",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/7/0/2b79d4099478c8f7566f7ada47651674.mp3?hdnea=exp=1787252921~acl=/api/1/1/2/b/7/0/2b79d4099478c8f7566f7ada47651674.mp3*~data=user_id=0,application_id=42~hmac=5a57e656757f18302d7a60983c58294332428e054c78702449bda8f902be6f01",
+   "deezerUrl": "https://www.deezer.com/track/80294618",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a05c5d13a64c0020c65140755ee74162/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Nea Vem Kam",
+   "artist": "Alo!stari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/1/0/ee191421309b475e6e7c0c2b3a003ea2.mp3?hdnea=exp=1787252921~acl=/api/1/1/e/e/1/0/ee191421309b475e6e7c0c2b3a003ea2.mp3*~data=user_id=0,application_id=42~hmac=a5254bd09d90b437bf4588413333c37120e7a5abcf058215ca974ecd3499a646",
+   "deezerUrl": "https://www.deezer.com/track/1455611932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40c49dd8af8ab10d089be35f080488e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Iz prve roke",
+   "artist": "MANCA ŠPIK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/0/0/7c0878bcff70943d0d1dd7bf65b26ab5.mp3?hdnea=exp=1787252921~acl=/api/1/1/7/c/0/0/7c0878bcff70943d0d1dd7bf65b26ab5.mp3*~data=user_id=0,application_id=42~hmac=b601471bdccbf792ab630de0e388edb58de7d6adb715246c5386a8078c602b14",
+   "deezerUrl": "https://www.deezer.com/track/1403279532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d97bf7ce2d7cc7ff0cf64b6bb88c730/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Zate Slovenija",
+   "artist": "POP DESIGN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/0/0/b70d5b50ddc598ee1e3503ee44647d35.mp3?hdnea=exp=1787252922~acl=/api/1/1/b/7/0/0/b70d5b50ddc598ee1e3503ee44647d35.mp3*~data=user_id=0,application_id=42~hmac=afab88641512974682387a623d87aec774d91c665d9a9843c39cab5a643b5e06",
+   "deezerUrl": "https://www.deezer.com/track/17624775",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8107ba549413645580d93d27e6b64bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianpop",
+   "why": "search"
+  },
+  {
+   "title": "Zatreskan sem vate 2012",
+   "artist": "POP DESIGN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/7/0/8f7ebfdac9e3c35f9ab524bfdfb0ad93.mp3?hdnea=exp=1787252922~acl=/api/1/1/8/f/7/0/8f7ebfdac9e3c35f9ab524bfdfb0ad93.mp3*~data=user_id=0,application_id=42~hmac=8cf811ef0727cd5864961096be5678dbe72604f446c70adb1e355b6ff3029dd4",
+   "deezerUrl": "https://www.deezer.com/track/2373953625",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bece6a267ecdfe437044509d878be58e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianpop",
+   "why": "search"
+  },
+  {
+   "title": "Caro papa (Slovenia istria)",
+   "artist": "Terrafolk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/c/0/e5c33a56c68405213e2c1f0d399bec80.mp3?hdnea=exp=1787252922~acl=/api/1/1/e/5/c/0/e5c33a56c68405213e2c1f0d399bec80.mp3*~data=user_id=0,application_id=42~hmac=11a7ce297d5d16c998e042145cc9db7d04377f60e72701b369e2a4a90b8ec626",
+   "deezerUrl": "https://www.deezer.com/track/707753972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6848be0eba581ac941c63a9e31252d95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianpop",
+   "why": "search"
+  },
+  {
+   "title": "Burning Times (Live at Metal Camp Slovenia 2008)",
+   "artist": "Iced Earth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25cb3a36b8a6b1c88bad365fa9cb7540.mp3?hdnea=exp=1787252922~acl=/api/1/1/2/5/c/0/25cb3a36b8a6b1c88bad365fa9cb7540.mp3*~data=user_id=0,application_id=42~hmac=df0de55a123a84b825419e2c9ed5eeb7bf5ca6b7c74cd61c2747df9c6388bb7b",
+   "deezerUrl": "https://www.deezer.com/track/108609102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/221fc6957a72300d24757b0829708da7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianmetal",
+   "why": "search"
+  },
+  {
+   "title": "Iced Earth (Live at Metal Camp Slovenia 2008)",
+   "artist": "Iced Earth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/d/0/08d0814b617fce1d646e0510a9760672.mp3?hdnea=exp=1787252922~acl=/api/1/1/0/8/d/0/08d0814b617fce1d646e0510a9760672.mp3*~data=user_id=0,application_id=42~hmac=579c17f44cef5b29ec4daa5977a1417513e6c65d1b2f0658c066bd08b198301a",
+   "deezerUrl": "https://www.deezer.com/track/108609120",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/221fc6957a72300d24757b0829708da7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianmetal",
+   "why": "search"
+  },
+  {
+   "title": "Slovenian Metal Girl",
+   "artist": "The Keltics",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/c/0/c9c9119f8094812c9f8bd4a83fa5b8c9.mp3?hdnea=exp=1787252922~acl=/api/1/1/c/9/c/0/c9c9119f8094812c9f8bd4a83fa5b8c9.mp3*~data=user_id=0,application_id=42~hmac=8bb88c177b40b156b69a7c4fcf3e7f3d0ad72ce32bb04bf0085c54c68d283d00",
+   "deezerUrl": "https://www.deezer.com/track/506072972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1ac087018b589294e591109d8e65961/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianmetal",
+   "why": "search"
+  },
+  {
+   "title": "The Misfit Song",
+   "artist": "ProleteR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/2/0/9523ae6f455f9ebf95494bfce113359e.mp3?hdnea=exp=1787252923~acl=/api/1/1/9/5/2/0/9523ae6f455f9ebf95494bfce113359e.mp3*~data=user_id=0,application_id=42~hmac=c8ac6b93a1ee9fe4f4a3dc70cb1fe634578141fb992b53f0db59dfdbc443f37f",
+   "deezerUrl": "https://www.deezer.com/track/2825557452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1712af9779394d8bf6791892cf9eddef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "What Eva",
+   "artist": "La Fine Equipe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/8/0/848eb9a3aeb1d801b30f13d562473ea1.mp3?hdnea=exp=1787252924~acl=/api/1/1/8/4/8/0/848eb9a3aeb1d801b30f13d562473ea1.mp3*~data=user_id=0,application_id=42~hmac=c81b96ee00ef7a01a23b8d923bd84c778b32796ff0ad4c21decd00e366245819",
+   "deezerUrl": "https://www.deezer.com/track/592435822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80376a0f6c0dbdebc48f8b2795f9a696/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Pemmican",
+   "artist": "La Fine Equipe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/a/0/9ea2c9021fb4a3ec9722091f8d021c13.mp3?hdnea=exp=1787252924~acl=/api/1/1/9/e/a/0/9ea2c9021fb4a3ec9722091f8d021c13.mp3*~data=user_id=0,application_id=42~hmac=ee2573707adf809ac68022d7e5a7ab0dc72e9fb084575cb7c866d4177716cd37",
+   "deezerUrl": "https://www.deezer.com/track/1970226127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5487b81904672c6435cbb3dcb2f9c385/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Star",
+   "artist": "Alo!stari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/3/0/9833beea2a506642721862624b37b93e.mp3?hdnea=exp=1787252921~acl=/api/1/1/9/8/3/0/9833beea2a506642721862624b37b93e.mp3*~data=user_id=0,application_id=42~hmac=e98efb869efe8edd36607559a3de98eb9486e3cf63c15109790b4537d2ba565c",
+   "deezerUrl": "https://www.deezer.com/track/1455611942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40c49dd8af8ab10d089be35f080488e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "related"
+  },
+  {
+   "title": "Moja Slovenija",
+   "artist": "Fehtarji",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/c/0/3fcd2ad48d0a4f10baebf005dde85f00.mp3?hdnea=exp=1787252921~acl=/api/1/1/3/f/c/0/3fcd2ad48d0a4f10baebf005dde85f00.mp3*~data=user_id=0,application_id=42~hmac=bd448dbc1069d656925de1179edf4fff851fa4acf204953e934581393f1f78ff",
+   "deezerUrl": "https://www.deezer.com/track/2868386172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/943eae6734c054ab3ee8f574aeb74453/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "search"
+  },
+  {
+   "title": "Rest on a Flat Rock",
+   "artist": "Branimir Medved",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/f/0/ecf1faa8186ab3039652f2e5dbbe8a04.mp3?hdnea=exp=1787252921~acl=/api/1/1/e/c/f/0/ecf1faa8186ab3039652f2e5dbbe8a04.mp3*~data=user_id=0,application_id=42~hmac=de94ef56318def6c190eef23028b6596f72fa88b5fed10e05bf3438ffcf570b7",
+   "deezerUrl": "https://www.deezer.com/track/3751470892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69086e9969cbf5814398828839cba78a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovenianrock",
+   "why": "search"
+  }
+ ]
+}

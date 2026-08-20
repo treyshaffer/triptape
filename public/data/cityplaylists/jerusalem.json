@@ -1,0 +1,177 @@
+{
+ "citySlug": "jerusalem",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Mirage (Extended Mix)",
+   "artist": "Proff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/8/0/2484921334f026c241337b962bc748c1.mp3?hdnea=exp=1787252581~acl=/api/1/1/2/4/8/0/2484921334f026c241337b962bc748c1.mp3*~data=user_id=0,application_id=42~hmac=7a1bdabba7cf8c2601ee82b0831782d9bd8cb73d661eff10c38011d776e9c870",
+   "deezerUrl": "https://www.deezer.com/track/3105194031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23513c71869e8d87af392f45b810c701/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mamba",
+   "artist": "Khen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/8/0/3c8f8c5e3b8b0132a1ae03bac3f157da.mp3?hdnea=exp=1787252581~acl=/api/1/1/3/c/8/0/3c8f8c5e3b8b0132a1ae03bac3f157da.mp3*~data=user_id=0,application_id=42~hmac=4955d8eb692c69bb9a3c2600d0289c4b44f34c072557806cdb47a63ae42fa5f7",
+   "deezerUrl": "https://www.deezer.com/track/4161149942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b6334f99ddd812d970938d3418322e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Carolina",
+   "artist": "Khen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/9/0/c5962d34bb21e781aaf333a7e2d647ee.mp3?hdnea=exp=1787252581~acl=/api/1/1/c/5/9/0/c5962d34bb21e781aaf333a7e2d647ee.mp3*~data=user_id=0,application_id=42~hmac=98c66aa996b60d5c0823d0778b45010b0b592f8d8347e5043df8a69ff0e768fc",
+   "deezerUrl": "https://www.deezer.com/track/134097664",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0b89b82c685ea1f940d2b47436431c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Prism",
+   "artist": "Khen & Guy J",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/a/0/66a6b74f4e3b17f1df274803501feb05.mp3?hdnea=exp=1787252581~acl=/api/1/1/6/6/a/0/66a6b74f4e3b17f1df274803501feb05.mp3*~data=user_id=0,application_id=42~hmac=a658ab355eb23577a1c81b12224e1e1b9528d2a2b76dc738d15a431327d4d9e0",
+   "deezerUrl": "https://www.deezer.com/track/134097668",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0b89b82c685ea1f940d2b47436431c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rogelito",
+   "artist": "Hernán Cattaneo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/4/0/464d4d4eefc1baf5881d964bbbdf1462.mp3?hdnea=exp=1787252581~acl=/api/1/1/4/6/4/0/464d4d4eefc1baf5881d964bbbdf1462.mp3*~data=user_id=0,application_id=42~hmac=ae020bf64c141979b85619dee5fddf5a88527eb1d25a4c892cc5c11cd11efe39",
+   "deezerUrl": "https://www.deezer.com/track/4120610471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90151b05935084658db810deac1974d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Moments Becoming Endless Time (feat. Kamila) (Original Mix)",
+   "artist": "Guy Mantzur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/8/0/12885f93b1983d22cddf2e42c018c855.mp3?hdnea=exp=1787252581~acl=/api/1/1/1/2/8/0/12885f93b1983d22cddf2e42c018c855.mp3*~data=user_id=0,application_id=42~hmac=e6dcf21a28274c7ec04dc1faf18478c82705f2b772cf164f9637dfb6922dc285",
+   "deezerUrl": "https://www.deezer.com/track/71749716",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64edd7fd8c4834bede7cc949481ff940/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Float On",
+   "artist": "Lee Burridge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/7/0/d4778142adfd37e77018a13f6e34726a.mp3?hdnea=exp=1787252582~acl=/api/1/1/d/4/7/0/d4778142adfd37e77018a13f6e34726a.mp3*~data=user_id=0,application_id=42~hmac=e90905460d4d589f2d2e075f4d9ed26b8d8f0af1d72d0baf18d7f8639a9616ec",
+   "deezerUrl": "https://www.deezer.com/track/2197522047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39777c17271215e3e225893df1f9f4d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Home",
+   "artist": "Davi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/5/0/ce57aa7f5d677e3d5d428ddb772c63fc.mp3?hdnea=exp=1787252582~acl=/api/1/1/c/e/5/0/ce57aa7f5d677e3d5d428ddb772c63fc.mp3*~data=user_id=0,application_id=42~hmac=404457fb6a2b7dd299aee08cdb86a5da62d6941c76a4933ec45b06eab0d970b8",
+   "deezerUrl": "https://www.deezer.com/track/2208541537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8b01d39d81d88ad86b95a773cf81519/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Lost In A Moment (Dixon Rework)",
+   "artist": "Matthew Dekay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/6/0/096ae6243ee36bdb35efeb2e634b9001.mp3?hdnea=exp=1787252582~acl=/api/1/1/0/9/6/0/096ae6243ee36bdb35efeb2e634b9001.mp3*~data=user_id=0,application_id=42~hmac=9e9dd560b9d93ae250e7085417d1e1e431f15f261556ec58036d7d6520d04656",
+   "deezerUrl": "https://www.deezer.com/track/84309567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7f3a19f00124e18ae1afff8321bcb35/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Lost Miracle",
+   "artist": "Sébastien Léger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/7/0/0475a6cdce7785c46e2730e81ebaa8e8.mp3?hdnea=exp=1787252581~acl=/api/1/1/0/4/7/0/0475a6cdce7785c46e2730e81ebaa8e8.mp3*~data=user_id=0,application_id=42~hmac=dfb1ac253433ba9c4aa7789a4cc390b236f3d7b281678969641cc295dcee471f",
+   "deezerUrl": "https://www.deezer.com/track/2196136297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6daef950a6e9bda56cc3e2a6ca74660e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "The Gates Of Babylon",
+   "artist": "Davi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/9/0/2c9704be51061d51e6747736f0acd8be.mp3?hdnea=exp=1787252582~acl=/api/1/1/2/c/9/0/2c9704be51061d51e6747736f0acd8be.mp3*~data=user_id=0,application_id=42~hmac=d5c5d91bef45cc3209f10270af757681af60ef1a34ad0bf0c6116f3270c588c2",
+   "deezerUrl": "https://www.deezer.com/track/2195695407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9e493d5e79379cd5948b603511d5463/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Lanarka",
+   "artist": "Sébastien Léger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/7/0/3f7d53e21bc5726ce3f99e2988f4ba00.mp3?hdnea=exp=1787252581~acl=/api/1/1/3/f/7/0/3f7d53e21bc5726ce3f99e2988f4ba00.mp3*~data=user_id=0,application_id=42~hmac=0eed8d8e2c7ae8f20b1a477a3b11c720ee68952b6df0101fe0418395caf46b55",
+   "deezerUrl": "https://www.deezer.com/track/619094632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c66407ccc7e902812794f3492cdc113c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Lingala",
+   "artist": "Lee Burridge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/e/0/82ef2f46c58659083200ea47ce8532e2.mp3?hdnea=exp=1787252582~acl=/api/1/1/8/2/e/0/82ef2f46c58659083200ea47ce8532e2.mp3*~data=user_id=0,application_id=42~hmac=382df5b3f1ce075f102b340281b6419b63ae20569016b791bec415676719b0ef",
+   "deezerUrl": "https://www.deezer.com/track/2195518787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd4905f8ecf29ccde2ba059e2fcc0c94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  },
+  {
+   "title": "Voices Of Israel",
+   "artist": "Technical Hitch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/4/0/6a41453b0a3b70ccbb09840eab9db29b.mp3?hdnea=exp=1787252582~acl=/api/1/1/6/a/4/0/6a41453b0a3b70ccbb09840eab9db29b.mp3*~data=user_id=0,application_id=42~hmac=03a5bcf84e5234be26b916b4b51f9da5cfa8933a64b76cf4f9410e06ce1c41aa",
+   "deezerUrl": "https://www.deezer.com/track/515820632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad53a95171aa0842287043c6338596c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "search"
+  },
+  {
+   "title": "Techno Weird",
+   "artist": "Sweird",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/e/0/d6eb228ff7fdc90b00425220fba6cbac.mp3?hdnea=exp=1787252582~acl=/api/1/1/d/6/e/0/d6eb228ff7fdc90b00425220fba6cbac.mp3*~data=user_id=0,application_id=42~hmac=4a7a8ba6696bd1121b85e454fbab93acd78a635d67780bda72fa3fc00d593853",
+   "deezerUrl": "https://www.deezer.com/track/5907121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6182850c983196e5b6e6fc41c24c7c69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "search"
+  },
+  {
+   "title": "C.T Nova",
+   "artist": "Israeli Sphinx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/1/0/541a02d8b2069b04a4b93c615c1ab235.mp3?hdnea=exp=1787252582~acl=/api/1/1/5/4/1/0/541a02d8b2069b04a4b93c615c1ab235.mp3*~data=user_id=0,application_id=42~hmac=a5de32fcb182419e6122b9056e481d28b6ba124bc5b38d6c9ecb9416d425604c",
+   "deezerUrl": "https://www.deezer.com/track/1186396532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/254bb0fff62942b41ac4bc190ed356fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "search"
+  },
+  {
+   "title": "Boikott Israel",
+   "artist": "Don Martin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/4/0/6a4a1f4d1d770503b65e182c176a9890.mp3?hdnea=exp=1787252582~acl=/api/1/1/6/a/4/0/6a4a1f4d1d770503b65e182c176a9890.mp3*~data=user_id=0,application_id=42~hmac=8b5ff2afb9fb56a1635511d2b85c5be7b28f82c12e51face26cdf35c04d2c9b5",
+   "deezerUrl": "https://www.deezer.com/track/593113602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6092611e9714a01a837cca3c7eab510d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "search"
+  },
+  {
+   "title": "Israeli Desert",
+   "artist": "Sixsense",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/f/0/0df79094ba7c6b83f77d860228f5e9b7.mp3?hdnea=exp=1787252582~acl=/api/1/1/0/d/f/0/0df79094ba7c6b83f77d860228f5e9b7.mp3*~data=user_id=0,application_id=42~hmac=6feb567a8e483d131a1fd02d643b036e0caac7c689f2128b8a733dca8a04ede5",
+   "deezerUrl": "https://www.deezer.com/track/1106604542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d8efdb21220614f4d6945e673427c0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "search"
+  },
+  {
+   "title": "Aqualight",
+   "artist": "Chris Lake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/b/0/27b9afa75bcfdaf52c0e94ac29964feb.mp3?hdnea=exp=1787252581~acl=/api/1/1/2/7/b/0/27b9afa75bcfdaf52c0e94ac29964feb.mp3*~data=user_id=0,application_id=42~hmac=d7c1b1ee69aaa311c40d9886332b70dcfdf6ce5676aaac0e068af1806fea9d8e",
+   "deezerUrl": "https://www.deezer.com/track/133185992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7bb9b7c3211c4fdc44fbd9ecb8dcae41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "related"
+  }
+ ]
+}

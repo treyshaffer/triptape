@@ -1,0 +1,15 @@
+{
+ "citySlug": "kathmandu",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "People Are Strange",
+   "artist": "The Ronnie Scott's All Stars",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/4/0/3249b98e6b4108ea47069da1635c9472.mp3?hdnea=exp=1787253235~acl=/api/1/1/3/2/4/0/3249b98e6b4108ea47069da1635c9472.mp3*~data=user_id=0,application_id=42~hmac=f5aca390cb0b212ada3b58031c911a385663adc5c3e6316eed9e54499d942e4e",
+   "deezerUrl": "https://www.deezer.com/track/1699263797",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a21b64f22c1869f1dce214020568a40e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnepalipop",
+   "why": "search"
+  }
+ ]
+}

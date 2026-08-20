@@ -1,0 +1,186 @@
+{
+ "citySlug": "saltlakecity",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Free Spirit",
+   "artist": "Fictionist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/b/0/75b9e67f8ff947324d865eda4dab0c39.mp3?hdnea=exp=1787252912~acl=/api/1/1/7/5/b/0/75b9e67f8ff947324d865eda4dab0c39.mp3*~data=user_id=0,application_id=42~hmac=a958e8b3a9555c8e616458201f93bb98a78793a7e7b3bcd0fe0fb188af477bb3",
+   "deezerUrl": "https://www.deezer.com/track/85647834",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d43726daf7ae01899556dc7490ab35fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Upside Down (MORTEN Remix)",
+   "artist": "Alesso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/6/0/616a30beb410a16093fb4f588a3b684d.mp3?hdnea=exp=1787252912~acl=/api/1/1/6/1/6/0/616a30beb410a16093fb4f588a3b684d.mp3*~data=user_id=0,application_id=42~hmac=88bffa2752f13ccb46062af13a5b67563cdde1602f541b22b5106385c031487a",
+   "deezerUrl": "https://www.deezer.com/track/3618182922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ff26eb0d940b75dd418923592a99853/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Endless Dreamers",
+   "artist": "DubVision",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/f/0/86fb1cb2f3685c314314181f354f74b4.mp3?hdnea=exp=1787252912~acl=/api/1/1/8/6/f/0/86fb1cb2f3685c314314181f354f74b4.mp3*~data=user_id=0,application_id=42~hmac=94400cf2351326ce7e9e8a25fc12c8518249281efe683a3afaca05836fec9fc6",
+   "deezerUrl": "https://www.deezer.com/track/3357617361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37465cc642aaa14e4e4614b3b2c0465e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Red Light Indicates Doors Are Secured",
+   "artist": "Arctic Monkeys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/b/0/b9bd429cecbf66166d25acc2777faa60.mp3?hdnea=exp=1787252912~acl=/api/1/1/b/9/b/0/b9bd429cecbf66166d25acc2777faa60.mp3*~data=user_id=0,application_id=42~hmac=2355fb596a9cf09c888333ef4335b14ef94f36bc9f1b3d6ff2476c531343f643",
+   "deezerUrl": "https://www.deezer.com/track/4315316",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7a0a1ca91431861989efe5a22aad557/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Good Times",
+   "artist": "Sick Individuals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/d/0/e5da6b7c74c4e8373f753efdd8bedd3a.mp3?hdnea=exp=1787252912~acl=/api/1/1/e/5/d/0/e5da6b7c74c4e8373f753efdd8bedd3a.mp3*~data=user_id=0,application_id=42~hmac=b0c6eeb14318fb27e57a8d6b751f431995f5b5a25910c60123ef4eceeec05e83",
+   "deezerUrl": "https://www.deezer.com/track/2472226221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d03a6916693c097515290d867749622/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Hold On",
+   "artist": "Nicky Romero",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/5/0/a851cdf4205e852dd29c2e3587145830.mp3?hdnea=exp=1787252912~acl=/api/1/1/a/8/5/0/a851cdf4205e852dd29c2e3587145830.mp3*~data=user_id=0,application_id=42~hmac=00e55aad316c775b464bd6c5f9a368c45b72a6a2548e7cebc3096f1e5db4745e",
+   "deezerUrl": "https://www.deezer.com/track/3588792141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a008ea8d629452bb26e69c0ee77c4d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Flame",
+   "artist": "Sick Individuals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/5/0/f75f3738b9330ad75a654c5d3619444f.mp3?hdnea=exp=1787252912~acl=/api/1/1/f/7/5/0/f75f3738b9330ad75a654c5d3619444f.mp3*~data=user_id=0,application_id=42~hmac=5c3993e2005ad0295c4f1fbf24439ca9d9211088c61b2b20931101a74ae2acab",
+   "deezerUrl": "https://www.deezer.com/track/1755140687",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c75bfe6539d8523b9366f8a12bbd70b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Only For You",
+   "artist": "Nicky Romero",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/e/0/a1e938e52de37aca27108e4949db1c09.mp3?hdnea=exp=1787252912~acl=/api/1/1/a/1/e/0/a1e938e52de37aca27108e4949db1c09.mp3*~data=user_id=0,application_id=42~hmac=5b20a7b0a07b228f903ec081e4f89b3fb14492cdee7631d9de90d841b9850e8f",
+   "deezerUrl": "https://www.deezer.com/track/1061112852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4973eddb3c07c1aa3e8af3fc126e3f1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slcindie",
+   "why": "search"
+  },
+  {
+   "title": "Warrior Queen",
+   "artist": "Visigoth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/8/0/cc80512b72a7b61ae435d97d578ebfee.mp3?hdnea=exp=1787252912~acl=/api/1/1/c/c/8/0/cc80512b72a7b61ae435d97d578ebfee.mp3*~data=user_id=0,application_id=42~hmac=774f10a4cf167b7406cdd0e85953ffce77dd9a6a688a1496a07f6a0eb2494ecf",
+   "deezerUrl": "https://www.deezer.com/track/438901942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c8ee752e7a353dec7e94bc6b39e8657/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Steel and Silver",
+   "artist": "Visigoth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/1/0/92136b2997dfbe90711d43fa9675a154.mp3?hdnea=exp=1787252912~acl=/api/1/1/9/2/1/0/92136b2997dfbe90711d43fa9675a154.mp3*~data=user_id=0,application_id=42~hmac=09fc720cf36fbbf7ff9dc47ef40136ff02c2a7827fcb07b0b0d94aa68153b030",
+   "deezerUrl": "https://www.deezer.com/track/438901952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c8ee752e7a353dec7e94bc6b39e8657/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Natural High",
+   "artist": "Hammerfall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/2/0/7a2405d57bd899105da94151219f5e8e.mp3?hdnea=exp=1787252913~acl=/api/1/1/7/a/2/0/7a2405d57bd899105da94151219f5e8e.mp3*~data=user_id=0,application_id=42~hmac=c73609901182020316f6cf10296eb151ab135658adff8cbbce698f0eb9608618",
+   "deezerUrl": "https://www.deezer.com/track/668820452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28c28490b522fe2f21510a92362d10a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "related"
+  },
+  {
+   "title": "Crimson Thunder",
+   "artist": "Hammerfall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/1/0/9d1357a0820b25c57088b0ca7530c202.mp3?hdnea=exp=1787252913~acl=/api/1/1/9/d/1/0/9d1357a0820b25c57088b0ca7530c202.mp3*~data=user_id=0,application_id=42~hmac=0e7acbf1f2cb303a5f6981aed47f8ec4aff9ccd0a413f6da0b7d26dcb1efb463",
+   "deezerUrl": "https://www.deezer.com/track/651480812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e63cf8a8c531c804b47415f61533c281/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "related"
+  },
+  {
+   "title": "Ballad Of William Kidd",
+   "artist": "Running Wild",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/2/0/682cd5204c2fb5d8b578401adb23eab7.mp3?hdnea=exp=1787252913~acl=/api/1/1/6/8/2/0/682cd5204c2fb5d8b578401adb23eab7.mp3*~data=user_id=0,application_id=42~hmac=cca0e360fb0314fb9166c12a8a4d27af4d28d1f7a802e23d66984fbbc4484640",
+   "deezerUrl": "https://www.deezer.com/track/1054393",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/045c21c71641c94de263f0df436d00c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "related"
+  },
+  {
+   "title": "Welcome to Dying (Remastered 2007)",
+   "artist": "Blind Guardian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/4/0/604c775c01a4aa02d5060fa02d372475.mp3?hdnea=exp=1787252913~acl=/api/1/1/6/0/4/0/604c775c01a4aa02d5060fa02d372475.mp3*~data=user_id=0,application_id=42~hmac=3a3696d303708b26402c6bdb040bc13f5f97418db0ff26c9ae282b09c24d28ed",
+   "deezerUrl": "https://www.deezer.com/track/679581902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb6ea99d4646eb3287b6388bddbbd6ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "related"
+  },
+  {
+   "title": "Fire & Thunder",
+   "artist": "Running Wild",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/1/0/9a1f2d8a25b697f3ff516bab78e78ed6.mp3?hdnea=exp=1787252913~acl=/api/1/1/9/a/1/0/9a1f2d8a25b697f3ff516bab78e78ed6.mp3*~data=user_id=0,application_id=42~hmac=ec2f35066f55f2df589d061fe7cbe3398d15623e242af000df14ef2eaf055f66",
+   "deezerUrl": "https://www.deezer.com/track/1053945",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/045c21c71641c94de263f0df436d00c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "utahmetal",
+   "why": "related"
+  },
+  {
+   "title": "The Power of God (feat. Johanne Fréchette Perry)",
+   "artist": "Steven Kapp Perry",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/f/0/e3f7553fdb120fe40f29ad082d9a7900.mp3?hdnea=exp=1787252914~acl=/api/1/1/e/3/f/0/e3f7553fdb120fe40f29ad082d9a7900.mp3*~data=user_id=0,application_id=42~hmac=8dbb28f4eb62d102abdabec9c73aca4d8b89f60772f8ef35e853ea932f960864",
+   "deezerUrl": "https://www.deezer.com/track/8571935",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a490b948f3b51df72c896480e81b86e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lds",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nord Dab",
+   "artist": "LDS  ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/c/0/30c2fbf03fd4694a137d58df917ca5bf.mp3?hdnea=exp=1787252914~acl=/api/1/1/3/0/c/0/30c2fbf03fd4694a137d58df917ca5bf.mp3*~data=user_id=0,application_id=42~hmac=b2908ec3600ee16a15a5732f4e0ba417229c1dcf13e1d458b95582a6a4273e63",
+   "deezerUrl": "https://www.deezer.com/track/2229085007",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b75a53af34ab0178fd2d74aad3cbb83b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lds",
+   "why": "search"
+  },
+  {
+   "title": "Paladar",
+   "artist": "Altamira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/a/0/5ea2b056ebe280fd310c2e0ed355f642.mp3?hdnea=exp=1787252914~acl=/api/1/1/5/e/a/0/5ea2b056ebe280fd310c2e0ed355f642.mp3*~data=user_id=0,application_id=42~hmac=519fa5909106a5d263151429c1db266f2e178f74814bbe7f55043ae3a75f9444",
+   "deezerUrl": "https://www.deezer.com/track/3111847911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5472e56d57292de0a1a7d52a51a6bb05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lds",
+   "why": "search"
+  },
+  {
+   "title": "Homeward Bound (Arr. J. Althouse)",
+   "artist": "BYU Singers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/c/0/41c7cc71b0996a315e697fe4596c935a.mp3?hdnea=exp=1787252915~acl=/api/1/1/4/1/c/0/41c7cc71b0996a315e697fe4596c935a.mp3*~data=user_id=0,application_id=42~hmac=f097c2df71bd2e2ed03411b85d0fa4b4e3acdb15b1eb1a850b3a187ee4d5687f",
+   "deezerUrl": "https://www.deezer.com/track/2771939471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7378719067326e41a9524185cb82446a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "universitychoir",
+   "why": "exemplar"
+  },
+  {
+   "title": "O Peace of Christ",
+   "artist": "BYU Singers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/e/0/8fe8087d37aa28f36e66136bd364be7a.mp3?hdnea=exp=1787252915~acl=/api/1/1/8/f/e/0/8fe8087d37aa28f36e66136bd364be7a.mp3*~data=user_id=0,application_id=42~hmac=9fedf26487eda70b77f124c807feb8e92ccc1f60bac4c5a0e40de221be1902ec",
+   "deezerUrl": "https://www.deezer.com/track/2799163072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/672562678a6df7a90d4127d62a50c679/250x250-000000-80-0-0.jpg",
+   "genreSlug": "universitychoir",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "tijuana",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "4: 15am",
+   "artist": "Clorofila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/b/0/00ba955cf52ca8a56d103951e6c6f3c3.mp3?hdnea=exp=1787252827~acl=/api/1/1/0/0/b/0/00ba955cf52ca8a56d103951e6c6f3c3.mp3*~data=user_id=0,application_id=42~hmac=2200df0dca9d259ffd865f7c30c8a4322d9eb3ae7713c91bac680518fb167f6a",
+   "deezerUrl": "https://www.deezer.com/track/1630079682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a91f8762b9c764c04f6f4ce828a86c31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tijuanaelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "\"Babyrock\" Rock",
+   "artist": "Clorofila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/0/0/b80b81ad873f79445c80257f80c6472d.mp3?hdnea=exp=1787252827~acl=/api/1/1/b/8/0/0/b80b81ad873f79445c80257f80c6472d.mp3*~data=user_id=0,application_id=42~hmac=cce08ace644f64b74998b90cf31351780f0c1ee317b8b658a649d92aacaebe3b",
+   "deezerUrl": "https://www.deezer.com/track/1630079642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a91f8762b9c764c04f6f4ce828a86c31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tijuanaelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tijuana Lady",
+   "artist": "Cool Chillout Zone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79c002cb604a0b0040b9ba985b653d32.mp3?hdnea=exp=1787252827~acl=/api/1/1/7/9/c/0/79c002cb604a0b0040b9ba985b653d32.mp3*~data=user_id=0,application_id=42~hmac=ad8612d5b35bbc57eac8c6cdcfd9df48a7c8a6359c635fb8efe83644de37c41a",
+   "deezerUrl": "https://www.deezer.com/track/2347708945",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/897061e10184659f7f0d3b15c069557a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tijuanaelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Strong Emphasis",
+   "artist": "Tijuana Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/f/0/4bfe80ab1a0ffca61fee99ff558bc4dc.mp3?hdnea=exp=1787252827~acl=/api/1/1/4/b/f/0/4bfe80ab1a0ffca61fee99ff558bc4dc.mp3*~data=user_id=0,application_id=42~hmac=68817498975a3037e282dc43676e83bdcc482818811b64c2466ea87b7dfc66d1",
+   "deezerUrl": "https://www.deezer.com/track/70469520",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0c70f6cdf678d3287d9f1e46556b4de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tijuanaelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Tijuana STM",
+   "artist": "Dtrdjjoxe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/d/0/a6d36e462554796a3c9922a85bf64f18.mp3?hdnea=exp=1787252827~acl=/api/1/1/a/6/d/0/a6d36e462554796a3c9922a85bf64f18.mp3*~data=user_id=0,application_id=42~hmac=624dd9121f0fbf50be60e11e89266539ac8ee87100dd2bb026e813c3d06d8264",
+   "deezerUrl": "https://www.deezer.com/track/3638312102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f150d05489b5c0748a363f871cdaa4f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tijuanaelectronic",
+   "why": "search"
+  },
+  {
+   "title": "James B.",
+   "artist": "Código FN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/9/0/c39e63c509ab8be48c0b62c0616b5d0f.mp3?hdnea=exp=1787252828~acl=/api/1/1/c/3/9/0/c39e63c509ab8be48c0b62c0616b5d0f.mp3*~data=user_id=0,application_id=42~hmac=63aa727312a1e173f375748cf004b2e6f5d798e3e331acf978cdb6f64ff47e03",
+   "deezerUrl": "https://www.deezer.com/track/3187186831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a88ca078ab771414fc294aa4ee67972c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "exemplar"
+  },
+  {
+   "title": "Otro Día, Otra Aventura",
+   "artist": "Código FN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/a/0/bfa0c4b23dc079de577f97289749e135.mp3?hdnea=exp=1787252828~acl=/api/1/1/b/f/a/0/bfa0c4b23dc079de577f97289749e135.mp3*~data=user_id=0,application_id=42~hmac=4ba1fb36c735e1e692086e68ec04fa07c5c5424ca8b1a2439d8bd65932aa1396",
+   "deezerUrl": "https://www.deezer.com/track/2533126961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b505344ceb44e98f5c028cf7b8de9ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Quiero Perderte",
+   "artist": "Edgardo Nuñez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36f419dc4c48fd73b8fa3740471bf595.mp3?hdnea=exp=1787252828~acl=/api/1/1/3/6/f/0/36f419dc4c48fd73b8fa3740471bf595.mp3*~data=user_id=0,application_id=42~hmac=2983fd85dd5ff97f54f8fb5199fe3817bcac742f285bc80fbb994a3485b6981c",
+   "deezerUrl": "https://www.deezer.com/track/2265389057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1665f5cb7840b0fa7772b5ae76dc83c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "exemplar"
+  },
+  {
+   "title": "Terrible Cuerno de Chivo",
+   "artist": "Hijos De Barron",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/9/0/6792cf6c14a467ee6fe739145391dc74.mp3?hdnea=exp=1787252829~acl=/api/1/1/6/7/9/0/6792cf6c14a467ee6fe739145391dc74.mp3*~data=user_id=0,application_id=42~hmac=ba61788f64fee5486a10497b4306744f2801cdd1cab267a43d22e77d6a914f29",
+   "deezerUrl": "https://www.deezer.com/track/1665846622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16afe862d380a42d8b0379dccf15b9c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sierreno",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Proceder De Manuel",
+   "artist": "Hijos De Barron",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/3/0/bf335e538be2e414dce19f44efc954b3.mp3?hdnea=exp=1787252829~acl=/api/1/1/b/f/3/0/bf335e538be2e414dce19f44efc954b3.mp3*~data=user_id=0,application_id=42~hmac=63968d98b4f11cdb19bf96e1bc75a4206287004e3e5009867a6cc7841e3f6d94",
+   "deezerUrl": "https://www.deezer.com/track/521360712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb20273f488f1564856411b47598beb2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sierreno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Por las Mañanas (En Vivo)",
+   "artist": "Esteban Gabriel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/0/0/f10b7e4c0b49a4e41c2dba3d32bf707a.mp3?hdnea=exp=1787252831~acl=/api/1/1/f/1/0/0/f10b7e4c0b49a4e41c2dba3d32bf707a.mp3*~data=user_id=0,application_id=42~hmac=70b88753d2ae8bc6748bb15f7c11cacf93e0c4549b2c34ecd95f6896637553f2",
+   "deezerUrl": "https://www.deezer.com/track/2048676327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/150778e8358f78486fb6f2b5d46c4674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corridostumbados",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hay Niveles",
+   "artist": "Esteban Gabriel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/f/0/c7fb3c605996016dd1f2c89be1bceae2.mp3?hdnea=exp=1787252831~acl=/api/1/1/c/7/f/0/c7fb3c605996016dd1f2c89be1bceae2.mp3*~data=user_id=0,application_id=42~hmac=f0d0e4232f2b2d1aa2b245a21607f5f93fbc91e05d4f1960e00d3925b2db39b2",
+   "deezerUrl": "https://www.deezer.com/track/632443852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7ed745698e7ea065ff2c926d7dab082/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corridostumbados",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mente En Blanco",
+   "artist": "Voz de Mando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/266fd7150ffddba02e1d3139fd5cac51.mp3?hdnea=exp=1787252833~acl=/api/1/1/2/6/6/0/266fd7150ffddba02e1d3139fd5cac51.mp3*~data=user_id=0,application_id=42~hmac=f35d9a6bf93dba02a404804856df3fb5aa7ea086fb3c7136e02d05603bf28d63",
+   "deezerUrl": "https://www.deezer.com/track/14998141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15a78843ae740bb7ed8829c289041839/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicamexicana",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Batalla del Golfo",
+   "artist": "Voz de Mando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/d/0/fbd6d13e9ff1a36dcd0148bcc8305b19.mp3?hdnea=exp=1787252833~acl=/api/1/1/f/b/d/0/fbd6d13e9ff1a36dcd0148bcc8305b19.mp3*~data=user_id=0,application_id=42~hmac=563a6dc5b24a311f15e208f2c0af872bf6b54f9040f49cfd0d1879548aec62df",
+   "deezerUrl": "https://www.deezer.com/track/634991172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8138a71602cb2476ce81fd9a4e9fcd7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicamexicana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Qué Tiene Él (En Vivo)",
+   "artist": "La Maquinaria Norteña",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/d/0/ead448637f10a89dea1ac1836b94ea87.mp3?hdnea=exp=1787252681~acl=/api/1/1/e/a/d/0/ead448637f10a89dea1ac1836b94ea87.mp3*~data=user_id=0,application_id=42~hmac=318e35de6358a16da08f15cc1ac9c4bc7252a4aeb76fbdb6f5474b2f61700e84",
+   "deezerUrl": "https://www.deezer.com/track/1352275402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/567e54f160a5f3fd35ededcefec4f803/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norteno",
+   "why": "exemplar"
+  },
+  {
+   "title": "ALVRGZO",
+   "artist": "Alex Favela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/6/0/5a6a4cd6d845ddc72418f24879785cf3.mp3?hdnea=exp=1787252828~acl=/api/1/1/5/a/6/0/5a6a4cd6d845ddc72418f24879785cf3.mp3*~data=user_id=0,application_id=42~hmac=9a36d0d16a2d6102a27e02118624c974f7ec029c98093869ae3d16296842d63e",
+   "deezerUrl": "https://www.deezer.com/track/2554945222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2375a215ba50999749f05bb949d9ccb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ya Fui Negro Ya Fui Blanco",
+   "artist": "Alfonso Muñoz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a32ed20419676379e612b1df189d57ef.mp3?hdnea=exp=1787252828~acl=/api/1/1/a/3/2/0/a32ed20419676379e612b1df189d57ef.mp3*~data=user_id=0,application_id=42~hmac=9875994600f55a4ed6b4d64e5d82c3a1d5e9a5ede70721e7887a94f2eaf6063a",
+   "deezerUrl": "https://www.deezer.com/track/3213520921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/01b5be886ac30c1fab6e41b4ed21b383/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Deportivo",
+   "artist": "Enigma Norteño",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/2/0/9d2e334c231940d35aae3f3f4639cecf.mp3?hdnea=exp=1787252828~acl=/api/1/1/9/d/2/0/9d2e334c231940d35aae3f3f4639cecf.mp3*~data=user_id=0,application_id=42~hmac=965107b9fc0b3fb9cf1e0eea7121a3b53e3469da5cbd9f31947a1ff4d5142b66",
+   "deezerUrl": "https://www.deezer.com/track/1864046957",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33a7cfb813fa1414a32f8cdaf1baba0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "related"
+  },
+  {
+   "title": "El Rescate",
+   "artist": "Grupo Marca Registrada",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/3/0/8a33abfbeda0826e062a5d8b707a4df4.mp3?hdnea=exp=1787252829~acl=/api/1/1/8/a/3/0/8a33abfbeda0826e062a5d8b707a4df4.mp3*~data=user_id=0,application_id=42~hmac=fad18830b10db9764766957e73e726168daaf88fe7d85d8cd9e657464a5a1163",
+   "deezerUrl": "https://www.deezer.com/track/3016886821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/214edd734f4cb091c7beae14151799a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "related"
+  },
+  {
+   "title": "Los Lujos Del R.",
+   "artist": "Enigma Norteño",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/c/0/6acc1367744a682dd35277a0d56fbf3f.mp3?hdnea=exp=1787252828~acl=/api/1/1/6/a/c/0/6acc1367744a682dd35277a0d56fbf3f.mp3*~data=user_id=0,application_id=42~hmac=554078b3aafb50dbea801c3f7a013766f543bdef3b38eac2ecd6aa8614004b59",
+   "deezerUrl": "https://www.deezer.com/track/630816282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36b2a69863def0e1321b9b715e4ecce4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corrido",
+   "why": "related"
+  }
+ ]
+}

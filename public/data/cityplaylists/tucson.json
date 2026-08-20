@@ -1,0 +1,132 @@
+{
+ "citySlug": "tucson",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Nature's Domain",
+   "artist": "Calexico",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/3/0/853e1ca4e343937bbe25e06e2f3e9897.mp3?hdnea=exp=1787253116~acl=/api/1/1/8/5/3/0/853e1ca4e343937bbe25e06e2f3e9897.mp3*~data=user_id=0,application_id=42~hmac=5f6981211b46cb562ba5830819a670d45fababf894885855e11ecc585d83b8bb",
+   "deezerUrl": "https://www.deezer.com/track/1102471112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d6c8bbe4dac37e0d3c53b085c849dac0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trigger",
+   "artist": "Calexico",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/0/0/810da68625377dea1e6aa4dfb2ca3d50.mp3?hdnea=exp=1787253116~acl=/api/1/1/8/1/0/0/810da68625377dea1e6aa4dfb2ca3d50.mp3*~data=user_id=0,application_id=42~hmac=fbec469a7bbdf2ccef6bb1cdec88e6f3c7549e25186ab57b2bf16dc9d034f631",
+   "deezerUrl": "https://www.deezer.com/track/586938092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9aeccec2a958234064d8a04bfaba177d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "That Look You Give That Guy",
+   "artist": "Eels",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/d/0/44d2d7f0dc3075d410537c5e713c8393.mp3?hdnea=exp=1787253116~acl=/api/1/1/4/4/d/0/44d2d7f0dc3075d410537c5e713c8393.mp3*~data=user_id=0,application_id=42~hmac=f3e352c04599d71d3c603d19bc869cf99667e3a830c8916448f5112b81f774af",
+   "deezerUrl": "https://www.deezer.com/track/69000284",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0aa62dd541887f3a047c61ee3ae938d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "Novocaine For The Soul",
+   "artist": "Eels",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/1/0/9f197e63d1ba64bac7def0a9b1c661a6.mp3?hdnea=exp=1787253116~acl=/api/1/1/9/f/1/0/9f197e63d1ba64bac7def0a9b1c661a6.mp3*~data=user_id=0,application_id=42~hmac=5abc465260b141dd9bfe1d67820e9b7b1c3fb6889b5f081f46260af312fabf00",
+   "deezerUrl": "https://www.deezer.com/track/2075632047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/56010ed27e7a814ea501f1f6185345d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "We Are",
+   "artist": "Moving Into Tucson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/c/0/71c3cfc15a6d4e92e9f26c6fdf35d380.mp3?hdnea=exp=1787253116~acl=/api/1/1/7/1/c/0/71c3cfc15a6d4e92e9f26c6fdf35d380.mp3*~data=user_id=0,application_id=42~hmac=0310fa8669a8ccf70ff00ca0e58dce470c7da27573a782a414c2a717c2703d0f",
+   "deezerUrl": "https://www.deezer.com/track/4144294282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/933535d7861be175da2a416a132ca71d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Hills (Acoustic)",
+   "artist": "Jonny K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/5/0/50508b21e507e9e3c869cc8414610233.mp3?hdnea=exp=1787253116~acl=/api/1/1/5/0/5/0/50508b21e507e9e3c869cc8414610233.mp3*~data=user_id=0,application_id=42~hmac=187df9db3c28ba598434bee3c5061979d3954e4a6e10e621b978aca67bdfc8c5",
+   "deezerUrl": "https://www.deezer.com/track/3331351841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5984d269e875510fd0135975a8d8b961/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "search"
+  },
+  {
+   "title": "Toma Pirocada 3 (feat. Mc Rodson, Mc Indiazinha & Mc Th)",
+   "artist": "Kenno no Beat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/0/0/950ab041ab4cd4c4b791c6e9bb85f3a1.mp3?hdnea=exp=1787253116~acl=/api/1/1/9/5/0/0/950ab041ab4cd4c4b791c6e9bb85f3a1.mp3*~data=user_id=0,application_id=42~hmac=32d761666daa170c6aa5419a44992cc33166d0e70177a808310e719f6669585f",
+   "deezerUrl": "https://www.deezer.com/track/2634401552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b17911a730d3def1ec552652ec03fd2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "search"
+  },
+  {
+   "title": "Índia",
+   "artist": "Gilsons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/f/0/93f43e95804b856c9b6c7a76786b0041.mp3?hdnea=exp=1787253116~acl=/api/1/1/9/3/f/0/93f43e95804b856c9b6c7a76786b0041.mp3*~data=user_id=0,application_id=42~hmac=65ed6a7f9841ed89a78fa2b2e907662fa0d21ae0cb3db3ae46d4c55879c840bc",
+   "deezerUrl": "https://www.deezer.com/track/1107633242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b11e032629023a36ff99ce3a9ee43e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Hills",
+   "artist": "Jonny K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/a/0/3dafc368d2bfebad5d9aac0337d5d17e.mp3?hdnea=exp=1787253116~acl=/api/1/1/3/d/a/0/3dafc368d2bfebad5d9aac0337d5d17e.mp3*~data=user_id=0,application_id=42~hmac=604a621d8549ff36a5f5b4770525b409f36a74bef9787d82785f155596308a5e",
+   "deezerUrl": "https://www.deezer.com/track/3240647701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dea9e3f11b96abf4becb3d33554e5eb3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "search"
+  },
+  {
+   "title": "Stay",
+   "artist": "Cat Power",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/7/0/ea7fe76bad56fd3b301182ce8ef72fee.mp3?hdnea=exp=1787252301~acl=/api/1/1/e/a/7/0/ea7fe76bad56fd3b301182ce8ef72fee.mp3*~data=user_id=0,application_id=42~hmac=a4db738e5636f2c68740d779fc1291f89acf56a1c0c2e2873c07ce1a244557a2",
+   "deezerUrl": "https://www.deezer.com/track/524126742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aab3d4748da68fe879013290141d9cfe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "Faithless Ghost",
+   "artist": "Andrew Bird",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/a/0/dda0ff3154a7680973b034afcac3899a.mp3?hdnea=exp=1787252302~acl=/api/1/1/d/d/a/0/dda0ff3154a7680973b034afcac3899a.mp3*~data=user_id=0,application_id=42~hmac=661ea3aaed196937d62bd02c235159505c7d183ce43276854c8562d522d631c4",
+   "deezerUrl": "https://www.deezer.com/track/1768232857",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e85e09acb790442009e37b1827a8434f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "The Greatest",
+   "artist": "Cat Power",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/f/0/68f5fbc39328852e20a2d6b30f20600a.mp3?hdnea=exp=1787252301~acl=/api/1/1/6/8/f/0/68f5fbc39328852e20a2d6b30f20600a.mp3*~data=user_id=0,application_id=42~hmac=b6d7d66b98eea69756e2de5b284d7bd776fb0aa544ca12775491151b8836ae37",
+   "deezerUrl": "https://www.deezer.com/track/944878",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/101908d4dd24a98784a8c68ff2163ff3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "Bloodless",
+   "artist": "Andrew Bird",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/e/0/50eab29c3e53ddb04a8043ce91d06131.mp3?hdnea=exp=1787252302~acl=/api/1/1/5/0/e/0/50eab29c3e53ddb04a8043ce91d06131.mp3*~data=user_id=0,application_id=42~hmac=0f59290e498755be929bb92e28cd7560624cb9a87174fd9a3469f9b7a9d6072c",
+   "deezerUrl": "https://www.deezer.com/track/649737882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5699f7e8496b38bca2d23503db91e7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  },
+  {
+   "title": "Don’t You Want Me",
+   "artist": "Meshell Ndegeocello",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/f/0/85ffa49acaa0aef94f80e7e6c6ef5d53.mp3?hdnea=exp=1787252301~acl=/api/1/1/8/5/f/0/85ffa49acaa0aef94f80e7e6c6ef5d53.mp3*~data=user_id=0,application_id=42~hmac=edc77c8fb4f2b5b966de164aa3aee8cebb72717ced8ec30484be3168f04f098f",
+   "deezerUrl": "https://www.deezer.com/track/4145054632",
+   "cover": null,
+   "genreSlug": "tucsonindie",
+   "why": "related"
+  }
+ ]
+}

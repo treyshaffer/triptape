@@ -1,0 +1,186 @@
+{
+ "citySlug": "manchester",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "So Many Hours",
+   "artist": "K Don",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/d/0/b9da460d0c511b81a78d6ce32ba1be92.mp3?hdnea=exp=1787252604~acl=/api/1/1/b/9/d/0/b9da460d0c511b81a78d6ce32ba1be92.mp3*~data=user_id=0,application_id=42~hmac=314d58e5abc6e9b82300069706292d872f4c610b5ba541f41b1e87656052582b",
+   "deezerUrl": "https://www.deezer.com/track/1458288872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebd2793156770241cb4780a61561122e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Manchester",
+   "artist": "TuneCutter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/8/0/aa8200c3e8ba2d1b9f54a6af59ab4ec3.mp3?hdnea=exp=1787252604~acl=/api/1/1/a/a/8/0/aa8200c3e8ba2d1b9f54a6af59ab4ec3.mp3*~data=user_id=0,application_id=42~hmac=99fdef8e5de79466494644e5ce5865017d483173d22c2ee173b296a8d7264aec",
+   "deezerUrl": "https://www.deezer.com/track/3122986341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/425a94563a2cfd58487ee920ccafa767/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Endings",
+   "artist": "Melissa Manchester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/2/0/862112c13388bc6db7ac6bdda769dfaf.mp3?hdnea=exp=1787252604~acl=/api/1/1/8/6/2/0/862112c13388bc6db7ac6bdda769dfaf.mp3*~data=user_id=0,application_id=42~hmac=6e81591afa5840379efff20567d2232cfd5d4d601e72a91049e4aadb11c0cfcf",
+   "deezerUrl": "https://www.deezer.com/track/15761014",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68f947dda85c1e242d52f6658d0a3eba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterhiphop",
+   "why": "search"
+  },
+  {
+   "title": "W.F.L. (Live at Cities In The Park, Manchester)",
+   "artist": "Happy Mondays",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/d/0/e8d7be335136c0cddce216c359a0433f.mp3?hdnea=exp=1787252604~acl=/api/1/1/e/8/d/0/e8d7be335136c0cddce216c359a0433f.mp3*~data=user_id=0,application_id=42~hmac=a2c613c73cc33c7bcc68824b8057fc01b2c64f3baf97515f0682260e81557379",
+   "deezerUrl": "https://www.deezer.com/track/428806192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ecd7b3f00b3fc0a1e2dbdbb5e8e44fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hip Hop Carousel",
+   "artist": "Boy From Manchester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/2/0/c126129d7f52222c94b55494d26ccb6b.mp3?hdnea=exp=1787252604~acl=/api/1/1/c/1/2/0/c126129d7f52222c94b55494d26ccb6b.mp3*~data=user_id=0,application_id=42~hmac=63c8895604a25fb455a9249ce915dabdd9f7d971aab87c8642358607c80372fb",
+   "deezerUrl": "https://www.deezer.com/track/2637009762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cacc9f2d3f5dc666770dec8b8bb2eb78/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Dreaming with Manchester",
+   "artist": "Pablo Cebrian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/c/0/bece5eab0dbf2e32308ff979fd6dcad6.mp3?hdnea=exp=1787252605~acl=/api/1/1/b/e/c/0/bece5eab0dbf2e32308ff979fd6dcad6.mp3*~data=user_id=0,application_id=42~hmac=2e7f0da8d61bfeeca6f5fe5c76e93628ec5882b2b02f74f64f5f58cc5629a6f2",
+   "deezerUrl": "https://www.deezer.com/track/3269277211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3563cc25899f26b32a7edd4d4562f3c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterindie",
+   "why": "search"
+  },
+  {
+   "title": "The Gold",
+   "artist": "Manchester Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/b/0/5fbfdfc4bc331ebbc67002ae8110ae56.mp3?hdnea=exp=1787252605~acl=/api/1/1/5/f/b/0/5fbfdfc4bc331ebbc67002ae8110ae56.mp3*~data=user_id=0,application_id=42~hmac=a3ee941553da4c86240e4671a9bcc18853c16ac997ba78e42e6d62474f36e150",
+   "deezerUrl": "https://www.deezer.com/track/435820782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca30f21e887d3d253fb869e561f8c399/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterindie",
+   "why": "search"
+  },
+  {
+   "title": "Silent Night",
+   "artist": "Manchester Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/e/0/72ea6bbb0ff805b4998a8ada811056dd.mp3?hdnea=exp=1787252605~acl=/api/1/1/7/2/e/0/72ea6bbb0ff805b4998a8ada811056dd.mp3*~data=user_id=0,application_id=42~hmac=d876236aaddd435842b3b8dab9cdd940b48fcdf730a0db919752395efcc27dbf",
+   "deezerUrl": "https://www.deezer.com/track/3134642381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd0326d0501b3a90d62aa5e8fdff966e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterindie",
+   "why": "search"
+  },
+  {
+   "title": "Manchester",
+   "artist": "Ninjaboy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/d/0/04dad330753672299882a698a60b1724.mp3?hdnea=exp=1787252605~acl=/api/1/1/0/4/d/0/04dad330753672299882a698a60b1724.mp3*~data=user_id=0,application_id=42~hmac=12afbd46b9126b90d1f7055f7e25548416c8046349b26fb968fc33af1cedb8d9",
+   "deezerUrl": "https://www.deezer.com/track/2538204961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a66298132f28d85e5340b9a56717c86/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterindie",
+   "why": "search"
+  },
+  {
+   "title": "Manchester Street",
+   "artist": "Devin Bronson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/8/0/0c8907fc377c6f1c94c5b630a5bde566.mp3?hdnea=exp=1787252605~acl=/api/1/1/0/c/8/0/0c8907fc377c6f1c94c5b630a5bde566.mp3*~data=user_id=0,application_id=42~hmac=8296ca8a6111e73a1afa541fc2f2854e7976f7f4fd8100ea4356c24eefff75ee",
+   "deezerUrl": "https://www.deezer.com/track/972075552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b332cbf634a1d57c8558d9b88e11741/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manchesterindie",
+   "why": "search"
+  },
+  {
+   "title": "Motorhigh",
+   "artist": "Red Rowen And The Madchester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/9/0/0f916e76196902fdcedf2bb22b5af3ee.mp3?hdnea=exp=1787252606~acl=/api/1/1/0/f/9/0/0f916e76196902fdcedf2bb22b5af3ee.mp3*~data=user_id=0,application_id=42~hmac=2388aee4fc2d0eaf7c6d33441a454007c5cca204cc8aae65b88fc00057dd54e2",
+   "deezerUrl": "https://www.deezer.com/track/2723796392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dea3b74d6558eec646fe7fbc169f4eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "madchester",
+   "why": "search"
+  },
+  {
+   "title": "PJ song",
+   "artist": "Red Rowen And The Madchester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/d/0/a5d6e46c14b5327477d5fe09730b0e83.mp3?hdnea=exp=1787252606~acl=/api/1/1/a/5/d/0/a5d6e46c14b5327477d5fe09730b0e83.mp3*~data=user_id=0,application_id=42~hmac=444ada036dbde2482509ed200802da436e6a4bdc193e7cd158b87d32cbe6b4ab",
+   "deezerUrl": "https://www.deezer.com/track/2723796402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dea3b74d6558eec646fe7fbc169f4eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "madchester",
+   "why": "search"
+  },
+  {
+   "title": "Manchester (Madchester Remix)",
+   "artist": "Metro Verlaine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/1/0/b61f1173dd0cc93253fe33546ef9843a.mp3?hdnea=exp=1787252606~acl=/api/1/1/b/6/1/0/b61f1173dd0cc93253fe33546ef9843a.mp3*~data=user_id=0,application_id=42~hmac=e36b14ab0ee9a026e0b55a7825868640e7be2c5a6dcb5fd174d5ec6b31b73cb1",
+   "deezerUrl": "https://www.deezer.com/track/3359982061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf948f92d3daf2aa9b32685d2ed7481c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "madchester",
+   "why": "search"
+  },
+  {
+   "title": "Eu queria ser John Lennon",
+   "artist": "Columbia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/8/0/d785bcf5f6933014c489b23d1870df8d.mp3?hdnea=exp=1787252606~acl=/api/1/1/d/7/8/0/d785bcf5f6933014c489b23d1870df8d.mp3*~data=user_id=0,application_id=42~hmac=020f80fefeca43316405436fe691ab1b7e0c99efdd7d2950bcbe7830fae18f03",
+   "deezerUrl": "https://www.deezer.com/track/11143471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/647b0921c67b2b38c0fd6db546b82a11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britpoprevival",
+   "why": "exemplar"
+  },
+  {
+   "title": "London Weekend Television",
+   "artist": "The Bluetones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/1/0/a214d362c8df29a206210d76c7ca357b.mp3?hdnea=exp=1787252607~acl=/api/1/1/a/2/1/0/a214d362c8df29a206210d76c7ca357b.mp3*~data=user_id=0,application_id=42~hmac=f6b155cd32b50dfb62db9ce32d869d98a8503787ec3047c5eebbbaf583d8d9a1",
+   "deezerUrl": "https://www.deezer.com/track/3947817051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1484bfcd7357e8b1abf61933a850fc4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Từng là tụi mình",
+   "artist": "Khoi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/f/0/71f7da76f977fadf029c8bcd9559d14b.mp3?hdnea=exp=1787252608~acl=/api/1/1/7/1/f/0/71f7da76f977fadf029c8bcd9559d14b.mp3*~data=user_id=0,application_id=42~hmac=00fac8227660692f819680037c53ce6df2e94bd34042c24c577cbddbc39f8c45",
+   "deezerUrl": "https://www.deezer.com/track/3261968251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74ea75e78a8b3ced0f75bd3699064c7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "In My Element",
+   "artist": "The Clause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/1/0/fb10de0000cde296e69b1e52518447fe.mp3?hdnea=exp=1787252609~acl=/api/1/1/f/b/1/0/fb10de0000cde296e69b1e52518447fe.mp3*~data=user_id=0,application_id=42~hmac=5ccbd5807c6ae22231d48d3034cef79b0dfcaae429cc95967410bf9d3ce69672",
+   "deezerUrl": "https://www.deezer.com/track/780594862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/731f50028ad8dd1fcdd7e098765c704c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "englishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sixteen",
+   "artist": "The Clause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/1/0/811604c20adcfe724b6ae3eaf6d0e173.mp3?hdnea=exp=1787252609~acl=/api/1/1/8/1/1/0/811604c20adcfe724b6ae3eaf6d0e173.mp3*~data=user_id=0,application_id=42~hmac=a9d58199ce1598a84cd744d42b6b31011451b3afae5829e67e49d336e1a1f17b",
+   "deezerUrl": "https://www.deezer.com/track/1983686257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e70b1e7869eec168ccd160feb5c46d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "englishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wishing On A Star",
+   "artist": "Paul Weller",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/9/0/5f98818e51fe5c0f7768d291294f92e0.mp3?hdnea=exp=1787252610~acl=/api/1/1/5/f/9/0/5f98818e51fe5c0f7768d291294f92e0.mp3*~data=user_id=0,application_id=42~hmac=164a4f3149d83787538a16f8a55555b0cb6c5bc5b991c541e0f1e62b70d0c7aa",
+   "deezerUrl": "https://www.deezer.com/track/4230808",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7346240b9a03a8e427a0119b55028199/250x250-000000-80-0-0.jpg",
+   "genreSlug": "solowave",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sunflower",
+   "artist": "Paul Weller",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/6/0/896f9365c06ab196235aa698b7f08e22.mp3?hdnea=exp=1787252610~acl=/api/1/1/8/9/6/0/896f9365c06ab196235aa698b7f08e22.mp3*~data=user_id=0,application_id=42~hmac=fee26bea2b83a5f58267e58d73373e28cbf979b94da57eb628671fd67f21526a",
+   "deezerUrl": "https://www.deezer.com/track/927793",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c107af5e1e6058073c95902baba9c6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "solowave",
+   "why": "exemplar"
+  }
+ ]
+}

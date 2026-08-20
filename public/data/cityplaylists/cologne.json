@@ -1,0 +1,186 @@
+{
+ "citySlug": "cologne",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Oben unten (Party Edit)",
+   "artist": "Räuber",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/c/0/c6c82268da6bc41efeb9cc4e51d5cf01.mp3?hdnea=exp=1787252494~acl=/api/1/1/c/6/c/0/c6c82268da6bc41efeb9cc4e51d5cf01.mp3*~data=user_id=0,application_id=42~hmac=c3a38526af16798176f5762f369f915770e9f04df12016615b88c6ee58695658",
+   "deezerUrl": "https://www.deezer.com/track/2970839991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30c66b45649ff84e3e6e7c26012190b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kolschekarneval",
+   "why": "exemplar"
+  },
+  {
+   "title": "Colonia",
+   "artist": "Räuber",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/7/0/ce725fddec731394b6df320de3bc092e.mp3?hdnea=exp=1787252494~acl=/api/1/1/c/e/7/0/ce725fddec731394b6df320de3bc092e.mp3*~data=user_id=0,application_id=42~hmac=6eeaf4675732ab66d4d8f9efa2dab783d4e374d7201fbf877bdf5e4a39cf1750",
+   "deezerUrl": "https://www.deezer.com/track/2471817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d36925b1dea8ca41afcfe333dd7180c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kolschekarneval",
+   "why": "exemplar"
+  },
+  {
+   "title": "Superjeilezick - Original Version (- Original Version)",
+   "artist": "Brings",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/e/0/a9e2aac2230e0b8ec23d096f49e9652e.mp3?hdnea=exp=1787252494~acl=/api/1/1/a/9/e/0/a9e2aac2230e0b8ec23d096f49e9652e.mp3*~data=user_id=0,application_id=42~hmac=234ce6635fe4e2719074028bd54b0f576b62b90ef1347239e5c665bbbaa76ce2",
+   "deezerUrl": "https://www.deezer.com/track/2809924",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae05eaccdbaf989799cdb90d79158d38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kolschekarneval",
+   "why": "related"
+  },
+  {
+   "title": "Stand Up for the Champions",
+   "artist": "Right Said Fred",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/e/0/91ee006a82103a4eed78dcba700b5698.mp3?hdnea=exp=1787252494~acl=/api/1/1/9/1/e/0/91ee006a82103a4eed78dcba700b5698.mp3*~data=user_id=0,application_id=42~hmac=45265666088f456e92e339e375c37465b16cfcba60ce8dd161260a7d4f453705",
+   "deezerUrl": "https://www.deezer.com/track/2120015127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8dfc44c8088ad5f7ef13728d4517508/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kolschekarneval",
+   "why": "related"
+  },
+  {
+   "title": "Control",
+   "artist": "COLOR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36ff9c85284ca092d511dcd5fb712cca.mp3?hdnea=exp=1787252495~acl=/api/1/1/3/6/f/0/36ff9c85284ca092d511dcd5fb712cca.mp3*~data=user_id=0,application_id=42~hmac=0f535de8e2324e20297d7284eba00b7fb2b01201c38a88486e7bab02fe4a8463",
+   "deezerUrl": "https://www.deezer.com/track/990859802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cceb7de2882251fe2d9b4565314fc422/250x250-000000-80-0-0.jpg",
+   "genreSlug": "karneval",
+   "why": "exemplar"
+  },
+  {
+   "title": "Karneval",
+   "artist": "TheSights",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/8/0/488e59514c0efedff82c1147a4b100ca.mp3?hdnea=exp=1787252495~acl=/api/1/1/4/8/8/0/488e59514c0efedff82c1147a4b100ca.mp3*~data=user_id=0,application_id=42~hmac=bbd757483ae9951b88215b5bdb3c4075eb66d2e7c6a18c04b51d3a9476776050",
+   "deezerUrl": "https://www.deezer.com/track/3211606631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c82855b2f3c0445f8ab8ceb83bd65f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "karneval",
+   "why": "search"
+  },
+  {
+   "title": "Karneval II",
+   "artist": "Sajfer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/a/0/a9a80b36c06bdc9ff4e5136365056805.mp3?hdnea=exp=1787252495~acl=/api/1/1/a/9/a/0/a9a80b36c06bdc9ff4e5136365056805.mp3*~data=user_id=0,application_id=42~hmac=722e1b8c8261468c9669956813e527ce859f1c6811af840bdbaf05af516a712e",
+   "deezerUrl": "https://www.deezer.com/track/2303557995",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ac59a74c358bb0936f01a989b85ad82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "karneval",
+   "why": "search"
+  },
+  {
+   "title": "Karneval 3",
+   "artist": "Sajfer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/f/0/d3f3d28a8801b5b7b904e4474fb370ef.mp3?hdnea=exp=1787252495~acl=/api/1/1/d/3/f/0/d3f3d28a8801b5b7b904e4474fb370ef.mp3*~data=user_id=0,application_id=42~hmac=400390a7b932498b06a388382b400bb414f64c7420b35af3ce1053862b473869",
+   "deezerUrl": "https://www.deezer.com/track/3497171581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/781883365e59ba840fc6990432103c7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "karneval",
+   "why": "search"
+  },
+  {
+   "title": "The International Loner",
+   "artist": "The Modernist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/a/0/6face9331baea5737fa51ab274b64adc.mp3?hdnea=exp=1787252496~acl=/api/1/1/6/f/a/0/6face9331baea5737fa51ab274b64adc.mp3*~data=user_id=0,application_id=42~hmac=10dd719f51983c8291b75be3fd899c3babe7e340002e344a95499e418ed614b4",
+   "deezerUrl": "https://www.deezer.com/track/79789082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7877630c3043288aa7f8e9cc0d78aa4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cologneelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kapox Graphén",
+   "artist": "Robag Wruhme",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/c/0/4cc081a6acc4f36ef01ae7432e4ff69a.mp3?hdnea=exp=1787252496~acl=/api/1/1/4/c/c/0/4cc081a6acc4f36ef01ae7432e4ff69a.mp3*~data=user_id=0,application_id=42~hmac=86e131ef2141c5f17553182e316269f31cbd2ae252ed963ab639613bf88368fd",
+   "deezerUrl": "https://www.deezer.com/track/2212024547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/146976f9cd48efee4d07177e5b19ba63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cologneelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Unknown (Dixon Mix)",
+   "artist": "Saschienne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/4/0/1148b8557079a892733eeb8e9dd149ae.mp3?hdnea=exp=1787252496~acl=/api/1/1/1/1/4/0/1148b8557079a892733eeb8e9dd149ae.mp3*~data=user_id=0,application_id=42~hmac=58ac1490c7e94060581a09266da0ec476c291730aaa606ec0dcdc2d7d43b6301",
+   "deezerUrl": "https://www.deezer.com/track/71301808",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e64caaf209f43441f8c710e543dace1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cologneelectronic",
+   "why": "related"
+  },
+  {
+   "title": "CHOCOLAT CHIP",
+   "artist": "Médéric Collignon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/9/0/c59cca5d355f195ee58b3ee46e0d3740.mp3?hdnea=exp=1787252497~acl=/api/1/1/c/5/9/0/c59cca5d355f195ee58b3ee46e0d3740.mp3*~data=user_id=0,application_id=42~hmac=fac4cc7e170a2fc3b48d7f2a35ff83bd46b815971bb6a0c528a29f7df7859f6b",
+   "deezerUrl": "https://www.deezer.com/track/4053223911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edca00b8add16a605cd845ba206241f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colognehiphop",
+   "why": "search"
+  },
+  {
+   "title": "HIGH SPEED CHASE",
+   "artist": "Médéric Collignon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/d/0/3cd0cfb5339562cc326adaaf8982e5c1.mp3?hdnea=exp=1787252497~acl=/api/1/1/3/c/d/0/3cd0cfb5339562cc326adaaf8982e5c1.mp3*~data=user_id=0,application_id=42~hmac=fdf79164e006bb11b0d750b7417cf870f4111b4e71113466bd22ac4b22d6d78e",
+   "deezerUrl": "https://www.deezer.com/track/4053223931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edca00b8add16a605cd845ba206241f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colognehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hold Me Tight",
+   "artist": "Colline Hill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/a/0/2cacee69b5b24104eb52e8a6a85f09be.mp3?hdnea=exp=1787252497~acl=/api/1/1/2/c/a/0/2cacee69b5b24104eb52e8a6a85f09be.mp3*~data=user_id=0,application_id=42~hmac=38b175f94216aed91de6cc1c923f4f36fe8b40e484d4b70c2496b7f436c5d2bd",
+   "deezerUrl": "https://www.deezer.com/track/920187332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4718e12b1642b595687bafbf2ffe82bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colognehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Meine Kneipe",
+   "artist": "Von Wegen Lisbeth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/7/0/6a747a06198ddf90ccdb27f8042bf386.mp3?hdnea=exp=1787252498~acl=/api/1/1/6/a/7/0/6a747a06198ddf90ccdb27f8042bf386.mp3*~data=user_id=0,application_id=42~hmac=e9c554a22993d5cde828ef25a54b455f3705283cecba9ff9a74d15847dcfbe87",
+   "deezerUrl": "https://www.deezer.com/track/128548139",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cologneindie",
+   "why": "related"
+  },
+  {
+   "title": "Wenn du tanzt",
+   "artist": "Von Wegen Lisbeth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/c/0/d1cdd15f1578affb101fd274bae3d4b8.mp3?hdnea=exp=1787252498~acl=/api/1/1/d/1/c/0/d1cdd15f1578affb101fd274bae3d4b8.mp3*~data=user_id=0,application_id=42~hmac=efac09ff5c0b89c1462e3952e2e648bab176fa93b03c4504e39b7c72ad67e9f9",
+   "deezerUrl": "https://www.deezer.com/track/128548159",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/661c8fb58a9c560750551f85ec5ca57c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cologneindie",
+   "why": "related"
+  },
+  {
+   "title": "Arcadia (The Modernist Mix)",
+   "artist": "Triola",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/b/0/56b51e1a48f9ee4261a4369f80c8b57e.mp3?hdnea=exp=1787252499~acl=/api/1/1/5/6/b/0/56b51e1a48f9ee4261a4369f80c8b57e.mp3*~data=user_id=0,application_id=42~hmac=ab5b1d217c213d1c9b46f592feac817fd01fda4811aecfe54f80605537553454",
+   "deezerUrl": "https://www.deezer.com/track/3552092601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61941d1a5c7bb6cf92a34965c72310b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popambient",
+   "why": "exemplar"
+  },
+  {
+   "title": "Playstation #2",
+   "artist": "I-F",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/f/0/30feb6569a27dc3e6e13edb671cd3898.mp3?hdnea=exp=1787252500~acl=/api/1/1/3/0/f/0/30feb6569a27dc3e6e13edb671cd3898.mp3*~data=user_id=0,application_id=42~hmac=d31728d4f0318d61936547d487444fc9eb7615ba5c9bfbc40d1a231e19db1d7e",
+   "deezerUrl": "https://www.deezer.com/track/975298392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82a42f78acb46b4d65bc1170a7fa66b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popambient",
+   "why": "related"
+  },
+  {
+   "title": "Bierpolizei",
+   "artist": "Sabbotage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/a/0/7da4d5a3c87b71f8dc191aaf44a1584e.mp3?hdnea=exp=1787252500~acl=/api/1/1/7/d/a/0/7da4d5a3c87b71f8dc191aaf44a1584e.mp3*~data=user_id=0,application_id=42~hmac=20b95e5efd9fe4e8e341a2fb8b84b6f62d8fd15f320b32a0ea6b3c7045cfebb7",
+   "deezerUrl": "https://www.deezer.com/track/1852079937",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08662aae04a5a888639dfbbb8ae0705d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "partyschlager",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hellcat",
+   "artist": "Zombie Cats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/0/0/b107211b3e7277b0e8d9039d529878ef.mp3?hdnea=exp=1787252502~acl=/api/1/1/b/1/0/0/b107211b3e7277b0e8d9039d529878ef.mp3*~data=user_id=0,application_id=42~hmac=173b3769ce707350d3e95db191398996c83f6e6040d1e065a717472ab49e8db9",
+   "deezerUrl": "https://www.deezer.com/track/3295716191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db841d81e690052300357c418c9dcd0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germandnb",
+   "why": "exemplar"
+  }
+ ]
+}

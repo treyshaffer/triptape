@@ -1,0 +1,186 @@
+{
+ "citySlug": "capetown",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Know Your Bones",
+   "artist": "aKING",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/4/0/1f4bf58d0201590ebbb9f8d99b1dab5e.mp3?hdnea=exp=1787252588~acl=/api/1/1/1/f/4/0/1f4bf58d0201590ebbb9f8d99b1dab5e.mp3*~data=user_id=0,application_id=42~hmac=91310e578f30383834800b12b7f965009e6dd857391983ad000d578aa6a9b61e",
+   "deezerUrl": "https://www.deezer.com/track/4367469",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81eeff5ac9cf01e18a9a390acb39222d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "capetownindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "All Over",
+   "artist": "aKING",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/5/0/f652210b2418c753fca6cf1724be07a8.mp3?hdnea=exp=1787252588~acl=/api/1/1/f/6/5/0/f652210b2418c753fca6cf1724be07a8.mp3*~data=user_id=0,application_id=42~hmac=67f118fd87ab9cec970ca162ea2fb42768755c0dd0c947bfa88c0ba0370fca59",
+   "deezerUrl": "https://www.deezer.com/track/101154546",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7ae50aef0a06ed0ee34a050710d7342/250x250-000000-80-0-0.jpg",
+   "genreSlug": "capetownindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "We Were Just Having Fun",
+   "artist": "The Parlotones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/7/0/f171d9b20c82cea2c626d1eceb456335.mp3?hdnea=exp=1787252588~acl=/api/1/1/f/1/7/0/f171d9b20c82cea2c626d1eceb456335.mp3*~data=user_id=0,application_id=42~hmac=8d2d989cf498e6d500505d4b80a37bbf4bb620015186194e189b3d2882d57740",
+   "deezerUrl": "https://www.deezer.com/track/125086436",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71f274b0c4c37104d293392c9d46bf9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "capetownindie",
+   "why": "related"
+  },
+  {
+   "title": "Life Design",
+   "artist": "The Parlotones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/5/0/db55edfc4abfc9530c759f4c60ad5792.mp3?hdnea=exp=1787252588~acl=/api/1/1/d/b/5/0/db55edfc4abfc9530c759f4c60ad5792.mp3*~data=user_id=0,application_id=42~hmac=6d3f6f1794e90e2d1538bc4901434aed66f1698f3a3d592d0cc3966e01499538",
+   "deezerUrl": "https://www.deezer.com/track/1778953387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/392b18d219d462df39e2a3cf3cec0d90/250x250-000000-80-0-0.jpg",
+   "genreSlug": "capetownindie",
+   "why": "related"
+  },
+  {
+   "title": "Cock Rock",
+   "artist": "HappyFourTwenty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/e/0/1be11ba8ece2374e52f1532e8f6c21fd.mp3?hdnea=exp=1787252589~acl=/api/1/1/1/b/e/0/1be11ba8ece2374e52f1532e8f6c21fd.mp3*~data=user_id=0,application_id=42~hmac=0d704096eca390ccb9a96b9c8bf829fc3bdab6708837b16e91ed64a10e3812b3",
+   "deezerUrl": "https://www.deezer.com/track/1097860142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3640ad01beb25d13fe159528426c3236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanalternative",
+   "why": "search"
+  },
+  {
+   "title": "Taking a Ride",
+   "artist": "Rubber Soul",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/d/0/77d9b221cde975a46f4039a942da70a2.mp3?hdnea=exp=1787252589~acl=/api/1/1/7/7/d/0/77d9b221cde975a46f4039a942da70a2.mp3*~data=user_id=0,application_id=42~hmac=7de5cc85aa39b9765ba42444e6561739cb249683ee520a9e66ecb45e5528afb1",
+   "deezerUrl": "https://www.deezer.com/track/1097860212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3640ad01beb25d13fe159528426c3236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanalternative",
+   "why": "search"
+  },
+  {
+   "title": "Rock and Roll Model Cliche",
+   "artist": "HappyFourTwenty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/6/0/f769e1c8befba8f4df9624e5feeaa460.mp3?hdnea=exp=1787252589~acl=/api/1/1/f/7/6/0/f769e1c8befba8f4df9624e5feeaa460.mp3*~data=user_id=0,application_id=42~hmac=7449fda9e7cd537c070c977d2a1b0e4181a5e1c32941dee6d9a0b7ab4634fe5d",
+   "deezerUrl": "https://www.deezer.com/track/1097860132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3640ad01beb25d13fe159528426c3236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanalternative",
+   "why": "search"
+  },
+  {
+   "title": "Be (Atjazz & Jullian Gomes Remix)",
+   "artist": "Zaki Ibrahim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/9/0/ae97fd84982cf54fb8a1906e8c1dac7f.mp3?hdnea=exp=1787252590~acl=/api/1/1/a/e/9/0/ae97fd84982cf54fb8a1906e8c1dac7f.mp3*~data=user_id=0,application_id=42~hmac=1bad7c028c10bd0966d012585139290079c970268736f79ce8c5f8c153b733b4",
+   "deezerUrl": "https://www.deezer.com/track/486233212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22c4fafdb9b39d0b3ddc46dec818c590/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Keep It Jozi",
+   "artist": "Kid Fonque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/4/0/5b48b6409de60279012435ae49014126.mp3?hdnea=exp=1787252590~acl=/api/1/1/5/b/4/0/5b48b6409de60279012435ae49014126.mp3*~data=user_id=0,application_id=42~hmac=116d116b53b3233be6874fea523f2ac562e7f3b5d5ca44493b5078b4475747ec",
+   "deezerUrl": "https://www.deezer.com/track/1279073612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2880a648fd7f5e6c642eecddbafa0c2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "In Love (feat. Sio) (Thorne Miller Remix)",
+   "artist": "Kid Fonque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/9/0/9e91a9caefb968b4ebdd538306e9abc4.mp3?hdnea=exp=1787252590~acl=/api/1/1/9/e/9/0/9e91a9caefb968b4ebdd538306e9abc4.mp3*~data=user_id=0,application_id=42~hmac=3d83ca435ddd48b35cc2247c707692fb06e4ea8a3385ca20bd4ff6dc808f7927",
+   "deezerUrl": "https://www.deezer.com/track/1482088382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c72de1646cedc5397ea34aa4887b3ed3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Arm Yourself",
+   "artist": "Zebra & Giraffe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/f/0/dff86a297e9d9a6979da539133f96f57.mp3?hdnea=exp=1787252591~acl=/api/1/1/d/f/f/0/dff86a297e9d9a6979da539133f96f57.mp3*~data=user_id=0,application_id=42~hmac=55fe2e65496c48c0b901da447ac014dee05abbabb5b15f8bdf4533523fbe011e",
+   "deezerUrl": "https://www.deezer.com/track/108501624",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25f56077fd9ecf0fb9b0369aabe9c27f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Knife",
+   "artist": "Zebra & Giraffe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/7/0/be75cb63abed3eb7947cc9db9f40c267.mp3?hdnea=exp=1787252591~acl=/api/1/1/b/e/7/0/be75cb63abed3eb7947cc9db9f40c267.mp3*~data=user_id=0,application_id=42~hmac=e6a3676cf01d815b950651159258151984bb37b1a28e6a9d373096da037e6794",
+   "deezerUrl": "https://www.deezer.com/track/108501620",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25f56077fd9ecf0fb9b0369aabe9c27f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Speed of Light",
+   "artist": "Jesse Clegg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/6/0/536cc3ac2c16f83bcabd75dfc4d70a2a.mp3?hdnea=exp=1787252591~acl=/api/1/1/5/3/6/0/536cc3ac2c16f83bcabd75dfc4d70a2a.mp3*~data=user_id=0,application_id=42~hmac=7fca9a7b42f1708822d8efa10869dbfa45b56a8080d5888dcc046b36e5727748",
+   "deezerUrl": "https://www.deezer.com/track/1110865412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43bd4b45b23bcd0ca44f1344d7824190/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrock",
+   "why": "related"
+  },
+  {
+   "title": "Boerevry",
+   "artist": "Lianie May",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/1/0/f814ecb7ea97f84e32603662f9e78038.mp3?hdnea=exp=1787252592~acl=/api/1/1/f/8/1/0/f814ecb7ea97f84e32603662f9e78038.mp3*~data=user_id=0,application_id=42~hmac=f20f3dc1570e84696ad37ca6200792cb14f72cffde7ce7d16c602ad090cc87d3",
+   "deezerUrl": "https://www.deezer.com/track/1551530342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2b4903683c0443c6d1ad19287b1cbbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrikaans",
+   "why": "exemplar"
+  },
+  {
+   "title": "Met My Hele Hart",
+   "artist": "Lianie May",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/6/0/0663ba8fdaa44c10da2b8af2d3161183.mp3?hdnea=exp=1787252592~acl=/api/1/1/0/6/6/0/0663ba8fdaa44c10da2b8af2d3161183.mp3*~data=user_id=0,application_id=42~hmac=f7c907a304e43f72de1d1dbaeb51c46fc6ade331ec168a4d31116a2713f346d8",
+   "deezerUrl": "https://www.deezer.com/track/407129682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d46fca438dabc1b0501a364dfdcc8b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrikaans",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kopskud Medley",
+   "artist": "Elandré",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/c/0/eec60b6c0b192fb7254d36d65205a265.mp3?hdnea=exp=1787252592~acl=/api/1/1/e/e/c/0/eec60b6c0b192fb7254d36d65205a265.mp3*~data=user_id=0,application_id=42~hmac=5eb864e4cddce73fdfe54b751a416e15c11b4fc201af45d3dce55c46c68bbba3",
+   "deezerUrl": "https://www.deezer.com/track/693867172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa14147cb00ade90d9bb7723f0abd424/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrikaans",
+   "why": "exemplar"
+  },
+  {
+   "title": "Break up Season",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/8/0/de8088b68b703d0c9e7c608b01e8cf5e.mp3?hdnea=exp=1787252357~acl=/api/1/1/d/e/8/0/de8088b68b703d0c9e7c608b01e8cf5e.mp3*~data=user_id=0,application_id=42~hmac=da6e45c4fa8948317f0ec4d34215d2f5f5cfab95377e5bf241aacf608bac3764",
+   "deezerUrl": "https://www.deezer.com/track/3480259501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bare Minimum",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/8/0/cc8cf33fd830acf92fbf53ab36939d7e.mp3?hdnea=exp=1787252357~acl=/api/1/1/c/c/8/0/cc8cf33fd830acf92fbf53ab36939d7e.mp3*~data=user_id=0,application_id=42~hmac=71276d09a39d3eef7c9d06d686516619b9a004cfc9f859daa332080d1700f4de",
+   "deezerUrl": "https://www.deezer.com/track/3480259521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Africa",
+   "artist": "Wonderboom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/7/0/be7cca472cba81c3bde24c4872122900.mp3?hdnea=exp=1787252593~acl=/api/1/1/b/e/7/0/be7cca472cba81c3bde24c4872122900.mp3*~data=user_id=0,application_id=42~hmac=b27e3326b85eeb1a1c2cd453be9eeb1e232a173eeb1dfe5478e7468b90f5fef8",
+   "deezerUrl": "https://www.deezer.com/track/63067749",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a632cfeee4d0dba8003d84b2ca330ac0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "africanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "How Will I Know",
+   "artist": "Euphonik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/b/0/39be3b4bf7832f47155884f41ef0b8a8.mp3?hdnea=exp=1787252355~acl=/api/1/1/3/9/b/0/39be3b4bf7832f47155884f41ef0b8a8.mp3*~data=user_id=0,application_id=42~hmac=479b07b97e86c0da0aee30747b717a08ee071c9b9b7d0a49ff97b6a0836b1fa7",
+   "deezerUrl": "https://www.deezer.com/track/497482612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7371039535c2b675c7ab68357803b879/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpopdance",
+   "why": "exemplar"
+  }
+ ]
+}

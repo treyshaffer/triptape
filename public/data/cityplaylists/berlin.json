@@ -57,29 +57,29 @@
    "why": "exemplar"
   },
   {
-   "title": "Wildfang (Mollono.Bass Remix)",
-   "artist": "Oliver Schories",
-   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/f/0/4cfce9afff7f3a87fd2a2000259af501.mp3?hdnea=exp=1787251925~acl=/api/1/1/4/c/f/0/4cfce9afff7f3a87fd2a2000259af501.mp3*~data=user_id=0,application_id=42~hmac=9066a0de2d10e7723bfb1095f0f81de3fe104d5aa78ee2f78b537b5e9fe88498",
-   "deezerUrl": "https://www.deezer.com/track/17162672",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/caa4494cfe9fb3f5929ede8a371b98b0/250x250-000000-80-0-0.jpg",
-   "genreSlug": "deepeurohouse",
-   "why": "exemplar"
-  },
-  {
-   "title": "Linx (Original Mix)",
-   "artist": "Oliver Schories",
-   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/5/0/29539122c86765f6f4e5c45b3994e38d.mp3?hdnea=exp=1787251925~acl=/api/1/1/2/9/5/0/29539122c86765f6f4e5c45b3994e38d.mp3*~data=user_id=0,application_id=42~hmac=48b44ceb51546382ff004580d0eaff9b84eff94f786b19ab93df2a6eaf1ff1b0",
-   "deezerUrl": "https://www.deezer.com/track/2375448905",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1b2f4d7993ee9866589127c68889a0e8/250x250-000000-80-0-0.jpg",
-   "genreSlug": "deepeurohouse",
-   "why": "exemplar"
-  },
-  {
    "title": "Infinidad",
    "artist": "Solee",
    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/6/0/f467b9bf7c39e396f6f16ca13efe0055.mp3?hdnea=exp=1787251926~acl=/api/1/1/f/4/6/0/f467b9bf7c39e396f6f16ca13efe0055.mp3*~data=user_id=0,application_id=42~hmac=54877466b2c35cdcdcc79f8a64540eb4053f41a4fcc5422a63d0ff70887b1d0f",
    "deezerUrl": "https://www.deezer.com/track/411105592",
    "cover": "https://cdn-images.dzcdn.net/images/cover/195ad699b1c2ba5f773633cb47ae0798/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepeurohouse",
+   "why": "related"
+  },
+  {
+   "title": "Phoenix (Unique Repeat Remix)",
+   "artist": "Solee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/4/0/124cd8821ca058151f5fcdb210c149b7.mp3?hdnea=exp=1787251926~acl=/api/1/1/1/2/4/0/124cd8821ca058151f5fcdb210c149b7.mp3*~data=user_id=0,application_id=42~hmac=8ccf2b31ba7af47db563c3704fc94a453566d57e1d2b78d28f507d061924ac9c",
+   "deezerUrl": "https://www.deezer.com/track/94200478",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c645a0e529f69cd741f16def1b964bf6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepeurohouse",
+   "why": "related"
+  },
+  {
+   "title": "Vela",
+   "artist": "Sascha Braemer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/f/0/eef4dd7a2df41e4244a13d31f47cd75e.mp3?hdnea=exp=1787251926~acl=/api/1/1/e/e/f/0/eef4dd7a2df41e4244a13d31f47cd75e.mp3*~data=user_id=0,application_id=42~hmac=9c185e4b575116d1f111a419c98b987f680716e33e7376e171f4406760bf9620",
+   "deezerUrl": "https://www.deezer.com/track/775227092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f29761a9752a5c66991f056a8157864/250x250-000000-80-0-0.jpg",
    "genreSlug": "deepeurohouse",
    "why": "related"
   },
@@ -120,11 +120,11 @@
    "why": "exemplar"
   },
   {
-   "title": "ME & YOU",
-   "artist": "FOURTY",
-   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/5/0/ee5f7cc30bce628fa1fc033757f0ccff.mp3?hdnea=exp=1787251929~acl=/api/1/1/e/e/5/0/ee5f7cc30bce628fa1fc033757f0ccff.mp3*~data=user_id=0,application_id=42~hmac=4a6385749e361bdf93bac9fb66afa9a88c2018d220567d8491fd2ac60e991c6a",
-   "deezerUrl": "https://www.deezer.com/track/4192501032",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b30b19657f28193dd24a1300d5492eec/250x250-000000-80-0-0.jpg",
+   "title": "Was ich mach",
+   "artist": "Vega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/5/0/6b5d46d823a9efee9847c50cac93079b.mp3?hdnea=exp=1787251929~acl=/api/1/1/6/b/5/0/6b5d46d823a9efee9847c50cac93079b.mp3*~data=user_id=0,application_id=42~hmac=79ae68af4a1c7bc2bbf8f473cbbd65e595df14cb2eccbe3895e2ed43c1296fc4",
+   "deezerUrl": "https://www.deezer.com/track/3546226341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2b0b71a5f2f8c669142fcc299a21ed0/250x250-000000-80-0-0.jpg",
    "genreSlug": "germanrb",
    "why": "related"
   },

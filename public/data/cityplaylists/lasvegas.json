@@ -1,0 +1,186 @@
+{
+ "citySlug": "lasvegas",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Televisions",
+   "artist": "Current Joys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/7/0/dc780a6c05481004f24f236d7a01b71a.mp3?hdnea=exp=1787253110~acl=/api/1/1/d/c/7/0/dc780a6c05481004f24f236d7a01b71a.mp3*~data=user_id=0,application_id=42~hmac=8b0b64fa17a63ab4b96c5e5439e5eff848b7b137c419edebacd08e99423757d7",
+   "deezerUrl": "https://www.deezer.com/track/3239916691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc849617fd8100943a2e91c54208decb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "Shutting You Out",
+   "artist": "The Rare Occasions",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/c/0/d5cc407776f6eaf4dd8f4a996d244cea.mp3?hdnea=exp=1787253109~acl=/api/1/1/d/5/c/0/d5cc407776f6eaf4dd8f4a996d244cea.mp3*~data=user_id=0,application_id=42~hmac=2915c6dcfeb3f9d88a8f88d443125513070db1e187bafc3bf321700c9a97d1fa",
+   "deezerUrl": "https://www.deezer.com/track/494367682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ea2c6a3acec841899cb46553c7d2d74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "Notion",
+   "artist": "The Rare Occasions",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/f/0/6cfecd65caca089592dba5e21c991f90.mp3?hdnea=exp=1787253109~acl=/api/1/1/6/c/f/0/6cfecd65caca089592dba5e21c991f90.mp3*~data=user_id=0,application_id=42~hmac=ba17bac045715ceef0ee7565dca15b072544ce1f346d018b76f68b9acaa5b41e",
+   "deezerUrl": "https://www.deezer.com/track/1572200162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44310c327169b1ca1958529ffdd37f38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "Symphonia IX",
+   "artist": "Current Joys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/f/0/39f224e575194f327716227794d62443.mp3?hdnea=exp=1787253110~acl=/api/1/1/3/9/f/0/39f224e575194f327716227794d62443.mp3*~data=user_id=0,application_id=42~hmac=ff522923ab74475d1c710a2b4c5cbaa9241b7963b1e7450da49a011fdc08b8a0",
+   "deezerUrl": "https://www.deezer.com/track/3239916741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc849617fd8100943a2e91c54208decb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "Chora Todo Mundo",
+   "artist": "Matheus Vargas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/e/0/bee51a4dd896a6916aba6cfaeeb1b656.mp3?hdnea=exp=1787253110~acl=/api/1/1/b/e/e/0/bee51a4dd896a6916aba6cfaeeb1b656.mp3*~data=user_id=0,application_id=42~hmac=97f9ab0ec4b62eb59395ab69b40383280f0afaf2a581df94de9adbb8538acfe6",
+   "deezerUrl": "https://www.deezer.com/track/3985000461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80d71465703dda06d517fa28e609ab72/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Força do Rapé",
+   "artist": "Vegas (Brazil)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/d/0/0dde1db417ec225403647b60b2f5d3fc.mp3?hdnea=exp=1787253110~acl=/api/1/1/0/d/d/0/0dde1db417ec225403647b60b2f5d3fc.mp3*~data=user_id=0,application_id=42~hmac=e14cef6129b2eff9e5130ef35a6cd0e43a8fa9fa5ee4f50d9c10a0c9e9813a9d",
+   "deezerUrl": "https://www.deezer.com/track/2584341342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2ff6ace0daa7b16e191450661726a3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Las Vegas Tango",
+   "artist": "Gil Evans",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/2/0/6a237ec2b60db2356f0c0a0c4dd3d8f2.mp3?hdnea=exp=1787253110~acl=/api/1/1/6/a/2/0/6a237ec2b60db2356f0c0a0c4dd3d8f2.mp3*~data=user_id=0,application_id=42~hmac=c63ac4deb0bf93b843349946a02747275765fe25ae848ed0bcf7e71db812fe4e",
+   "deezerUrl": "https://www.deezer.com/track/609309042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f010e4191e221f5e6a120e5477d7e2e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Vegas",
+   "artist": "Andrea Perry",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/6/0/1a6121aa5b1c0fbfd615002012e27223.mp3?hdnea=exp=1787253110~acl=/api/1/1/1/a/6/0/1a6121aa5b1c0fbfd615002012e27223.mp3*~data=user_id=0,application_id=42~hmac=dbd39dd1768777a48b534ef96927eba37c3315646056bb2d3ed97d02e4a49600",
+   "deezerUrl": "https://www.deezer.com/track/781391162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ff616e292fa298cf3239c566967e0f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Esta Pena Mia",
+   "artist": "Juan Fernando Velasco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/8/0/4c8ae72acf615186364ce223ff170e3d.mp3?hdnea=exp=1787253110~acl=/api/1/1/4/c/8/0/4c8ae72acf615186364ce223ff170e3d.mp3*~data=user_id=0,application_id=42~hmac=0295d11ab8ac0af212e8e25b8db6caeb10ed036bd460422df38fe987553953dd",
+   "deezerUrl": "https://www.deezer.com/track/548807382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bda83db83a02d4ac0abc131c9eed8513/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Las Velas Encendidas",
+   "artist": "La Sonora Dinamita De Lucho Argain Y Xiu Garcia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/8/0/f48cf52563f9436f12a156f82eaf2260.mp3?hdnea=exp=1787253110~acl=/api/1/1/f/4/8/0/f48cf52563f9436f12a156f82eaf2260.mp3*~data=user_id=0,application_id=42~hmac=ce708b9fe0729d93cc217e52681c58e4f0af7965334d72d0aab599fde8ee9958",
+   "deezerUrl": "https://www.deezer.com/track/3205833641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a1d8634aa48dea50d333650f513e5c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "The Maker / Indian Summer (Live)",
+   "artist": "Todd Kerns",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/4/0/7f4f0fa3a0338711b271bda44c475c45.mp3?hdnea=exp=1787253110~acl=/api/1/1/7/f/4/0/7f4f0fa3a0338711b271bda44c475c45.mp3*~data=user_id=0,application_id=42~hmac=5e1735160be902b1f2c5632516fb47f74b390aa736553e926e5a0366857027da",
+   "deezerUrl": "https://www.deezer.com/track/89435813",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2349bc2985929d237c668a53a1586b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Christmas Done Vegas Style",
+   "artist": "Linda Suzanne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/3/0/603eeb74985bdbae6b9140851f208852.mp3?hdnea=exp=1787253110~acl=/api/1/1/6/0/3/0/603eeb74985bdbae6b9140851f208852.mp3*~data=user_id=0,application_id=42~hmac=824e778e684b296fffd5f5ff87ea726c4a0327f00332c74018b7f7c0a6a66c16",
+   "deezerUrl": "https://www.deezer.com/track/3460980131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/202e95f71de2af2a7d65809c16b06f2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "R.M.M. Ritmo Mundo Musical",
+   "artist": "Ray De La Paz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/5/0/ba53ef0b3d666df162b72a240e72217e.mp3?hdnea=exp=1787253110~acl=/api/1/1/b/a/5/0/ba53ef0b3d666df162b72a240e72217e.mp3*~data=user_id=0,application_id=42~hmac=80125f82412b15c9b6b14b904da809d7e46113f74aca20a885bc8ca5303e7176",
+   "deezerUrl": "https://www.deezer.com/track/25016501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf8316d5b2c75447715bf5b0b336a3c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Indio Maluco",
+   "artist": "Vegas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/e/0/1decf055c31d18984e79127541fcf323.mp3?hdnea=exp=1787253110~acl=/api/1/1/1/d/e/0/1decf055c31d18984e79127541fcf323.mp3*~data=user_id=0,application_id=42~hmac=cb72066b9102aabb8d9714fc69b0d643d8e4996f1cfe5f0ee74a68589de7be2d",
+   "deezerUrl": "https://www.deezer.com/track/883701092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52d1ebe26366c0d33d09ac1867835560/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Giver",
+   "artist": "Keaton Vegades",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/2/0/1622adfd08111be26dec304459f87988.mp3?hdnea=exp=1787253110~acl=/api/1/1/1/6/2/0/1622adfd08111be26dec304459f87988.mp3*~data=user_id=0,application_id=42~hmac=8420ea4a27a69a03865b0312e336740c381d0bac50e825c3e716ca3ddf5c7c03",
+   "deezerUrl": "https://www.deezer.com/track/1806896647",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5ac34a19815974655ddd335fe4cb28e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "search"
+  },
+  {
+   "title": "Heathers",
+   "artist": "Surf Curse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/c/0/52c0b98a4d8bcb22d1ee269d93d957ae.mp3?hdnea=exp=1787253109~acl=/api/1/1/5/2/c/0/52c0b98a4d8bcb22d1ee269d93d957ae.mp3*~data=user_id=0,application_id=42~hmac=b4946e97c887bfba18df81d5d5cf55ee94c34aaa04d50d3887e2524d911aab8d",
+   "deezerUrl": "https://www.deezer.com/track/4056139861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fe9eed449e8ac89a0c525a8c9c3eaf4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Forever Dumb",
+   "artist": "Surf Curse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/3/0/7a3f023972ac276dec8f9a91f6fa055f.mp3?hdnea=exp=1787253109~acl=/api/1/1/7/a/3/0/7a3f023972ac276dec8f9a91f6fa055f.mp3*~data=user_id=0,application_id=42~hmac=45ac6a817e809c0b7b7d692b773b0aecb35993c8eae533f10cc39dcde20752a0",
+   "deezerUrl": "https://www.deezer.com/track/4056124151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c70f0f4e4715534a41a6cb289825f59c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Don't Know How To Love",
+   "artist": "The Drums",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/d/0/e8de5b82b88498c202334678498bb649.mp3?hdnea=exp=1787252845~acl=/api/1/1/e/8/d/0/e8de5b82b88498c202334678498bb649.mp3*~data=user_id=0,application_id=42~hmac=b0aeaaa1e9badba722450ca74554a9368e6bd9d440813e6fad118eb31e291794",
+   "deezerUrl": "https://www.deezer.com/track/13215737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b34ff1dfca011c09e882dbcbc3ba983e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "It Didn't Matter",
+   "artist": "The Drums",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/b/0/53b7f12449adc84b92f56a19f2f2fb17.mp3?hdnea=exp=1787252845~acl=/api/1/1/5/3/b/0/53b7f12449adc84b92f56a19f2f2fb17.mp3*~data=user_id=0,application_id=42~hmac=30ef5a6b067a5b83879720209771bb0c43594372a8616b126f2b45a1e21188d3",
+   "deezerUrl": "https://www.deezer.com/track/4146064752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d11096cf67912b29d2986a4fae73481/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  },
+  {
+   "title": "Backstage Pass",
+   "artist": "Smino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/3/0/0033e711ab775f4031ae46dee1cf4b44.mp3?hdnea=exp=1787252845~acl=/api/1/1/0/0/3/0/0033e711ab775f4031ae46dee1cf4b44.mp3*~data=user_id=0,application_id=42~hmac=ce800ee98f0cee6a5e4f0a806a917e3ed279bc77601d89b7f7ae7bd48ff6d841",
+   "deezerUrl": "https://www.deezer.com/track/1047651422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3eae152deb29ac315dd1889ec66dd300/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vegasindie",
+   "why": "related"
+  }
+ ]
+}

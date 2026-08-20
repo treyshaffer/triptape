@@ -3,15 +3,6 @@
  "seed": 1,
  "tracks": [
   {
-   "title": "TOUCHÉ",
-   "artist": "GIMS",
-   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/2/0/be2423c6335b67b6e335c083c689d46e.mp3?hdnea=exp=1787251897~acl=/api/1/1/b/e/2/0/be2423c6335b67b6e335c083c689d46e.mp3*~data=user_id=0,application_id=42~hmac=e6b48c8e6d527e85bc8077b7927cba45867db91a2a350ef8aeff9cc94227e207",
-   "deezerUrl": "https://www.deezer.com/track/3313936131",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d914d8ce9ac91739230ef533b4f0348d/250x250-000000-80-0-0.jpg",
-   "genreSlug": "rbfrancais",
-   "why": "exemplar"
-  },
-  {
    "title": "Mood",
    "artist": "KeBlack",
    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/c/0/55c94198c278a938fb5773cb32082e4f.mp3?hdnea=exp=1787251897~acl=/api/1/1/5/5/c/0/55c94198c278a938fb5773cb32082e4f.mp3*~data=user_id=0,application_id=42~hmac=7fce1d218fe982683b605c1fb0d65d98585a67aafe9bc84c611d5bfec294f98f",
@@ -25,6 +16,15 @@
    "artist": "Franglish",
    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/4/0/8f4038d425124818534aa3ffbdf1da07.mp3?hdnea=exp=1787251897~acl=/api/1/1/8/f/4/0/8f4038d425124818534aa3ffbdf1da07.mp3*~data=user_id=0,application_id=42~hmac=9c3ef234919f5e73e9ec371d8a81da09cc79b9d9c1dec5c37912ae4060696c5e",
    "deezerUrl": "https://www.deezer.com/track/4087945201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32258a9800388dd5bb7aca88d798674d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rbfrancais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Haut les mains",
+   "artist": "Franglish",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/4/0/8243adbcd7b37659115493fdc4ff28a7.mp3?hdnea=exp=1787251897~acl=/api/1/1/8/2/4/0/8243adbcd7b37659115493fdc4ff28a7.mp3*~data=user_id=0,application_id=42~hmac=4cb1465fefbe913672e60d12815275bd775bda549fc63d552d173af1b811b5e8",
+   "deezerUrl": "https://www.deezer.com/track/4087945191",
    "cover": "https://cdn-images.dzcdn.net/images/cover/32258a9800388dd5bb7aca88d798674d/250x250-000000-80-0-0.jpg",
    "genreSlug": "rbfrancais",
    "why": "exemplar"
@@ -165,20 +165,20 @@
    "why": "search"
   },
   {
-   "title": "Berlioz: Rêverie et Caprice, Op. 8",
-   "artist": "Itzhak Perlman",
-   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/e/0/04e293422c1e348c7e263ace9632e14d.mp3?hdnea=exp=1787251908~acl=/api/1/1/0/4/e/0/04e293422c1e348c7e263ace9632e14d.mp3*~data=user_id=0,application_id=42~hmac=09d1328cc27ae1ebc93b8dcb2b9ce8d2e517eba8b4e7b63e12b30e583079be30",
-   "deezerUrl": "https://www.deezer.com/track/74624105",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f3514b0866bcc9a285dd5bdd202a3576/250x250-000000-80-0-0.jpg",
-   "genreSlug": "frenchorchestra",
-   "why": "exemplar"
-  },
-  {
    "title": "Eugene Onegin, Op. 24, TH.5 / Act 1 : Tchaikovsky: Eugene Onegin, Op. 24, TH.5 / Act 1: \"Slikhali l vi za roschei glas nochnoi\"",
    "artist": "Nuccia Focile",
    "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/2/0/3f27f6f6ed25403a0735b696ace7ffe8.mp3?hdnea=exp=1787251908~acl=/api/1/1/3/f/2/0/3f27f6f6ed25403a0735b696ace7ffe8.mp3*~data=user_id=0,application_id=42~hmac=2bd5b3bbd503e3a7def0f4ecca5260af2aa8d343f0e809ec691afbe659aae7e2",
    "deezerUrl": "https://www.deezer.com/track/66745759",
    "cover": "https://cdn-images.dzcdn.net/images/cover/7c5ef06c6f248aa27d381c6b82445008/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "3 Ballades de François Villon, CD 126 (Version for Voice & Orchestra) : Debussy: 3 Ballades de François Villon, CD 126 (Version for Voice & Orchestra): No. 3, Ballade des femmes de Paris",
+   "artist": "Dietrich Fischer-Dieskau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25c10a6810cc6cbe46804c2a43c3e87d.mp3?hdnea=exp=1787251908~acl=/api/1/1/2/5/c/0/25c10a6810cc6cbe46804c2a43c3e87d.mp3*~data=user_id=0,application_id=42~hmac=14e94e7f9e7f914b1f36195a2fd3038f22645518187bd5de156d83795ba97137",
+   "deezerUrl": "https://www.deezer.com/track/1976674167",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9df1d6af4f65631fe746af2df7b7265b/250x250-000000-80-0-0.jpg",
    "genreSlug": "frenchorchestra",
    "why": "exemplar"
   }

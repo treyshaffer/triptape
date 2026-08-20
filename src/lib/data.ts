@@ -1,3 +1,4 @@
+import { classifySuperGenres } from './superGenres';
 import type { City, CityTape, GenreInfo } from './types';
 
 /** Everything the app needs, loaded once at startup. */
@@ -9,6 +10,8 @@ export interface AppData {
   playlists: Record<string, string>;
   /** city slug -> lat/lon (GeoNames join, see scripts/build-geo.mjs) */
   geo: Record<string, { lat: number; lon: number }>;
+  /** genre slug -> super-genre id (Taste Lens; see src/lib/superGenres.ts) */
+  supers: Record<string, string>;
 }
 
 export function indexData(
@@ -25,6 +28,7 @@ export function indexData(
     genres,
     playlists,
     geo,
+    supers: classifySuperGenres(genres),
   };
 }
 

@@ -1,0 +1,186 @@
+{
+ "citySlug": "liverpool",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Want You So Bad",
+   "artist": "The Vaccines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/8/0/66850c5e42ce60692291c15533b09a0b.mp3?hdnea=exp=1787252868~acl=/api/1/1/6/6/8/0/66850c5e42ce60692291c15533b09a0b.mp3*~data=user_id=0,application_id=42~hmac=5199a3f787803af23b9150dba8c5c36d3edd3f0cdbcb3b31f2fc55245f378238",
+   "deezerUrl": "https://www.deezer.com/track/941187542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ad457e3bc21f51ed7861a0b857d40f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "I Can't Quit",
+   "artist": "The Vaccines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/f/0/3ef2a8a66f68e2f2ac0cdf427dbb4140.mp3?hdnea=exp=1787252868~acl=/api/1/1/3/e/f/0/3ef2a8a66f68e2f2ac0cdf427dbb4140.mp3*~data=user_id=0,application_id=42~hmac=d676074559b2f1265204ad049a7107bd78a64f32c65d20da6dabb13be024f3ca",
+   "deezerUrl": "https://www.deezer.com/track/473800212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85daa3cd36d8d27e5ee307cb31d04652/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "Liverpool!",
+   "artist": "80 Delay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/a/0/0fa24120c90a17dfc4f37b5d9f6ad048.mp3?hdnea=exp=1787252868~acl=/api/1/1/0/f/a/0/0fa24120c90a17dfc4f37b5d9f6ad048.mp3*~data=user_id=0,application_id=42~hmac=386953380d54cd42e30d8d8614d25d6055372bfc383eff67072352865cb50ff6",
+   "deezerUrl": "https://www.deezer.com/track/2282378437",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1042d6cb33bd41a2c9aeb64b3eca5e0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "search"
+  },
+  {
+   "title": "A Tourist Above Liverpool",
+   "artist": "iAMAudio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/4/0/884d220d2c35902ff731cdf33f745e72.mp3?hdnea=exp=1787252868~acl=/api/1/1/8/8/4/0/884d220d2c35902ff731cdf33f745e72.mp3*~data=user_id=0,application_id=42~hmac=169974ba9e2409b48889f244f7d7bff4a47c83fe9b49b317507c93ccc3baca60",
+   "deezerUrl": "https://www.deezer.com/track/3345099071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bea97f0b3aca118eaf5f3882518fe327/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "search"
+  },
+  {
+   "title": "She Moves In Her Own Way (Remastered 2021)",
+   "artist": "The Kooks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/2/0/d22d76561d3bfa146d30b4e8cd326ae6.mp3?hdnea=exp=1787252144~acl=/api/1/1/d/2/2/0/d22d76561d3bfa146d30b4e8cd326ae6.mp3*~data=user_id=0,application_id=42~hmac=63c799037f8449e816dd0b0c2db7e7bdc7a6d684cbd50330cbd9e038b0664af7",
+   "deezerUrl": "https://www.deezer.com/track/1470196312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d052cb6884ccfac9d64faf39f6fb99f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "Always Where I Need To Be",
+   "artist": "The Kooks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/e/0/d4efbc53681511df00527a23759525f4.mp3?hdnea=exp=1787252144~acl=/api/1/1/d/4/e/0/d4efbc53681511df00527a23759525f4.mp3*~data=user_id=0,application_id=42~hmac=d1a602d817851ab9be9bed33b2d883b7b22696acaf749e4205af29595453e38f",
+   "deezerUrl": "https://www.deezer.com/track/3152328",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd1fe91babdf5dd597515d2e0c6d6377/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "Battered & Bruised",
+   "artist": "Circa Waves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/4/0/144ce7542c66631ae266c7c3baae5a3c.mp3?hdnea=exp=1787252867~acl=/api/1/1/1/4/4/0/144ce7542c66631ae266c7c3baae5a3c.mp3*~data=user_id=0,application_id=42~hmac=9af67ebfc340b601e0be7087fe3985a7522898117808f0238c55308ea9d1bc00",
+   "deezerUrl": "https://www.deezer.com/track/794914182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82c633573aad88afe0ca0fc3a31d3b50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Never Going Under",
+   "artist": "Circa Waves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/4/0/9649d47427b3c0b2436d7c8c357ea162.mp3?hdnea=exp=1787252867~acl=/api/1/1/9/6/4/0/9649d47427b3c0b2436d7c8c357ea162.mp3*~data=user_id=0,application_id=42~hmac=c9425c00b38ee6e57c3ab38eb444ec6882c041b369255bded5377fcacb39f938",
+   "deezerUrl": "https://www.deezer.com/track/1902313947",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/923cd452dd0d9a55cca4c92f44e38048/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Greek Tragedy",
+   "artist": "The Wombats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/3/0/ed3f988b64cb6d00afd167be3d26eaa3.mp3?hdnea=exp=1787252145~acl=/api/1/1/e/d/3/0/ed3f988b64cb6d00afd167be3d26eaa3.mp3*~data=user_id=0,application_id=42~hmac=48630c54dad1bf7cb761164a817be031acdf3c7efaccd0b20912805bf423b067",
+   "deezerUrl": "https://www.deezer.com/track/93030064",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bf8cf7b00d5b666bb68b665fd78be38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "Let's Dance to Joy Division",
+   "artist": "The Wombats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/a/0/efa43d02032e34e7609d5e7153b56bb5.mp3?hdnea=exp=1787252145~acl=/api/1/1/e/f/a/0/efa43d02032e34e7609d5e7153b56bb5.mp3*~data=user_id=0,application_id=42~hmac=347dbf5f0dfaae213405a1ad09786f1e1fe7cb966244cd6a767e1acbd61f1855",
+   "deezerUrl": "https://www.deezer.com/track/14609628",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/920ba9a444b9f8fbd85c61ee6a6e0a3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liverpoolindie",
+   "why": "related"
+  },
+  {
+   "title": "Sorrow",
+   "artist": "The Merseybeats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/8/0/dc89695712de339f36b804e10d8f60b4.mp3?hdnea=exp=1787252868~acl=/api/1/1/d/c/8/0/dc89695712de339f36b804e10d8f60b4.mp3*~data=user_id=0,application_id=42~hmac=1790c5387a95a518afb54a3ef18f52b6bc911314f0e05afa2e09da9c5adda292",
+   "deezerUrl": "https://www.deezer.com/track/88724189",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f95480a7d6056650f36e3011a73b01ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "merseybeat",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wishin' and Hopin' (Rerecorded)",
+   "artist": "The Merseybeats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/3/0/5234a0ac87aa516e29e5ab6b747bb405.mp3?hdnea=exp=1787252868~acl=/api/1/1/5/2/3/0/5234a0ac87aa516e29e5ab6b747bb405.mp3*~data=user_id=0,application_id=42~hmac=35a78ba10e91170f7b75d63948342591148a0a34c693e21f4a4aec572919bc78",
+   "deezerUrl": "https://www.deezer.com/track/6059871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/258af62c59bbb0be94a970143aa6f9bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "merseybeat",
+   "why": "exemplar"
+  },
+  {
+   "title": "Runaway (Remastered)",
+   "artist": "Del Shannon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/b/0/fcb38b18db627f88ab2fd6c6cd95a628.mp3?hdnea=exp=1787252869~acl=/api/1/1/f/c/b/0/fcb38b18db627f88ab2fd6c6cd95a628.mp3*~data=user_id=0,application_id=42~hmac=71226f48239eedf23a4c65b83265d2a46ddde57a5161e3884014fddee1a50fe7",
+   "deezerUrl": "https://www.deezer.com/track/494372602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0e8aa4613405f76912311185a6f1eac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "merseybeat",
+   "why": "related"
+  },
+  {
+   "title": "Runaway (Rerecorded)",
+   "artist": "Del Shannon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/b/0/a1ba760d959c93c92971ecafa1ea2934.mp3?hdnea=exp=1787252869~acl=/api/1/1/a/1/b/0/a1ba760d959c93c92971ecafa1ea2934.mp3*~data=user_id=0,application_id=42~hmac=aa2e82de634e341a6866885f5c5d22b508c96038def304f1de12bd013c7bf56b",
+   "deezerUrl": "https://www.deezer.com/track/12924740",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1f46384515acd91e44fce9ea7387453/250x250-000000-80-0-0.jpg",
+   "genreSlug": "merseybeat",
+   "why": "related"
+  },
+  {
+   "title": "Two Faces Have I",
+   "artist": "Lou Christie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/2/0/bf2b161588595656c61aba083612903f.mp3?hdnea=exp=1787252869~acl=/api/1/1/b/f/2/0/bf2b161588595656c61aba083612903f.mp3*~data=user_id=0,application_id=42~hmac=154181a6d97489d08e831b5d266b9552c4426ef78dd1be280d51ba61e166450b",
+   "deezerUrl": "https://www.deezer.com/track/476296212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7df4442fec637e0f61ec102f37b4f628/250x250-000000-80-0-0.jpg",
+   "genreSlug": "merseybeat",
+   "why": "related"
+  },
+  {
+   "title": "Blaa (Extended Mix)",
+   "artist": "Pitch Invader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/e/0/3aeb7d3b33338559146dec396648a5d5.mp3?hdnea=exp=1787252870~acl=/api/1/1/3/a/e/0/3aeb7d3b33338559146dec396648a5d5.mp3*~data=user_id=0,application_id=42~hmac=d98362a231a4c33207c22d1a53b7f87af57d83472abf1bfbf860472a3abb2c8a",
+   "deezerUrl": "https://www.deezer.com/track/1391452652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc8e37f3626fde802ef51ff212855081/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bouncyhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Object Of My Desire",
+   "artist": "Pitch Invader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/5/0/bb58ed52ac020d56ca0999975a5c6abb.mp3?hdnea=exp=1787252870~acl=/api/1/1/b/b/5/0/bb58ed52ac020d56ca0999975a5c6abb.mp3*~data=user_id=0,application_id=42~hmac=bd7b574882d3bb1c65824d6b1448af65e728fe5eeebd08f9cbaaafa9dcf61fe4",
+   "deezerUrl": "https://www.deezer.com/track/2477719501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b839e57de67d8958ba3e207e25a78c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bouncyhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Little Children (Performed Live On The Ed Sullivan Show 6/7/64)",
+   "artist": "Billy J. Kramer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/8/0/d88dfb22519d3bd7433371a1e814db9c.mp3?hdnea=exp=1787252871~acl=/api/1/1/d/8/8/0/d88dfb22519d3bd7433371a1e814db9c.mp3*~data=user_id=0,application_id=42~hmac=4612bb5abbb800bba85a953bfd3926fc434b33edc16dec28f3511e1031bf2091",
+   "deezerUrl": "https://www.deezer.com/track/1921102967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2937d9e89d71d0cdd4602a3cd426e892/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishinvasion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hey! Baby (Remastered)",
+   "artist": "Bruce Channel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/c/0/92ca64f1c85f5106acc7d3ce6f398500.mp3?hdnea=exp=1787252872~acl=/api/1/1/9/2/c/0/92ca64f1c85f5106acc7d3ce6f398500.mp3*~data=user_id=0,application_id=42~hmac=58e711e8e5d0022734fdf2f37828ca0cf9b37f8824552075b5b5e802b8adf543",
+   "deezerUrl": "https://www.deezer.com/track/454048882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9fbce41bec3293be5e472bb168d841f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishinvasion",
+   "why": "related"
+  },
+  {
+   "title": "Fever Dream",
+   "artist": "The Clause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/2/0/f22907c8266ddd3d7645c31bd5f16aa6.mp3?hdnea=exp=1787252609~acl=/api/1/1/f/2/2/0/f22907c8266ddd3d7645c31bd5f16aa6.mp3*~data=user_id=0,application_id=42~hmac=ba3acc643b22ddb15f639bc871f79bfdb42e0910dfaa5f1e3049aa417e7f1ac6",
+   "deezerUrl": "https://www.deezer.com/track/3390423981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b76c0f4234b43b43ecd58ef01464778c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "englishindierock",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "citySlug": "bucharest",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Middle Of The Night",
+   "artist": "Dream Chaos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/d/0/3bdbd3552c5bfde6212f67576531d089.mp3?hdnea=exp=1787253228~acl=/api/1/1/3/b/d/0/3bdbd3552c5bfde6212f67576531d089.mp3*~data=user_id=0,application_id=42~hmac=77fe72e3e6f5207c29aa294716af6ddac996e37e114069fabd417f0e8d2b1789",
+   "deezerUrl": "https://www.deezer.com/track/1962885577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff3f58a13c237cb0420cb43765c91ee5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Live at Kiss FM 2024 (Dj Set @ Kiss FM Romania x Fire Mix x Podcast x Dj Trubadur x MUZICA NOUA x EUU.ro)",
+   "artist": "Claudiu Bordeianu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/1/0/11164fdf00a5c3da7d5c6fa081fe3209.mp3?hdnea=exp=1787253229~acl=/api/1/1/1/1/1/0/11164fdf00a5c3da7d5c6fa081fe3209.mp3*~data=user_id=0,application_id=42~hmac=2ab7d665b9eb66fff15a560fdb35a44261060e46a8f9ccc1df6f04bdd772352e",
+   "deezerUrl": "https://www.deezer.com/track/3243927561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d964bae2c763bf8ce260c84317d16c02/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Eminescu (Doina si Ion Aldea Teodorovici)",
+   "artist": "Muzica Populara Romaneasca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/8/0/fb8283cff116aa8655fcb5d1299c3c68.mp3?hdnea=exp=1787253229~acl=/api/1/1/f/b/8/0/fb8283cff116aa8655fcb5d1299c3c68.mp3*~data=user_id=0,application_id=42~hmac=f4fceeee271443bbcd84792118e537064dcc29512a30d0a9cf2025bf90ecefce",
+   "deezerUrl": "https://www.deezer.com/track/3888207121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fd88a226b1599a777de803fd933cae4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Muzică populară românească",
+   "artist": "Petrecere la Romani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/f/0/a6fa4a29f966c8a3a9c53b6367a8d123.mp3?hdnea=exp=1787253229~acl=/api/1/1/a/6/f/0/a6fa4a29f966c8a3a9c53b6367a8d123.mp3*~data=user_id=0,application_id=42~hmac=c7f9fed2dcaa21a2c3131c74e323ab24703fd4f548402829f90c0fe07aed6b81",
+   "deezerUrl": "https://www.deezer.com/track/1833239127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/407e5d565ff981159636ff56a2b3ace7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Dzelem, Dzelem (Live)",
+   "artist": "Alessia Pop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/5/0/d95b46b65012d8c2bc396791c30128a7.mp3?hdnea=exp=1787253229~acl=/api/1/1/d/9/5/0/d95b46b65012d8c2bc396791c30128a7.mp3*~data=user_id=0,application_id=42~hmac=2f71afecc169c336f695559993f0099656f8c669453340cb1300578e7eb50cac",
+   "deezerUrl": "https://www.deezer.com/track/3614983702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/70a1520918f879c7be9b0e609cfea40a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "2 Roumanian Dances, BB 56, Sz. 43 (Op.8a) : Bartók: 2 Roumanian Dances, BB 56, Sz. 43 (Op.8a): 2. Poco allegro",
+   "artist": "Zoltán Kocsis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/b/0/9cb043471ef81e2f039f32a907287562.mp3?hdnea=exp=1787253229~acl=/api/1/1/9/c/b/0/9cb043471ef81e2f039f32a907287562.mp3*~data=user_id=0,application_id=42~hmac=f98511e6d20ae34be65a2b753c77ec000f57193c9d1f4d04fa3252d8af1cf234",
+   "deezerUrl": "https://www.deezer.com/track/66597869",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea635c146b805d52bf267722874215c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Drum bun, drum bun, toba bate",
+   "artist": "Muzica Populara Romaneasca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/d/0/45ddace516b41494cf504cc355da4163.mp3?hdnea=exp=1787253229~acl=/api/1/1/4/5/d/0/45ddace516b41494cf504cc355da4163.mp3*~data=user_id=0,application_id=42~hmac=57cd185e52f7cbc40556159ed16dc9d12ef26a4b76a8b57c943b73c37ad35b54",
+   "deezerUrl": "https://www.deezer.com/track/3888207181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fd88a226b1599a777de803fd933cae4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Le barbier de séville-una voce poco fa",
+   "artist": "Eric Aubier",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/0/0/9f0da9da3c773dfec33894ee9344fc3a.mp3?hdnea=exp=1787253229~acl=/api/1/1/9/f/0/0/9f0da9da3c773dfec33894ee9344fc3a.mp3*~data=user_id=0,application_id=42~hmac=3af5138e0bb8e24dff65080f49b8b78ab7bc9c01706e9b0cba569f052c1d76f1",
+   "deezerUrl": "https://www.deezer.com/track/297431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddd23510e2d5b1702f9ce2e66aa85b5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Romanian Folk Dances in Janoska Style : Bartók: Romanian Folk Dances in Janoska Style: V. Poarga românesca",
+   "artist": "Janoska Ensemble",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/6/0/fc6acaf9c816e4ead6e13adc72ef1b9f.mp3?hdnea=exp=1787253229~acl=/api/1/1/f/c/6/0/fc6acaf9c816e4ead6e13adc72ef1b9f.mp3*~data=user_id=0,application_id=42~hmac=e327f1fdba5453e9f3a69d76def3a8d7a72482506e53df901bb97534a09e68fa",
+   "deezerUrl": "https://www.deezer.com/track/1843933677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec1505e0445182993031498f3491e93d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Romanian Poem no. 1 For Orchestra, Op. 1",
+   "artist": "George Enescu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/e/0/57e26c9f1308b99f533ca0fdd6d7d426.mp3?hdnea=exp=1787253229~acl=/api/1/1/5/7/e/0/57e26c9f1308b99f533ca0fdd6d7d426.mp3*~data=user_id=0,application_id=42~hmac=9f29091f36de8f1e39c0e3e476bc86ba18ab61c203c3c544c844772440537e18",
+   "deezerUrl": "https://www.deezer.com/track/74534209",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7eace87b3bad3cbca07a08996eb0056/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Poarga romaneasca (Allegro)",
+   "artist": "François Salque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/1/0/4c1d0a0d29026a380586985970b8ceea.mp3?hdnea=exp=1787253229~acl=/api/1/1/4/c/1/0/4c1d0a0d29026a380586985970b8ceea.mp3*~data=user_id=0,application_id=42~hmac=74c498a5431923a232b0b38c20300ef5b001bd6ab06b7d55ebf2923049624594",
+   "deezerUrl": "https://www.deezer.com/track/1400751182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c4e0b88946e2993c1be542e2a298468/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "In The Club Edit (Dj Mark Romania Mash x MUZICA NOUA x Balamuc Podcast x Zbenguiala Events x Micul Dj x Petreceri EUU.ro x Servici",
+   "artist": "Claudiu Bordeianu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/3/0/c932aaf0f01731afc790b71c97c0d92e.mp3?hdnea=exp=1787253229~acl=/api/1/1/c/9/3/0/c932aaf0f01731afc790b71c97c0d92e.mp3*~data=user_id=0,application_id=42~hmac=9311a53c5055b3b6c03994c009988990aa4115acc49a19e0be24d72da5340c81",
+   "deezerUrl": "https://www.deezer.com/track/1992506867",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73af61268efc9fac5dcdc48926333ec8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Romanian Folk Dances: V-VI. Poargǎ româneascǎ, Mǎrunţel",
+   "artist": "Shmuel Elbaz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/0/0/5f0c702a8d8926b3dce6e73608cf092c.mp3?hdnea=exp=1787253229~acl=/api/1/1/5/f/0/0/5f0c702a8d8926b3dce6e73608cf092c.mp3*~data=user_id=0,application_id=42~hmac=2661e3f006a805872a2ad16dd04a63f3240900b2b63e32d61f4b108be01eb158",
+   "deezerUrl": "https://www.deezer.com/track/2784249662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48e0fdf7cd6c180419e52f5e0d5c8b7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Popescu Branesti: Priveghiati si va Rugati",
+   "artist": "Angela Gheorghiu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/a/0/88ab027fba85dde06a570c36550fa52f.mp3?hdnea=exp=1787253229~acl=/api/1/1/8/8/a/0/88ab027fba85dde06a570c36550fa52f.mp3*~data=user_id=0,application_id=42~hmac=f0e058febeb68fde54181e6a7574687602a76951ae0ff207077375928c1cdb84",
+   "deezerUrl": "https://www.deezer.com/track/6950350",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/097e92c2675b92273e85b8ad73dc1ed2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "Bartók / Arr. Székely for Violin and Piano: 6 Romanian Folk Dances, Sz. 56: No. 5, Poarga românească",
+   "artist": "Daniel Hope",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a4f5d46d759cf31cf95cbfae1b327f.mp3?hdnea=exp=1787253229~acl=/api/1/1/4/2/a/0/42a4f5d46d759cf31cf95cbfae1b327f.mp3*~data=user_id=0,application_id=42~hmac=c3fbbb4365615da4fc74f7ec119ad434837a277ca407c253bad702641ee1de08",
+   "deezerUrl": "https://www.deezer.com/track/3403402401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17c4882618d9c3155719abb659d429aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  },
+  {
+   "title": "6 Romanian Folk Dances, BB 68, Sz. 56 : Bartók: 6 Romanian Folk Dances, BB 68, Sz. 56: No. 5, Poargă Românească (Transcr. for Chamber Orchestra)",
+   "artist": "Daniel Hope",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/f/0/44f574da05ad29ae5e31e4af7d652da9.mp3?hdnea=exp=1787253229~acl=/api/1/1/4/4/f/0/44f574da05ad29ae5e31e4af7d652da9.mp3*~data=user_id=0,application_id=42~hmac=c1a01ebc3ef5d9bd9b82f5e5c2076c1a6aaf26ae15fbe7ac61b95c33ff8296c2",
+   "deezerUrl": "https://www.deezer.com/track/2556886982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab0e502caa0465d3f2b51a7c74edcd78/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romanianpop",
+   "why": "search"
+  }
+ ]
+}

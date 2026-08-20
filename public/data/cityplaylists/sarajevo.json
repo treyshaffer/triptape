@@ -1,0 +1,51 @@
+{
+ "citySlug": "sarajevo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Waited so Long",
+   "artist": "Olivier Andres",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/6/0/cc6ce80335c810fd91e23d2c91eda76e.mp3?hdnea=exp=1787253167~acl=/api/1/1/c/c/6/0/cc6ce80335c810fd91e23d2c91eda76e.mp3*~data=user_id=0,application_id=42~hmac=352997de2ed3bd5ddc693b93b0c9ea9e77813a78bc0b06481e4886fcb366335a",
+   "deezerUrl": "https://www.deezer.com/track/895490692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db9ce2ce91903540f9b6764891506172/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bosnianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indicatif : « Ah, si j’avais un franc cinquante »",
+   "artist": "Boris Vian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/2/0/8021be23493d140f22d3693a342ed753.mp3?hdnea=exp=1787253167~acl=/api/1/1/8/0/2/0/8021be23493d140f22d3693a342ed753.mp3*~data=user_id=0,application_id=42~hmac=0ffd1dacd692abc7101c03aed412af421b7609d5e67b45047dcbce463a7ddc51",
+   "deezerUrl": "https://www.deezer.com/track/102383940",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ee14e0ff4d95399451b2bf0b628f678/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bosnianindie",
+   "why": "search"
+  },
+  {
+   "title": "How Long",
+   "artist": "Olivier Andres",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/f/0/1eff75357d287918cd74c33858481ddc.mp3?hdnea=exp=1787253167~acl=/api/1/1/1/e/f/0/1eff75357d287918cd74c33858481ddc.mp3*~data=user_id=0,application_id=42~hmac=f683ffe4fecd90bfda00719fa846a303fd87958ffb83720a842ba5c3fbe3d5c4",
+   "deezerUrl": "https://www.deezer.com/track/895490732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db9ce2ce91903540f9b6764891506172/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bosnianindie",
+   "why": "search"
+  },
+  {
+   "title": "Le Trouvère, Acte II: Il balen del suo sorriso",
+   "artist": "Choeur De L'Opera De Vienne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25cf1c6ee4ba36cc6350255eb3b6c559.mp3?hdnea=exp=1787253167~acl=/api/1/1/2/5/c/0/25cf1c6ee4ba36cc6350255eb3b6c559.mp3*~data=user_id=0,application_id=42~hmac=b743e8358b1c864f2782b32af82058476ab0d7899bd207b3fc4ae87122873cf5",
+   "deezerUrl": "https://www.deezer.com/track/68510233",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a16d9a75b82f3efb72df1f25ebb97ee2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bosnianindie",
+   "why": "search"
+  },
+  {
+   "title": "Le Trouvère, Acte I: Deserto sulla terra",
+   "artist": "Choeur De L'Opera De Vienne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/e/0/12e17509b8a13b6859e116abbb7b86a7.mp3?hdnea=exp=1787253167~acl=/api/1/1/1/2/e/0/12e17509b8a13b6859e116abbb7b86a7.mp3*~data=user_id=0,application_id=42~hmac=d8cc017ab4a0a546fd2d562328b924e0711d8a349c079a2955b022a0d4c6399d",
+   "deezerUrl": "https://www.deezer.com/track/68510226",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a16d9a75b82f3efb72df1f25ebb97ee2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bosnianindie",
+   "why": "search"
+  }
+ ]
+}

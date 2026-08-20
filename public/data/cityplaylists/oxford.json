@@ -1,0 +1,96 @@
+{
+ "citySlug": "oxford",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "On the Luna",
+   "artist": "Foals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/e/0/71e264de5cd430b66de1ed7561c39724.mp3?hdnea=exp=1787253135~acl=/api/1/1/7/1/e/0/71e264de5cd430b66de1ed7561c39724.mp3*~data=user_id=0,application_id=42~hmac=8f75a088082e02c4932ef5c9e938ce59d42609f720bd966b8c8ad83ed0812660",
+   "deezerUrl": "https://www.deezer.com/track/643760822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ab12e679ebc89d70101de37f0e6b57e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cassius",
+   "artist": "Foals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/9/0/c293088837c8a2abe4e4ce14abf4a738.mp3?hdnea=exp=1787253135~acl=/api/1/1/c/2/9/0/c293088837c8a2abe4e4ce14abf4a738.mp3*~data=user_id=0,application_id=42~hmac=ff7c728c4a914b0dabb9ed57ae144df8457fffd0893a3aececf66b53e4ee08dd",
+   "deezerUrl": "https://www.deezer.com/track/1230339992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10499da682f6e17d0ae4b08c782ea86c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Can Talk",
+   "artist": "Two Door Cinema Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/f/0/0df9b1a200e3429094b6b16b47e3cf94.mp3?hdnea=exp=1787253135~acl=/api/1/1/0/d/f/0/0df9b1a200e3429094b6b16b47e3cf94.mp3*~data=user_id=0,application_id=42~hmac=8d44ee1753e8e382c50fc53fd50fbad29e7aa15eff693f7e96d9733b699e1b89",
+   "deezerUrl": "https://www.deezer.com/track/4605999",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/291aa0d741fe2236d82a8363c8ccd674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  },
+  {
+   "title": "Undercover Martyn",
+   "artist": "Two Door Cinema Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/9/0/f8908af6ca3d013d9f8811ab2d0c1125.mp3?hdnea=exp=1787253135~acl=/api/1/1/f/8/9/0/f8908af6ca3d013d9f8811ab2d0c1125.mp3*~data=user_id=0,application_id=42~hmac=fa1298ca54f3081893e3619ef7702a09d1eaa538f51417e73c9aba5bfc974251",
+   "deezerUrl": "https://www.deezer.com/track/3026050161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9dc4b6c351cb8fe2d6302d605be9d400/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  },
+  {
+   "title": "Indie 90s",
+   "artist": "Oxford Press",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/0/0/e40bf84c3a1b4cff633e837ce75a35d0.mp3?hdnea=exp=1787253135~acl=/api/1/1/e/4/0/0/e40bf84c3a1b4cff633e837ce75a35d0.mp3*~data=user_id=0,application_id=42~hmac=c3c7124f9b032f3f8ead621e8c762cc7eb3b3deec00eebf985c1ba96c6965d34",
+   "deezerUrl": "https://www.deezer.com/track/4078075591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ab27e1e0069458c511b1c0f6f3e502d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "search"
+  },
+  {
+   "title": "Oxford Prayer",
+   "artist": "Paul Cuddeford,Graham Knight",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/26672c893ceb2d67c4c03a56c16c071e.mp3?hdnea=exp=1787253135~acl=/api/1/1/2/6/6/0/26672c893ceb2d67c4c03a56c16c071e.mp3*~data=user_id=0,application_id=42~hmac=8297056a1998577c3eb8a25c561046e8e29caa94e880b1d8ee8dac1a37c55534",
+   "deezerUrl": "https://www.deezer.com/track/124701310",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfb9efde4e7744116e3aef7f4a2aeb8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "search"
+  },
+  {
+   "title": "Modern Jesus",
+   "artist": "Portugal. The Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/d/0/9cd0fac49e8732136239eb04feaf531a.mp3?hdnea=exp=1787252268~acl=/api/1/1/9/c/d/0/9cd0fac49e8732136239eb04feaf531a.mp3*~data=user_id=0,application_id=42~hmac=b8e6e435ffffa409c537d580eb6861cdd8fac03e33da80f032a9aa287a588a81",
+   "deezerUrl": "https://www.deezer.com/track/67649271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c17688af5b425b036b36050e896c6435/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  },
+  {
+   "title": "This Life",
+   "artist": "Vampire Weekend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/c/0/6dc163330729cc501bf2dcc2ea5fefb4.mp3?hdnea=exp=1787252268~acl=/api/1/1/6/d/c/0/6dc163330729cc501bf2dcc2ea5fefb4.mp3*~data=user_id=0,application_id=42~hmac=69dc37031931b480e91d4c0be753294ce2fc93b9bc5cda6dc7d39665b7360df6",
+   "deezerUrl": "https://www.deezer.com/track/672770882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aee106a0dc2eba379ae92998e51fe3d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  },
+  {
+   "title": "A-Punk",
+   "artist": "Vampire Weekend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/c/0/0fcf43d840bf05f0786106fd4049b520.mp3?hdnea=exp=1787252268~acl=/api/1/1/0/f/c/0/0fcf43d840bf05f0786106fd4049b520.mp3*~data=user_id=0,application_id=42~hmac=7320c1b5fc62c361dc325cae43ca886a9da6576d7f662e634d9e4b78d1bde090",
+   "deezerUrl": "https://www.deezer.com/track/66537484",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fc963e3e5bd489dd82b0e02c3122792/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  },
+  {
+   "title": "The Sun",
+   "artist": "Portugal. The Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/f/0/57f2aa797bd0d9aaccc9940fbbf998ba.mp3?hdnea=exp=1787252268~acl=/api/1/1/5/7/f/0/57f2aa797bd0d9aaccc9940fbbf998ba.mp3*~data=user_id=0,application_id=42~hmac=84f14bf801f9ef3573e7d7e871b6f49a11f8d5b6092be6ac768e425582d86d29",
+   "deezerUrl": "https://www.deezer.com/track/1120632542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/483891e8d0d1de63ac840287e18fc900/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oxfordindie",
+   "why": "related"
+  }
+ ]
+}

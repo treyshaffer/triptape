@@ -1,0 +1,186 @@
+{
+ "citySlug": "soweto",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Nomalizo",
+   "artist": "Trompies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/a/0/02ac6600ce7c69c74fdf4076ed301f3d.mp3?hdnea=exp=1787252779~acl=/api/1/1/0/2/a/0/02ac6600ce7c69c74fdf4076ed301f3d.mp3*~data=user_id=0,application_id=42~hmac=06e0cb68a886daa741dea63f35616955db5862b1c551184a11ccf9f4fbcc68cd",
+   "deezerUrl": "https://www.deezer.com/track/2138744987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6d9d9cc061d5accc9042c23f209a9e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Sabela",
+   "artist": "M'Du",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/7/0/2a70da410d012426547f563fff881847.mp3?hdnea=exp=1787252779~acl=/api/1/1/2/a/7/0/2a70da410d012426547f563fff881847.mp3*~data=user_id=0,application_id=42~hmac=f7abfe5f380204f5de4dc4122c2616396fe7d328b1f45dc682adbd938cfd25f2",
+   "deezerUrl": "https://www.deezer.com/track/523529732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7ccc7d9bb1d0864381481f9f52a2bd7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Siya Jola (Ok'Salayo)",
+   "artist": "M'Du",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/5/0/a35dfb6245844a7be9dd1d04106f9032.mp3?hdnea=exp=1787252779~acl=/api/1/1/a/3/5/0/a35dfb6245844a7be9dd1d04106f9032.mp3*~data=user_id=0,application_id=42~hmac=bd953a640b4305b9eb951f6869205243ccc6a421b2531b90245a2a47840332de",
+   "deezerUrl": "https://www.deezer.com/track/534387362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3bc2d2fd734f1e05b29eab1838dba58/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Sweety Lavo",
+   "artist": "Trompies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/0/0/8e0027a821a6cd4c27b93cb41862b652.mp3?hdnea=exp=1787252779~acl=/api/1/1/8/e/0/0/8e0027a821a6cd4c27b93cb41862b652.mp3*~data=user_id=0,application_id=42~hmac=22d3fc1fb3de1d1f64ef9aadb12d39c5bd5a819fce65073de18869aad2bc77e0",
+   "deezerUrl": "https://www.deezer.com/track/2147870257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d069be3fd6c2d8f5143f267a4da67d6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Model C",
+   "artist": "Brothers of Peace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/e/0/48e422ae31682090a4967f5b9e918cd1.mp3?hdnea=exp=1787252779~acl=/api/1/1/4/8/e/0/48e422ae31682090a4967f5b9e918cd1.mp3*~data=user_id=0,application_id=42~hmac=b184b8818b1c5351c53a9ebbf493583c5e200c25465b1549c88140a5a74cf7df",
+   "deezerUrl": "https://www.deezer.com/track/2339203375",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cb6737c48a523743601b02223af07cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Kwela",
+   "artist": "Brothers of Peace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/8/0/2482172ad8bc248e0e1667844d1119d3.mp3?hdnea=exp=1787252779~acl=/api/1/1/2/4/8/0/2482172ad8bc248e0e1667844d1119d3.mp3*~data=user_id=0,application_id=42~hmac=f762a2dcc33cdc1ff190f237d1736da2f16aeb0ce7a590779ca5dc8b3f7fdc9f",
+   "deezerUrl": "https://www.deezer.com/track/2339203455",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cb6737c48a523743601b02223af07cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Busy Weekend",
+   "artist": "Thackzindj & Kwaito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/d/0/4ed7551eb62be3dbbeda93ab8e3178f4.mp3?hdnea=exp=1787252779~acl=/api/1/1/4/e/d/0/4ed7551eb62be3dbbeda93ab8e3178f4.mp3*~data=user_id=0,application_id=42~hmac=9ad826ebf07ba26f9575148351a39161c86e38601ae918a3a90d3402c37cc7ff",
+   "deezerUrl": "https://www.deezer.com/track/2287869647",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fd2541c8af9ab601d9f7ee408d9e7bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "search"
+  },
+  {
+   "title": "HALLELUYAH",
+   "artist": "Southern Melodies Gospel Kwaito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/2/0/b42ee6493ce00073f669308b6a1b989a.mp3?hdnea=exp=1787252779~acl=/api/1/1/b/4/2/0/b42ee6493ce00073f669308b6a1b989a.mp3*~data=user_id=0,application_id=42~hmac=6f5c4828c86548e19498184af0f6d89721bbfa7f264fffadd30b49fa1bc522a6",
+   "deezerUrl": "https://www.deezer.com/track/1840231177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f84587aaa473162a46f16e6fac5127b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "search"
+  },
+  {
+   "title": "Beautiful (Afro Soul)",
+   "artist": "NA-KD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/4/0/574d914f0618da3801e60a8d7cb03158.mp3?hdnea=exp=1787252778~acl=/api/1/1/5/7/4/0/574d914f0618da3801e60a8d7cb03158.mp3*~data=user_id=0,application_id=42~hmac=baea2c5a763026211c3409bbc43adfb42f7717ca2ba032e63c1de1f9d0442966",
+   "deezerUrl": "https://www.deezer.com/track/4120874121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8d274db1ee09d67ee79397103328331/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Afro Soul",
+   "artist": "African Lofi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/2/0/0e20bb7ca86ad28a6452f005783524c8.mp3?hdnea=exp=1787252778~acl=/api/1/1/0/e/2/0/0e20bb7ca86ad28a6452f005783524c8.mp3*~data=user_id=0,application_id=42~hmac=46dff1fcc0ab62d9223e80af0c0fac822d198910d2b892e6977df597a7c41990",
+   "deezerUrl": "https://www.deezer.com/track/2653130282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4993660ce6f16058b7e86de5622c889d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Danza Kuduro",
+   "artist": "Mansur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/3/0/e432d89db84595aca60dff6657c62679.mp3?hdnea=exp=1787252778~acl=/api/1/1/e/4/3/0/e432d89db84595aca60dff6657c62679.mp3*~data=user_id=0,application_id=42~hmac=a296f709769124fe48f78a1a8199568c10bcdbdd12410bccd88396a52fc503f8",
+   "deezerUrl": "https://www.deezer.com/track/4035382431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8092481ceca706e20fa80785ba846914/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Right Now (Afro Soul)",
+   "artist": "NA-KD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/b/0/28b0cfba39b9373e144488913e5ee11d.mp3?hdnea=exp=1787252778~acl=/api/1/1/2/8/b/0/28b0cfba39b9373e144488913e5ee11d.mp3*~data=user_id=0,application_id=42~hmac=60869ef50874101cb03ea928e352286f23d35bdaf7e4c6cee9da098a38897389",
+   "deezerUrl": "https://www.deezer.com/track/4184810272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/231421db4b02893a4eb34181fdd76735/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Waka Waka (Afro Soul) [This Time for Africa]",
+   "artist": "Summertimeflow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/e/0/07e54e29a308c8f6e5ba9a703b3c01ab.mp3?hdnea=exp=1787252778~acl=/api/1/1/0/7/e/0/07e54e29a308c8f6e5ba9a703b3c01ab.mp3*~data=user_id=0,application_id=42~hmac=d3f5ad9e4fa5114e4f44866d7cf995bf5e38eb31f8dcaf440a7f4ff6a0488276",
+   "deezerUrl": "https://www.deezer.com/track/3983302761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a445d54fc21391989beb6b2a574d5e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Ordinary",
+   "artist": "TBS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/4/0/c74a1f02c0c5ffbec787b6a2de41e126.mp3?hdnea=exp=1787252778~acl=/api/1/1/c/7/4/0/c74a1f02c0c5ffbec787b6a2de41e126.mp3*~data=user_id=0,application_id=42~hmac=8903d879347c76bb264541c88ae9c906e0d0398d926b250258dffad29d1e5cdb",
+   "deezerUrl": "https://www.deezer.com/track/3787673142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df7553a94b9006321a046ee59df6164f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Batsumi",
+   "artist": "Jonas Gwangwa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/4/0/fc4721bf457d09a4848ce8393bb87ddd.mp3?hdnea=exp=1787252948~acl=/api/1/1/f/c/4/0/fc4721bf457d09a4848ce8393bb87ddd.mp3*~data=user_id=0,application_id=42~hmac=9bac5cb139f8cfa9e650eb2d1d8d8791139b28a7bb82ff5a2b2bf782b8b0b3af",
+   "deezerUrl": "https://www.deezer.com/track/13249131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16458e910c6510cac90d638086388c32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanjazz",
+   "why": "related"
+  },
+  {
+   "title": "Morwa (Album Version)",
+   "artist": "Jonas Gwangwa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/8/0/d98a8f5d06de156fbd04ea34495266d7.mp3?hdnea=exp=1787252948~acl=/api/1/1/d/9/8/0/d98a8f5d06de156fbd04ea34495266d7.mp3*~data=user_id=0,application_id=42~hmac=3e380ceec99e87ce2c7682f13eea8b71f1faee37a3e549c0b1409ca85001f8f9",
+   "deezerUrl": "https://www.deezer.com/track/13265903",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d7487803c26dd4493e7b29ca732e080/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanjazz",
+   "why": "related"
+  },
+  {
+   "title": "A Song Tells a Story (Live)",
+   "artist": "Stimela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/8/0/d284b153a28a7aafcc9779031c1761a5.mp3?hdnea=exp=1787252947~acl=/api/1/1/d/2/8/0/d284b153a28a7aafcc9779031c1761a5.mp3*~data=user_id=0,application_id=42~hmac=f46dc848894b511722045a3b3ebd4162e8f498d47b197a47a18cfa24fa144248",
+   "deezerUrl": "https://www.deezer.com/track/1883770147",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/059ecc8c5ada3364365e0b7ff77be6f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanjazz",
+   "why": "related"
+  },
+  {
+   "title": "Madambadamba (Remastered 2023)",
+   "artist": "Tsepo Tshola",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/1/0/1219d91f117fc119a196f085cc8c40dd.mp3?hdnea=exp=1787252947~acl=/api/1/1/1/2/1/0/1219d91f117fc119a196f085cc8c40dd.mp3*~data=user_id=0,application_id=42~hmac=11a39fcdfbfcddf609b5895213d0afd14f2a1592d74948d0c7dc85586ef36244",
+   "deezerUrl": "https://www.deezer.com/track/2449694165",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55f7aa025f986ef5b86646f56d6f79b1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanjazz",
+   "why": "related"
+  },
+  {
+   "title": "Spoonky",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/d/0/e2de9355fcabccba0b3b340c5a65a9b7.mp3?hdnea=exp=1787252357~acl=/api/1/1/e/2/d/0/e2de9355fcabccba0b3b340c5a65a9b7.mp3*~data=user_id=0,application_id=42~hmac=7e8a3599ef6d0d81d181aee59d92c2972c3066a090a79addbec7197f7688499b",
+   "deezerUrl": "https://www.deezer.com/track/3480259571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Break up Season",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/8/0/de8088b68b703d0c9e7c608b01e8cf5e.mp3?hdnea=exp=1787252357~acl=/api/1/1/d/e/8/0/de8088b68b703d0c9e7c608b01e8cf5e.mp3*~data=user_id=0,application_id=42~hmac=da6e45c4fa8948317f0ec4d34215d2f5f5cfab95377e5bf241aacf608bac3764",
+   "deezerUrl": "https://www.deezer.com/track/3480259501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  }
+ ]
+}

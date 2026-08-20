@@ -1,0 +1,123 @@
+{
+ "citySlug": "curitiba",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Conto de Fraldas (Ao Vivo)",
+   "artist": "Tianastacia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/8/0/eb82107b5c2660b88e642590f99e638a.mp3?hdnea=exp=1787253123~acl=/api/1/1/e/b/8/0/eb82107b5c2660b88e642590f99e638a.mp3*~data=user_id=0,application_id=42~hmac=ff8f93f2cee5e5615d36e02ec807f6038fd6b65700aa2dabac7c2e4953e375ec",
+   "deezerUrl": "https://www.deezer.com/track/4166233682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5dfde4eb29de386324debeab6eec0cef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Reggae do manero (Ao vivo)",
+   "artist": "Raimundos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/7/0/8c76dff1c1a8d25f177b26ae32182b78.mp3?hdnea=exp=1787253123~acl=/api/1/1/8/c/7/0/8c76dff1c1a8d25f177b26ae32182b78.mp3*~data=user_id=0,application_id=42~hmac=e4b3dd4a7c6f27091e53d3a92f591cfd26db80495193dc658163adc2124f2be1",
+   "deezerUrl": "https://www.deezer.com/track/63652629",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8624c46c8f4f8a74b0bf60ffd36ad26/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Mulher de fases",
+   "artist": "Raimundos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/8/0/c2824cd8bfda06dd4f62dba5ca7cd989.mp3?hdnea=exp=1787253123~acl=/api/1/1/c/2/8/0/c2824cd8bfda06dd4f62dba5ca7cd989.mp3*~data=user_id=0,application_id=42~hmac=da796c10b748600925b06c73796a483cbffc58947903af4d9c9630d7f46b3fbe",
+   "deezerUrl": "https://www.deezer.com/track/761220",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40e6006f623d923560013aef1ab2df7b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Míriam (Ao Vivo)",
+   "artist": "Tianastacia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/5/0/5f5fdd8f610309149e3e64d149639d56.mp3?hdnea=exp=1787253123~acl=/api/1/1/5/f/5/0/5f5fdd8f610309149e3e64d149639d56.mp3*~data=user_id=0,application_id=42~hmac=d42d4a49c6f1398b71945e7960d2da70b59fb3542284013f21cbda9a5ca17915",
+   "deezerUrl": "https://www.deezer.com/track/4166233732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5dfde4eb29de386324debeab6eec0cef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Livre",
+   "artist": "Supla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/4/0/e24da5c1ad6f14d0a183e4d68974db8e.mp3?hdnea=exp=1787253123~acl=/api/1/1/e/2/4/0/e24da5c1ad6f14d0a183e4d68974db8e.mp3*~data=user_id=0,application_id=42~hmac=45a9a221182267fe32751a90c4371ed08ac50317df78df6104d46f4a131c35b4",
+   "deezerUrl": "https://www.deezer.com/track/3386787481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e904d618a15ee9de7e1d728764ae3296/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Garota de Berlim",
+   "artist": "Supla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/8/0/f48d7729359eb2263cca7c420c908bd7.mp3?hdnea=exp=1787253123~acl=/api/1/1/f/4/8/0/f48d7729359eb2263cca7c420c908bd7.mp3*~data=user_id=0,application_id=42~hmac=71896ff00fc2029ed76bf192d950512ff0f10b88ecf7ceb27844cd568dbd901d",
+   "deezerUrl": "https://www.deezer.com/track/79601900",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b16ba6b36e0d1c3d8c3bb6d795addd3a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Samba Around the Clock",
+   "artist": "Brothers of Brazil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/a/0/e5a9bbb9f277a966dd498984c8c62846.mp3?hdnea=exp=1787253123~acl=/api/1/1/e/5/a/0/e5a9bbb9f277a966dd498984c8c62846.mp3*~data=user_id=0,application_id=42~hmac=553a36a262fab451d2e2c91423d49377206ca32e254d081ed5bcfea70d5e9da5",
+   "deezerUrl": "https://www.deezer.com/track/1412645742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90dee541e9b6237d0de9a86d82380279/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "related"
+  },
+  {
+   "title": "Prólogo",
+   "artist": "5 GRAUS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/3/0/2533f4b7782e29de230d8e4cec45847b.mp3?hdnea=exp=1787253123~acl=/api/1/1/2/5/3/0/2533f4b7782e29de230d8e4cec45847b.mp3*~data=user_id=0,application_id=42~hmac=8e231a6b05c2b13dbcabcb8744328d19ec682464825397ffdfc6d373dd5f7ddd",
+   "deezerUrl": "https://www.deezer.com/track/1412858032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e2b1ce0dd91619c697a0d01d66d40e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  },
+  {
+   "title": "Dentro De",
+   "artist": "5 GRAUS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/6/0/bf6fdf75512b11c960873c21f53ff070.mp3?hdnea=exp=1787253123~acl=/api/1/1/b/f/6/0/bf6fdf75512b11c960873c21f53ff070.mp3*~data=user_id=0,application_id=42~hmac=6ae14ab53ab6776c209d94b336a652bbe1fdc889b116be1a1664c2ec3ddb3149",
+   "deezerUrl": "https://www.deezer.com/track/1412858052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e2b1ce0dd91619c697a0d01d66d40e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  },
+  {
+   "title": "Augusto Hendrix",
+   "artist": "Bênio e Seus Capangas Mascarados da Poesia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/8/0/6d8aae372ab03cc8094226783dbbcd6f.mp3?hdnea=exp=1787253123~acl=/api/1/1/6/d/8/0/6d8aae372ab03cc8094226783dbbcd6f.mp3*~data=user_id=0,application_id=42~hmac=5af8e34e1b348e4b24b4adc212f4a64546655fee82c4bff113d7b5963d6eddea",
+   "deezerUrl": "https://www.deezer.com/track/2390651485",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cec3b27e47b2b3020a268bf00018eb92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  },
+  {
+   "title": "Minuto 48 Cccp Hino Socialista",
+   "artist": "Bênio e Seus Capangas Mascarados da Poesia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/9/0/dd9a3b6fed11642ebd818750bbbca6e2.mp3?hdnea=exp=1787253123~acl=/api/1/1/d/d/9/0/dd9a3b6fed11642ebd818750bbbca6e2.mp3*~data=user_id=0,application_id=42~hmac=daac28e036b3fe42ca3eec4547f52a8ab3d50b3b08a69ca5dee18da4e7b71648",
+   "deezerUrl": "https://www.deezer.com/track/2390651515",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cec3b27e47b2b3020a268bf00018eb92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  },
+  {
+   "title": "Ela Traiu o Rock N Roll (Live)",
+   "artist": "Pedra Leticia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/d/0/b9d9b87a96304993280a299c7e525c30.mp3?hdnea=exp=1787253123~acl=/api/1/1/b/9/d/0/b9d9b87a96304993280a299c7e525c30.mp3*~data=user_id=0,application_id=42~hmac=0bfaf2c12fe813e11f5ab505fa4419bb4256408cedf355551570e46d7a34e8ba",
+   "deezerUrl": "https://www.deezer.com/track/3782287612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d58f3e3cf77164008db5fd8cd342657d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  },
+  {
+   "title": "Raparigueiro da Roça (Ao Vivo)",
+   "artist": "Antony & Gabriel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/5/0/60554fa2c7cb48af1cee7724b2355c30.mp3?hdnea=exp=1787253123~acl=/api/1/1/6/0/5/0/60554fa2c7cb48af1cee7724b2355c30.mp3*~data=user_id=0,application_id=42~hmac=6be7f10fbc7ada24a3b9df933bca8583e675e1b2fd3ea0742d3f250202f86c01",
+   "deezerUrl": "https://www.deezer.com/track/2376145405",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20e0fee3693e8ae6a4578e0539185cfd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcuritibano",
+   "why": "search"
+  }
+ ]
+}

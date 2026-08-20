@@ -1,0 +1,141 @@
+{
+ "citySlug": "warsaw",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Starszy Pan",
+   "artist": "Zbigniew Zamachowski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/c/0/05c3c7eacdad0fab1733c44d9a852659.mp3?hdnea=exp=1787253099~acl=/api/1/1/0/5/c/0/05c3c7eacdad0fab1733c44d9a852659.mp3*~data=user_id=0,application_id=42~hmac=0f7a38cfa17c8ab741f7ec1d6e20e108dc07fc6fb814148c875531b23a066537",
+   "deezerUrl": "https://www.deezer.com/track/791982582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9764849f636ccc961ee24b869b24ddc0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpolishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ciepły wiatr",
+   "artist": "Męskie Granie Orkiestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/5/0/bf55da63678784620eb5e136c228cf93.mp3?hdnea=exp=1787253100~acl=/api/1/1/b/f/5/0/bf55da63678784620eb5e136c228cf93.mp3*~data=user_id=0,application_id=42~hmac=7b0da1bc69117b92ad2c7cc844ba7a3cb2eddb0f21a9a027b00b80f8e07b4b30",
+   "deezerUrl": "https://www.deezer.com/track/1571390302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/216beaa911c0051dc51ea4c4922fd44f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Żal mi",
+   "artist": "Julia Kamińska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/e/0/63e8021d1e2afad2fe33d39b5bf0dccb.mp3?hdnea=exp=1787253100~acl=/api/1/1/6/3/e/0/63e8021d1e2afad2fe33d39b5bf0dccb.mp3*~data=user_id=0,application_id=42~hmac=5f61b83831bd423d6739a449a2239aa7162411e49f29a719b9528c2551c96f82",
+   "deezerUrl": "https://www.deezer.com/track/2976044221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d697fe7908ecb8174d1e6bfe6e00393e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Linoskoczek",
+   "artist": "SKUBAS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/4/0/4c47e0bc2806cba75feb241701599a77.mp3?hdnea=exp=1787253100~acl=/api/1/1/4/c/4/0/4c47e0bc2806cba75feb241701599a77.mp3*~data=user_id=0,application_id=42~hmac=67dbcc3a7eb1f14f1e53053df95537d7284e5c8403475fc8775366910e0df4e6",
+   "deezerUrl": "https://www.deezer.com/track/897633982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee5d80dfc83db27ac6b99dba893f1945/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Syrena wśród fal",
+   "artist": "SKUBAS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/9/0/7d9814c8a507e5c16dbb3d2c7757e8e9.mp3?hdnea=exp=1787253100~acl=/api/1/1/7/d/9/0/7d9814c8a507e5c16dbb3d2c7757e8e9.mp3*~data=user_id=0,application_id=42~hmac=63fa7b04592708228f7c711c11572ab1bd7efe31f69f5a4a2130f4b92ae24de8",
+   "deezerUrl": "https://www.deezer.com/track/1738967787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c45fc84c8c529cf5b23fee44fce5e94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Spadam (Live)",
+   "artist": "Męskie Granie Orkiestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/d/0/9cdbc5880f83e1a0e77c6180f5d35d25.mp3?hdnea=exp=1787253100~acl=/api/1/1/9/c/d/0/9cdbc5880f83e1a0e77c6180f5d35d25.mp3*~data=user_id=0,application_id=42~hmac=1538cc14f5250628ec86d83421d600783aa2dff735e71bbd4623bc173d56b646",
+   "deezerUrl": "https://www.deezer.com/track/422055012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/206b69da0ed6dba2ee7b8178e31920a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Z imbirem",
+   "artist": "Kortez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/e/0/39e0e0f8568ab00d88db83da1dba2892.mp3?hdnea=exp=1787253100~acl=/api/1/1/3/9/e/0/39e0e0f8568ab00d88db83da1dba2892.mp3*~data=user_id=0,application_id=42~hmac=05f1d4129a1b83bbe5c108b0a1b4123ea1419d194a39858ff4e0cf315537178e",
+   "deezerUrl": "https://www.deezer.com/track/107817112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61c9428ddcf4fdf21e41c1682ccb8f3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "related"
+  },
+  {
+   "title": "Z imbirem (Live)",
+   "artist": "Kortez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/5/0/525dabbf8a468100c772a7803749b7c7.mp3?hdnea=exp=1787253100~acl=/api/1/1/5/2/5/0/525dabbf8a468100c772a7803749b7c7.mp3*~data=user_id=0,application_id=42~hmac=78a8fd4cd103fb0bb3899a3f8b4f2e65effa53d4eb563a6f39c2a5ba9edb6fdc",
+   "deezerUrl": "https://www.deezer.com/track/578244852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc095c710c4d34f718e35df832924c0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "related"
+  },
+  {
+   "title": "Dwa ognie",
+   "artist": "FISZ EMADE TWORZYWO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/1/0/b21dc73020970604a3af49775c139ca2.mp3?hdnea=exp=1787253100~acl=/api/1/1/b/2/1/0/b21dc73020970604a3af49775c139ca2.mp3*~data=user_id=0,application_id=42~hmac=021b6aefaf35ee69a588301d023bd80c059d1021123ec2f3ffe9e6e9a9ba5da3",
+   "deezerUrl": "https://www.deezer.com/track/1681402377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8db49a2c8bf1a28ef3115ad24dd7a370/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "related"
+  },
+  {
+   "title": "Pamięć do złych słów",
+   "artist": "Daria ze Śląska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/7/0/dd799d80b0c775814e6f08dfa6118347.mp3?hdnea=exp=1787253100~acl=/api/1/1/d/d/7/0/dd799d80b0c775814e6f08dfa6118347.mp3*~data=user_id=0,application_id=42~hmac=49741b8aafa88a09be323b15bab714760f2b02de467f5f626e385bc4ad88528b",
+   "deezerUrl": "https://www.deezer.com/track/2545391341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9c2303384ff1dbbcfb271c99b2efa4a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "related"
+  },
+  {
+   "title": "14 piętro",
+   "artist": "FISZ EMADE TWORZYWO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/4/0/c84da17b41c0299be8d10dd496c66364.mp3?hdnea=exp=1787253100~acl=/api/1/1/c/8/4/0/c84da17b41c0299be8d10dd496c66364.mp3*~data=user_id=0,application_id=42~hmac=3f3227b50148d286042e6b4e2ac2303c372e655ebb94c5efc24c1861043b8909",
+   "deezerUrl": "https://www.deezer.com/track/3777905272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c41d27e8a48a66bcfa2bf9d9c1c455f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "related"
+  },
+  {
+   "title": "INDICA",
+   "artist": "PSR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/e/0/f0e8bb231215ecb975db86c978edff8c.mp3?hdnea=exp=1787253100~acl=/api/1/1/f/0/e/0/f0e8bb231215ecb975db86c978edff8c.mp3*~data=user_id=0,application_id=42~hmac=e4f4f4be198ab0b38755ab9d8b28ee76bc66b5137d6b25c7ceb144e34d3d7d80",
+   "deezerUrl": "https://www.deezer.com/track/3051644721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f29796b9aef2b663bf836dd700a725fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "search"
+  },
+  {
+   "title": "Polska siła – nie do złamania I The Polish Spirits",
+   "artist": "Indie Publisher Hub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/d/0/e7d7a438094a2242e713304cbb322286.mp3?hdnea=exp=1787253100~acl=/api/1/1/e/7/d/0/e7d7a438094a2242e713304cbb322286.mp3*~data=user_id=0,application_id=42~hmac=69ab439a2de0f573aa4cdac02fb10e056876872456542d4df78383fa55673863",
+   "deezerUrl": "https://www.deezer.com/track/3325303901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d226e194834d2460de76c2b8ea26fa00/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "search"
+  },
+  {
+   "title": "Only You",
+   "artist": "Portishead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/5/0/5158ff757f60f1d11b4361432e38b7e0.mp3?hdnea=exp=1787253100~acl=/api/1/1/5/1/5/0/5158ff757f60f1d11b4361432e38b7e0.mp3*~data=user_id=0,application_id=42~hmac=dd580a906d8674a2b0bb435e440056b263526e9ff1c6a91bf37257838b222020",
+   "deezerUrl": "https://www.deezer.com/track/3516063491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e3131333054963dd58ac84e8b342679/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "search"
+  },
+  {
+   "title": "Himno A La Alegría",
+   "artist": "Aitana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3?hdnea=exp=1787253100~acl=/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3*~data=user_id=0,application_id=42~hmac=00f9b19e29675c74fe3b351c82f13d0234491a1623869f8e51d4b495765b5c49",
+   "deezerUrl": "https://www.deezer.com/track/1340888672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/522228204f8a58857fb53618c7285d5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polishindie",
+   "why": "search"
+  }
+ ]
+}

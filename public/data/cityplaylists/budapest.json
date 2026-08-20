@@ -1,0 +1,186 @@
+{
+ "citySlug": "budapest",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Márti Dala",
+   "artist": "Anna and the Barbies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/e/0/c7e6b24039e3d6ec51c40b540a4e312c.mp3?hdnea=exp=1787252442~acl=/api/1/1/c/7/e/0/c7e6b24039e3d6ec51c40b540a4e312c.mp3*~data=user_id=0,application_id=42~hmac=ebf13f50414c204d94d329f2bd4ac61a490509da37990ce33879874298d85e70",
+   "deezerUrl": "https://www.deezer.com/track/2193860977",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3de7faecb58fd8b1fed5816907797a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianindie",
+   "why": "related"
+  },
+  {
+   "title": "Ünnepélyesen Fogadom",
+   "artist": "Anna and the Barbies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/0/0/e805bad84e2661bed5b98d2c71313368.mp3?hdnea=exp=1787252442~acl=/api/1/1/e/8/0/0/e805bad84e2661bed5b98d2c71313368.mp3*~data=user_id=0,application_id=42~hmac=70c0ddb2ebe5d5c404a621f9640eb1b3d1a8cc239b6253e1f7c0a3ef5f4c6f71",
+   "deezerUrl": "https://www.deezer.com/track/2193860917",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3de7faecb58fd8b1fed5816907797a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianindie",
+   "why": "related"
+  },
+  {
+   "title": "Mais Brabo Que Vovô",
+   "artist": "Hungria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/e/0/80e2a9989520cb68f1d4ff2cde2f6402.mp3?hdnea=exp=1787252442~acl=/api/1/1/8/0/e/0/80e2a9989520cb68f1d4ff2cde2f6402.mp3*~data=user_id=0,application_id=42~hmac=93a4ff11e74d8b9a2badd1552c28c12e5c64e8d5b9452988bef74f1af137251f",
+   "deezerUrl": "https://www.deezer.com/track/3645858862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2cfbe05b4cbfc1f728ff27485a69766/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianindie",
+   "why": "search"
+  },
+  {
+   "title": "Reversal",
+   "artist": "Thomas Schumacher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/6/0/b967228144ad97a9c5fdabebc9d73b7f.mp3?hdnea=exp=1787252443~acl=/api/1/1/b/9/6/0/b967228144ad97a9c5fdabebc9d73b7f.mp3*~data=user_id=0,application_id=42~hmac=8e21ee59586d43bfcd17f61467fb296e90d20f608256efe9f8c346d857336abc",
+   "deezerUrl": "https://www.deezer.com/track/582234202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b9d6962a0851ce1bd5e38ddf1e2410b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungariantechno",
+   "why": "related"
+  },
+  {
+   "title": "The Fuzz",
+   "artist": "Thomas Schumacher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/2/0/9f24dc0987ee02def00853888dbf3ce8.mp3?hdnea=exp=1787252443~acl=/api/1/1/9/f/2/0/9f24dc0987ee02def00853888dbf3ce8.mp3*~data=user_id=0,application_id=42~hmac=5063589ed4dd26a9513c44c4280cfe781309e70f000620f060609c8018295d8a",
+   "deezerUrl": "https://www.deezer.com/track/582234192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b9d6962a0851ce1bd5e38ddf1e2410b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungariantechno",
+   "why": "related"
+  },
+  {
+   "title": "Apollo II",
+   "artist": "Victor Ruiz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/8/0/258236a60bbe4ef50c5dcecd046fda69.mp3?hdnea=exp=1787252443~acl=/api/1/1/2/5/8/0/258236a60bbe4ef50c5dcecd046fda69.mp3*~data=user_id=0,application_id=42~hmac=633d0606e603a5d69f38a361b882a5fafefd5622572389ed1c687770e89d5dad",
+   "deezerUrl": "https://www.deezer.com/track/566125112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1750af9563d0611173296724cfd2f281/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungariantechno",
+   "why": "related"
+  },
+  {
+   "title": "A vészbanyák dala",
+   "artist": "Hobo Blues Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/0/0/80060df8170573d8c3692473e7de771f.mp3?hdnea=exp=1787252444~acl=/api/1/1/8/0/0/0/80060df8170573d8c3692473e7de771f.mp3*~data=user_id=0,application_id=42~hmac=7e97ef307f937b7a023ba54dc769e96e0424d680de8a7339a3329a45c90e60fd",
+   "deezerUrl": "https://www.deezer.com/track/2788383002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc500a50c690b0b6e22bf58112613641/250x250-000000-80-0-0.jpg",
+   "genreSlug": "magyaralternative",
+   "why": "related"
+  },
+  {
+   "title": "A királyfi vágtat a réten",
+   "artist": "Hobo Blues Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/9/0/f79fdce6ba7559c3b2e3947b3aafaaea.mp3?hdnea=exp=1787252444~acl=/api/1/1/f/7/9/0/f79fdce6ba7559c3b2e3947b3aafaaea.mp3*~data=user_id=0,application_id=42~hmac=6097862bef18b088c85af2c59adac90754f79af74196f7059fd9a24d0e36e23c",
+   "deezerUrl": "https://www.deezer.com/track/2788383012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc500a50c690b0b6e22bf58112613641/250x250-000000-80-0-0.jpg",
+   "genreSlug": "magyaralternative",
+   "why": "related"
+  },
+  {
+   "title": "Dögzilla",
+   "artist": "Ganxsta Zolee és a Kartel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/4/0/2a4e01d90e993a56bebb0d5e5bddeb04.mp3?hdnea=exp=1787252444~acl=/api/1/1/2/a/4/0/2a4e01d90e993a56bebb0d5e5bddeb04.mp3*~data=user_id=0,application_id=42~hmac=83ab71b0089c46be1475592de3df9250aa7a56ea92ea0696eb77383bf44624b8",
+   "deezerUrl": "https://www.deezer.com/track/1941865007",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79cd5913d6489dc7144d7b908696a4fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "magyaralternative",
+   "why": "related"
+  },
+  {
+   "title": "Felemel",
+   "artist": "Akos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/b/0/29b44830ef2c650ddce5b8c0a52be06c.mp3?hdnea=exp=1787252445~acl=/api/1/1/2/9/b/0/29b44830ef2c650ddce5b8c0a52be06c.mp3*~data=user_id=0,application_id=42~hmac=8c2be8c654ff830aaa69aca9e8a69d5cbac991db4f29a3815280aed9880b4833",
+   "deezerUrl": "https://www.deezer.com/track/767172062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ee7ce12bc959967b193533e5b3af2a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianfolk",
+   "why": "related"
+  },
+  {
+   "title": "Johann Nepomuk Hummel: Fantasie for viola and String Orchestra",
+   "artist": "Tamás Cseh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/b/0/31b75c9cd8c217c1ef534ae458dddce6.mp3?hdnea=exp=1787252445~acl=/api/1/1/3/1/b/0/31b75c9cd8c217c1ef534ae458dddce6.mp3*~data=user_id=0,application_id=42~hmac=fdf860e4eaf02ed717fe0e6b1724b749c2cf8c637cc2c769060a9f41cb44bf24",
+   "deezerUrl": "https://www.deezer.com/track/2685836722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55872e1faa7deff8121edb0cf70dba0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianfolk",
+   "why": "related"
+  },
+  {
+   "title": "Induljon a banzáj! (Live) (Auhd)",
+   "artist": "Akos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/6/0/81677ffc50995b4329369ced0f247237.mp3?hdnea=exp=1787252445~acl=/api/1/1/8/1/6/0/81677ffc50995b4329369ced0f247237.mp3*~data=user_id=0,application_id=42~hmac=08d33b3610efc0a22219ef1a557dc8d27c21b8f429ad7095014e9e7d8d66a115",
+   "deezerUrl": "https://www.deezer.com/track/16276083",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecc238eccf6c9251c01d36981e8a2b03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianfolk",
+   "why": "related"
+  },
+  {
+   "title": "EVA (Papatracks#10)",
+   "artist": "Hungria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/1/0/1316b8d23a7e11b3acc8dee65a002280.mp3?hdnea=exp=1787252446~acl=/api/1/1/1/3/1/0/1316b8d23a7e11b3acc8dee65a002280.mp3*~data=user_id=0,application_id=42~hmac=31b41f32da914d5b5ea40b0b52e582f18bb21997347bac288fc1dd65217dba6a",
+   "deezerUrl": "https://www.deezer.com/track/3465893491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ed03bfdf3854ad86a5e4fe02a7b9c41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianpop",
+   "why": "search"
+  },
+  {
+   "title": "Alma de Pipa",
+   "artist": "Tribo da Periferia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/d/0/0dd5a0034d1388503eafc5087b83f890.mp3?hdnea=exp=1787252446~acl=/api/1/1/0/d/d/0/0dd5a0034d1388503eafc5087b83f890.mp3*~data=user_id=0,application_id=42~hmac=169fe27ba91504f86e22be1d76e099d70732a41973542deb6baec26ec9c824f5",
+   "deezerUrl": "https://www.deezer.com/track/3307686061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02ae07517e8f21ddc671738386cbcce2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianpop",
+   "why": "search"
+  },
+  {
+   "title": "Ne Is Figyelj Rám (Necc Remix)",
+   "artist": "Fish!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/3/0/9e389f822929e8587da34806a643eb1b.mp3?hdnea=exp=1787252446~acl=/api/1/1/9/e/3/0/9e389f822929e8587da34806a643eb1b.mp3*~data=user_id=0,application_id=42~hmac=3dca5de9fae282000f8f4642cacdafb19f336903b518731bcbd3b7424834ea8a",
+   "deezerUrl": "https://www.deezer.com/track/125348304",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c090f1282318f268989bf7bcc2b905e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ne Is Figyelj Rám",
+   "artist": "Fish!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/5/0/e2517457558d231298022b366a43d5f0.mp3?hdnea=exp=1787252446~acl=/api/1/1/e/2/5/0/e2517457558d231298022b366a43d5f0.mp3*~data=user_id=0,application_id=42~hmac=3578c3dcbcdca7cc407ee66b0fe0afdade8414a6fe8019cacdf77bb7035be854",
+   "deezerUrl": "https://www.deezer.com/track/120823646",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5a52b30637cdabfa45ecb084943d9b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Várj, míg felkel majd a nap",
+   "artist": "Ferenc Demjén",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/8/0/9a84ff5f70c5f170eccad652ff348158.mp3?hdnea=exp=1787252448~acl=/api/1/1/9/a/8/0/9a84ff5f70c5f170eccad652ff348158.mp3*~data=user_id=0,application_id=42~hmac=70a1f0063494b4507a29c9bbfc564d28913161fc01bb9eefa04d67b0dad06ab5",
+   "deezerUrl": "https://www.deezer.com/track/2788116582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/508b4ee1487f1fe494e3ef5a7980ae16/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classichungarianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Angyallány",
+   "artist": "V'Moto-Rock",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/d/0/47db3d9f87850b0cea8c6d0430541e9d.mp3?hdnea=exp=1787252448~acl=/api/1/1/4/7/d/0/47db3d9f87850b0cea8c6d0430541e9d.mp3*~data=user_id=0,application_id=42~hmac=104178ed814c7433feae37485f7f6044b7c77727932e97ae99c49255424e2d64",
+   "deezerUrl": "https://www.deezer.com/track/2786325672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d91725233eca684c640fafa15193e60a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classichungarianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Effet papillon",
+   "artist": "Furlax",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/b/0/4db58fe9d82726bac70d7bc3734a930a.mp3?hdnea=exp=1787252449~acl=/api/1/1/4/d/b/0/4db58fe9d82726bac70d7bc3734a930a.mp3*~data=user_id=0,application_id=42~hmac=1f4f320183af100ec7ee537a55194d50c29fdaeb3dd233b7459b31153dbc36ce",
+   "deezerUrl": "https://www.deezer.com/track/2891237002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79661dc131d51465a54eeadc69086b33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lady",
+   "artist": "Akela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/2/0/9c21e32bf86bfe262c60810107aa0dbd.mp3?hdnea=exp=1787252449~acl=/api/1/1/9/c/2/0/9c21e32bf86bfe262c60810107aa0dbd.mp3*~data=user_id=0,application_id=42~hmac=a657b8ab14fa88d0130dc15b8d5c2496ad0464f5678514a478d3c76ae1868b6b",
+   "deezerUrl": "https://www.deezer.com/track/2808113612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd5f5bd798638fa400b89b3f99835738/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hungarianmetal",
+   "why": "exemplar"
+  }
+ ]
+}

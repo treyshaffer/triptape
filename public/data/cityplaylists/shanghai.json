@@ -1,0 +1,186 @@
+{
+ "citySlug": "shanghai",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Fauré: Ballade in F sharp, Op. 19 (Excerpt)",
+   "artist": "Yuja Wang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/d/0/f3d83761a53fc7edbb2fe3377f83fd52.mp3?hdnea=exp=1787252988~acl=/api/1/1/f/3/d/0/f3d83761a53fc7edbb2fe3377f83fd52.mp3*~data=user_id=0,application_id=42~hmac=e5a7c56c8287065a9bc2a81f31f77867ab1e463129f7b2ccf375a9026273a514",
+   "deezerUrl": "https://www.deezer.com/track/401450402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6401837a3a86e54de2242dee7b1282ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "24 Jazz Preludes, Op. 53 : Kapustin: 24 Jazz Preludes, Op. 53: No. 11",
+   "artist": "Yuja Wang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/e/0/36e6441a64dbda7dbcca2cfd2f1300c7.mp3?hdnea=exp=1787252988~acl=/api/1/1/3/6/e/0/36e6441a64dbda7dbcca2cfd2f1300c7.mp3*~data=user_id=0,application_id=42~hmac=7bb26a20201c5de75ae50ed7d501855d87d5e0113dfed85276573c3f69edc1ef",
+   "deezerUrl": "https://www.deezer.com/track/2635341552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a18e976cc3469fe72f654948ed922ce4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Violin Sonata No. 5 in F Major, Op. 24 \"Spring\" : Beethoven: Violin Sonata No. 5 in F Major, Op. 24 \"Spring\": IV. Rondo. Allegro ma non troppo",
+   "artist": "Yehudi Menuhin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/4/0/d7418d86a9b129660831924dece66516.mp3?hdnea=exp=1787252988~acl=/api/1/1/d/7/4/0/d7418d86a9b129660831924dece66516.mp3*~data=user_id=0,application_id=42~hmac=c61319d7aee86069801d68eb6045727b81558578deed20aefd9d0a013ecf4cb6",
+   "deezerUrl": "https://www.deezer.com/track/66670087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc16ff2cab40601927a9a7660194895f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Violin Sonata No. 5 in F Major, Op. 24 \"Spring\" : Beethoven: Violin Sonata No. 5 in F Major, Op. 24 \"Spring\": I. Allegro",
+   "artist": "Yehudi Menuhin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/2/0/6629a0bbb359b1ec0895dbb9908075a9.mp3?hdnea=exp=1787252988~acl=/api/1/1/6/6/2/0/6629a0bbb359b1ec0895dbb9908075a9.mp3*~data=user_id=0,application_id=42~hmac=37de74d35f71a455778679b5e96939af10a2eb7d2a712983d3a330acd7e24089",
+   "deezerUrl": "https://www.deezer.com/track/66670081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc16ff2cab40601927a9a7660194895f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Chopin: Cello Sonata in G Minor, Op. 65: II. Scherzo",
+   "artist": "Gautier Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/2/0/ba27ff204f576e05763e0441125d76cc.mp3?hdnea=exp=1787252988~acl=/api/1/1/b/a/2/0/ba27ff204f576e05763e0441125d76cc.mp3*~data=user_id=0,application_id=42~hmac=7fb41d0540b8f807ce7ee6a11bde695761d6534df9882843ef6900ce9b251666",
+   "deezerUrl": "https://www.deezer.com/track/823617972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0aad7958c1d2701b4cceed2a490fd254/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chopin: Cello Sonata in G Minor, Op. 65: III. Largo",
+   "artist": "Gautier Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/a/0/e2ae1466adc7302c027a8aa325516dcd.mp3?hdnea=exp=1787252988~acl=/api/1/1/e/2/a/0/e2ae1466adc7302c027a8aa325516dcd.mp3*~data=user_id=0,application_id=42~hmac=4c1b594adb64ea19505dff90ad437833b2939104e42dd45a7077368cf18b6632",
+   "deezerUrl": "https://www.deezer.com/track/823617982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0aad7958c1d2701b4cceed2a490fd254/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chopin: Nocturne in C Minor, KK IVb/8",
+   "artist": "Jan Lisiecki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/6/0/67600133184bcaf5116bc5c4a339324e.mp3?hdnea=exp=1787252989~acl=/api/1/1/6/7/6/0/67600133184bcaf5116bc5c4a339324e.mp3*~data=user_id=0,application_id=42~hmac=0ce48e723f9c3e5c79d68088c7e2a9e14baa5a212715faed69bc881dbaf6f99b",
+   "deezerUrl": "https://www.deezer.com/track/1457007982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7104abc16defd36286dec73ec903acad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "让我给你买包烟",
+   "artist": "脏手指",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/e/0/b8e2824cbc362604ff83c36ff9b76a28.mp3?hdnea=exp=1787252989~acl=/api/1/1/b/8/e/0/b8e2824cbc362604ff83c36ff9b76a28.mp3*~data=user_id=0,application_id=42~hmac=fb500f9d52b68a8713b7ec09d8ebcbb14af65ba4784676a474182a020eb3fc70",
+   "deezerUrl": "https://www.deezer.com/track/735436672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/603f56a362117553fb957c0f6d2429c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shanghai Masai (Indie Electronic Version)",
+   "artist": "Shinjuku Zulu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/a/0/30ae85570afc4d1f7ac9b21a8875cd39.mp3?hdnea=exp=1787252990~acl=/api/1/1/3/0/a/0/30ae85570afc4d1f7ac9b21a8875cd39.mp3*~data=user_id=0,application_id=42~hmac=b66077556c53726eafef87f7c686ac6c832c17f569275237db6c1ed86e1916b0",
+   "deezerUrl": "https://www.deezer.com/track/4011265311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdc9c2cc4a3add2a947402dc122d0f29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Gaayatri",
+   "artist": "Ravi Shankar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/d/0/1ed59af4dad199e65f13f6ac380149ee.mp3?hdnea=exp=1787252990~acl=/api/1/1/1/e/d/0/1ed59af4dad199e65f13f6ac380149ee.mp3*~data=user_id=0,application_id=42~hmac=ba56be9ca26062237c30d0930be1d9c92e76855553cc7ef179a1a29f71d9d3cb",
+   "deezerUrl": "https://www.deezer.com/track/3785928512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fa8002586fc149db20e7e0b334cb2bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Prabhujee",
+   "artist": "Ravi Shankar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/f/0/b3f92279486f875d81db5d1f08a9f397.mp3?hdnea=exp=1787252990~acl=/api/1/1/b/3/f/0/b3f92279486f875d81db5d1f08a9f397.mp3*~data=user_id=0,application_id=42~hmac=7f27445d341eb186a8a9408930fce2d4166bcd38300d7a593658ef2e07ef87fd",
+   "deezerUrl": "https://www.deezer.com/track/3785928612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fa8002586fc149db20e7e0b334cb2bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Shangaï",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/a/0/f6a1d4a8a97b3ea3ec80af930eb2fc35.mp3?hdnea=exp=1787252990~acl=/api/1/1/f/6/a/0/f6a1d4a8a97b3ea3ec80af930eb2fc35.mp3*~data=user_id=0,application_id=42~hmac=5db4c01b700d3bf51316224aaad1b49a1955deba022fe2f7073e45379e5818da",
+   "deezerUrl": "https://www.deezer.com/track/1082823",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edab4f4bf31625dbd4843bd9a25d921f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Fast Streets of Shanghai",
+   "artist": "John Williams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/6/0/3c63de3dcc6e9173de3023dfc3af516e.mp3?hdnea=exp=1787252990~acl=/api/1/1/3/c/6/0/3c63de3dcc6e9173de3023dfc3af516e.mp3*~data=user_id=0,application_id=42~hmac=7736f846f35bfd3c55beebdbd46b4d5c6dfc25baf8b636056a5ea29ba1b4b922",
+   "deezerUrl": "https://www.deezer.com/track/518489132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98c72dc970b065246503a5667e0368a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shanghaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Vivaldi: The Four Seasons, Violin Concerto in G Minor, Op. 8 No. 2, RV 315 \"Summer\": III. Presto",
+   "artist": "Renaud Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/4/0/4a425fa1059ca4eefa61aaa58b6e28e1.mp3?hdnea=exp=1787252991~acl=/api/1/1/4/a/4/0/4a425fa1059ca4eefa61aaa58b6e28e1.mp3*~data=user_id=0,application_id=42~hmac=042aa996f6beb0505cd0dcf123dbcbd4780194d8674e4fa3b2cee5be8e48375d",
+   "deezerUrl": "https://www.deezer.com/track/1854057307",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71d6cebda906149a7e1389c621969c4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "Was mir behagt, ist nur die muntre Jagd, BWV 208: IX. Schafe können sicher weiden (Arr. for Piano)",
+   "artist": "Khatia Buniatishvili",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/d/0/a3d41aad70cd480b8c7b4108bb72b24c.mp3?hdnea=exp=1787252991~acl=/api/1/1/a/3/d/0/a3d41aad70cd480b8c7b4108bb72b24c.mp3*~data=user_id=0,application_id=42~hmac=ca3607d0072bc548538a3d74de5410da947f1eeea94b125adb8b25cc6091cba7",
+   "deezerUrl": "https://www.deezer.com/track/77995499",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06dbf7b135c7c849b649ad595f908eb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "Pärt: Spiegel im Spiegel",
+   "artist": "Renaud Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/3/0/a1325293298fa98b59eed1cef7a884db.mp3?hdnea=exp=1787252991~acl=/api/1/1/a/1/3/0/a1325293298fa98b59eed1cef7a884db.mp3*~data=user_id=0,application_id=42~hmac=be5e8ed67533a14bd389e39c09f3a2a42cdd11935873da12adee07b4bfbeb01a",
+   "deezerUrl": "https://www.deezer.com/track/1430190292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b5d6dc6836de701fa68e2e2dc72df2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "The Seasons, Op. 37b: X. October (Autumn Song)",
+   "artist": "Khatia Buniatishvili",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/a/0/2ba3eef8c869283a85204ddbbbcc646e.mp3?hdnea=exp=1787252991~acl=/api/1/1/2/b/a/0/2ba3eef8c869283a85204ddbbbcc646e.mp3*~data=user_id=0,application_id=42~hmac=7f86d9929239fe526c404c3fdd47066c1f99aef1e07c010a0ea92b3937c2d701",
+   "deezerUrl": "https://www.deezer.com/track/77995500",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06dbf7b135c7c849b649ad595f908eb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "The Nutcracker Suite, Op. 71a: \" Chinese Dance \" (Ringtone)",
+   "artist": "The Phone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/0/0/fb0e6410cb21ba7db7c71aa48f4de049.mp3?hdnea=exp=1787252991~acl=/api/1/1/f/b/0/0/fb0e6410cb21ba7db7c71aa48f4de049.mp3*~data=user_id=0,application_id=42~hmac=f114ec3c974488a8fb0dfc137fd780728b3edb01fc834e2b030a70053d139557",
+   "deezerUrl": "https://www.deezer.com/track/14428765",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83b207f90ef16b48a95a74c02cfa1c67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "search"
+  },
+  {
+   "title": "The Nutcracker Suite, Op. 71a: VI. Chinese Dance (Arr. For Piano)",
+   "artist": "Maria Nemtsova",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/b/0/9eb512607a5af8b96d04ba9ed2515e62.mp3?hdnea=exp=1787252991~acl=/api/1/1/9/e/b/0/9eb512607a5af8b96d04ba9ed2515e62.mp3*~data=user_id=0,application_id=42~hmac=cfcda5bd1b7c7535300a14db0dca23aa17808cd9117e30f6e8d5c4753c152d85",
+   "deezerUrl": "https://www.deezer.com/track/2422817135",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74071afe9c6d01968d0780e2d551b2c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalpiano",
+   "why": "search"
+  },
+  {
+   "title": "Piano Concerto No. 1 in G Minor, Op. 25, MWV O7 : Mendelssohn: Piano Concerto No. 1 in G Minor, Op. 25, MWV O7: I. Molto allegro con fuoco",
+   "artist": "Jan Lisiecki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/6/0/096d741bda25509f3a62e7e8cd7ed5d1.mp3?hdnea=exp=1787252989~acl=/api/1/1/0/9/6/0/096d741bda25509f3a62e7e8cd7ed5d1.mp3*~data=user_id=0,application_id=42~hmac=a64b9e70ad14628b49ce08666fb1415ecc8bbf0d21b6e830fd2fb2102f857dc4",
+   "deezerUrl": "https://www.deezer.com/track/623713452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/143e42450b98fbb92c85a6236c73a71e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  }
+ ]
+}

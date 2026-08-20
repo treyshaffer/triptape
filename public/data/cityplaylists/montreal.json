@@ -1,0 +1,186 @@
+{
+ "citySlug": "montreal",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "The Static Age",
+   "artist": "Wolf Parade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/3/0/233c1090a16313fa6b7d5be9241d9ecc.mp3?hdnea=exp=1787252241~acl=/api/1/1/2/3/3/0/233c1090a16313fa6b7d5be9241d9ecc.mp3*~data=user_id=0,application_id=42~hmac=3801256d47b777e8097d8f700606534ef20693e237ebe20790b06a478a9d62cf",
+   "deezerUrl": "https://www.deezer.com/track/1137136102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/615ef6f17695df930d2a189c6c8d5927/250x250-000000-80-0-0.jpg",
+   "genreSlug": "quebecindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Little Golden Age",
+   "artist": "Wolf Parade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/c/0/37c7fc1929c7e986694957d2fe647230.mp3?hdnea=exp=1787252241~acl=/api/1/1/3/7/c/0/37c7fc1929c7e986694957d2fe647230.mp3*~data=user_id=0,application_id=42~hmac=9a3d9b7300a4005d6ef29ee00ccded447a02eb4ed12cfbcac6761c90511ce4f2",
+   "deezerUrl": "https://www.deezer.com/track/1137159492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dccbf60a60265d63204b5f4fe218d902/250x250-000000-80-0-0.jpg",
+   "genreSlug": "quebecindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sacrilege",
+   "artist": "Yeah Yeah Yeahs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/5/0/a05dcf1e4f570ec07945d3a191de72e7.mp3?hdnea=exp=1787252242~acl=/api/1/1/a/0/5/0/a05dcf1e4f570ec07945d3a191de72e7.mp3*~data=user_id=0,application_id=42~hmac=12c7c1965e1a8639d881dee892bc4bffd80a8ed87fed85dc6586bd25842e4346",
+   "deezerUrl": "https://www.deezer.com/track/436622442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64cea8da2be7a77348d3cb885eb0a037/250x250-000000-80-0-0.jpg",
+   "genreSlug": "quebecindie",
+   "why": "related"
+  },
+  {
+   "title": "Lover's Spit",
+   "artist": "Broken Social Scene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/e/0/86efd92e9726929010f86a51dc3f8c1f.mp3?hdnea=exp=1787252242~acl=/api/1/1/8/6/e/0/86efd92e9726929010f86a51dc3f8c1f.mp3*~data=user_id=0,application_id=42~hmac=0cd86494791d5c19c476ce84bc331f750486899164f3d72819bcc705bb5abe63",
+   "deezerUrl": "https://www.deezer.com/track/425553932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6600f39230a6ba37bc178941af56bd53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "quebecindie",
+   "why": "related"
+  },
+  {
+   "title": "Cash city",
+   "artist": "Luc De Larochelliere",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/2666603faf5c5d8ecc04ed0750ab9f5e.mp3?hdnea=exp=1787252243~acl=/api/1/1/2/6/6/0/2666603faf5c5d8ecc04ed0750ab9f5e.mp3*~data=user_id=0,application_id=42~hmac=448bdf257925008fd7a3eb5419a01b7840f71c6cc9e403e18caced2fc3ad5b11",
+   "deezerUrl": "https://www.deezer.com/track/76500311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fad572926f949f37cc875cddcd75bbe6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "auteurcompositeurinterpretequebecois",
+   "why": "exemplar"
+  },
+  {
+   "title": "Si Fragile",
+   "artist": "Luc De Larochelliere",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/f/0/a5fd002fcc4b13ccb848f7620ec718c6.mp3?hdnea=exp=1787252243~acl=/api/1/1/a/5/f/0/a5fd002fcc4b13ccb848f7620ec718c6.mp3*~data=user_id=0,application_id=42~hmac=cd38a4dd6003daf39844ed8f1a3a1027a764f3bc2190f6ca94f925273c1eafa0",
+   "deezerUrl": "https://www.deezer.com/track/208897",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75fa1a1ed2f7bcebfd3ae18a7c001939/250x250-000000-80-0-0.jpg",
+   "genreSlug": "auteurcompositeurinterpretequebecois",
+   "why": "exemplar"
+  },
+  {
+   "title": "Balade à Toronto",
+   "artist": "Jean Leloup",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/c/0/3ccf35006658d51b6897c88795732bef.mp3?hdnea=exp=1787252244~acl=/api/1/1/3/c/c/0/3ccf35006658d51b6897c88795732bef.mp3*~data=user_id=0,application_id=42~hmac=276676801267fe5e5d5f3dce22a5be23748251a7e1a109a9b6aec8b88e50074b",
+   "deezerUrl": "https://www.deezer.com/track/128237741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a09ddefc5d881df25f8859323fb71fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "auteurcompositeurinterpretequebecois",
+   "why": "related"
+  },
+  {
+   "title": "Le geant beaupre (Edition Remixée)",
+   "artist": "Beau Dommage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/6/0/8d6caae90252c7167addef119658ed29.mp3?hdnea=exp=1787252244~acl=/api/1/1/8/d/6/0/8d6caae90252c7167addef119658ed29.mp3*~data=user_id=0,application_id=42~hmac=a97aa52394a0047de6bd0e5612449aaed91e455cb98d3c3188cf4af73f75bedb",
+   "deezerUrl": "https://www.deezer.com/track/1916806197",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08ef0027e740d00ab7d8f0fad437faef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "auteurcompositeurinterpretequebecois",
+   "why": "related"
+  },
+  {
+   "title": "Poison",
+   "artist": "Laurence-Anne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/8/0/ff8f3cff2227b551c65d151432a78622.mp3?hdnea=exp=1787252245~acl=/api/1/1/f/f/8/0/ff8f3cff2227b551c65d151432a78622.mp3*~data=user_id=0,application_id=42~hmac=8c475ce4db0aad01f5a92c60a14ef9f2160931cfc587b3d6c1ce2074faa66f32",
+   "deezerUrl": "https://www.deezer.com/track/4064256361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bcb7772725b33c6b615de914776a183/250x250-000000-80-0-0.jpg",
+   "genreSlug": "montrealindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nyx",
+   "artist": "Laurence-Anne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/0/0/3c08c728badaab65d700b8c95a494a4a.mp3?hdnea=exp=1787252245~acl=/api/1/1/3/c/0/0/3c08c728badaab65d700b8c95a494a4a.mp3*~data=user_id=0,application_id=42~hmac=da97518d2c1d85048062ce65f4936fc99387eb7747bcc38f71fc3af9da631633",
+   "deezerUrl": "https://www.deezer.com/track/3168260371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb340745e7dded984ef38f576373ce82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "montrealindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Si tu m'adores",
+   "artist": "Weekend Affair",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/7/0/d27226987afa7bab7cd8a7db6113172e.mp3?hdnea=exp=1787252245~acl=/api/1/1/d/2/7/0/d27226987afa7bab7cd8a7db6113172e.mp3*~data=user_id=0,application_id=42~hmac=ea37856ab73cd26c13ea29b54fa3b7f37ee67acd337d565fb65a7aa020ad05b4",
+   "deezerUrl": "https://www.deezer.com/track/2993646761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee60efd865454a271f27db2bf47f2a09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "montrealindie",
+   "why": "related"
+  },
+  {
+   "title": "Ma chanson préférée",
+   "artist": "Rymz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/c/0/e6c379dbc2d753615d557739c5913812.mp3?hdnea=exp=1787252246~acl=/api/1/1/e/6/c/0/e6c379dbc2d753615d557739c5913812.mp3*~data=user_id=0,application_id=42~hmac=2faced9b494073bd7a97041ceff06361b9019bfc5a9cc956eebc001354fca462",
+   "deezerUrl": "https://www.deezer.com/track/3978138961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a8dca113677c4d4764973fbd20be2da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hiphopquebecois",
+   "why": "exemplar"
+  },
+  {
+   "title": "GET HIGH GET MONEY (feat. Rymz & D4vid Lee)",
+   "artist": "Lithium",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/b/0/ecb990d39a5d186db02e1fd7403db4ca.mp3?hdnea=exp=1787252246~acl=/api/1/1/e/c/b/0/ecb990d39a5d186db02e1fd7403db4ca.mp3*~data=user_id=0,application_id=42~hmac=eb5c99cc397a23a8c12ad5876b1396c8a5ba65edb10b99f35e743fcdffa9d393",
+   "deezerUrl": "https://www.deezer.com/track/2775157511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0cc9cf398b2519786f648f6e23a624a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hiphopquebecois",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sans elle",
+   "artist": "Random",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/1/0/761c55321330f3e0daf9eeac2ba1dcba.mp3?hdnea=exp=1787252246~acl=/api/1/1/7/6/1/0/761c55321330f3e0daf9eeac2ba1dcba.mp3*~data=user_id=0,application_id=42~hmac=161a7cfd9b6a4a8013830be0f2fcc21db92072f043042ac24f954155a47870bb",
+   "deezerUrl": "https://www.deezer.com/track/3560446331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b13070dde749ff93d3e5d8f85c240d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hiphopquebecois",
+   "why": "exemplar"
+  },
+  {
+   "title": "Un café, un bat",
+   "artist": "Pépé et sa guitare",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/c/0/a8c9d97398f6a68d95e5e11719aa89b4.mp3?hdnea=exp=1787252248~acl=/api/1/1/a/8/c/0/a8c9d97398f6a68d95e5e11719aa89b4.mp3*~data=user_id=0,application_id=42~hmac=16b60495af6cc3e8fa0af60d59f12f5c8d5ea706df27c750504ae79174aafe13",
+   "deezerUrl": "https://www.deezer.com/track/1498174082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07ab88f9e41953138b45325e753b1ff5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockquebecois",
+   "why": "related"
+  },
+  {
+   "title": "Le repère tranquille",
+   "artist": "Vincent Vallieres",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/0/0/8a073f54275d8f6bd15864a96d963077.mp3?hdnea=exp=1787252248~acl=/api/1/1/8/a/0/0/8a073f54275d8f6bd15864a96d963077.mp3*~data=user_id=0,application_id=42~hmac=2e524298773b4da90c4fbde742d0e65fbaf450fade3cf19a4daba2f72d4e14d8",
+   "deezerUrl": "https://www.deezer.com/track/661497902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/069b9d2f02e9b158e44abc6033a85e38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockquebecois",
+   "why": "related"
+  },
+  {
+   "title": "Rideau",
+   "artist": "Plume Latraverse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79c7ef4714510d201a9f956228685d84.mp3?hdnea=exp=1787252247~acl=/api/1/1/7/9/c/0/79c7ef4714510d201a9f956228685d84.mp3*~data=user_id=0,application_id=42~hmac=ef1f59edee90940b7b08edcdfa995e6a73e207787743f4c980cd73eb2995edac",
+   "deezerUrl": "https://www.deezer.com/track/1497629402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bf1acc157ef557eb8d8c0c153e27a74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockquebecois",
+   "why": "related"
+  },
+  {
+   "title": "412 (feat. Moto)",
+   "artist": "Le Ice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/1/0/321990c4c0735c5df2ac735634470d33.mp3?hdnea=exp=1787252249~acl=/api/1/1/3/2/1/0/321990c4c0735c5df2ac735634470d33.mp3*~data=user_id=0,application_id=42~hmac=738baf19ca689542bbc0628a6a31edee9c08d1508906fd1da48ca2833ea8b3d8",
+   "deezerUrl": "https://www.deezer.com/track/885631022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5cabab89533bb4801d7f7a3fa5882dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmontrealais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Validé (feat. Enima)",
+   "artist": "VT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/6/0/6f612d3a879f3276aad822d1a68c3475.mp3?hdnea=exp=1787252250~acl=/api/1/1/6/f/6/0/6f612d3a879f3276aad822d1a68c3475.mp3*~data=user_id=0,application_id=42~hmac=79c635eb0a792d60fd6a03f07c443d7e65b7ecd59f3c93ec1b8e102350bbb602",
+   "deezerUrl": "https://www.deezer.com/track/1282327192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccaf0c1e78f687e5c3f8f585b6f5411f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmontrealais",
+   "why": "related"
+  },
+  {
+   "title": "Toktok",
+   "artist": "Rach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/f/0/b0fb917efe429768eb5cf4e7015b5b2b.mp3?hdnea=exp=1787252249~acl=/api/1/1/b/0/f/0/b0fb917efe429768eb5cf4e7015b5b2b.mp3*~data=user_id=0,application_id=42~hmac=b3337e61b8cba7b9a26dfba5e840bb83d5c43b14379e358f771dce667686bf72",
+   "deezerUrl": "https://www.deezer.com/track/1690334827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60966f7ae613e5373c9f59d7b185356b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmontrealais",
+   "why": "related"
+  }
+ ]
+}

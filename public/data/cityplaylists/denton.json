@@ -1,0 +1,78 @@
+{
+ "citySlug": "denton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Branches",
+   "artist": "Midlake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/1/0/ab1477505c41432b6a9a7b982124cf52.mp3?hdnea=exp=1787253126~acl=/api/1/1/a/b/1/0/ab1477505c41432b6a9a7b982124cf52.mp3*~data=user_id=0,application_id=42~hmac=328190efd007d97909a90dd0c7d3b48ff969cbd3a3fa16a33523bf437cff1617",
+   "deezerUrl": "https://www.deezer.com/track/82746830",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/266db9c47b52fbb405f770986f884f01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "They Cannot Let It Expand",
+   "artist": "Midlake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/6/0/e161527fcaf5542f7dbbbe51fae59c35.mp3?hdnea=exp=1787253126~acl=/api/1/1/e/1/6/0/e161527fcaf5542f7dbbbe51fae59c35.mp3*~data=user_id=0,application_id=42~hmac=7c64e73ad76de97d1f09bd9b993d858313e65813e0b8799e4c2fbacc673c4b33",
+   "deezerUrl": "https://www.deezer.com/track/78568737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd75c6e06d5a4306563aabf7fa704252/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sound of Violence (Demo)",
+   "artist": "Other Lives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/9/0/ad948e397bf3a10f5b43d27b6eb8c03a.mp3?hdnea=exp=1787253127~acl=/api/1/1/a/d/9/0/ad948e397bf3a10f5b43d27b6eb8c03a.mp3*~data=user_id=0,application_id=42~hmac=a202567d97b982e1287afc46dbf0e1476079d4b0caf9949d561974ee94fb1b8a",
+   "deezerUrl": "https://www.deezer.com/track/2019783987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c485bd27ccf385b66c10b1aefe61fdad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  },
+  {
+   "title": "Cops",
+   "artist": "Other Lives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/3/0/323165a0a44d4b53c066dd3ab91a9744.mp3?hdnea=exp=1787253127~acl=/api/1/1/3/2/3/0/323165a0a44d4b53c066dd3ab91a9744.mp3*~data=user_id=0,application_id=42~hmac=5fc2bac977ca86482e9b16cf52078131b2756e566b7a0708b2f937ea65817984",
+   "deezerUrl": "https://www.deezer.com/track/838378712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a42f1b9a0a6522e339ffb268b94bfab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  },
+  {
+   "title": "Mostly Patient",
+   "artist": "Courtney Barnett",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/f/0/e0f446a6a956c6ce806f9b0f03a9472d.mp3?hdnea=exp=1787252750~acl=/api/1/1/e/0/f/0/e0f446a6a956c6ce806f9b0f03a9472d.mp3*~data=user_id=0,application_id=42~hmac=3632352938afc51788853f1654d1d994df4e5a8fd17b6f852145cb8b5fb4cba1",
+   "deezerUrl": "https://www.deezer.com/track/3918054751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bae89a10d378c2b28cdfb70da101000/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  },
+  {
+   "title": "Time to Forgive the Winter",
+   "artist": "Girls In Hawaii",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/a/0/27a0578464769283553dc25afcdef24f.mp3?hdnea=exp=1787253127~acl=/api/1/1/2/7/a/0/27a0578464769283553dc25afcdef24f.mp3*~data=user_id=0,application_id=42~hmac=d5fc3e7db773b2dadf1f80b06b4210da0cd867d1381811acbe189d7ba03d0cfe",
+   "deezerUrl": "https://www.deezer.com/track/3663794782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/518ef0b5d7d91da3072a2f0fc01218ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  },
+  {
+   "title": "Misses",
+   "artist": "Girls In Hawaii",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/f/0/42f4a35056591fcef1ae5205cfa1ca6f.mp3?hdnea=exp=1787253127~acl=/api/1/1/4/2/f/0/42f4a35056591fcef1ae5205cfa1ca6f.mp3*~data=user_id=0,application_id=42~hmac=080c8510012408ba6dec4ccd7251d63b25092281e85f744cbf9a4d0eb8e1cdcd",
+   "deezerUrl": "https://www.deezer.com/track/70252246",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da62fd9f0170ebf7b4ab917d0cf45f2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  },
+  {
+   "title": "Wonder",
+   "artist": "Courtney Barnett",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/b/0/80b22469036ccb66bc47e13d0283e014.mp3?hdnea=exp=1787252750~acl=/api/1/1/8/0/b/0/80b22469036ccb66bc47e13d0283e014.mp3*~data=user_id=0,application_id=42~hmac=3e6bd61a199a726028233bd1cacefaa3bb81e55ec1b90aab1bf54e60f5f9dac3",
+   "deezerUrl": "https://www.deezer.com/track/3918054731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bae89a10d378c2b28cdfb70da101000/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dentontxindie",
+   "why": "related"
+  }
+ ]
+}

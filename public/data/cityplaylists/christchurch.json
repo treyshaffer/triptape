@@ -1,0 +1,186 @@
+{
+ "citySlug": "christchurch",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "To:Amy",
+   "artist": "There's A Tuesday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/3/0/2c3dd8ca765b37a29971463eb6ccb19b.mp3?hdnea=exp=1787253024~acl=/api/1/1/2/c/3/0/2c3dd8ca765b37a29971463eb6ccb19b.mp3*~data=user_id=0,application_id=42~hmac=8dec5daef0151aff06d311be2156799e5a144a0a326103f97e33946cf6827379",
+   "deezerUrl": "https://www.deezer.com/track/1767517717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/091a1114619bb9f4e8723284d28d2e08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "christchurchindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cotton Mouth",
+   "artist": "There's A Tuesday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/8/0/af8217d491f3cbe307fa2239458aefb3.mp3?hdnea=exp=1787253024~acl=/api/1/1/a/f/8/0/af8217d491f3cbe307fa2239458aefb3.mp3*~data=user_id=0,application_id=42~hmac=ba962ebbb6118d1cdc5c8f50ed383666de580391e6625ac48536deaef09f7d24",
+   "deezerUrl": "https://www.deezer.com/track/3261168801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80558087a8caa14cdac7286fe3b7fb51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "christchurchindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bliss",
+   "artist": "Th' Dudes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/c/0/73c6ed2f23f19458e037e977792a4358.mp3?hdnea=exp=1787253025~acl=/api/1/1/7/3/c/0/73c6ed2f23f19458e037e977792a4358.mp3*~data=user_id=0,application_id=42~hmac=f52408f586f4d6058f7b6702b3d984e20390f087a2fa382d44b9b7236248b893",
+   "deezerUrl": "https://www.deezer.com/track/3049516851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fb9bab93a950315003933654b562fa1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "Bad Boy Billy",
+   "artist": "Th' Dudes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/b/0/d8b4e5a40e2beedfd424e74384917c72.mp3?hdnea=exp=1787253025~acl=/api/1/1/d/8/b/0/d8b4e5a40e2beedfd424e74384917c72.mp3*~data=user_id=0,application_id=42~hmac=4a6c0f438c86d2ad57f99e0c2bf40cae9dc9b336f31e8579cb78a362e88e2450",
+   "deezerUrl": "https://www.deezer.com/track/3050858041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f62e8a8f61b4a2cb1db2b29366b9a18c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "You Oughta Be in Love",
+   "artist": "Dave Dobbyn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/9/0/6d9a1fc4ffdfe3d9656b2570e19284db.mp3?hdnea=exp=1787252297~acl=/api/1/1/6/d/9/0/6d9a1fc4ffdfe3d9656b2570e19284db.mp3*~data=user_id=0,application_id=42~hmac=1d1eb68bcab1e13565b6bb200a68bd37b1458c94a0ac272a8a4d4ebf0b79aaa5",
+   "deezerUrl": "https://www.deezer.com/track/3056181351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6df7c1bef0b54bd19fc789a777d40e36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "Slice of Heaven",
+   "artist": "Dave Dobbyn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/b/0/4abd6804c64f2236245a5ea8ed349857.mp3?hdnea=exp=1787252297~acl=/api/1/1/4/a/b/0/4abd6804c64f2236245a5ea8ed349857.mp3*~data=user_id=0,application_id=42~hmac=ab9250c9da2abca213d7440c14e26106926d7e317eb2a528c6b53e64a231e2d3",
+   "deezerUrl": "https://www.deezer.com/track/3053483341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f35521068764ddb44755713dd9af3937/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "Can't Get Enough",
+   "artist": "SuperGroove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/1/0/091d866cc9801dbc12cc593390e841a5.mp3?hdnea=exp=1787252297~acl=/api/1/1/0/9/1/0/091d866cc9801dbc12cc593390e841a5.mp3*~data=user_id=0,application_id=42~hmac=56b1b5e65a7a56947aa98d1c4168afee453b7ba23a8ed3d4d6254a8cb42c8edc",
+   "deezerUrl": "https://www.deezer.com/track/68385220",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a42f60057bfdf0734237e5210550303/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "Prefer",
+   "artist": "Drax Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/7/0/707e3c658a04bf38957518abaf31b6f4.mp3?hdnea=exp=1787252299~acl=/api/1/1/7/0/7/0/707e3c658a04bf38957518abaf31b6f4.mp3*~data=user_id=0,application_id=42~hmac=31a82dc43398ab382280a64e5ba5c1dac15097e62e92de81691a16f85879d641",
+   "deezerUrl": "https://www.deezer.com/track/761972692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2db356cc410eaf55aa0c626d87c15ee2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lunae Veritatis (Stay)",
+   "artist": "The Avener",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3?hdnea=exp=1787252299~acl=/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3*~data=user_id=0,application_id=42~hmac=50f64206c612f96010169a019bdcacbaeb98ac19f0d90b5c0affcb202d87a60d",
+   "deezerUrl": "https://www.deezer.com/track/3309660181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e4b548dc2c099d37689b059c30dd339/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Confessing",
+   "artist": "Drax Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/3/0/9e3d7cfc66ed852b891885bf3ea77bcd.mp3?hdnea=exp=1787252299~acl=/api/1/1/9/e/3/0/9e3d7cfc66ed852b891885bf3ea77bcd.mp3*~data=user_id=0,application_id=42~hmac=30599b1af50ecf158f7d970256d68dee688e54abc88d5c417d5a9a3445b21f23",
+   "deezerUrl": "https://www.deezer.com/track/2040876427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c464db5e49d0b22e3fb3a9afcafe7bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "If I Had My Way",
+   "artist": "SuperGroove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/0/0/d009d415f6ede3b423635060d4addeb5.mp3?hdnea=exp=1787252297~acl=/api/1/1/d/0/0/0/d009d415f6ede3b423635060d4addeb5.mp3*~data=user_id=0,application_id=42~hmac=3f6761cda0c6aaab49854904492d9c2168f7c7cdad7e66a84121572a9bf952a7",
+   "deezerUrl": "https://www.deezer.com/track/94956472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26583ccc515c8f48b8f475c709e18cda/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnzpop",
+   "why": "related"
+  },
+  {
+   "title": "Give Me Your Love (feat. Nile Rodgers)",
+   "artist": "John Newman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/9/0/ae99a0c69ff00e07312ba747ef00bd5b.mp3?hdnea=exp=1787252299~acl=/api/1/1/a/e/9/0/ae99a0c69ff00e07312ba747ef00bd5b.mp3*~data=user_id=0,application_id=42~hmac=69e4e84588a7ac418559934975d0d940d2b5e305e79fdbdb3f555557c5b2fdf5",
+   "deezerUrl": "https://www.deezer.com/track/122447460",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d1f9540118108311ff1c9e6c7e85776/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "related"
+  },
+  {
+   "title": "Lover Online",
+   "artist": "NOTD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/9/0/ac9f41602e8aee7ee40e7b1961800262.mp3?hdnea=exp=1787252300~acl=/api/1/1/a/c/9/0/ac9f41602e8aee7ee40e7b1961800262.mp3*~data=user_id=0,application_id=42~hmac=a65ba1bd95691ec7fa683c23f9b444f1b002f6d97a8858e9520c9e7458e0857a",
+   "deezerUrl": "https://www.deezer.com/track/2992806231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79e8a1d6b8906b0411bb9cfe12c935f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "related"
+  },
+  {
+   "title": "Love Me Again (Again)",
+   "artist": "John Newman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/a/0/03add9851594c4b307695c5a049be538.mp3?hdnea=exp=1787252299~acl=/api/1/1/0/3/a/0/03add9851594c4b307695c5a049be538.mp3*~data=user_id=0,application_id=42~hmac=dc1882ce3717a88d01204188e218c2406886095d2a68b6d1742c204ec5377eb8",
+   "deezerUrl": "https://www.deezer.com/track/3706957952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df4639ea66d2329705f95c5cc6cd49e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "related"
+  },
+  {
+   "title": "I Don't Know Why",
+   "artist": "NOTD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/d/0/b1d61f68e38d70629d1156b5db3171a9.mp3?hdnea=exp=1787252300~acl=/api/1/1/b/1/d/0/b1d61f68e38d70629d1156b5db3171a9.mp3*~data=user_id=0,application_id=42~hmac=8c2e78b1f6e34022ada8763f1623e3fa289c545d52756db4525ec7530410c9d8",
+   "deezerUrl": "https://www.deezer.com/track/949338572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/085e5200d16469cd96866b75995bea87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "related"
+  },
+  {
+   "title": "All Night",
+   "artist": "The Vamps",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/f/0/38fd89e4d504cc6ddab2a3783716ecbb.mp3?hdnea=exp=1787252299~acl=/api/1/1/3/8/f/0/38fd89e4d504cc6ddab2a3783716ecbb.mp3*~data=user_id=0,application_id=42~hmac=97bccc9a6e2fc91923af0f20924feab89b261621f473968025418934a9157743",
+   "deezerUrl": "https://www.deezer.com/track/381108081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62ad7912a3144d154086a827162c9db3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "related"
+  },
+  {
+   "title": "Gho Boka Nzambé",
+   "artist": "Pape Nziengui",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/b/0/deb75a34bd3d6cdbbcfa7303c57f066f.mp3?hdnea=exp=1787252300~acl=/api/1/1/d/e/b/0/deb75a34bd3d6cdbbcfa7303c57f066f.mp3*~data=user_id=0,application_id=42~hmac=28129421c84be8c559987bb4dd7567804c79ca8cc8745699d731bbf23d1784bf",
+   "deezerUrl": "https://www.deezer.com/track/1560263802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fe6473734079168f6c4cd5c441f6742/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "search"
+  },
+  {
+   "title": "Gazelle",
+   "artist": "R1 DiamonMan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/1/0/4a1747121387a968d790b0c9d03f9255.mp3?hdnea=exp=1787252300~acl=/api/1/1/4/a/1/0/4a1747121387a968d790b0c9d03f9255.mp3*~data=user_id=0,application_id=42~hmac=424a2f583be443b932e65211b0fba81782062ef8ff478357a4bf220b51c2ae7c",
+   "deezerUrl": "https://www.deezer.com/track/1950264877",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c7fab1782da1cada973eb051151c5bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "search"
+  },
+  {
+   "title": "MUEVELOU POCOYO FUNK (8D)",
+   "artist": "NZXT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/1/0/ff10e944b19a9984c603ec05d2635e55.mp3?hdnea=exp=1787252300~acl=/api/1/1/f/f/1/0/ff10e944b19a9984c603ec05d2635e55.mp3*~data=user_id=0,application_id=42~hmac=08fcf9a2704f3cd727ac359982cca001373359f8deaf2752cc3b380815d29669",
+   "deezerUrl": "https://www.deezer.com/track/3710204342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7251d229e3d7b7df6196cfbff1437e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "search"
+  },
+  {
+   "title": "PIPI LABU x WHAT THE DOG DOING FUNK",
+   "artist": "NZXT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/a/0/4aa08718ed6d91382ccaeac5ebd7b9f9.mp3?hdnea=exp=1787252300~acl=/api/1/1/4/a/a/0/4aa08718ed6d91382ccaeac5ebd7b9f9.mp3*~data=user_id=0,application_id=42~hmac=706193c75f40d07672ef4610977762c0de2ffd533769af4a2e0f2331e523ad1e",
+   "deezerUrl": "https://www.deezer.com/track/3912738101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa3482d2cff9869760ebba321a3cf2bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "search"
+  }
+ ]
+}

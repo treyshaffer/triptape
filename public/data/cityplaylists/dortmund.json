@@ -1,0 +1,87 @@
+{
+ "citySlug": "dortmund",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Container Love",
+   "artist": "Phillip Boa And The Voodooclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/e/0/4ded5f662b50381b14b88791e88f08bc.mp3?hdnea=exp=1787253154~acl=/api/1/1/4/d/e/0/4ded5f662b50381b14b88791e88f08bc.mp3*~data=user_id=0,application_id=42~hmac=6e024a0a3cb2d4429e5e8773a66cf5babfce1064065ea53d098fc81b56d4c734",
+   "deezerUrl": "https://www.deezer.com/track/576226012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35d41c97267f54592e08a8aa95b901cb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kill Your Ideals (Remastered 2006)",
+   "artist": "Phillip Boa And The Voodooclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/9/0/e39416ef66f8ef16eee056b4a42ff6f9.mp3?hdnea=exp=1787253154~acl=/api/1/1/e/3/9/0/e39416ef66f8ef16eee056b4a42ff6f9.mp3*~data=user_id=0,application_id=42~hmac=28cc134eaa933acee7e0a75f03b4761bcb56ab95c2587b8df1b0db2674d37dfb",
+   "deezerUrl": "https://www.deezer.com/track/576225972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35d41c97267f54592e08a8aa95b901cb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "White Coats (2005 Remaster)",
+   "artist": "New Model Army",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/5/0/5a576a879bd15f35b79784b0347e2b8e.mp3?hdnea=exp=1787253154~acl=/api/1/1/5/a/5/0/5a576a879bd15f35b79784b0347e2b8e.mp3*~data=user_id=0,application_id=42~hmac=e679b18f69a97a1f4e9ddc1e44958799965c64e0731d424492bc6a6b370987a9",
+   "deezerUrl": "https://www.deezer.com/track/3150995",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be2442f1e6a5bc3ef42f8eb490b165cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Friday I'm in Love",
+   "artist": "The Cure",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/7/0/877e2640aab1144cb0d06dcc01fbc1cb.mp3?hdnea=exp=1787253155~acl=/api/1/1/8/7/7/0/877e2640aab1144cb0d06dcc01fbc1cb.mp3*~data=user_id=0,application_id=42~hmac=6ae7c11c36021cdeecc5ebca7bd78e70ad9780d5f52079a202d112d6c9637175",
+   "deezerUrl": "https://www.deezer.com/track/409670382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c1e813a08d24fe28512c8c8fa4cf8c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Our Darkness (Remix)",
+   "artist": "Anne Clark",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/d/0/c0da232a39572415a009a8058067d93c.mp3?hdnea=exp=1787253154~acl=/api/1/1/c/0/d/0/c0da232a39572415a009a8058067d93c.mp3*~data=user_id=0,application_id=42~hmac=6503cb52ffebce74c37efb6a286fde982b19a40d2ddb9151a57ecc4b288c0fca",
+   "deezerUrl": "https://www.deezer.com/track/7494893",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81f5875511570b0c64a83187343c0013/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Between Dog and Wolf",
+   "artist": "New Model Army",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/e/0/09e8c0979568e952f41c7544849dbef1.mp3?hdnea=exp=1787253154~acl=/api/1/1/0/9/e/0/09e8c0979568e952f41c7544849dbef1.mp3*~data=user_id=0,application_id=42~hmac=9aa3c11fd36ffb73973ee38bc8cacbc34ec430ab319290989300ef1b5591997d",
+   "deezerUrl": "https://www.deezer.com/track/362407641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/111ec85245261d0c37b7e537789447f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Our Darkness",
+   "artist": "Anne Clark",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/7/0/4772d3b1000512106705d415ecbb41d5.mp3?hdnea=exp=1787253154~acl=/api/1/1/4/7/7/0/4772d3b1000512106705d415ecbb41d5.mp3*~data=user_id=0,application_id=42~hmac=87d3a87842ac9193ad6e7dd590752b5a9a3f93aaad99a977c4401c0d87606fe1",
+   "deezerUrl": "https://www.deezer.com/track/3382863",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9942c8e9653ccbcc3194b53358f851d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Boys Don't Cry",
+   "artist": "The Cure",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/d/0/84d90e3ba1ac98abf4fab8ca2cd4fae3.mp3?hdnea=exp=1787253155~acl=/api/1/1/8/4/d/0/84d90e3ba1ac98abf4fab8ca2cd4fae3.mp3*~data=user_id=0,application_id=42~hmac=be4d506b8df086b4786559456e590907fa3d190e1196f2764cea2e2d1b88d63c",
+   "deezerUrl": "https://www.deezer.com/track/409670252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c1e813a08d24fe28512c8c8fa4cf8c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "related"
+  },
+  {
+   "title": "Indigo Sea (Live in Dortmund)",
+   "artist": "Ajeet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/b/0/e1bccdbddf9d0725562e128e118f99ba.mp3?hdnea=exp=1787253155~acl=/api/1/1/e/1/b/0/e1bccdbddf9d0725562e128e118f99ba.mp3*~data=user_id=0,application_id=42~hmac=406b651e841bf1447e56d5c38d11227e5b0e5dac4f5bfa957c3f5b0a30e9d61d",
+   "deezerUrl": "https://www.deezer.com/track/1405180102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b97ea6c79447ae728dfd9ec947560a87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dortmundindie",
+   "why": "search"
+  }
+ ]
+}

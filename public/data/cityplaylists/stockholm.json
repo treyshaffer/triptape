@@ -1,0 +1,186 @@
+{
+ "citySlug": "stockholm",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Mareld",
+   "artist": "Les Big Byrd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/f/0/c8fd8c839e82524d4e51965748da7a3f.mp3?hdnea=exp=1787252174~acl=/api/1/1/c/8/f/0/c8fd8c839e82524d4e51965748da7a3f.mp3*~data=user_id=0,application_id=42~hmac=3f8af1f0f3cb287732d411b609d8cf96d555c997d68baa50b07128b70f6aa3a7",
+   "deezerUrl": "https://www.deezer.com/track/3918838851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66e9d638a15395544e27e4908bb8f978/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stockholmindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hökvind",
+   "artist": "Les Big Byrd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/3/0/763e2f4d5b46f7945ec13bef2bb972cd.mp3?hdnea=exp=1787252174~acl=/api/1/1/7/6/3/0/763e2f4d5b46f7945ec13bef2bb972cd.mp3*~data=user_id=0,application_id=42~hmac=55fa8146eb5c352f09ad90c150cc07f224964b6b91f2084720d5c5396d17e3d0",
+   "deezerUrl": "https://www.deezer.com/track/3857234771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06154fd8113ec87c4fde29e0b4723714/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stockholmindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Come On! (Single Edit)",
+   "artist": "Jon Spencer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/2/0/d72b4099c23876436baf471aa835f8a6.mp3?hdnea=exp=1787252174~acl=/api/1/1/d/7/2/0/d72b4099c23876436baf471aa835f8a6.mp3*~data=user_id=0,application_id=42~hmac=f8ac37127e48835ce65e8dc7a8eb0eac501db0eec52ea648cf79b5d8c36040b5",
+   "deezerUrl": "https://www.deezer.com/track/3328142821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c42901b51d6504ee6e222bada964b105/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stockholmindie",
+   "why": "related"
+  },
+  {
+   "title": "Turn the Tide",
+   "artist": "Ludvigsson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/b/0/05bb109fa23d778daa7f13e1ec247f0e.mp3?hdnea=exp=1787252175~acl=/api/1/1/0/5/b/0/05bb109fa23d778daa7f13e1ec247f0e.mp3*~data=user_id=0,application_id=42~hmac=0329741b4ba067d4abb28d2fcd40440e26e64e5d753236522466025ac404b63e",
+   "deezerUrl": "https://www.deezer.com/track/594384222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18dc6fe46c46ef6e88c3dddd2beff840/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishtropicalhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "California Dreaming",
+   "artist": "Jorm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/a/0/66a0d0dcedf26822885d831a54a690c2.mp3?hdnea=exp=1787252175~acl=/api/1/1/6/6/a/0/66a0d0dcedf26822885d831a54a690c2.mp3*~data=user_id=0,application_id=42~hmac=b20b4ccaf0620353147a5ba0ad5b13f5b1e2dc734a1c344a09a4e2c588fb9102",
+   "deezerUrl": "https://www.deezer.com/track/1366653642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77c2103e69491734b473f1d96267e510/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishtropicalhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Globetrotter",
+   "artist": "Ludvigsson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/4/0/1941dd24d4a72137d7dfd1a4f055977f.mp3?hdnea=exp=1787252175~acl=/api/1/1/1/9/4/0/1941dd24d4a72137d7dfd1a4f055977f.mp3*~data=user_id=0,application_id=42~hmac=3b20b0e563f10b7b5f6c18bc75371f5da5c1a027ed8c4a7f2d3f49edb4ebd5c0",
+   "deezerUrl": "https://www.deezer.com/track/696490102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b290d1e85d5acf7b3cf2a8c84cfaf08a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishtropicalhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Duramcy",
+   "artist": "Dum K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/a/0/6fafb05b1dc1d13d0c15a3c2bf1dee0b.mp3?hdnea=exp=1787252176~acl=/api/1/1/6/f/a/0/6fafb05b1dc1d13d0c15a3c2bf1dee0b.mp3*~data=user_id=0,application_id=42~hmac=486e7326f4cf1d8cbe9d881c15abc1615bb3eacb9f9e2837ffff2f90e085f23e",
+   "deezerUrl": "https://www.deezer.com/track/4184775682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4438fe7d22a4f6a02bdc5a531f1b6d7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishgangstarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Can You Feel It",
+   "artist": "Chez Damier",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/9/0/c79d047ece9823ea207e898819137b34.mp3?hdnea=exp=1787252176~acl=/api/1/1/c/7/9/0/c79d047ece9823ea207e898819137b34.mp3*~data=user_id=0,application_id=42~hmac=3fa12231f9cfd4961563ec4c715eaffdc6765ed535ce3f2e3ee982d16c6fe22b",
+   "deezerUrl": "https://www.deezer.com/track/3695582742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f81b513bb4a12c8fd4b4cc4add302da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishgangstarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Guyarati",
+   "artist": "MOSKA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/8/0/7587d73c3b6d6905079f71b68ce34bbd.mp3?hdnea=exp=1787252176~acl=/api/1/1/7/5/8/0/7587d73c3b6d6905079f71b68ce34bbd.mp3*~data=user_id=0,application_id=42~hmac=0a73d5717594524ddc89f57e914ace9d21071fe2525325f1d3f79137eb34a5fb",
+   "deezerUrl": "https://www.deezer.com/track/4077595741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a38b8b1b68a9b31368dda5981c9995c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishgangstarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lkj",
+   "artist": "Against All Logic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/7/0/db7f99c50caee95015e6ba9408d0946c.mp3?hdnea=exp=1787252178~acl=/api/1/1/d/b/7/0/db7f99c50caee95015e6ba9408d0946c.mp3*~data=user_id=0,application_id=42~hmac=9e3a3fc4aa27604daefc2c4c864559f9062c5c215ab5a6e4fa374f250968f05a",
+   "deezerUrl": "https://www.deezer.com/track/3480821811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25c405897865ee943279813f6ac29e44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishelectronic",
+   "why": "related"
+  },
+  {
+   "title": "You Are the One (feat. Jocelyn Brown)",
+   "artist": "Against All Logic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/a/0/42a125e07b00f664e7ecb606e233c9ed.mp3?hdnea=exp=1787252178~acl=/api/1/1/4/2/a/0/42a125e07b00f664e7ecb606e233c9ed.mp3*~data=user_id=0,application_id=42~hmac=c66b98a0f57895d5eaa5db90ba06a157effe21b34ef160e666640fc3e41f885d",
+   "deezerUrl": "https://www.deezer.com/track/2777331251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60c8803ac6e6f1c1f76c6d4505a3dbea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Loose Wood (Ross From Friends Remix)",
+   "artist": "Contours",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/d/0/9bd8fe7237f693686eb27e9db58f2d74.mp3?hdnea=exp=1787252178~acl=/api/1/1/9/b/d/0/9bd8fe7237f693686eb27e9db58f2d74.mp3*~data=user_id=0,application_id=42~hmac=50c024e490c92b39dae81cc985a59c5188ad84997301030890a157713112d8eb",
+   "deezerUrl": "https://www.deezer.com/track/470751282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac8ac36c6e70fec74be00bda4b5b211f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Den bästa dagen",
+   "artist": "Marie Fredriksson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/5/0/ef52979054f806ff3e5337152cc9decb.mp3?hdnea=exp=1787252179~acl=/api/1/1/e/f/5/0/ef52979054f806ff3e5337152cc9decb.mp3*~data=user_id=0,application_id=42~hmac=e50f3d14b3321a7689fab60271eb078220ae075964aac9f4d9ace783a2724f60",
+   "deezerUrl": "https://www.deezer.com/track/3345277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ac1286846272a666096077071b0c49/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicswedishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tid för tystnad",
+   "artist": "Marie Fredriksson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/2/0/d2206e31c969650b6198be1c7df8152f.mp3?hdnea=exp=1787252179~acl=/api/1/1/d/2/2/0/d2206e31c969650b6198be1c7df8152f.mp3*~data=user_id=0,application_id=42~hmac=99a6579580e3f8d91ab7d89e814d1b55442b5c9cf79c4e005ba783d2ed6f49aa",
+   "deezerUrl": "https://www.deezer.com/track/3345711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7645393a47d6f882646a60bd76e0087/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicswedishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "tystnar i luren",
+   "artist": "Miriam Bryant",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/b/0/02b953d80810da7b4e1a0e777c80e849.mp3?hdnea=exp=1787252180~acl=/api/1/1/0/2/b/0/02b953d80810da7b4e1a0e777c80e849.mp3*~data=user_id=0,application_id=42~hmac=5262b0a49d3244fb807529b61b78bf3357b97c6fb53bb1f35ef9e0dc32161cad",
+   "deezerUrl": "https://www.deezer.com/track/1235026712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe388e6804059739312d61b2bb04f359/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Black Car",
+   "artist": "Miriam Bryant",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/c/0/f4cf6ebc6de3b4155698c193605ca00c.mp3?hdnea=exp=1787252180~acl=/api/1/1/f/4/c/0/f4cf6ebc6de3b4155698c193605ca00c.mp3*~data=user_id=0,application_id=42~hmac=726e28f63fda33feed527c3ed97bd3bb1a24fe9d50c253dd0961de3dac45d50f",
+   "deezerUrl": "https://www.deezer.com/track/126897787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc8bb36afed59ba1c868db038a98740a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vi gjorde vårt bästa",
+   "artist": "Albin Johnsén",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/b/0/6bb52893c9740b156659cf9dcb1ec121.mp3?hdnea=exp=1787252181~acl=/api/1/1/6/b/b/0/6bb52893c9740b156659cf9dcb1ec121.mp3*~data=user_id=0,application_id=42~hmac=effcee49f280b5f06739ed7900091c39094b795b3989ad63cf0603deeb96d8c9",
+   "deezerUrl": "https://www.deezer.com/track/1018045182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9bfcc6849f02bcdb039bb8d8d8fee0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishidolpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Väcka Stan",
+   "artist": "PERZZONA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/3/0/b63b14b5dfde489d639be244da7ec405.mp3?hdnea=exp=1787252181~acl=/api/1/1/b/6/3/0/b63b14b5dfde489d639be244da7ec405.mp3*~data=user_id=0,application_id=42~hmac=139e5e0ac133bb6240cadf519e435a2b398ab28c548cc4cbeee492a52947ccbb",
+   "deezerUrl": "https://www.deezer.com/track/3363151411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65288c857f6141288dbc2310b892ccac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishidolpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Istället",
+   "artist": "REYN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/e/0/d4ebad0e104589321235cc1ebc01e364.mp3?hdnea=exp=1787252182~acl=/api/1/1/d/4/e/0/d4ebad0e104589321235cc1ebc01e364.mp3*~data=user_id=0,application_id=42~hmac=fcb565b0a3c50c3bf1bc074d8c9fdd4f2fcab3aa656d7015e48381f137dacb18",
+   "deezerUrl": "https://www.deezer.com/track/3405486591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0521f5006200b660563559fd696d6fa3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "PIENSO",
+   "artist": "Dani M",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/f/0/35fee9ce6e5db277b7360a1a100a1f95.mp3?hdnea=exp=1787252182~acl=/api/1/1/3/5/f/0/35fee9ce6e5db277b7360a1a100a1f95.mp3*~data=user_id=0,application_id=42~hmac=f02ad6bf29032a64da3d702f1f3895d0499a0a1c4623c1d0d41f057205ad8680",
+   "deezerUrl": "https://www.deezer.com/track/3208219661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b80c07c41900394d9c29fdf2704cc8e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishhiphop",
+   "why": "exemplar"
+  }
+ ]
+}

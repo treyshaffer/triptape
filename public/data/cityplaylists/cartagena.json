@@ -1,0 +1,186 @@
+{
+ "citySlug": "cartagena",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Firme En La Batalla (En Vivo)",
+   "artist": "El Imperio de Cartagena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/6/0/8061a6d4e543f1b0f965a993d2010299.mp3?hdnea=exp=1787253138~acl=/api/1/1/8/0/6/0/8061a6d4e543f1b0f965a993d2010299.mp3*~data=user_id=0,application_id=42~hmac=f93eac380d14c434f9c62cc2c9060f6f4f25c1a75964c9169f8ae0f95568ff8c",
+   "deezerUrl": "https://www.deezer.com/track/1731100517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cbb6c7800b41a1e128d5c9b6ec07cf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Suerte No Está Echada (En Vivo)",
+   "artist": "El Imperio de Cartagena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/3/0/78361b0d5c0fd5b524ed59503e6d25ac.mp3?hdnea=exp=1787253138~acl=/api/1/1/7/8/3/0/78361b0d5c0fd5b524ed59503e6d25ac.mp3*~data=user_id=0,application_id=42~hmac=c730781b04d6fb023a34e326f139a44fc26931cc032f338bfd4c91362fae247f",
+   "deezerUrl": "https://www.deezer.com/track/3722898862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ca41abb2912b2d80f60978342e23e8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Suerte No Está Echada",
+   "artist": "Yanky La Mente Maestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/0/0/930a24bfb7ea8ebe41d514ba128f1687.mp3?hdnea=exp=1787253138~acl=/api/1/1/9/3/0/0/930a24bfb7ea8ebe41d514ba128f1687.mp3*~data=user_id=0,application_id=42~hmac=6ab5d9d9c7554eaecd0fd2a19467fb39a0fe208940468e29f397e69ce83eef43",
+   "deezerUrl": "https://www.deezer.com/track/3929321081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff711a371801208001e15cff28b3664c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "exemplar"
+  },
+  {
+   "title": "Firme En La Batalla",
+   "artist": "Yanky La Mente Maestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/7/0/c9749f67d337542d1700573981c8e92b.mp3?hdnea=exp=1787253138~acl=/api/1/1/c/9/7/0/c9749f67d337542d1700573981c8e92b.mp3*~data=user_id=0,application_id=42~hmac=43a31672f4b9ac3dc37f2399acc76ac213f41fb72db9325f9eab61d9c4f99a00",
+   "deezerUrl": "https://www.deezer.com/track/3920448701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa6ec9e83bae1482f56c6d8292b31f12/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Soltero (En Vivo)",
+   "artist": "DJ Jader Tremendo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/5/0/e159e404f86aa4fcfed75b71abf62dd5.mp3?hdnea=exp=1787253138~acl=/api/1/1/e/1/5/0/e159e404f86aa4fcfed75b71abf62dd5.mp3*~data=user_id=0,application_id=42~hmac=9b28c8c2ccc9dedc70bffaa556134a771afb4aea666cbd01e4ccc4dee19739ac",
+   "deezerUrl": "https://www.deezer.com/track/1677921487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/510da3e9a74c8ea56f9747156a4bdfab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Avioncito (En Vivo)",
+   "artist": "DJ Jader Tremendo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/1/0/8110046e90000dc2dcdaf228960cbc2d.mp3?hdnea=exp=1787253139~acl=/api/1/1/8/1/1/0/8110046e90000dc2dcdaf228960cbc2d.mp3*~data=user_id=0,application_id=42~hmac=310f9d7e2ada9fe45a373f845a0bf5d070344829c2ec8c9217645b688c5d104e",
+   "deezerUrl": "https://www.deezer.com/track/1677912327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd95b87a717ea4e247d79d4d62b2f6d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "related"
+  },
+  {
+   "title": "El Avioncito",
+   "artist": "Giblack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/c/0/69c6efa4feab1f4040409a0e9444cae4.mp3?hdnea=exp=1787253139~acl=/api/1/1/6/9/c/0/69c6efa4feab1f4040409a0e9444cae4.mp3*~data=user_id=0,application_id=42~hmac=872ce089adc8457323f9357a954eeef769624c4c22693fc7a106a4d97ce4ff76",
+   "deezerUrl": "https://www.deezer.com/track/1684407847",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e12fb8de67063989fff977674197aeb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "related"
+  },
+  {
+   "title": "El Paga Pato (Versión Trato Coleto)",
+   "artist": "Giblack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/4/0/ed4a17d648cc1607ae12a2d43805a42a.mp3?hdnea=exp=1787253139~acl=/api/1/1/e/d/4/0/ed4a17d648cc1607ae12a2d43805a42a.mp3*~data=user_id=0,application_id=42~hmac=9d10dc8256fae84400d6383c5cc54bee583f69d830b3e947b13b92f755226690",
+   "deezerUrl": "https://www.deezer.com/track/3626070722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/746430b0def2087a7ff8c523dd8958e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "related"
+  },
+  {
+   "title": "El Soltero Feliz",
+   "artist": "Keyvin Ce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/6/0/73605be5e79ab8b1ccdceeb74b821e6e.mp3?hdnea=exp=1787253139~acl=/api/1/1/7/3/6/0/73605be5e79ab8b1ccdceeb74b821e6e.mp3*~data=user_id=0,application_id=42~hmac=55d7337a04d70afeb6068908a1bd29b8af550d0e8a876623a6e9e1e9f59f1426",
+   "deezerUrl": "https://www.deezer.com/track/2999223881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e4a58bef7b0819e9dac63ddc52508f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "related"
+  },
+  {
+   "title": "La Samba Coleta (Champeta Africana)",
+   "artist": "Dj Diezysiete",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/2/0/0f2f69b3a96611d486ba033bda4e87f6.mp3?hdnea=exp=1787253139~acl=/api/1/1/0/f/2/0/0f2f69b3a96611d486ba033bda4e87f6.mp3*~data=user_id=0,application_id=42~hmac=434cdecc0b54d951648099c75a1f4afda75e1b8eb2248bc46f5a323ad9232c3e",
+   "deezerUrl": "https://www.deezer.com/track/3867743901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/363d10c89a405607ee0b610f4902711a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "Romántica Champeta",
+   "artist": "Bomba Estéreo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/3/0/1636abefcdf986dcc6364abb9aa034c1.mp3?hdnea=exp=1787253139~acl=/api/1/1/1/6/3/0/1636abefcdf986dcc6364abb9aa034c1.mp3*~data=user_id=0,application_id=42~hmac=b29afd0b8e2f485de2114ee82202f858dac7470604a71b8e7020f2ede3141dc8",
+   "deezerUrl": "https://www.deezer.com/track/2237505107",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8930b6eab6cc32c8e682ccfd40c319d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "Borracha (Versión Champeta)",
+   "artist": "mr black el presidente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/3/0/553e1e32262556fce131570e1640836d.mp3?hdnea=exp=1787253139~acl=/api/1/1/5/5/3/0/553e1e32262556fce131570e1640836d.mp3*~data=user_id=0,application_id=42~hmac=c9ab03ea4990138c0f5c7423aec230e21578d78d97235ccefe9de9589afd89ea",
+   "deezerUrl": "https://www.deezer.com/track/2699070552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/579d929cc03cffb09fd7f826b0bd9404/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "El Agite - Champeta Africana",
+   "artist": "TheKingDeejay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/2/0/7127880355a01004949a76f8119ab524.mp3?hdnea=exp=1787253139~acl=/api/1/1/7/1/2/0/7127880355a01004949a76f8119ab524.mp3*~data=user_id=0,application_id=42~hmac=8e0cb5ce7a0c160d88aadca3f7f181166308016220c87ce28b315fb207d46dff",
+   "deezerUrl": "https://www.deezer.com/track/1621907732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e9afa1ee433c571f9f5c0231262c3d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "Qué bonito - Champeta Aki Suena (SKIP&DIE Remix)",
+   "artist": "Bomba Estéreo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/4/0/4c46573c09a9ff8443cde7587ba16ed2.mp3?hdnea=exp=1787253139~acl=/api/1/1/4/c/4/0/4c46573c09a9ff8443cde7587ba16ed2.mp3*~data=user_id=0,application_id=42~hmac=8db7ed03e48756224baeec3a8ce642f7f7b90e054e27bccbf301a240cc16d65f",
+   "deezerUrl": "https://www.deezer.com/track/91222562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/601ec30828561319d262e8b017a4dc3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "Champeta Rosa",
+   "artist": "Adriana Lucia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/4/0/394ecb42c58daf8573b3eb99e7ada5f9.mp3?hdnea=exp=1787253139~acl=/api/1/1/3/9/4/0/394ecb42c58daf8573b3eb99e7ada5f9.mp3*~data=user_id=0,application_id=42~hmac=cbfca0bb72020f734b95a139efe92fa231555c510d01efa954d65793278a6a52",
+   "deezerUrl": "https://www.deezer.com/track/143780860",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78326b4ad659210b658cbf417eed66ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "La Pikotera",
+   "artist": "Kevin Florez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/d/0/21df4980a755d8eff6628965509ad457.mp3?hdnea=exp=1787253139~acl=/api/1/1/2/1/d/0/21df4980a755d8eff6628965509ad457.mp3*~data=user_id=0,application_id=42~hmac=caff5f76bbd03e9871c79688295f88c1689e3f582c4cd5cac5f896ea974e0ec0",
+   "deezerUrl": "https://www.deezer.com/track/629686332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23a4ab44ab1e8d9486378a285c85daca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "Cuentos De Los Hermanos Grimm (Champeta Version)",
+   "artist": "Yixux",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/6/0/3e6b93afc81a296ee40b9ad16c5503ca.mp3?hdnea=exp=1787253139~acl=/api/1/1/3/e/6/0/3e6b93afc81a296ee40b9ad16c5503ca.mp3*~data=user_id=0,application_id=42~hmac=47b6da15f11de22986d9b96ee45436b9593ad2ca57367b7c592c930cfc1ec734",
+   "deezerUrl": "https://www.deezer.com/track/2672779082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42558563410e608e38152b6cd1248b72/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "La Mencha - Champeta Africana",
+   "artist": "Suelta Picotero",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/1/0/ce1aaf0a63844b56324b373f9fec170d.mp3?hdnea=exp=1787253139~acl=/api/1/1/c/e/1/0/ce1aaf0a63844b56324b373f9fec170d.mp3*~data=user_id=0,application_id=42~hmac=c34c3e27552bb13bcdddc80ef034d9249614103738472df8e63f64bd39abf051",
+   "deezerUrl": "https://www.deezer.com/track/1550446702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddea56dec2dd8e8317a11477a118503a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "El pase del Aguacero - Champeta Africana",
+   "artist": "Dj Diezysiete",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/d/0/08d343493eb4d0b9e2bca34a4f85966c.mp3?hdnea=exp=1787253139~acl=/api/1/1/0/8/d/0/08d343493eb4d0b9e2bca34a4f85966c.mp3*~data=user_id=0,application_id=42~hmac=34d20edcf5b0cd348e5350372abc2fb1d496979767e5b9c11a10a3ea04001e6a",
+   "deezerUrl": "https://www.deezer.com/track/3452254631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/946a68e15df3988567c306c57e0e0e4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  },
+  {
+   "title": "La Sabrosa (Champeta Africana)",
+   "artist": "Edier El Gitano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/f/0/62fffd0a2126090916f9719cdcdb66cd.mp3?hdnea=exp=1787253139~acl=/api/1/1/6/2/f/0/62fffd0a2126090916f9719cdcdb66cd.mp3*~data=user_id=0,application_id=42~hmac=99db57f14a076d099c8d16bb1663ff6204f6989d14bff1f39c25d18722e600c1",
+   "deezerUrl": "https://www.deezer.com/track/3657230702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4d967487d6256b8f2b38acf99c0fd37/250x250-000000-80-0-0.jpg",
+   "genreSlug": "champeta",
+   "why": "search"
+  }
+ ]
+}

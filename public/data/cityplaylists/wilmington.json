@@ -1,0 +1,42 @@
+{
+ "citySlug": "wilmington",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "drake taco bell",
+   "artist": "Khaki Cuffs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/0/0/b90b51e26082bb8e79619ca3d87e8962.mp3?hdnea=exp=1787253138~acl=/api/1/1/b/9/0/0/b90b51e26082bb8e79619ca3d87e8962.mp3*~data=user_id=0,application_id=42~hmac=ddaf0aa3afd428b656cb80d76082d61a579eb03419ddcbea378ad1a466846a3c",
+   "deezerUrl": "https://www.deezer.com/track/1297145742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17aad3f077828a9424753438c44a4a01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "delawareindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "cool cat saves the kids",
+   "artist": "Khaki Cuffs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/d/0/16dc8ee6bb7956a7b02b3ef52bf0b8cd.mp3?hdnea=exp=1787253138~acl=/api/1/1/1/6/d/0/16dc8ee6bb7956a7b02b3ef52bf0b8cd.mp3*~data=user_id=0,application_id=42~hmac=47ac30993b9ba7904cc76a4e69fedd6ffe9fc65abb212053dc8a0a14fa2ff237",
+   "deezerUrl": "https://www.deezer.com/track/1297145712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17aad3f077828a9424753438c44a4a01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "delawareindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Delaware",
+   "artist": "Rodeo Parade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/7/0/f070c75a089f040b63e45f0a10cf0af5.mp3?hdnea=exp=1787253138~acl=/api/1/1/f/0/7/0/f070c75a089f040b63e45f0a10cf0af5.mp3*~data=user_id=0,application_id=42~hmac=cc2f9a59ac2723ed09c1b0c175fc9b925e9f53fbadf68fd7e145d0d3a0bd5295",
+   "deezerUrl": "https://www.deezer.com/track/3564615421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cbcb62c6c0417a6c68026600ff92cee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "delawareindie",
+   "why": "search"
+  },
+  {
+   "title": "Indians / Desaparecido",
+   "artist": "Henri Texier",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/8/0/0487b0900ff62c42e561c41f5bcfdf97.mp3?hdnea=exp=1787253138~acl=/api/1/1/0/4/8/0/0487b0900ff62c42e561c41f5bcfdf97.mp3*~data=user_id=0,application_id=42~hmac=5b7c9c44d5f973056e7b9de88538499834be20c56589b545105a3e0884adca76",
+   "deezerUrl": "https://www.deezer.com/track/69207213",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65850a61a6a45071086bfde70d8aea3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "delawareindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "okinawa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Super Barrio",
+   "artist": "Begin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/f/0/6af9587a1db533b0a8ec311f75eefec3.mp3?hdnea=exp=1787253111~acl=/api/1/1/6/a/f/0/6af9587a1db533b0a8ec311f75eefec3.mp3*~data=user_id=0,application_id=42~hmac=d930f8514f3264faab0399982a78c953e26b949f20023e755f600eff4c8c127e",
+   "deezerUrl": "https://www.deezer.com/track/1257263092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2057d278cc44b73e4f7d95aca20aaf42/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "島人ぬ宝",
+   "artist": "Begin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/9/0/3398384ba0866f041e7304ddbc0155e6.mp3?hdnea=exp=1787253111~acl=/api/1/1/3/3/9/0/3398384ba0866f041e7304ddbc0155e6.mp3*~data=user_id=0,application_id=42~hmac=1165e0e1fc1f8d2d5f21a1014c559ef74962b53ed6464869bb36498c219554dd",
+   "deezerUrl": "https://www.deezer.com/track/3547623711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ec490ab2100c3b04482c04272878b84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Seaside",
+   "artist": "Cassara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/5/0/ca59bd1b264dc5408aad543db50420f6.mp3?hdnea=exp=1787253112~acl=/api/1/1/c/a/5/0/ca59bd1b264dc5408aad543db50420f6.mp3*~data=user_id=0,application_id=42~hmac=bff827d50532f87698f1f6b2674a14d9a000c19055967f683b06dd8b5e9d8e38",
+   "deezerUrl": "https://www.deezer.com/track/121845182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/497dd2db15fcdc9c9f0a1a86a3160d41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Arabic Gaybox",
+   "artist": "Dj Disse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/0/0/b50fba8320739fc87a278f75bfc746c4.mp3?hdnea=exp=1787253112~acl=/api/1/1/b/5/0/0/b50fba8320739fc87a278f75bfc746c4.mp3*~data=user_id=0,application_id=42~hmac=1deea5c6ad443da5f25526e61c267257ea9127c23b6d287b11b69dc108631b62",
+   "deezerUrl": "https://www.deezer.com/track/4110573781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/342d83d80f69a6d568376406f44e7e49/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Portofino",
+   "artist": "The Swan and The Lake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/b/0/e5be7e7955781ef19a1a9b8b7c7bef01.mp3?hdnea=exp=1787253112~acl=/api/1/1/e/5/b/0/e5be7e7955781ef19a1a9b8b7c7bef01.mp3*~data=user_id=0,application_id=42~hmac=a3f4683fa9eec5ababd37d1737411e7e93478c772e5c3494c62bf7f07a821713",
+   "deezerUrl": "https://www.deezer.com/track/468021652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba761e5674bdb21e473e9a1ed37076cb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Sail Away (Boris Dlugosch & Cassara Remix)",
+   "artist": "Møme",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/d/0/05deadcda1208e872a68f77d3ee1d6e8.mp3?hdnea=exp=1787253112~acl=/api/1/1/0/5/d/0/05deadcda1208e872a68f77d3ee1d6e8.mp3*~data=user_id=0,application_id=42~hmac=2759ff0353d12d2ef50c1bcb33c3693ff37806b3d5de35658c0e4635bf886cc9",
+   "deezerUrl": "https://www.deezer.com/track/653024402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f501ef9b511ab684cff15037e5e84fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Traveller",
+   "artist": "Boris Dlugosch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/e/0/05e862df774db0fdd7bfe18e7222b5a6.mp3?hdnea=exp=1787253112~acl=/api/1/1/0/5/e/0/05e862df774db0fdd7bfe18e7222b5a6.mp3*~data=user_id=0,application_id=42~hmac=17af75bdd997439f5adba6cf2a7b04af53fd6cef9b997d2c44da66f27e366e2a",
+   "deezerUrl": "https://www.deezer.com/track/357043451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/084aafe89033e323c834f9d01baf5b98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Primavera Gelato (Blank & Jones Milchbar Edit)",
+   "artist": "The Swan and The Lake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/a/0/29aab2fb2a1ecccff9491fc6eaacb9cc.mp3?hdnea=exp=1787253112~acl=/api/1/1/2/9/a/0/29aab2fb2a1ecccff9491fc6eaacb9cc.mp3*~data=user_id=0,application_id=42~hmac=832ba71a3dccaa342ec4ada42796553ac16cfcfe7d3124637dd0674e76b137f4",
+   "deezerUrl": "https://www.deezer.com/track/3282266371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9056bff3decb6beffe4eca4a629e9fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "La Vela (Radio Mix)",
+   "artist": "Cassara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/1/0/d1143f421e52e9836478cb05cec1361f.mp3?hdnea=exp=1787253112~acl=/api/1/1/d/1/1/0/d1143f421e52e9836478cb05cec1361f.mp3*~data=user_id=0,application_id=42~hmac=088aefd4012057062acee367c259bb864d95be0b96d7bc55e01df15eb2c535cf",
+   "deezerUrl": "https://www.deezer.com/track/101332436",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66e61a982f855c64e91c19b959ddaf8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "related"
+  },
+  {
+   "title": "Sukina Hitoga Iru Koto",
+   "artist": "Rionos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/9/0/6f99c224f84d48bcf72df7bf20dded8d.mp3?hdnea=exp=1787253112~acl=/api/1/1/6/f/9/0/6f99c224f84d48bcf72df7bf20dded8d.mp3*~data=user_id=0,application_id=42~hmac=740c95c0e83ff0a79ce655057e797280ac2f32e1a7ab4338b57c059f41712649",
+   "deezerUrl": "https://www.deezer.com/track/433388732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "KANASAN STAR – Okinawan Sanshin Love Pop",
+   "artist": "Sakura Nocturne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/8/0/cd8eb44b37f07eb5bb61a73bcfd1fa4b.mp3?hdnea=exp=1787253112~acl=/api/1/1/c/d/8/0/cd8eb44b37f07eb5bb61a73bcfd1fa4b.mp3*~data=user_id=0,application_id=42~hmac=7dadccffa6181b4275f5aff80601d479e19880ab9a99e1f40f5920d8a82065b7",
+   "deezerUrl": "https://www.deezer.com/track/3870168891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0214f4f574ae89ada0b6db31fe02f10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "366nichi",
+   "artist": "Reiko Sugiyama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/7/0/e7790680d4b47d687a7db4f25742ed36.mp3?hdnea=exp=1787253112~acl=/api/1/1/e/7/7/0/e7790680d4b47d687a7db4f25742ed36.mp3*~data=user_id=0,application_id=42~hmac=e90aa6052f53dcf615068b9ae2ad8dbecf54dd03d4b22b432a15c828020acff5",
+   "deezerUrl": "https://www.deezer.com/track/433388852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Anatani Koiwo Shitemimashita",
+   "artist": "Rionos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/d/0/dad26f53a1e080b600766f90ae01d673.mp3?hdnea=exp=1787253112~acl=/api/1/1/d/a/d/0/dad26f53a1e080b600766f90ae01d673.mp3*~data=user_id=0,application_id=42~hmac=7ef273a3b7e34a568935a7b8ae3a57244412804430020900fc6442b08392521b",
+   "deezerUrl": "https://www.deezer.com/track/433388792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Butterfly",
+   "artist": "Gene. Mayu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/2/0/d22ef852a86171d75520843a38b4649a.mp3?hdnea=exp=1787253112~acl=/api/1/1/d/2/2/0/d22ef852a86171d75520843a38b4649a.mp3*~data=user_id=0,application_id=42~hmac=0c026e4ee1140f65f93125429a5046ef9c733d74a90cd717356cf61c6e076541",
+   "deezerUrl": "https://www.deezer.com/track/433388812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Umino Koe",
+   "artist": "Reiko Sugiyama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/8/0/1183848cb2f5ea16b63c574114bbbaf8.mp3?hdnea=exp=1787253112~acl=/api/1/1/1/1/8/0/1183848cb2f5ea16b63c574114bbbaf8.mp3*~data=user_id=0,application_id=42~hmac=7d22cd73421d2ca99d60511cfa27f1eee6515fb4c38b5199342f27930a050b93",
+   "deezerUrl": "https://www.deezer.com/track/433388722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "RASEN in OKINAWA",
+   "artist": "Awich",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/7/0/527065f9a621a01356797a70553be432.mp3?hdnea=exp=1787253112~acl=/api/1/1/5/2/7/0/527065f9a621a01356797a70553be432.mp3*~data=user_id=0,application_id=42~hmac=fc3a544262abff4105c5c2ce281d94764eb2bb1fb9940e53c67c8da791082b9e",
+   "deezerUrl": "https://www.deezer.com/track/2504989251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/855d131194bced4f127c678629d6500e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Deiji Love Star – Okinawan Island Pop",
+   "artist": "Sakura Nocturne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/a/0/0da52d770949e9bd9fb59a0e5ea69df8.mp3?hdnea=exp=1787253112~acl=/api/1/1/0/d/a/0/0da52d770949e9bd9fb59a0e5ea69df8.mp3*~data=user_id=0,application_id=42~hmac=87989dbc75d98c1cbfffd222e8fd26183713efc2ab6b2dbaf89e096b96d4a43a",
+   "deezerUrl": "https://www.deezer.com/track/3877624601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/900e74c9ae3d6c32f20a4c3be91174cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Aiuta",
+   "artist": "Gene. Mayu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/d/0/dad01571d452b7e129d318f6ea73828e.mp3?hdnea=exp=1787253112~acl=/api/1/1/d/a/d/0/dad01571d452b7e129d318f6ea73828e.mp3*~data=user_id=0,application_id=42~hmac=8c8ff6806fc59fe403d13731c0666861770cbaba400a36f68c3f82118ddc26e0",
+   "deezerUrl": "https://www.deezer.com/track/433388762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/275880ebca3201869695830b4e7a81a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Okinawan Blue",
+   "artist": "i-dushi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/d/0/eed7df3e05702320e3e6b2501b05e40e.mp3?hdnea=exp=1787253112~acl=/api/1/1/e/e/d/0/eed7df3e05702320e3e6b2501b05e40e.mp3*~data=user_id=0,application_id=42~hmac=fd3db7e781909768ac25873c72872af3db0a80314dedfb6a2f296a89aa3cdd49",
+   "deezerUrl": "https://www.deezer.com/track/2341975095",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a87e0ea83436cc18a8676a3a5cb8b29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  },
+  {
+   "title": "Okinawan Pop",
+   "artist": "Luiz Macedo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/5/0/90531c8205d0172d49865200a46ca2c3.mp3?hdnea=exp=1787253112~acl=/api/1/1/9/0/5/0/90531c8205d0172d49865200a46ca2c3.mp3*~data=user_id=0,application_id=42~hmac=afd8a131acded5d7d362e8e523395242c221cd1937b6fd30f5d8456818155788",
+   "deezerUrl": "https://www.deezer.com/track/144811938",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00e1e518be80026108355a28c1607f2e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okinawanpop",
+   "why": "search"
+  }
+ ]
+}

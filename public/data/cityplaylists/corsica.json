@@ -1,0 +1,186 @@
+{
+ "citySlug": "corsica",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Da lu 1768 a lu 1769",
+   "artist": "Alte Voce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/4/0/ed4c7681fc931fd150364164cbc464a9.mp3?hdnea=exp=1787252960~acl=/api/1/1/e/d/4/0/ed4c7681fc931fd150364164cbc464a9.mp3*~data=user_id=0,application_id=42~hmac=fb0c68bbd16ad4e8d858aed9b56ba0f056fe14c0697db6f94724b667c2c813fa",
+   "deezerUrl": "https://www.deezer.com/track/2829168",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/109b2c9ae7f6be70f16e7972a89e7950/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "exemplar"
+  },
+  {
+   "title": "A tribbiera",
+   "artist": "Alte Voce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/e/0/63eb7c00133853a3b523a44b0618ff48.mp3?hdnea=exp=1787252960~acl=/api/1/1/6/3/e/0/63eb7c00133853a3b523a44b0618ff48.mp3*~data=user_id=0,application_id=42~hmac=b4fc502602a01f4da7140d5646cfe6a718f7f12085643d62aa46acbf90c84ca1",
+   "deezerUrl": "https://www.deezer.com/track/2829133",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d88f7fbd143a2bfcf2fec249e6c48e41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "exemplar"
+  },
+  {
+   "title": "Le dernier des bandits",
+   "artist": "Antoine Ciosi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/5/0/1a59b16e6e1ea6d10d074f9152bd3d80.mp3?hdnea=exp=1787252960~acl=/api/1/1/1/a/5/0/1a59b16e6e1ea6d10d074f9152bd3d80.mp3*~data=user_id=0,application_id=42~hmac=4f0987787062fabc443ccfa99dcc21314101804c9c39f3cdcdaac91828cc245a",
+   "deezerUrl": "https://www.deezer.com/track/1870958487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ebb6b9c77a502d1ee490c9f50ebce4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "related"
+  },
+  {
+   "title": "Hosanna In Excelsis",
+   "artist": "Jacques Culioli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/a/0/a8ae34013f007fd9492cdab64f804fb0.mp3?hdnea=exp=1787252960~acl=/api/1/1/a/8/a/0/a8ae34013f007fd9492cdab64f804fb0.mp3*~data=user_id=0,application_id=42~hmac=0f2f1aa5c7569f83e90c9ff1e7b609ca5a395d0a6beefba7ac423401266a3c4f",
+   "deezerUrl": "https://www.deezer.com/track/96221880",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46fe26285190aa71a41da7661f7570ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "related"
+  },
+  {
+   "title": "Un Surrisu à La To Strada",
+   "artist": "Jacques Culioli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/2/0/092d2ae16acb6e2adccd020a382730c7.mp3?hdnea=exp=1787252960~acl=/api/1/1/0/9/2/0/092d2ae16acb6e2adccd020a382730c7.mp3*~data=user_id=0,application_id=42~hmac=d052000c9fda3769a992fac1c5d9ab6c124117de0f535099abdbc16f4513474b",
+   "deezerUrl": "https://www.deezer.com/track/493111112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5dd03f8bfa1340262dc400d0edb1626e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "related"
+  },
+  {
+   "title": "Mariuccia",
+   "artist": "Antoine Ciosi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/8/0/368b53e8ddfcd54802db7ff7a6e86f5c.mp3?hdnea=exp=1787252960~acl=/api/1/1/3/6/8/0/368b53e8ddfcd54802db7ff7a6e86f5c.mp3*~data=user_id=0,application_id=42~hmac=0896adf7018401b06af998eeb5c807fecb7037834be769d1088dcf12ec12c299",
+   "deezerUrl": "https://www.deezer.com/track/5276120",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/757752990e16ab3320786243b299fb3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "related"
+  },
+  {
+   "title": "U campanile di San Ghjuvà",
+   "artist": "Mai Pesce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/b/0/19b6a2d3eaa35e54b9b373e97e907bc3.mp3?hdnea=exp=1787252960~acl=/api/1/1/1/9/b/0/19b6a2d3eaa35e54b9b373e97e907bc3.mp3*~data=user_id=0,application_id=42~hmac=d741accbb82490500e6c698050e50dbc4f336361302690a1130d610dc447e4a3",
+   "deezerUrl": "https://www.deezer.com/track/3427265101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f23f25e7d1485f40cd80cdfbea12d61c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "related"
+  },
+  {
+   "title": "Lettera A'Mamma",
+   "artist": "Les Nouvelles Polyphonies Corses",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/e/0/a1e2dde261829a68edb16b11395869fb.mp3?hdnea=exp=1787252961~acl=/api/1/1/a/1/e/0/a1e2dde261829a68edb16b11395869fb.mp3*~data=user_id=0,application_id=42~hmac=3e1804149bc71582c693a1905c5b55f7402f24828d64556450aab47ace52c1e7",
+   "deezerUrl": "https://www.deezer.com/track/905425",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78cafdca432f6305c8200b8b1a7b0366/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphoniescorses",
+   "why": "search"
+  },
+  {
+   "title": "Sfarenti",
+   "artist": "Surghjenti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/d/0/53d07ac3d57878925e1bba4a352c93f0.mp3?hdnea=exp=1787252961~acl=/api/1/1/5/3/d/0/53d07ac3d57878925e1bba4a352c93f0.mp3*~data=user_id=0,application_id=42~hmac=f39dca55d5618d8faa4e64b6a63b8ab360996c9dbfa230b38d1cacc2ea21aca4",
+   "deezerUrl": "https://www.deezer.com/track/1187385302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cae589bc10a8999682f1eae569ab535/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "I cumbattanti d'onori",
+   "artist": "Surghjenti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/2/0/c12fb50467e05417a4f154beb16f4505.mp3?hdnea=exp=1787252961~acl=/api/1/1/c/1/2/0/c12fb50467e05417a4f154beb16f4505.mp3*~data=user_id=0,application_id=42~hmac=afc24466d03a83c7d3a09267910424abdc76597ab9f03b857764eeb6fa7c4eef",
+   "deezerUrl": "https://www.deezer.com/track/2936603",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75169613706bdabc7cebd021e3e225ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Diù vi salvi regina",
+   "artist": "Isulatine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/3/0/8c331a9ebf472166b86d4e3e3e94a43b.mp3?hdnea=exp=1787252961~acl=/api/1/1/8/c/3/0/8c331a9ebf472166b86d4e3e3e94a43b.mp3*~data=user_id=0,application_id=42~hmac=78c0dca4b218e238aca306404a817d89fb17e2f490575e89d00b64a8612a75e4",
+   "deezerUrl": "https://www.deezer.com/track/107685598",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbf38a58f6e6a53013313073fc721840/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'armata di l'ombra",
+   "artist": "Canta U Populu Corsu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/6/0/0a615866ba40bfeeee8ac15d743e1c6b.mp3?hdnea=exp=1787252962~acl=/api/1/1/0/a/6/0/0a615866ba40bfeeee8ac15d743e1c6b.mp3*~data=user_id=0,application_id=42~hmac=89158685db6f302435892c1ddaaaa064d6672df64a38ab58f758dc18c67c6dfc",
+   "deezerUrl": "https://www.deezer.com/track/115033462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72ab5e69a6561af23706de29881b5162/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "related"
+  },
+  {
+   "title": "Amerindianu",
+   "artist": "Diana di l'Alba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/f/0/f0fe751ba537d1f627ced4f6f4b3b68c.mp3?hdnea=exp=1787252961~acl=/api/1/1/f/0/f/0/f0fe751ba537d1f627ced4f6f4b3b68c.mp3*~data=user_id=0,application_id=42~hmac=79a8ab0e6c47586225ac2cac87000f86433294d19cc3d25337bdb5a0f1fb20c4",
+   "deezerUrl": "https://www.deezer.com/track/13949985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/231e3fbd2a6b4afd43daae9ab2d64bc3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "related"
+  },
+  {
+   "title": "Populu vivu",
+   "artist": "Chjami Aghjalesi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/e/0/7aebe85fce10097828db61e93daa949b.mp3?hdnea=exp=1787252962~acl=/api/1/1/7/a/e/0/7aebe85fce10097828db61e93daa949b.mp3*~data=user_id=0,application_id=42~hmac=9a2d6cf229ec46884ae3ee69be7fbab3cdc426244bf718b87f25a49b679ae30e",
+   "deezerUrl": "https://www.deezer.com/track/2936228",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82325c50783db14ffb5088c4f8dad26c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "related"
+  },
+  {
+   "title": "Sinfunia nustrale",
+   "artist": "Canta U Populu Corsu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/0/0/85026cdf9046e21a7df32629008fcaf7.mp3?hdnea=exp=1787252962~acl=/api/1/1/8/5/0/0/85026cdf9046e21a7df32629008fcaf7.mp3*~data=user_id=0,application_id=42~hmac=6168d4a58afb3f52e12d18a75643cb9d42ec8af55c485efb3c4f4b4fab495949",
+   "deezerUrl": "https://www.deezer.com/track/3912993001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47057b46e6b7a4f1fb0457f25fbd6193/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "related"
+  },
+  {
+   "title": "L'altru pratu",
+   "artist": "Chjami Aghjalesi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/3/0/cb315af7af90c85bd6fafc38245a8857.mp3?hdnea=exp=1787252962~acl=/api/1/1/c/b/3/0/cb315af7af90c85bd6fafc38245a8857.mp3*~data=user_id=0,application_id=42~hmac=1dd579986fdabe21ac318a729f1f5feabc5851b4fb119be08ea751a18a91672f",
+   "deezerUrl": "https://www.deezer.com/track/2948126",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d8e452238773975fba2914f57c605aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corsicanfolk",
+   "why": "related"
+  },
+  {
+   "title": "Mediterraniu",
+   "artist": "Diana di l'Alba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/8/0/ff89b48b8960327d6165f8d2e3eb080d.mp3?hdnea=exp=1787252961~acl=/api/1/1/f/f/8/0/ff89b48b8960327d6165f8d2e3eb080d.mp3*~data=user_id=0,application_id=42~hmac=dc09766dfa337925d5d4ad0249f1ee643511f528a08318c1c0ec5530ff635625",
+   "deezerUrl": "https://www.deezer.com/track/3657776",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6dea9763f906021a41b4d03927f52980/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphony",
+   "why": "related"
+  },
+  {
+   "title": "Polyphony",
+   "artist": "Strapping Young Lad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/1/0/1d11dbcd2f58ff51af68014f7a89ac75.mp3?hdnea=exp=1787252963~acl=/api/1/1/1/d/1/0/1d11dbcd2f58ff51af68014f7a89ac75.mp3*~data=user_id=0,application_id=42~hmac=b8a3c2ea4893990db1adf12a498b592891c7cdcc46ab28944bbd9056d1769568",
+   "deezerUrl": "https://www.deezer.com/track/108674676",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/794d69939f574bd3a11faf18a4c7b237/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphony",
+   "why": "search"
+  },
+  {
+   "title": "Pärt: Da pacem, Domine",
+   "artist": "Polyphony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/c/0/7dcc291eaafd59ffff06a1d17e403a6c.mp3?hdnea=exp=1787252963~acl=/api/1/1/7/d/c/0/7dcc291eaafd59ffff06a1d17e403a6c.mp3*~data=user_id=0,application_id=42~hmac=888b0381eb261440beb2f67b2c309c7ba940b0e08acbad5181fa4f38140754f3",
+   "deezerUrl": "https://www.deezer.com/track/2466140535",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca7d511f65d39024a0cd62f365bf155d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphony",
+   "why": "search"
+  },
+  {
+   "title": "Some Polyphony",
+   "artist": "Petter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/f/0/40f457d2d34f33e35c7d07cf7e061e8a.mp3?hdnea=exp=1787252963~acl=/api/1/1/4/0/f/0/40f457d2d34f33e35c7d07cf7e061e8a.mp3*~data=user_id=0,application_id=42~hmac=ba3211fd32dfd70e0a5f3fffb075009a781022c4a94edaef7d579849a5d78562",
+   "deezerUrl": "https://www.deezer.com/track/3781607",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7304607a223cd833894266d3ecf105ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "polyphony",
+   "why": "search"
+  }
+ ]
+}

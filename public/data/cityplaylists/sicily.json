@@ -1,0 +1,186 @@
+{
+ "citySlug": "sicily",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Luna Araba",
+   "artist": "Colapesce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/1/0/7d10bca5abfff00575bf3d35fb05285c.mp3?hdnea=exp=1787252786~acl=/api/1/1/7/d/1/0/7d10bca5abfff00575bf3d35fb05285c.mp3*~data=user_id=0,application_id=42~hmac=fb2b4b614845bdc85edae0ac1bf3d520c9f9d72b165dfca09643c3df50482516",
+   "deezerUrl": "https://www.deezer.com/track/946410842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32ba069dc52505085b9a67dde2f470b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Raramente",
+   "artist": "Colapesce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/d/0/40d717607467ac77795d2f1d34bedde6.mp3?hdnea=exp=1787252786~acl=/api/1/1/4/0/d/0/40d717607467ac77795d2f1d34bedde6.mp3*~data=user_id=0,application_id=42~hmac=98ebc9e37d6a08eed01ad138f17cb034868c301b2f3bf095a2d60d513ef40de6",
+   "deezerUrl": "https://www.deezer.com/track/970803472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad0e93ed7eb52fc5ea51666e2e96a288/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Propaganda",
+   "artist": "Fabri Fibra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/3/0/bb33215c197dcb1ebf7e371216fc2926.mp3?hdnea=exp=1787252786~acl=/api/1/1/b/b/3/0/bb33215c197dcb1ebf7e371216fc2926.mp3*~data=user_id=0,application_id=42~hmac=c9030dbc581089f591aaf206aa21c997317e50fb51d065aa0ea765642c4a9971",
+   "deezerUrl": "https://www.deezer.com/track/1689879377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6596b7ba2155eb31de7ddb452886b104/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ombre Di Città",
+   "artist": "Ele A",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/0/0/d00c7ba51760d069197830c7bc3203a2.mp3?hdnea=exp=1787252786~acl=/api/1/1/d/0/0/0/d00c7ba51760d069197830c7bc3203a2.mp3*~data=user_id=0,application_id=42~hmac=5e27f42296179d4123899dce54d134226d0c50629f3eb1ace55d0990d36cbe16",
+   "deezerUrl": "https://www.deezer.com/track/3453672231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8def7a34f243b4cf46dbca7b3406816d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sabato",
+   "artist": "Jovanotti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/5/0/aa56e9556ba7a3e70bf19a15072ce9d6.mp3?hdnea=exp=1787252786~acl=/api/1/1/a/a/5/0/aa56e9556ba7a3e70bf19a15072ce9d6.mp3*~data=user_id=0,application_id=42~hmac=f8f982b73327851697a982fae98a7b4ebbcf3d2897cd0ac09f082cce2c6427a7",
+   "deezerUrl": "https://www.deezer.com/track/94568642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57bb77a6f251099fd550a044f3fc7ee7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "related"
+  },
+  {
+   "title": "Penso Positivo",
+   "artist": "Jovanotti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/7/0/8e7a69b3485b63ef642f641dc2ff4924.mp3?hdnea=exp=1787252786~acl=/api/1/1/8/e/7/0/8e7a69b3485b63ef642f641dc2ff4924.mp3*~data=user_id=0,application_id=42~hmac=e1a7f620b52ae9ed40bd775bb376be7727e2a562084427bd31b4a4979f8199e6",
+   "deezerUrl": "https://www.deezer.com/track/2427114",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e42dae5717be0f2c5c0cf094e556a8d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "related"
+  },
+  {
+   "title": "Eva+Eva (feat. Rose Villain)",
+   "artist": "Annalisa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/9/0/f691d917fa0ef890324882f91c8b8735.mp3?hdnea=exp=1787252786~acl=/api/1/1/f/6/9/0/f691d917fa0ef890324882f91c8b8735.mp3*~data=user_id=0,application_id=42~hmac=70477e026a838335a674a690265dcdb0cf83523da4853a9e4a6cac1fbc80c233",
+   "deezerUrl": "https://www.deezer.com/track/1509153512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ace9412ea04e5fb40d02313f3ed138d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "related"
+  },
+  {
+   "title": "STORIE BREVI",
+   "artist": "Tananai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/8/0/608c8c5b12c6a665cbe8689f0ec34fdd.mp3?hdnea=exp=1787252786~acl=/api/1/1/6/0/8/0/608c8c5b12c6a665cbe8689f0ec34fdd.mp3*~data=user_id=0,application_id=42~hmac=1bc823c5bcf02a09ca1342d8d6b6294cd79009a41bd7f1e742d3069f396ce5bb",
+   "deezerUrl": "https://www.deezer.com/track/2833105872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc4760342d433ca0bb75b5d952eefa85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiesiciliano",
+   "why": "related"
+  },
+  {
+   "title": "'A chiù bella d'o munno",
+   "artist": "Ciro Renna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/5/0/3551c5b9768e47a1543c798361258a38.mp3?hdnea=exp=1787252567~acl=/api/1/1/3/5/5/0/3551c5b9768e47a1543c798361258a38.mp3*~data=user_id=0,application_id=42~hmac=59c0b3f96c740dfc2faec06f907db68887c0d67fa6babf55b59039024f10dd10",
+   "deezerUrl": "https://www.deezer.com/track/1834810387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ec60a2081a9f3cc1db9b1410e5dfd59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neomelodici",
+   "why": "exemplar"
+  },
+  {
+   "title": "La parte più bella di me (RMX)",
+   "artist": "Anto Paga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/9/0/1c9b76267c4d630b7cc86633ba243107.mp3?hdnea=exp=1787252568~acl=/api/1/1/1/c/9/0/1c9b76267c4d630b7cc86633ba243107.mp3*~data=user_id=0,application_id=42~hmac=445f00a96c3c8f379cf82720d8521ae9a94d049784522f0262139fb2b3cc7fce",
+   "deezerUrl": "https://www.deezer.com/track/3262906041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36dcab229df7db4442c75aa6c3d3fe7c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neomelodici",
+   "why": "related"
+  },
+  {
+   "title": "Se t'innamori muori",
+   "artist": "Noemi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/a/0/aca4d90c147123869fb1581c2efb5c1a.mp3?hdnea=exp=1787252787~acl=/api/1/1/a/c/a/0/aca4d90c147123869fb1581c2efb5c1a.mp3*~data=user_id=0,application_id=42~hmac=0b08b525968f7471797dfc1c34b768fcc3ca6c70563e61e44a64ea6d8948296b",
+   "deezerUrl": "https://www.deezer.com/track/3229863181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6798aa94f505bd56171483b4804da1f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianadultpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bianca",
+   "artist": "Noemi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/915870b14c346549f018e09a23175e18.mp3?hdnea=exp=1787252787~acl=/api/1/1/9/1/5/0/915870b14c346549f018e09a23175e18.mp3*~data=user_id=0,application_id=42~hmac=299ee5e0e071df435240eaeeaa1a2f01a59457a299b1079b7512f4f01d3d07c1",
+   "deezerUrl": "https://www.deezer.com/track/3668641762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be69dee665a8647bb4138d807a3c1cbf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianadultpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'unica (Festival di Sanremo 2014)",
+   "artist": "Perturbazione",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3?hdnea=exp=1787252618~acl=/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3*~data=user_id=0,application_id=42~hmac=c77c658c0177976e854ba717d85b77747eb58251a91e0fbc7d6a4d1f09210cfc",
+   "deezerUrl": "https://www.deezer.com/track/75543109",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0260ebbb6e9e62ecc2e5c7ecc86a0568/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "exemplar"
+  },
+  {
+   "title": "La paranza",
+   "artist": "Daniele Silvestri",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/4/0/7040ff6b522841663c1fd2cbc420a211.mp3?hdnea=exp=1787252618~acl=/api/1/1/7/0/4/0/7040ff6b522841663c1fd2cbc420a211.mp3*~data=user_id=0,application_id=42~hmac=6776ae44d6274de0c12212fdab09311cc6963ed86c4514507dd64714c09148b6",
+   "deezerUrl": "https://www.deezer.com/track/568005",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df7c1d74af248577156ede3e32d60608/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "related"
+  },
+  {
+   "title": "La legge di Murphy",
+   "artist": "CIMINI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/6/0/76669b5e91642173828327a9fdbade99.mp3?hdnea=exp=1787252615~acl=/api/1/1/7/6/6/0/76669b5e91642173828327a9fdbade99.mp3*~data=user_id=0,application_id=42~hmac=c2126fbbf3a70d0d067409ef19408fc9b9dd816d8cdafdd91745153d1a256b7f",
+   "deezerUrl": "https://www.deezer.com/track/966832782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2c6a0ba564fd992a5cc0569e3ee0c92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Divento ingegnere",
+   "artist": "Nicolò Carnesi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/7/0/f27d3354c94c200a2d61f68cf6ecd191.mp3?hdnea=exp=1787252615~acl=/api/1/1/f/2/7/0/f27d3354c94c200a2d61f68cf6ecd191.mp3*~data=user_id=0,application_id=42~hmac=f9cfafc98736d5a8a929873b661e76cd3b2d95a9a6d9d064ed687cb7a220e023",
+   "deezerUrl": "https://www.deezer.com/track/1743848157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f3e08c5f1b10e9893f3c1bbe81112e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Canto straniero",
+   "artist": "Marcella Bella",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/d/0/aedb8536e69e66973550c9f5fa064024.mp3?hdnea=exp=1787252571~acl=/api/1/1/a/e/d/0/aedb8536e69e66973550c9f5fa064024.mp3*~data=user_id=0,application_id=42~hmac=1733117458b82b84656810e527ea2b5014bca7c20d7419b487f697eb6957c499",
+   "deezerUrl": "https://www.deezer.com/track/3021227",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c7983727b06d875b13949ef5bd25ff4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicitalianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sicilia antica",
+   "artist": "Marcella Bella",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/3/0/9732310dadd930e3743130c5c4671e42.mp3?hdnea=exp=1787252571~acl=/api/1/1/9/7/3/0/9732310dadd930e3743130c5c4671e42.mp3*~data=user_id=0,application_id=42~hmac=38e4df76fc2b1018ac28f6c0ae8c109e4d335162a33e31c5f471c1779c5b3d65",
+   "deezerUrl": "https://www.deezer.com/track/74310630",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85b68661a4d64f6265509079128a3a97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicitalianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "MELODIA CRIMINAL",
+   "artist": "Fred De Palma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/2/0/d92b85e2ba7fef9df852a9c9c7b9a0d2.mp3?hdnea=exp=1787252381~acl=/api/1/1/d/9/2/0/d92b85e2ba7fef9df852a9c9c7b9a0d2.mp3*~data=user_id=0,application_id=42~hmac=4bf2bf84d3277adf15cfc2e29f5a77aa67dc1dd9e45ecfe5884923ab2e746ef9",
+   "deezerUrl": "https://www.deezer.com/track/2357680045",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/125688e29b872e72ade462272db431e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "EVERYDAY (feat. Shiva, ANNA, Geolier)",
+   "artist": "Takagi & Ketra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/d/0/42d467719b31bf520632d9f68a42858e.mp3?hdnea=exp=1787252381~acl=/api/1/1/4/2/d/0/42d467719b31bf520632d9f68a42858e.mp3*~data=user_id=0,application_id=42~hmac=5f678aa731a14cb4aee86bdb3b2b90c30af235e7f94f183c7dcd0914f3d88e76",
+   "deezerUrl": "https://www.deezer.com/track/2495548161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d49394c838d1d68b7d86185e655918b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianpop",
+   "why": "exemplar"
+  }
+ ]
+}

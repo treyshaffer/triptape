@@ -1,0 +1,186 @@
+{
+ "citySlug": "sandiego",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Over It",
+   "artist": "The Frights",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/2/0/d520c593947203503d59e359bbdca435.mp3?hdnea=exp=1787252808~acl=/api/1/1/d/5/2/0/d520c593947203503d59e359bbdca435.mp3*~data=user_id=0,application_id=42~hmac=386b672051414ead0e5ce7d5c131d7882e013a8ea03d916415695f21dea053ee",
+   "deezerUrl": "https://www.deezer.com/track/539207592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e4b2b4f32630bd5bd8fd802dd2bf013/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Freaking Me Out",
+   "artist": "The Frights",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/5/0/7251e3ae692c19a5e6957ac1ad4c0db8.mp3?hdnea=exp=1787252808~acl=/api/1/1/7/2/5/0/7251e3ae692c19a5e6957ac1ad4c0db8.mp3*~data=user_id=0,application_id=42~hmac=22050783729683c77d839568dcd10a7bda3cc8dd2eea77178fe328f665d17d33",
+   "deezerUrl": "https://www.deezer.com/track/73903009",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dea34f9db9a4e2304ff3560f2c9f2d54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Amar Sanar (En Vivo, Estadio Único Diego Maradona, La Plata / 8 de Junio 2024)",
+   "artist": "Los Fundamentalistas del Aire Acondicionado",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/a/0/a5a1238b79ca7d3bda9103e2432a378a.mp3?hdnea=exp=1787252809~acl=/api/1/1/a/5/a/0/a5a1238b79ca7d3bda9103e2432a378a.mp3*~data=user_id=0,application_id=42~hmac=2df757aae9cd9596923ab83667cc5755a8c508e01ef336d75ca040c0c4d245f8",
+   "deezerUrl": "https://www.deezer.com/track/2981709231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1dbb0596c302ef44b46d365d9df0606/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "search"
+  },
+  {
+   "title": "PDA (San Diego) [feat. India Shawn]",
+   "artist": "Lumi Trice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/d/0/60d438635ce96c44ca7617fa46f69541.mp3?hdnea=exp=1787252809~acl=/api/1/1/6/0/d/0/60d438635ce96c44ca7617fa46f69541.mp3*~data=user_id=0,application_id=42~hmac=46144dd3ad779347ed0d4dfda2a4b0e3f9cd7ffda388b2aa22808d0bc1a9be79",
+   "deezerUrl": "https://www.deezer.com/track/920121582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b76661341a371d19b6ce993a34fa660/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "search"
+  },
+  {
+   "title": "Attimi",
+   "artist": "Diego Pettena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/f/0/0df03651be01ebf08eab1b252882d887.mp3?hdnea=exp=1787252809~acl=/api/1/1/0/d/f/0/0df03651be01ebf08eab1b252882d887.mp3*~data=user_id=0,application_id=42~hmac=28155ae5d949476d1d0e58531a233c1c210a97b5702aea074a09ec9766d78063",
+   "deezerUrl": "https://www.deezer.com/track/117979694",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/808d45acb1401ea392743afc5845417c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "search"
+  },
+  {
+   "title": "Goth Babe",
+   "artist": "Surf Curse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/9/0/9f9c05286bd3f4813b96970dab185601.mp3?hdnea=exp=1787252808~acl=/api/1/1/9/f/9/0/9f9c05286bd3f4813b96970dab185601.mp3*~data=user_id=0,application_id=42~hmac=4f9616ce10a22929e04af643c94fa4719adf13b3daf3e7f5b09c325ef1d38ab8",
+   "deezerUrl": "https://www.deezer.com/track/4056139901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fe9eed449e8ac89a0c525a8c9c3eaf4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "related"
+  },
+  {
+   "title": "Anything You Want",
+   "artist": "JAWNY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/6/0/e76fe9d9328dbd50be3878702d5a7b69.mp3?hdnea=exp=1787252808~acl=/api/1/1/e/7/6/0/e76fe9d9328dbd50be3878702d5a7b69.mp3*~data=user_id=0,application_id=42~hmac=26421170cfd876ee2dbb3df3f099fdb06ff55635e25d85eb60d367e475847d24",
+   "deezerUrl": "https://www.deezer.com/track/884898792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/757949674a5c7a29753c4efdd02cb28b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegoindie",
+   "why": "related"
+  },
+  {
+   "title": "Piruin",
+   "artist": "Big June",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/2/0/6626ef8ec0d8332c81ebdc821c8f658b.mp3?hdnea=exp=1787252809~acl=/api/1/1/6/6/2/0/6626ef8ec0d8332c81ebdc821c8f658b.mp3*~data=user_id=0,application_id=42~hmac=40bd94519f8daf385b0dc7a7a1778bd29930f8b1f00b5cc8c442102de3bb80fc",
+   "deezerUrl": "https://www.deezer.com/track/65980933",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1efe973ec3a312cb9e05375635347863/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "exemplar"
+  },
+  {
+   "title": "On Piru",
+   "artist": "Big June",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/f/0/91ff0f9b0fe4e084e81b15cf4ec89ed0.mp3?hdnea=exp=1787252809~acl=/api/1/1/9/1/f/0/91ff0f9b0fe4e084e81b15cf4ec89ed0.mp3*~data=user_id=0,application_id=42~hmac=b72ba7bfa237aedbb650e3a0e60b5570715d3280740caa08df3675d0d300bc4f",
+   "deezerUrl": "https://www.deezer.com/track/540991742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4c6ff40f2f5e6346ac064700aa6a690/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Brothers (Ivan Barres Radio Remix)",
+   "artist": "Las Bibas From Vizcaya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/7/0/717912054d5fea7d2c8e8d71cbc279e1.mp3?hdnea=exp=1787252809~acl=/api/1/1/7/1/7/0/717912054d5fea7d2c8e8d71cbc279e1.mp3*~data=user_id=0,application_id=42~hmac=adc5aeef7a62963a91991d3a316f140f7c950c12b80c8e5b2b2b3d79dbea9a65",
+   "deezerUrl": "https://www.deezer.com/track/1226316662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ff84303faaa110539cb439c015a81d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "search"
+  },
+  {
+   "title": "Sanemi's Rage (from \"Demon Slayer\") (Cover)",
+   "artist": "Diego Mitre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/f/0/61fa511e90928398b3ef1f078209eb43.mp3?hdnea=exp=1787252809~acl=/api/1/1/6/1/f/0/61fa511e90928398b3ef1f078209eb43.mp3*~data=user_id=0,application_id=42~hmac=ec70da0c135e59c50890d51e6186809fb7591cff657568b52355c149735f7aad",
+   "deezerUrl": "https://www.deezer.com/track/2840761782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b035d9ed1507dbaf0a770a3159653f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "search"
+  },
+  {
+   "title": "Gloria in D Major, RV 589 : Vivaldi: Gloria in D Major, RV 589 - 11. Quoniam tu solus sanctus",
+   "artist": "Coro della Radiotelevisione Svizzera",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/d/0/d7d093aab6a91f1eb5a17a0f219f77d1.mp3?hdnea=exp=1787252809~acl=/api/1/1/d/7/d/0/d7d093aab6a91f1eb5a17a0f219f77d1.mp3*~data=user_id=0,application_id=42~hmac=5b7d7cad47badf8f18409efd1ea425f5f3dff656968e7277236742291c135962",
+   "deezerUrl": "https://www.deezer.com/track/473581122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61e6ff1c29fd90a6bc1554fee2e4dab5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "search"
+  },
+  {
+   "title": "Scream (Radio Edit)",
+   "artist": "Diego Santander",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/5/0/28568e37531bc0697b7a150f97c1d030.mp3?hdnea=exp=1787252809~acl=/api/1/1/2/8/5/0/28568e37531bc0697b7a150f97c1d030.mp3*~data=user_id=0,application_id=42~hmac=51b477d76b26a10747e6f68c6ce419eade19865fe18300018f000f50d1225deb",
+   "deezerUrl": "https://www.deezer.com/track/1407770312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5561e462278e61543693af00e888614b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandiegorap",
+   "why": "search"
+  },
+  {
+   "title": "Answers",
+   "artist": "Native Nod",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a329813ca193fd39c8fcef832abd47ba.mp3?hdnea=exp=1787252810~acl=/api/1/1/a/3/2/0/a329813ca193fd39c8fcef832abd47ba.mp3*~data=user_id=0,application_id=42~hmac=abde5ec672e21f005ba37d92880cfe7501440213a5eef78b9a335a078a0b52ce",
+   "deezerUrl": "https://www.deezer.com/track/2315921185",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9854c9ef839ad455465b27e0c62ac59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "emocore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crossings",
+   "artist": "Native Nod",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/5/0/a65d6352eaf2007412eb4c0687c5a2ca.mp3?hdnea=exp=1787252810~acl=/api/1/1/a/6/5/0/a65d6352eaf2007412eb4c0687c5a2ca.mp3*~data=user_id=0,application_id=42~hmac=07429afd702a18284954f13991b402c77a3dc61e475a6366098923e9205c026a",
+   "deezerUrl": "https://www.deezer.com/track/2315921195",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9854c9ef839ad455465b27e0c62ac59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "emocore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Escorte",
+   "artist": "Werenoi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/e/0/baeae47b1d52bb2639df1d05c564b067.mp3?hdnea=exp=1787252810~acl=/api/1/1/b/a/e/0/baeae47b1d52bb2639df1d05c564b067.mp3*~data=user_id=0,application_id=42~hmac=3e8f5195a74d1a438058df9fd8204ca3e8e877e59f55b4658864f0230daaf073",
+   "deezerUrl": "https://www.deezer.com/track/2178179427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46818a98ec064849a42f07b8b6e24674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "emocore",
+   "why": "search"
+  },
+  {
+   "title": "The Anticipation Is Killing Me",
+   "artist": "Me And Him Call It Us",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/c/0/58c6a5657be1d1d3b78e75c2a7d632ec.mp3?hdnea=exp=1787252811~acl=/api/1/1/5/8/c/0/58c6a5657be1d1d3b78e75c2a7d632ec.mp3*~data=user_id=0,application_id=42~hmac=2616f9b3583099650d62d82375b974dcab508d6d204b6b222279fbf34b5056b9",
+   "deezerUrl": "https://www.deezer.com/track/803248772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e803b41ad42974942713d5cc1bf962e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sasscore",
+   "why": "exemplar"
+  },
+  {
+   "title": "...Into the Troubled Waters, I Sink",
+   "artist": "Me And Him Call It Us",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/7/0/8a7aea3e5615f415039e03bde61c158d.mp3?hdnea=exp=1787252811~acl=/api/1/1/8/a/7/0/8a7aea3e5615f415039e03bde61c158d.mp3*~data=user_id=0,application_id=42~hmac=b1fb6fa22ec2fc1cb718f093b009a3c4c310a6a7a2b3aacfb3803fe9c832e8fc",
+   "deezerUrl": "https://www.deezer.com/track/803248782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e803b41ad42974942713d5cc1bf962e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sasscore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stix & Stones",
+   "artist": "Synrgy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/d/0/3fd04d1d042630167f53bd1563113d37.mp3?hdnea=exp=1787252812~acl=/api/1/1/3/f/d/0/3fd04d1d042630167f53bd1563113d37.mp3*~data=user_id=0,application_id=42~hmac=3ce2efbd09f3919056b273bfab2379d09fc6b3eef301d35b7fcd743a8b0b6984",
+   "deezerUrl": "https://www.deezer.com/track/8462339",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da58381bba1ea5f9e78e7e3d312b22b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastreggae",
+   "why": "exemplar"
+  },
+  {
+   "title": "Reflect",
+   "artist": "Tomorrows Bad Seeds",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/6/0/3564124eddacdfbae4db459e2b6f39c0.mp3?hdnea=exp=1787252813~acl=/api/1/1/3/5/6/0/3564124eddacdfbae4db459e2b6f39c0.mp3*~data=user_id=0,application_id=42~hmac=11644f29c3c67bee4df114d996a00e6b9d5394ad05f89ec899ebc0444c47fbad",
+   "deezerUrl": "https://www.deezer.com/track/77106677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/115cdc1de49da2aaa022ba47b247ae0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaerock",
+   "why": "exemplar"
+  }
+ ]
+}

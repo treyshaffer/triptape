@@ -1,0 +1,186 @@
+{
+ "citySlug": "phoenix",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Fire to My Yard",
+   "artist": "Playboy Manbaby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/f/0/7af1629b79c3a4502ff1cc87f61fdddf.mp3?hdnea=exp=1787253169~acl=/api/1/1/7/a/f/0/7af1629b79c3a4502ff1cc87f61fdddf.mp3*~data=user_id=0,application_id=42~hmac=59a8e36cb5e6a50d6d6554a3eecd61339b910fde5afb87b62943bd200c5d9e25",
+   "deezerUrl": "https://www.deezer.com/track/3730289312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dbeeff3e9b929472d1fd47c0754c451/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "CRIMINALS",
+   "artist": "Playboy Manbaby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/f/0/98f0edbb8710b0d7d04233ce218739b9.mp3?hdnea=exp=1787253169~acl=/api/1/1/9/8/f/0/98f0edbb8710b0d7d04233ce218739b9.mp3*~data=user_id=0,application_id=42~hmac=8d98d49663a9903805ad363faebc41f55af198f1dae13681aa2093a7dae11d9d",
+   "deezerUrl": "https://www.deezer.com/track/2973174491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6fbbcb94ab1a8590ccb07db652d5c0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Wanna Fight My Clone",
+   "artist": "Bear Ghost",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/8/0/2d8d0e970722afcfd4f48a2ed60756fe.mp3?hdnea=exp=1787253169~acl=/api/1/1/2/d/8/0/2d8d0e970722afcfd4f48a2ed60756fe.mp3*~data=user_id=0,application_id=42~hmac=85af19aa72a33fc4a4da94852b152cbdc007bcbd656c676c234b64a377b86b9d",
+   "deezerUrl": "https://www.deezer.com/track/3584667501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f3a1f082fe9c10361173a6c02c87db4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Land Down Under",
+   "artist": "Leftöver Crack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/2/0/f428332a94fccfee24d4259c729cd325.mp3?hdnea=exp=1787253170~acl=/api/1/1/f/4/2/0/f428332a94fccfee24d4259c729cd325.mp3*~data=user_id=0,application_id=42~hmac=eab6007bea463f63854ea436fef71ad5d91f211d4c7abcd52e48575866ac5b23",
+   "deezerUrl": "https://www.deezer.com/track/1645606712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3bfd0f56122732be89003e1e2282d6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "related"
+  },
+  {
+   "title": "Crack City Rockers",
+   "artist": "Leftöver Crack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/0/0/a70beaf603cc6c906fffd53870d32163.mp3?hdnea=exp=1787253170~acl=/api/1/1/a/7/0/0/a70beaf603cc6c906fffd53870d32163.mp3*~data=user_id=0,application_id=42~hmac=eed079aeb5aaa4cd896cbbe6066178d72e57979cf7e37d9a3b87abbb076bffb9",
+   "deezerUrl": "https://www.deezer.com/track/378312271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbd78be8e893a8c7c13c151019d8e508/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "related"
+  },
+  {
+   "title": "West Indian Gyal",
+   "artist": "Dreadsquad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/5/0/aa5dcf91ed7cd10583ee12fe9ae8ee8b.mp3?hdnea=exp=1787253170~acl=/api/1/1/a/a/5/0/aa5dcf91ed7cd10583ee12fe9ae8ee8b.mp3*~data=user_id=0,application_id=42~hmac=1d2d79daffc22dcdcafb2678155e11b39fee6b169229916f542a9d021cd7c020",
+   "deezerUrl": "https://www.deezer.com/track/394145142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d5d4a4232d85b9d0152ca7060fcde24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Heart",
+   "artist": "QZB",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/5/0/085b0ccfe69965c6eba6393f958f1ec5.mp3?hdnea=exp=1787253170~acl=/api/1/1/0/8/5/0/085b0ccfe69965c6eba6393f958f1ec5.mp3*~data=user_id=0,application_id=42~hmac=1544ed5a9ded3e613ea884593d4cb4e785957f992e512601910b2968ecf4d633",
+   "deezerUrl": "https://www.deezer.com/track/3225605641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85aede67b07d247e92a2a113041c4025/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Ela Não Entende :):",
+   "artist": "Phoeniixx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/6/0/646aae48533e6979647f5ad3ab1309e6.mp3?hdnea=exp=1787253170~acl=/api/1/1/6/4/6/0/646aae48533e6979647f5ad3ab1309e6.mp3*~data=user_id=0,application_id=42~hmac=5e287de1a48b18d520ab357ae8315029e188d15b75961388ebe61a673e525742",
+   "deezerUrl": "https://www.deezer.com/track/2557085582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/caf4713d5a5bd799af0890e866116670/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Vislumbres",
+   "artist": "Dracko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/5/0/f15ee451f5cef38ded92ffa3e22d7aa2.mp3?hdnea=exp=1787253170~acl=/api/1/1/f/1/5/0/f15ee451f5cef38ded92ffa3e22d7aa2.mp3*~data=user_id=0,application_id=42~hmac=d31c464d00407fcc3a64627206d93e3acc8417bd1690c29500d1488fe129c30b",
+   "deezerUrl": "https://www.deezer.com/track/2430899885",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7487f0a2b8849c834258b8618916c913/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Te Liguei Pra Dizer",
+   "artist": "Douriel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/8/0/63823942f1058ec0b4fb24ca51f392c5.mp3?hdnea=exp=1787253170~acl=/api/1/1/6/3/8/0/63823942f1058ec0b4fb24ca51f392c5.mp3*~data=user_id=0,application_id=42~hmac=3b1260f4a55fda47ef11f9c3e9d39bae49f92fd3e560df4312682d3057434b06",
+   "deezerUrl": "https://www.deezer.com/track/2271781727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e43fe2cd27740e52a6b3dd952546f69d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Se Quiser",
+   "artist": "PedroWnx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/d/0/32d78ca7387e5ae48b569668161e9f09.mp3?hdnea=exp=1787253170~acl=/api/1/1/3/2/d/0/32d78ca7387e5ae48b569668161e9f09.mp3*~data=user_id=0,application_id=42~hmac=2e5beec2e98c80956ca35b056ce9f7e9f20351c929d33f3af708c681546981d9",
+   "deezerUrl": "https://www.deezer.com/track/2512296941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27dedef206c40ff14cc6e96c10b01a14/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Phoenix (E.R.P. Remix)",
+   "artist": "Indio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/0/0/b80933ba3efd58a42ae4c1b3f4c8c669.mp3?hdnea=exp=1787253170~acl=/api/1/1/b/8/0/0/b80933ba3efd58a42ae4c1b3f4c8c669.mp3*~data=user_id=0,application_id=42~hmac=431824406226b55817cb78fd97af3e8dff13da943de2a05635fc94058e309edb",
+   "deezerUrl": "https://www.deezer.com/track/1937133377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b392145e8a18a221aa8f51d0f7bcf24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Little Lion Man",
+   "artist": "Phoenix Moon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/c/0/84c3c95142a26864d0b50b0786c9c31b.mp3?hdnea=exp=1787253170~acl=/api/1/1/8/4/c/0/84c3c95142a26864d0b50b0786c9c31b.mp3*~data=user_id=0,application_id=42~hmac=d5d8c5a0fba211dee264acf6aacd63661c520d938cc4bc7a0a0b0e9b74325192",
+   "deezerUrl": "https://www.deezer.com/track/1454750112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d75559a296e192eb799d74dfc074d241/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "98 (feat. Indigo Phoenyx)",
+   "artist": "Eddie Kaine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/f/0/ebf01329c3d65b00b9d67ceb2628d1d1.mp3?hdnea=exp=1787253170~acl=/api/1/1/e/b/f/0/ebf01329c3d65b00b9d67ceb2628d1d1.mp3*~data=user_id=0,application_id=42~hmac=d10ea4f5dbdb0588a93d08b5a3589eb9cac32b6ff86fdc909ad1f2e9e1f97d85",
+   "deezerUrl": "https://www.deezer.com/track/3734658032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/097b07ccca811ff2bab418ab534421c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Bem me quer",
+   "artist": "Phoeniixx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/c/0/7ec3542f9e93d63c8db2adb1e4493e4f.mp3?hdnea=exp=1787253170~acl=/api/1/1/7/e/c/0/7ec3542f9e93d63c8db2adb1e4493e4f.mp3*~data=user_id=0,application_id=42~hmac=2976f4ace6a74f98e26e20d804105db2c12fe26c979b309e6d7f78afdf70e619",
+   "deezerUrl": "https://www.deezer.com/track/2178502827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5348a7af084d3bd8310f342c952237f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Que nem dizia Djavan",
+   "artist": "PedroWnx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/2/0/802695aecc3e9dd314876028b975c0be.mp3?hdnea=exp=1787253170~acl=/api/1/1/8/0/2/0/802695aecc3e9dd314876028b975c0be.mp3*~data=user_id=0,application_id=42~hmac=9e9dfb132b39dc69114fc04851ce03d2a42b81399e627d44560d0a7029c6b65f",
+   "deezerUrl": "https://www.deezer.com/track/2193438777",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9abdc71bf02edca73d5cbc72238b172/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Minha Cama",
+   "artist": "Pakau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/4/0/964ad799d0b356f68755c34baa6c44ab.mp3?hdnea=exp=1787253170~acl=/api/1/1/9/6/4/0/964ad799d0b356f68755c34baa6c44ab.mp3*~data=user_id=0,application_id=42~hmac=96c4d4cdc45b69027b291047a474b174d8cd96485736857e136a399a078c7438",
+   "deezerUrl": "https://www.deezer.com/track/2006685847",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be66f2e2fc2e12333559ebe83aabdb33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "Like a Phoenix (Indie)",
+   "artist": "Like A Phoenix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/e/0/80e365fc53d94d0ab85502bac9da214d.mp3?hdnea=exp=1787253170~acl=/api/1/1/8/0/e/0/80e365fc53d94d0ab85502bac9da214d.mp3*~data=user_id=0,application_id=42~hmac=13c5c5bc0703edd3a75c0252188dabfec3eb5fa9ad743bce6a7c5f9f3aa9cc59",
+   "deezerUrl": "https://www.deezer.com/track/3755706182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36d2c6e837729c07d15895078a7d4b53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "search"
+  },
+  {
+   "title": "I Want to Conquer the World",
+   "artist": "Bad Religion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/b/0/99b5f2d2dd34a7155f6f4efef5c541d2.mp3?hdnea=exp=1787253084~acl=/api/1/1/9/9/b/0/99b5f2d2dd34a7155f6f4efef5c541d2.mp3*~data=user_id=0,application_id=42~hmac=750884f8d68fdcfeeb31073bc0840ab5d84591fb1e3b45f3e4332a649ff9fa89",
+   "deezerUrl": "https://www.deezer.com/track/378294591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a8798617ed8de0d67bd81f86d0701de1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "related"
+  },
+  {
+   "title": "This Is the End (For You My Friend)",
+   "artist": "Anti-Flag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/1/0/8c1f1b9b8956562cc2b7d3e18bffd280.mp3?hdnea=exp=1787253084~acl=/api/1/1/8/c/1/0/8c1f1b9b8956562cc2b7d3e18bffd280.mp3*~data=user_id=0,application_id=42~hmac=3039fbb7207f16512bb7c55ebf7c4fb86a358b0d95e61ea984c67c4cc9d7c3e2",
+   "deezerUrl": "https://www.deezer.com/track/546929",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87c1c9cb711d552a97ec9befa027d1af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phoenixindie",
+   "why": "related"
+  }
+ ]
+}

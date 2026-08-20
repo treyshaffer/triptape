@@ -1,0 +1,141 @@
+{
+ "citySlug": "macau",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Pancada / Só Não Pode Ter Pau / Ela Dá Pra Nois",
+   "artist": "Igor Kannário",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/1/0/601b3247f9bb0b699ecc7843f80812df.mp3?hdnea=exp=1787253115~acl=/api/1/1/6/0/1/0/601b3247f9bb0b699ecc7843f80812df.mp3*~data=user_id=0,application_id=42~hmac=ff6b4f773e77c9c44ce93a7e0d4bc715a306d981af30eed90dcfccafa8423729",
+   "deezerUrl": "https://www.deezer.com/track/3228707331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49a5db73367d4ac7634a4346187640c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Pepito",
+   "artist": "Los Machucambos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/d/0/71dfe4113873cf7efc9034c3d43a3c23.mp3?hdnea=exp=1787253115~acl=/api/1/1/7/1/d/0/71dfe4113873cf7efc9034c3d43a3c23.mp3*~data=user_id=0,application_id=42~hmac=78a792e2e44029a3fb485d9166c824cdfbb4318f5ccf3e95fc3066c20b272008",
+   "deezerUrl": "https://www.deezer.com/track/1172705",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e65093b9a205a617cb1cc1a2b8e91606/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Bloquinho Hit do Mal: Perereka Safada / Roça o Bico Nela / Vem Machuca / Esfrega a Tcheka / Já Peguei Seus Amigos / Papo de Undaiá",
+   "artist": "O Brabo das Ilhas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/6/0/6d6c9f8e186fff057f844a74297cb732.mp3?hdnea=exp=1787253115~acl=/api/1/1/6/d/6/0/6d6c9f8e186fff057f844a74297cb732.mp3*~data=user_id=0,application_id=42~hmac=dd2927799ebb3d32eef1ee41c0b26c827400ad5d7345cbfcc3fa927e2a27ee3a",
+   "deezerUrl": "https://www.deezer.com/track/3984175601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a17a756377d73e9b3b9110fca0c29fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Livinho Não Machuca",
+   "artist": "MC Livinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/9/0/0197804b01f030c1c7a9871d01f37b38.mp3?hdnea=exp=1787253115~acl=/api/1/1/0/1/9/0/0197804b01f030c1c7a9871d01f37b38.mp3*~data=user_id=0,application_id=42~hmac=1b24e9feae3f30ad97a7cf90d7e4d0ea0d203146360b27e81a06c57ea243b482",
+   "deezerUrl": "https://www.deezer.com/track/924611922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b98c8558dc266049fcd06f166c1d4aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Machu Picchu",
+   "artist": "The Strokes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/f/0/c1f43ead575011338b4ab3389b0ffa8b.mp3?hdnea=exp=1787253115~acl=/api/1/1/c/1/f/0/c1f43ead575011338b4ab3389b0ffa8b.mp3*~data=user_id=0,application_id=42~hmac=501b88486b256a56e45dac7195cf7623aa2b3bf0092990008528c8cc49849415",
+   "deezerUrl": "https://www.deezer.com/track/10101601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4cfdc177036a8f9ab8abdc287d185f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Macarena",
+   "artist": "le Shuuk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/0/0/3a09980af33c95b0ed3eb9b4c57ae3fd.mp3?hdnea=exp=1787253115~acl=/api/1/1/3/a/0/0/3a09980af33c95b0ed3eb9b4c57ae3fd.mp3*~data=user_id=0,application_id=42~hmac=2ba890a37b1b18c7321f7404f34b70ed32bed25bc4b16f65755816cc3d4f4223",
+   "deezerUrl": "https://www.deezer.com/track/1469076072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c619ba4aa8ac4cb34cccac4622e4b3fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Cidade Dos Poetas / Alegria, Alegria (Ao Vivo)",
+   "artist": "Jau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/b/0/d4bec72fa7af95612aeeb5a9cb46df7d.mp3?hdnea=exp=1787253115~acl=/api/1/1/d/4/b/0/d4bec72fa7af95612aeeb5a9cb46df7d.mp3*~data=user_id=0,application_id=42~hmac=d9d31d30b2953af94315a4ec88cae42c5279f4d1e6755ac2706000e291e733e5",
+   "deezerUrl": "https://www.deezer.com/track/1418545452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcfb0febbcd40c7a1c053afc0d76b4aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "PODE DESCER (Remastered 2026)",
+   "artist": "SNOOP J.U",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/d/0/c4d6a226d97548f9b2e9edb01c6fc168.mp3?hdnea=exp=1787253115~acl=/api/1/1/c/4/d/0/c4d6a226d97548f9b2e9edb01c6fc168.mp3*~data=user_id=0,application_id=42~hmac=183d1f7fee733b3e83e47bdb8430620d783d07d73a86b5c17210b6ec6381a0dd",
+   "deezerUrl": "https://www.deezer.com/track/3761744452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/128306b60f2e75095e572baf2eac5a9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Tchê Tchê Sensação de Poder",
+   "artist": "DJ Vinicius De Macabu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/1/0/a21f96c92084fc0681913572404e92ab.mp3?hdnea=exp=1787253115~acl=/api/1/1/a/2/1/0/a21f96c92084fc0681913572404e92ab.mp3*~data=user_id=0,application_id=42~hmac=3a171450bb6255da9aa4f6117187509ba746c409f92e4d1ba91da0b857565f0c",
+   "deezerUrl": "https://www.deezer.com/track/3431430691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4488445a2ba82c6bf9fec066a8938dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Som Da Liberdade / O Kannario É Barril (Malandragem) / Só Não Pode Ter Pau",
+   "artist": "Igor Kannário",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/6/0/c3636beb302255a4b29a7b5365ff98af.mp3?hdnea=exp=1787253115~acl=/api/1/1/c/3/6/0/c3636beb302255a4b29a7b5365ff98af.mp3*~data=user_id=0,application_id=42~hmac=79ba97c78d6f3c94d055b59a42b98ba26e2be57eccc6733cf63da9fcb77402a0",
+   "deezerUrl": "https://www.deezer.com/track/3228707321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49a5db73367d4ac7634a4346187640c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Pipoca, Povo, Presente",
+   "artist": "Saulo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/1/0/0b15dda9c3e5e26725657248f122b4d9.mp3?hdnea=exp=1787253115~acl=/api/1/1/0/b/1/0/0b15dda9c3e5e26725657248f122b4d9.mp3*~data=user_id=0,application_id=42~hmac=dfd29068a68f571737817660c9e885cdc247bf262704a670eafeaedfa1059824",
+   "deezerUrl": "https://www.deezer.com/track/3745446282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b78f8abf36c3adedfc192be8dc9fffea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Popó (Vou Dar Uns Pau)",
+   "artist": "Fantasmão",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/0/0/280cadd8db06046d2caca28acc15f455.mp3?hdnea=exp=1787253115~acl=/api/1/1/2/8/0/0/280cadd8db06046d2caca28acc15f455.mp3*~data=user_id=0,application_id=42~hmac=a350c0a61992f82197d962bf4c57c2612d4ac0ca325e2204ec5b91ddd461d54d",
+   "deezerUrl": "https://www.deezer.com/track/3679615982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d41ea2789901a2808d8424e83a85b88e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Eu Tenho Medo",
+   "artist": "Zé Vaqueiro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/6/0/826eff344f3099720ab22b2e37cfd16b.mp3?hdnea=exp=1787253115~acl=/api/1/1/8/2/6/0/826eff344f3099720ab22b2e37cfd16b.mp3*~data=user_id=0,application_id=42~hmac=cc142929a91d239e0b1d083c39f50281476cf658fdb119b52ba7c879666c0385",
+   "deezerUrl": "https://www.deezer.com/track/1360289592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3148c63407612f67673514fddb964acb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "Pocahontas (Remix)",
+   "artist": "Grand Corps Malade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/a/0/06af1cf14091433876cb35fbeab8f8d5.mp3?hdnea=exp=1787253115~acl=/api/1/1/0/6/a/0/06af1cf14091433876cb35fbeab8f8d5.mp3*~data=user_id=0,application_id=42~hmac=c420acae7ea9102271fc84e481a571c3b94771e84f8854f5988880862577a461",
+   "deezerUrl": "https://www.deezer.com/track/942222892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/874f6c933aa11fc98541f58faf35d7f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  },
+  {
+   "title": "É De Deus / Boneca / Boi Ceará / Quero Ver Subir / Tava Na Beira Do Rio / Papai, Mamãe / Sereia / O Galo Cantou (Ao Vivo)",
+   "artist": "Xanddy Harmonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/0/0/c4056d2e996206b275fc5c61a19b4e0e.mp3?hdnea=exp=1787253115~acl=/api/1/1/c/4/0/0/c4056d2e996206b275fc5c61a19b4e0e.mp3*~data=user_id=0,application_id=42~hmac=a168c34a7233c1ffa9bfcc34916970190c93351cee9576803d626b4403f394c5",
+   "deezerUrl": "https://www.deezer.com/track/3562258381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17f821d43d3aee7ace1eeaccaf355a82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macaupop",
+   "why": "search"
+  }
+ ]
+}

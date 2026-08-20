@@ -1,0 +1,186 @@
+{
+ "citySlug": "stlouis",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Curious and Free",
+   "artist": "Beth Bombara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/b/0/2cb645b6c7f3106a7bab1d322ba0de3f.mp3?hdnea=exp=1787253042~acl=/api/1/1/2/c/b/0/2cb645b6c7f3106a7bab1d322ba0de3f.mp3*~data=user_id=0,application_id=42~hmac=8ff6c496d7bb937ce0fe08e4b8c670504ffe2b2700cb28d55cf67219f04c1a12",
+   "deezerUrl": "https://www.deezer.com/track/3356253821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c17286bfb308a33dfc78af26c78e579/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Electricity",
+   "artist": "Beth Bombara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/e/0/24ea56e88ac761d4d8a69b309ebd38a1.mp3?hdnea=exp=1787253042~acl=/api/1/1/2/4/e/0/24ea56e88ac761d4d8a69b309ebd38a1.mp3*~data=user_id=0,application_id=42~hmac=44db3fd761e62ab23dac850db327fa3a2fdc192760d0dbd56dd5ad8d3925ab32",
+   "deezerUrl": "https://www.deezer.com/track/3356253841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c17286bfb308a33dfc78af26c78e579/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Indiferencia",
+   "artist": "Silvestre Dangond",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/a/0/a1a981baf39e8edb6673143aa7c3eabd.mp3?hdnea=exp=1787253042~acl=/api/1/1/a/1/a/0/a1a981baf39e8edb6673143aa7c3eabd.mp3*~data=user_id=0,application_id=42~hmac=7bbe75ae38243e23db227023bf4d970503be98d946501c169c7202f5c2312913",
+   "deezerUrl": "https://www.deezer.com/track/13307183",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61f36fb00abd0114f07ed0c2f06cfad0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo",
+   "artist": "Ilan Sellouk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/3/0/f638fec4ae377fff3976a6b49454d24b.mp3?hdnea=exp=1787253042~acl=/api/1/1/f/6/3/0/f638fec4ae377fff3976a6b49454d24b.mp3*~data=user_id=0,application_id=42~hmac=ed7609d5a5ba61a26aa41bc1245c973b44901af3a5456b18f4a104a977eae571",
+   "deezerUrl": "https://www.deezer.com/track/4003232271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed4370345978a6740577966054e58f05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "QUEMARÁS",
+   "artist": "Wos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/b/0/e6bcc4a31359fca3da86e433df8026aa.mp3?hdnea=exp=1787253042~acl=/api/1/1/e/6/b/0/e6bcc4a31359fca3da86e433df8026aa.mp3*~data=user_id=0,application_id=42~hmac=5fdb51ce61c77f1bbacdb720fcaac10f9a84e1ed41e4eeb831ca1cceb4c0077f",
+   "deezerUrl": "https://www.deezer.com/track/2714126962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f528a4019f1f3276c88066c1564e941/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Desejos E Loucuras / Indiferença (Ao Vivo)",
+   "artist": "Limão Com Mel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/c/0/e9c842732fa716b4860d47f3555dd57d.mp3?hdnea=exp=1787253042~acl=/api/1/1/e/9/c/0/e9c842732fa716b4860d47f3555dd57d.mp3*~data=user_id=0,application_id=42~hmac=2563c7941a1b43c37933dada9ff8efbaea7f71fec829226457cefee0709f9bea",
+   "deezerUrl": "https://www.deezer.com/track/2492037811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/521085129fbf464e8bd4f87ad6eeb799/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Vivir Lo Nuestro",
+   "artist": "La India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/6/0/4e6322eedcdf55060c55cf4f3df24731.mp3?hdnea=exp=1787253042~acl=/api/1/1/4/e/6/0/4e6322eedcdf55060c55cf4f3df24731.mp3*~data=user_id=0,application_id=42~hmac=6b196f4f08c9ca3611289c59ef2ef676c523e97f280b9efe58d6bdc51f5974e1",
+   "deezerUrl": "https://www.deezer.com/track/429988092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1562217c45d8c39e4e5170221171e5f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Partideiro Indigesto",
+   "artist": "Bezerra Da Silva",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/8/0/f488ef21d7038acb964bb485c0a6957f.mp3?hdnea=exp=1787253042~acl=/api/1/1/f/4/8/0/f488ef21d7038acb964bb485c0a6957f.mp3*~data=user_id=0,application_id=42~hmac=bde8e2ebfba55b1d8701657ab1c3c7d73896e6c7dd7d852e678d588feef3ac51",
+   "deezerUrl": "https://www.deezer.com/track/15401783",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faefd14d8de88e3bcf7d78d34d48da22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Poem",
+   "artist": "Grand Soleil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/4/0/0849709571fa3934d66db249c3472557.mp3?hdnea=exp=1787253042~acl=/api/1/1/0/8/4/0/0849709571fa3934d66db249c3472557.mp3*~data=user_id=0,application_id=42~hmac=6be68549b5a95881618e16ce86643e929105653ff66fe399b713f4c232585875",
+   "deezerUrl": "https://www.deezer.com/track/1324501962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cded2729c6d1e0547720d60fce3aeacc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "INDIGNEZ-VOUS",
+   "artist": "HK ET LES SALTIMBANKS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/5/0/1f57745b6fb85dc19aef2c2f3af0c0ed.mp3?hdnea=exp=1787253042~acl=/api/1/1/1/f/5/0/1f57745b6fb85dc19aef2c2f3af0c0ed.mp3*~data=user_id=0,application_id=42~hmac=6a0682465eccd49d2044d7e572b1d7d1e4379488c1121912079725a4ac0b3ceb",
+   "deezerUrl": "https://www.deezer.com/track/3381819801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39ff1c130143890d5a4e3fab3589146b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlindie",
+   "why": "search"
+  },
+  {
+   "title": "Early",
+   "artist": "3 Problems",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/e/0/49eefce94943c62f746b110934b41c34.mp3?hdnea=exp=1787253042~acl=/api/1/1/4/9/e/0/49eefce94943c62f746b110934b41c34.mp3*~data=user_id=0,application_id=42~hmac=f0cb7cc0969a79e52cd63eb91341a675416f2edeb4dff9b5c5adb3220725fee0",
+   "deezerUrl": "https://www.deezer.com/track/1881378447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1edaf34021bac906cf7f5d522bbdd258/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lean on Me",
+   "artist": "3 Problems",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/b/0/38bc2fe11c0d707e66c7a033196e464f.mp3?hdnea=exp=1787253042~acl=/api/1/1/3/8/b/0/38bc2fe11c0d707e66c7a033196e464f.mp3*~data=user_id=0,application_id=42~hmac=de1a1bebb90f5c869a3d3579ec2ea57e89027ccdd5fd4aa5ec35f9f81254314c",
+   "deezerUrl": "https://www.deezer.com/track/1881378407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1edaf34021bac906cf7f5d522bbdd258/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Our Darkness (Live)",
+   "artist": "Original Cast of Standing At The Sky's Edge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/d/0/90daaba5af32db24ca695f8091298a94.mp3?hdnea=exp=1787253043~acl=/api/1/1/9/0/d/0/90daaba5af32db24ca695f8091298a94.mp3*~data=user_id=0,application_id=42~hmac=0316371c0d358ca583a95fd1c8b81a34d224cda8b02b7cb9b0dd9c49936eabf3",
+   "deezerUrl": "https://www.deezer.com/track/2134167967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b87ca49ecde0aa4eca51979a6b8b179/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Le roi et l'oiseau: Chanson du mois de mai n°12 (Boîte à musique)",
+   "artist": "Fabien Loris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/f/0/9af68448aaf08c7ce594253e6c39bd7e.mp3?hdnea=exp=1787253043~acl=/api/1/1/9/a/f/0/9af68448aaf08c7ce594253e6c39bd7e.mp3*~data=user_id=0,application_id=42~hmac=5949f38b892a49a9743b38f4bbdd6513f79bfe0f23af2c554950b8a4fc5607fe",
+   "deezerUrl": "https://www.deezer.com/track/5704160",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66be1b323fbe9c3b1a439e2392adab0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Rhythm of the Rain (Live at Fox Theater, St. Louis, MO - June 1991)",
+   "artist": "Dan Fogelberg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/9/0/e192ccf4e83541c648973712b4b5a17a.mp3?hdnea=exp=1787253043~acl=/api/1/1/e/1/9/0/e192ccf4e83541c648973712b4b5a17a.mp3*~data=user_id=0,application_id=42~hmac=92ec0a5ffcca6b4401c1d0ae2a39c55a63325f8cf8dd24a950207c02ad95f5c4",
+   "deezerUrl": "https://www.deezer.com/track/13208716",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c40d05d2231d5fd98956b422701465de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Niña",
+   "artist": "Fania All Stars",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/6/0/b761f51bdc3db39cc503a55b195b1c34.mp3?hdnea=exp=1787253043~acl=/api/1/1/b/7/6/0/b761f51bdc3db39cc503a55b195b1c34.mp3*~data=user_id=0,application_id=42~hmac=921c71993fef4cbfbe61af3dfcc7078ce3302bf04824bc8c31063f3c62135edd",
+   "deezerUrl": "https://www.deezer.com/track/686080192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faadad5f4dd860436dff8a93e1147511/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Black Diamond (Radio Edit)",
+   "artist": "Stargazers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/d/0/dad59655c93a44a4fe3d160e291f2492.mp3?hdnea=exp=1787253043~acl=/api/1/1/d/a/d/0/dad59655c93a44a4fe3d160e291f2492.mp3*~data=user_id=0,application_id=42~hmac=2d5f1abd5ba8367fcf13037d9448a117cd819001070d1fea6af03691f555ca48",
+   "deezerUrl": "https://www.deezer.com/track/779531212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/516d590ede2bc0f2e132038bf9e9b8c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Riptide (Mixed) (Solid Stone Remix)",
+   "artist": "Ruben de Ronde",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/c/0/88c0f33b48d39ae07477ebca8935f066.mp3?hdnea=exp=1787253043~acl=/api/1/1/8/8/c/0/88c0f33b48d39ae07477ebca8935f066.mp3*~data=user_id=0,application_id=42~hmac=505908cacbde0ddebba32151a46e37afdb853537c267e0e1705255c3f784901a",
+   "deezerUrl": "https://www.deezer.com/track/4131048961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2cf43fffa4fa7cc371ecc7bef953cfe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Lost Again (Ian Standerwick Radio Edit)",
+   "artist": "Hazem Beltagui",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/7/0/8472722ca7c8b5c3035a38d93184f64e.mp3?hdnea=exp=1787253043~acl=/api/1/1/8/4/7/0/8472722ca7c8b5c3035a38d93184f64e.mp3*~data=user_id=0,application_id=42~hmac=2bd345c5b58d4fbe85bc53075b3297b71e3141adb67efea97a268aadafbf7173",
+   "deezerUrl": "https://www.deezer.com/track/74939945",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41f44099d5e074e81b09263bf497e3f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  },
+  {
+   "title": "Turbo Drop (Ranlusy Louis Mor Massive Intro Remix)",
+   "artist": "RafaeL Starcevic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/e/0/20eeae0d4d58a187340caef6cee652d2.mp3?hdnea=exp=1787253043~acl=/api/1/1/2/0/e/0/20eeae0d4d58a187340caef6cee652d2.mp3*~data=user_id=0,application_id=42~hmac=77e361bee3b017822c1f7876483bc4c023a6e2bac228d27c2c1afc4d5da96e3c",
+   "deezerUrl": "https://www.deezer.com/track/386647301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fdd9fee2185621ade26e4d4b89e0b9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stlouisrap",
+   "why": "search"
+  }
+ ]
+}

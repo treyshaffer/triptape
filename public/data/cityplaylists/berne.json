@@ -1,0 +1,141 @@
+{
+ "citySlug": "berne",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dr Alpeflug",
+   "artist": "Stephan Eicher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/0/0/d90f2694fe373ff8d6c7cd73b75ecafa.mp3?hdnea=exp=1787252701~acl=/api/1/1/d/9/0/0/d90f2694fe373ff8d6c7cd73b75ecafa.mp3*~data=user_id=0,application_id=42~hmac=821c606f4facdfe536ee6163c0b21556786ca3505a870a4d55182ae368e2c351",
+   "deezerUrl": "https://www.deezer.com/track/1619405822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7221a83baf393ab5c3a457dc81940ae2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rock-Paper-Scissors",
+   "artist": "Little Big",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/1/0/2a1e6336cb543f880260a83a434e179d.mp3?hdnea=exp=1787252701~acl=/api/1/1/2/a/1/0/2a1e6336cb543f880260a83a434e179d.mp3*~data=user_id=0,application_id=42~hmac=8c54d00327bb34a9d54c35ef8d45383dfa352d46a2e9b25d61ccc0dac417efd1",
+   "deezerUrl": "https://www.deezer.com/track/804165862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e8d67347e78a093f4ba1aa34b51ee1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "ROCK, PAPER, SCISSORS",
+   "artist": "izna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d69b6d24c947c8e178962930352f1cee.mp3?hdnea=exp=1787252701~acl=/api/1/1/d/6/9/0/d69b6d24c947c8e178962930352f1cee.mp3*~data=user_id=0,application_id=42~hmac=73fa1fb5266197ca57e74f9640d3ada06a94a28bc2fea46b60d6d89112ee8ab7",
+   "deezerUrl": "https://www.deezer.com/track/4063736091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecde640fb0be1b3ce69005a3db6cbd2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Don't Stop Believin'",
+   "artist": "Teddy Swims",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/3/0/a539a6b50517ab973136c62abf55b9c9.mp3?hdnea=exp=1787252701~acl=/api/1/1/a/5/3/0/a539a6b50517ab973136c62abf55b9c9.mp3*~data=user_id=0,application_id=42~hmac=318c4e1e433d9750005236dcbb50df6c19da1aed5022d194acc5bc8e92598898",
+   "deezerUrl": "https://www.deezer.com/track/1875250067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb593076233f8b02ef5b2b344ba9e188/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock Fantasy",
+   "artist": "Swiss Army Central Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/0/0/8f08dc1c5a804cac0c9ee9d416d52354.mp3?hdnea=exp=1787252701~acl=/api/1/1/8/f/0/0/8f08dc1c5a804cac0c9ee9d416d52354.mp3*~data=user_id=0,application_id=42~hmac=75c43840cb28781e1be053d1533fb84103ea05aeb059a5158d891f8f253a66d0",
+   "deezerUrl": "https://www.deezer.com/track/18081208",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5444d0c90478281785efa1fc719e067b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Free Them (feat. Teddy Swims)",
+   "artist": "ONE OK ROCK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/b/0/2bbc825224aa316c6e4f59b658c48909.mp3?hdnea=exp=1787252701~acl=/api/1/1/2/b/b/0/2bbc825224aa316c6e4f59b658c48909.mp3*~data=user_id=0,application_id=42~hmac=fefadd402beef0b19864a3df79abf3b612a1fc917077160001c651a653243957",
+   "deezerUrl": "https://www.deezer.com/track/1868319977",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a21a2892ba3b378c8938fb3946778285/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock-Paper-Scissors",
+   "artist": "Katzenjammer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/3/0/313f99dbb7e1515531301a3b54ddef23.mp3?hdnea=exp=1787252701~acl=/api/1/1/3/1/3/0/313f99dbb7e1515531301a3b54ddef23.mp3*~data=user_id=0,application_id=42~hmac=90e68edb7ab4f31355b226d429dad9a227f9080bb891b363642a4905a5fa00de",
+   "deezerUrl": "https://www.deezer.com/track/459217282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a816bcadead4a5777ef03178a7f74a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock Scissors Paper #1",
+   "artist": "Super Simple Songs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/9/0/ed94382fb436cb4b933416edc0d4074e.mp3?hdnea=exp=1787252701~acl=/api/1/1/e/d/9/0/ed94382fb436cb4b933416edc0d4074e.mp3*~data=user_id=0,application_id=42~hmac=67df8c1d6e3784aa49c009a6a288163b5b922edcecf9a239c5a03c16e141e0f6",
+   "deezerUrl": "https://www.deezer.com/track/1119235252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cd2d81c20345305261bb170a667c8f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Running With Scissors",
+   "artist": "Sizzy Rocket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/6/0/f2674423d37101b06938f819faecbf0d.mp3?hdnea=exp=1787252701~acl=/api/1/1/f/2/6/0/f2674423d37101b06938f819faecbf0d.mp3*~data=user_id=0,application_id=42~hmac=cad49452f595579839d7aaa994d80d7cafaa45a990f86201f44df1dcf67847d7",
+   "deezerUrl": "https://www.deezer.com/track/1062653352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b10488969aea84705502b41b2e087980/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "One Armed Scissor",
+   "artist": "Gym Rock",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/0/0/6706f3203d99ec8aaa6b4debd5b9a088.mp3?hdnea=exp=1787252701~acl=/api/1/1/6/7/0/0/6706f3203d99ec8aaa6b4debd5b9a088.mp3*~data=user_id=0,application_id=42~hmac=a8b00162d85e49ea7509144fc5dc43fae3400deef2af5a7e06155b8916180d1b",
+   "deezerUrl": "https://www.deezer.com/track/116343608",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb38fed9db87408896a59268ed022d68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Scissor, Paper, Rock",
+   "artist": "Indica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/e/0/e2e9677560ffae9871899606586a8822.mp3?hdnea=exp=1787252701~acl=/api/1/1/e/2/e/0/e2e9677560ffae9871899606586a8822.mp3*~data=user_id=0,application_id=42~hmac=98befa2bf455264b7321cd5ec216181d2c2c536fc33a34b5a5089f8c71a87034",
+   "deezerUrl": "https://www.deezer.com/track/668802882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df20eb475916850dd1c9c7fa715632b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Hummell Gets the Rockets / Rock House Jail / In the Tunnels / Mason's Walk - First Launch / Rocket Away / Hummel Gets the Rockets ",
+   "artist": "Swiss Army Central Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/2/0/a628c4b2564b38b6e74821f94cb200c1.mp3?hdnea=exp=1787252701~acl=/api/1/1/a/6/2/0/a628c4b2564b38b6e74821f94cb200c1.mp3*~data=user_id=0,application_id=42~hmac=22dc6c49dd672b6dd22344e4b317c2466c24402b394dd31dc0efa87a7a76fa0b",
+   "deezerUrl": "https://www.deezer.com/track/81092580",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8273c2727966a5c7e0f7a29db991edd8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Fick dich",
+   "artist": "Swiss & Die Andern",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/1/0/2f1a3dfb8e722a883c11c88dc5a806a7.mp3?hdnea=exp=1787252701~acl=/api/1/1/2/f/1/0/2f1a3dfb8e722a883c11c88dc5a806a7.mp3*~data=user_id=0,application_id=42~hmac=c1c70bca9a6dec92c413d52655983ee62a6c818ec94019beafc6c9be980c8879",
+   "deezerUrl": "https://www.deezer.com/track/4141170471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf300d0d457f57ef721eae7ddc661350/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Ficken bis der Frieden kommt",
+   "artist": "Swiss & Die Andern",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/f/0/3cf7548a181df5ecf5b358a17c8c7f7b.mp3?hdnea=exp=1787252701~acl=/api/1/1/3/c/f/0/3cf7548a181df5ecf5b358a17c8c7f7b.mp3*~data=user_id=0,application_id=42~hmac=cd20fc1911ba0a74a07852bb16b926bf2efb65d4405e60277608d87af68ae5c8",
+   "deezerUrl": "https://www.deezer.com/track/3334986921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d770df6ec631a7584a631322b4be72fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  },
+  {
+   "title": "Paper, Scissors, Rock (feat. Big Sean & Timbaland)",
+   "artist": "Chris Brown",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/4/0/05499d072ffb81f468f9bc076e4526f7.mp3?hdnea=exp=1787252701~acl=/api/1/1/0/5/4/0/05499d072ffb81f468f9bc076e4526f7.mp3*~data=user_id=0,application_id=42~hmac=3ce9125573b5d9c8a45437ce478f64cbbb26f89034fdd17d1e3d3b210fd56057",
+   "deezerUrl": "https://www.deezer.com/track/652442652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a27c9214747933ad7a1270b73176c8ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swissrock",
+   "why": "search"
+  }
+ ]
+}

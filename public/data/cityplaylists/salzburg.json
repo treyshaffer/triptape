@@ -1,0 +1,87 @@
+{
+ "citySlug": "salzburg",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Witches",
+   "artist": "Steaming Satellites",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/6/0/5768329b99b9d85027984b32f3ddaa56.mp3?hdnea=exp=1787253129~acl=/api/1/1/5/7/6/0/5768329b99b9d85027984b32f3ddaa56.mp3*~data=user_id=0,application_id=42~hmac=5b9dab949632c6732ea097efce06b02ad7cab048309431f1416aea3a888805bf",
+   "deezerUrl": "https://www.deezer.com/track/1507718902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ceb2bac540798158f84e4bb24fea99be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back from Space",
+   "artist": "Steaming Satellites",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/0/0/b60a427703469b1f14845f5388cc5b23.mp3?hdnea=exp=1787253129~acl=/api/1/1/b/6/0/0/b60a427703469b1f14845f5388cc5b23.mp3*~data=user_id=0,application_id=42~hmac=5df4c29039b92b4c9362695548b05416aa22f8e229d3a2ef5ab7d6ed52d9d68d",
+   "deezerUrl": "https://www.deezer.com/track/1547747802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2a24583b188a9f880a791c97992b715/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "How Dare You!",
+   "artist": "Matthias Weber",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/e/0/dfece96acf6735a48ad6b16026c05810.mp3?hdnea=exp=1787253129~acl=/api/1/1/d/f/e/0/dfece96acf6735a48ad6b16026c05810.mp3*~data=user_id=0,application_id=42~hmac=f8b9184083454d51ff5cad89b9fe32116da283cea4cc8f3a6c9c99a055de5b39",
+   "deezerUrl": "https://www.deezer.com/track/1284263052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1e58aa7b206539b790525ad41889279/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The General Specific",
+   "artist": "Band Of Horses",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/7/0/8071b2f9321f824ac489a30f58800b3d.mp3?hdnea=exp=1787253108~acl=/api/1/1/8/0/7/0/8071b2f9321f824ac489a30f58800b3d.mp3*~data=user_id=0,application_id=42~hmac=1f16cdd6be81826516cc70b65b9fc3aaca557d7cf411b6b4dfbfbee3bcbee4f7",
+   "deezerUrl": "https://www.deezer.com/track/1137178892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/679ab5b04c0601724530cc9f22acf4a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  },
+  {
+   "title": "No One's Gonna Love You",
+   "artist": "Band Of Horses",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7ec0d1f8abb3059a485adf0cb3ead6a.mp3?hdnea=exp=1787253108~acl=/api/1/1/a/7/e/0/a7ec0d1f8abb3059a485adf0cb3ead6a.mp3*~data=user_id=0,application_id=42~hmac=8a1325ad61453b5d4cc397b59cc6f5be6f82213d54d2cae15893345d325da075",
+   "deezerUrl": "https://www.deezer.com/track/1137178872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/679ab5b04c0601724530cc9f22acf4a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  },
+  {
+   "title": "The Underdog",
+   "artist": "spoon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/f/0/93f6315f919daae1e5da07f5e9e2815f.mp3?hdnea=exp=1787252242~acl=/api/1/1/9/3/f/0/93f6315f919daae1e5da07f5e9e2815f.mp3*~data=user_id=0,application_id=42~hmac=b78e6d704ba1633cd1ff414716da67e6d8a36e9afbf8b1f77800906bc0cbdfdd",
+   "deezerUrl": "https://www.deezer.com/track/415183932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c88a9b2e0ce5b67d75b666f94ea21112/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  },
+  {
+   "title": "The Way We Get By",
+   "artist": "spoon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/d/0/69df77cbcb48a990034a3e845f993a9d.mp3?hdnea=exp=1787252242~acl=/api/1/1/6/9/d/0/69df77cbcb48a990034a3e845f993a9d.mp3*~data=user_id=0,application_id=42~hmac=f43a12f6307d813b8a367a865a63ca0ae17434ceee899e2510823ea51146c3e2",
+   "deezerUrl": "https://www.deezer.com/track/738616002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af155fdf7aea8e0f5e31a30dc4c44e09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  },
+  {
+   "title": "About Today",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/d/0/f5ddf82d97f8cfa609f8ea7af8ca36fc.mp3?hdnea=exp=1787252372~acl=/api/1/1/f/5/d/0/f5ddf82d97f8cfa609f8ea7af8ca36fc.mp3*~data=user_id=0,application_id=42~hmac=38def41f0fd70baa529cc620519a9d35e23d9954035e9ab8f1d006ad4006abf7",
+   "deezerUrl": "https://www.deezer.com/track/852824952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/731fe027154c632b3caba288640bba36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  },
+  {
+   "title": "The Alcott (feat. Taylor Swift)",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/f/0/adf7e3cffa0b14adb62c90a6213a2993.mp3?hdnea=exp=1787252372~acl=/api/1/1/a/d/f/0/adf7e3cffa0b14adb62c90a6213a2993.mp3*~data=user_id=0,application_id=42~hmac=065a80c299f3c43d05312cd43876e33d6e8fb42f28314f85e5dc61d955427ca0",
+   "deezerUrl": "https://www.deezer.com/track/2229021757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/757299d4faafd7eab4f6bea02778e5d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salzburgindie",
+   "why": "related"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "seoul",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Call",
+   "artist": "EXID",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/e/0/89ec821f3c345e2e7252a045f6e1e511.mp3?hdnea=exp=1787253068~acl=/api/1/1/8/9/e/0/89ec821f3c345e2e7252a045f6e1e511.mp3*~data=user_id=0,application_id=42~hmac=90bd06ce3fbf76846c350a7533d64ea18d3f1d45563d24bdddc9e646e242dd9c",
+   "deezerUrl": "https://www.deezer.com/track/1824195827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/686cf5cf1ec37826f962936cf4ddc5c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ah Yeah",
+   "artist": "EXID",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/0/0/bf04361b91c9045216cbaeb488100911.mp3?hdnea=exp=1787253068~acl=/api/1/1/b/f/0/0/bf04361b91c9045216cbaeb488100911.mp3*~data=user_id=0,application_id=42~hmac=7ea801e8af7f7c1eab52b832eaad32e6dfa86a91b2d45ff0797a867188f5e339",
+   "deezerUrl": "https://www.deezer.com/track/98029550",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dda5e4f137560581356d11063e861995/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lo Siento",
+   "artist": "SUPER JUNIOR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/6/0/a16c1694f124c595eff516a4f21678f5.mp3?hdnea=exp=1787253069~acl=/api/1/1/a/1/6/0/a16c1694f124c595eff516a4f21678f5.mp3*~data=user_id=0,application_id=42~hmac=caeb1b00315697a8c5fb237e4d222de6421e33cb681378ef6d7b533162fc325f",
+   "deezerUrl": "https://www.deezer.com/track/728176772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59d650cca9e1af47d5a2067e9ce9a76e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "Clap Your Hands (박수쳐)",
+   "artist": "2NE1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/6/0/0c649e7b7d45357fffe60adc7f580c09.mp3?hdnea=exp=1787253069~acl=/api/1/1/0/c/6/0/0c649e7b7d45357fffe60adc7f580c09.mp3*~data=user_id=0,application_id=42~hmac=98746b34ba7b7339f1ac3d50852c3668a93df0d7c0b73539a61637732ddfcc91",
+   "deezerUrl": "https://www.deezer.com/track/30793871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee7530438f06ee095c97eb91b6e33a01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "쏘리 쏘리 Sorry, Sorry",
+   "artist": "SUPER JUNIOR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/b/0/9fbc97a5622886c4a6f3195d965151f6.mp3?hdnea=exp=1787253069~acl=/api/1/1/9/f/b/0/9fbc97a5622886c4a6f3195d965151f6.mp3*~data=user_id=0,application_id=42~hmac=897a80d6fe4e276c294b4d8a3f5e9ac9a7f6a14118f4ddf9ef81abb84d832a81",
+   "deezerUrl": "https://www.deezer.com/track/728458082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e90962e0adafe30aa969e62b2a1e243/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "누난 너무 예뻐 Replay",
+   "artist": "SHINee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/3/0/e5353196c3ebd3750bb34631c783452f.mp3?hdnea=exp=1787253068~acl=/api/1/1/e/5/3/0/e5353196c3ebd3750bb34631c783452f.mp3*~data=user_id=0,application_id=42~hmac=e1a9d04b18c11228137c0a4ba6dd2a680d9777bb7e519ef5eb665921241d480e",
+   "deezerUrl": "https://www.deezer.com/track/728706292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8b0424c1b254f01705cd68261046b99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "Ring Ding Dong",
+   "artist": "SHINee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/6/0/c66060d6c5dfdbec2cd7edfaa4e45da2.mp3?hdnea=exp=1787253068~acl=/api/1/1/c/6/6/0/c66060d6c5dfdbec2cd7edfaa4e45da2.mp3*~data=user_id=0,application_id=42~hmac=39da9fea74ee05781e1242cb7ae11d49229be4653c1595ea5189df7db8137586",
+   "deezerUrl": "https://www.deezer.com/track/728728392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06a43c4423cce5fc630c990af9ced770/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "Hate You",
+   "artist": "2NE1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/5/0/97578f0af6bc605bbfabca886009cb5b.mp3?hdnea=exp=1787253069~acl=/api/1/1/9/7/5/0/97578f0af6bc605bbfabca886009cb5b.mp3*~data=user_id=0,application_id=42~hmac=7a9d0c923d8d228b3bb339745f29a40c73d19e54d7e7fc11c42548afa20c8994",
+   "deezerUrl": "https://www.deezer.com/track/28774881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8eb517309acce0ec4199ebdb30bd48e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "related"
+  },
+  {
+   "title": "Libre (Kpop Demon Hunters) (Cover)",
+   "artist": "4thjune",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/d/0/29d9f25349dbd5a2d2bc9a4ac5c42919.mp3?hdnea=exp=1787253069~acl=/api/1/1/2/9/d/0/29d9f25349dbd5a2d2bc9a4ac5c42919.mp3*~data=user_id=0,application_id=42~hmac=b29784722619e52cc25e0e506a35f5650725523e51ca172b3ea6161cd0fafb4b",
+   "deezerUrl": "https://www.deezer.com/track/3694340472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaed7254d10af2ff65b8c655c4a07900/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "search"
+  },
+  {
+   "title": "Le son de nos voix",
+   "artist": "SARA’H",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/7/0/25794e407a410fd39fbba85008fcb250.mp3?hdnea=exp=1787253069~acl=/api/1/1/2/5/7/0/25794e407a410fd39fbba85008fcb250.mp3*~data=user_id=0,application_id=42~hmac=784d3ade407ddd70e7e0d8d9b0cd94669eb33eb390926844aba1d23428db7f9f",
+   "deezerUrl": "https://www.deezer.com/track/3807066632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d80ba714f0251ac890af7d7998a0a541/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "search"
+  },
+  {
+   "title": "Aoi, Koi, Daidaiiro No Hi",
+   "artist": "MASS OF THE FERMENTING DREGS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/d/0/b0d1271fd9ab82ebf6c7ae5390e31f91.mp3?hdnea=exp=1787253069~acl=/api/1/1/b/0/d/0/b0d1271fd9ab82ebf6c7ae5390e31f91.mp3*~data=user_id=0,application_id=42~hmac=6a2b460b57f26c29e83faa0aa0e48a98e2f51ce467c750ef91be46b3a3620d88",
+   "deezerUrl": "https://www.deezer.com/track/1428048692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c595214ee53a87d0bf1ead263c8a1b4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kpop",
+   "why": "search"
+  },
+  {
+   "title": "The Reason Why I Became A Singer",
+   "artist": "Shin Yong Jae (of 4MEN)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/b/0/59b30461a25da8fc8910227abf8e6559.mp3?hdnea=exp=1787253069~acl=/api/1/1/5/9/b/0/59b30461a25da8fc8910227abf8e6559.mp3*~data=user_id=0,application_id=42~hmac=a5cbf3820e4a651a078c7b87b09495cc46a03c23bc2c33749bf822cadd14a7f9",
+   "deezerUrl": "https://www.deezer.com/track/1864599257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd42c9f1e8b050e930f6006f527b1ee1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Peoples Joy",
+   "artist": "North Korean Archives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/1/0/2216eec54ec435a6d43f13da64f6d1c2.mp3?hdnea=exp=1787253070~acl=/api/1/1/2/2/1/0/2216eec54ec435a6d43f13da64f6d1c2.mp3*~data=user_id=0,application_id=42~hmac=b0040c898d25db80da8fc5d5b7e0ee33833d178abe79bbe75025b6224f0de09c",
+   "deezerUrl": "https://www.deezer.com/track/1092937022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee27b2127bab51b913e47816693e3ff8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "Americana Quer Beber",
+   "artist": "Pepe Moreno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/0/0/d105890ab31c5067188d80d4e8a702ee.mp3?hdnea=exp=1787253070~acl=/api/1/1/d/1/0/0/d105890ab31c5067188d80d4e8a702ee.mp3*~data=user_id=0,application_id=42~hmac=6319cc5f52577225accd9180e79f3f7a71ecac240aa96e2fdf7e3e8a473d63bf",
+   "deezerUrl": "https://www.deezer.com/track/509582442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ea668395a49091e833a93dbeb056ea6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "Doom Dada",
+   "artist": "Korean Pop Express",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/c/0/cacbc32c4b7dda209d943e465322e174.mp3?hdnea=exp=1787253070~acl=/api/1/1/c/a/c/0/cacbc32c4b7dda209d943e465322e174.mp3*~data=user_id=0,application_id=42~hmac=ce96784872bec8bbdf08172bd87c8fd782a1e40a78fc6e6a9d81193e9c769571",
+   "deezerUrl": "https://www.deezer.com/track/74105666",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/437d0c0db776f64d20251bb35ace8829/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "General Uses Warp (North Korea Pop Song)",
+   "artist": "North Korea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/1/0/72163f8caceb2b84a263740934c34ce7.mp3?hdnea=exp=1787253070~acl=/api/1/1/7/2/1/0/72163f8caceb2b84a263740934c34ce7.mp3*~data=user_id=0,application_id=42~hmac=3413e6103e0592b6380d5c068d0a45cf21ffa944310b5e68983300b2e5a43008",
+   "deezerUrl": "https://www.deezer.com/track/3060043721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8888e72aceee8a7c296056fb844adbdf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "PAPAVER SOMNIFERUM ! (feat. Lil Euphon)",
+   "artist": "Kolean",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/c/0/4ac3bc059ee35a79d5e17c55d3c1e3a6.mp3?hdnea=exp=1787253070~acl=/api/1/1/4/a/c/0/4ac3bc059ee35a79d5e17c55d3c1e3a6.mp3*~data=user_id=0,application_id=42~hmac=24336a7fe3fb602436e11e01825fb760202f70e4c0794753b18d795512683557",
+   "deezerUrl": "https://www.deezer.com/track/3426321301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42b768004d3a28efd29cd0f4ce3cb943/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "NORMAL (Korean Ver.)",
+   "artist": "BTS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/d/0/3bdc3cd29c8339d4a4ddecfa5a8ec7f7.mp3?hdnea=exp=1787253070~acl=/api/1/1/3/b/d/0/3bdc3cd29c8339d4a4ddecfa5a8ec7f7.mp3*~data=user_id=0,application_id=42~hmac=ab42ba4a3fc8c0eec1832f960541294e774ab0d358a5037fcb01192aac817556",
+   "deezerUrl": "https://www.deezer.com/track/4154975542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43de988a1fe35e50e15190c46d3b486c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "Ma Boy",
+   "artist": "Korean Pop Express",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/3/0/d63e2011212685a59624274e50a4c91b.mp3?hdnea=exp=1787253070~acl=/api/1/1/d/6/3/0/d63e2011212685a59624274e50a4c91b.mp3*~data=user_id=0,application_id=42~hmac=bcc4e769e3d71d59c2f1b85eb2e337f953c31327aee5a252b48b84fe773d25aa",
+   "deezerUrl": "https://www.deezer.com/track/70404576",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fad922d42a0155e645ad34893891771a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  },
+  {
+   "title": "Poppy (Korean Ver.)",
+   "artist": "STAYC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/f/0/a8f7c122ba9193536d554ff1f2e58969.mp3?hdnea=exp=1787253070~acl=/api/1/1/a/8/f/0/a8f7c122ba9193536d554ff1f2e58969.mp3*~data=user_id=0,application_id=42~hmac=fa070fbe73cb866802e11252d18084dc277d6260dc3b8abd661d9b6f2fd70ead",
+   "deezerUrl": "https://www.deezer.com/track/2135540817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e045bd0fee5ff1e53f3f1f3d36a309a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "koreanpop",
+   "why": "search"
+  }
+ ]
+}

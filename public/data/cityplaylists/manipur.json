@@ -1,0 +1,96 @@
+{
+ "citySlug": "manipur",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "We Run This (without Manicure Interlude)",
+   "artist": "Missy Elliott",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/8/0/b88584d385b51ea799a6f1a09714fc76.mp3?hdnea=exp=1787253121~acl=/api/1/1/b/8/8/0/b88584d385b51ea799a6f1a09714fc76.mp3*~data=user_id=0,application_id=42~hmac=742151aa7f0bf3ab083e1df395a480cb9734cc15cb3e5a7410840c216a61bbc7",
+   "deezerUrl": "https://www.deezer.com/track/662596",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1674494e6fb1c319cc333de15a57f82c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "No Soy de Nadie (Maniquí)",
+   "artist": "Pepe Aguilar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/d/0/16dfa20e03a467576144e18eb6b75afc.mp3?hdnea=exp=1787253121~acl=/api/1/1/1/6/d/0/16dfa20e03a467576144e18eb6b75afc.mp3*~data=user_id=0,application_id=42~hmac=3a8eae81997cfe6866cb530d8dc6258f362564cb0e603d398ddd627c273e68c5",
+   "deezerUrl": "https://www.deezer.com/track/105822744",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c4e2f33031d3b9479793f2422cd91ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "\"And Then I Was in Time Again\", Viola Concerto : Mansurian: \"And Then I Was in Time Again\", Viola Concerto: II. Lento, cantando",
+   "artist": "Kim Kashkashian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/c/0/55cf92325c00c78b0d722372020e80b9.mp3?hdnea=exp=1787253121~acl=/api/1/1/5/5/c/0/55cf92325c00c78b0d722372020e80b9.mp3*~data=user_id=0,application_id=42~hmac=e6dc00d2b69ac5392eb232ddcea5aa3f70914db258e8c9bc707043ad9dbcda3e",
+   "deezerUrl": "https://www.deezer.com/track/4157575",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df29d0096d5537620979a2b0ce5e82f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "There's Nothing Holdin' Me Back",
+   "artist": "Shawn Mendes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/b/0/b8ba6b7a4d5acebba766199ab43d4376.mp3?hdnea=exp=1787253121~acl=/api/1/1/b/8/b/0/b8ba6b7a4d5acebba766199ab43d4376.mp3*~data=user_id=0,application_id=42~hmac=8959626f8b67f6a114a09cdd0e4b252225c683c5c0a757daa7c497b449179e27",
+   "deezerUrl": "https://www.deezer.com/track/369230121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b338c787f47ffafbcfb2c6ef2aa574a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "Pop Star (Ao Vivo)",
+   "artist": "Maurício Manieri",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/5/0/1852251e9ed1a53c6a071a0fd1e58ecb.mp3?hdnea=exp=1787253121~acl=/api/1/1/1/8/5/0/1852251e9ed1a53c6a071a0fd1e58ecb.mp3*~data=user_id=0,application_id=42~hmac=932f8c6ac098d151801fbeaa5877b7bb4b12b59da5840518e72e2c42049d0e7b",
+   "deezerUrl": "https://www.deezer.com/track/13304896",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae6bdcf6aa36d636d405fc2689fa95f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "\"And Then I Was in Time Again\", Viola Concerto : Mansurian: \"And Then I Was in Time Again\", Viola Concerto: I. Allegro, quasi recitando",
+   "artist": "Kim Kashkashian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/8/0/13816427bb52cf946303b8f859e1b7cb.mp3?hdnea=exp=1787253121~acl=/api/1/1/1/3/8/0/13816427bb52cf946303b8f859e1b7cb.mp3*~data=user_id=0,application_id=42~hmac=3003dd8a0ff52d9b4e10b77fc5e138d0c37942e866ff65fabea1c0d097a2316a",
+   "deezerUrl": "https://www.deezer.com/track/4157572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df29d0096d5537620979a2b0ce5e82f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "Manicure",
+   "artist": "Sports",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/3/0/d835e8232b3b8c162f64c769567c98ec.mp3?hdnea=exp=1787253121~acl=/api/1/1/d/8/3/0/d835e8232b3b8c162f64c769567c98ec.mp3*~data=user_id=0,application_id=42~hmac=dee2d8f4ac4373b68aed61544cb7f65ae3dff29c027e7254867953e05824f406",
+   "deezerUrl": "https://www.deezer.com/track/1067175862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c9a641e0c827566231bd03a17a59ec3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "Mansurian: Con anima. Tranquillo e poco libero – Moderato con moto, semplice",
+   "artist": "Movses Pogossian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/4/0/f043256c28626e61d02363f712618956.mp3?hdnea=exp=1787253121~acl=/api/1/1/f/0/4/0/f043256c28626e61d02363f712618956.mp3*~data=user_id=0,application_id=42~hmac=7a2620f2e6678be6aa71775b716ac9caf5e7d4ff8c913be8d6739ab62a885a2f",
+   "deezerUrl": "https://www.deezer.com/track/1125753242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66a24bb24e93b1eb9c5545956dd34e1e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "Manipulator II",
+   "artist": "Knocked Loose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/1/0/271d8fc15d49d121818aa1a5cabe133a.mp3?hdnea=exp=1787253121~acl=/api/1/1/2/7/1/0/271d8fc15d49d121818aa1a5cabe133a.mp3*~data=user_id=0,application_id=42~hmac=cc6123492eba5c5fbeb4ad13917ca09fbe11f56c60b92d3f2123316c946210f2",
+   "deezerUrl": "https://www.deezer.com/track/1431006452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79b51e88e50e1faa7f380850e984b626/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  },
+  {
+   "title": "Mansurian: Concerto for Violin and String Orchestra",
+   "artist": "Leonidas Kavakos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/c/0/40c2b589c7c490c98622dcd7b76303a1.mp3?hdnea=exp=1787253121~acl=/api/1/1/4/0/c/0/40c2b589c7c490c98622dcd7b76303a1.mp3*~data=user_id=0,application_id=42~hmac=a09ceea91902b8dd7ef10f570ba3d2b485bd6ab719988707fcdb36c0873a7f0a",
+   "deezerUrl": "https://www.deezer.com/track/4157576",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df29d0096d5537620979a2b0ce5e82f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manipuripop",
+   "why": "search"
+  }
+ ]
+}

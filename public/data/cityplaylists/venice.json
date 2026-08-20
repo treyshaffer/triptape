@@ -1,0 +1,141 @@
+{
+ "citySlug": "venice",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "'Na bruta banda (Remastered 2011)",
+   "artist": "Pitura Freska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/e/0/81e1fd993d94e5be08efcf0112962c01.mp3?hdnea=exp=1787253222~acl=/api/1/1/8/1/e/0/81e1fd993d94e5be08efcf0112962c01.mp3*~data=user_id=0,application_id=42~hmac=a1e5d76ae90203732e61049eea739207b9222caabc61562fcc27dcc62278aaa4",
+   "deezerUrl": "https://www.deezer.com/track/12122989",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5ea495ec497f10f351ae5215141c3e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bienal (Remastered 2011)",
+   "artist": "Pitura Freska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/3/0/fb3613f8117c2431a248ac92ee664311.mp3?hdnea=exp=1787253222~acl=/api/1/1/f/b/3/0/fb3613f8117c2431a248ac92ee664311.mp3*~data=user_id=0,application_id=42~hmac=42214556057e78bf9b6c98f30312332dcdbc76d1464090b87d76e3940c36b6d1",
+   "deezerUrl": "https://www.deezer.com/track/12122996",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5ea495ec497f10f351ae5215141c3e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "exemplar"
+  },
+  {
+   "title": "Canto Di Natale",
+   "artist": "Modena City Ramblers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/6/0/c56b4985778f4d9acb14660e71d5eaec.mp3?hdnea=exp=1787253223~acl=/api/1/1/c/5/6/0/c56b4985778f4d9acb14660e71d5eaec.mp3*~data=user_id=0,application_id=42~hmac=fbc1a4c960c2a18906307df72e9bfe6cc8bbf78d395623801d2da6d17f9a41e8",
+   "deezerUrl": "https://www.deezer.com/track/2460919",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2a47f78897165ce19a0acf08c5f26ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "I Treni A Vapore",
+   "artist": "Ivano Fossati",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/6/0/aa698e947d99963b3704dc9f4c76d4d1.mp3?hdnea=exp=1787253223~acl=/api/1/1/a/a/6/0/aa698e947d99963b3704dc9f4c76d4d1.mp3*~data=user_id=0,application_id=42~hmac=22013626d6770e419f7ca8b06c4ffd5b6ce8b751393517f9c9256af9df1c6dbc",
+   "deezerUrl": "https://www.deezer.com/track/14892367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b90a5df380f165976f7cb88e99e9f8b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "Al Dievel (Remastered 2020)",
+   "artist": "Modena City Ramblers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/0/0/29031fd7a031bf8d388f17e14edcb32d.mp3?hdnea=exp=1787253223~acl=/api/1/1/2/9/0/0/29031fd7a031bf8d388f17e14edcb32d.mp3*~data=user_id=0,application_id=42~hmac=94b78f44438c526976e802dab2eb8b827de3aac69889da71fbba5a3dfbea17ad",
+   "deezerUrl": "https://www.deezer.com/track/936226262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1c017cb233612ae019f431a64ba0a1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "Un'estate al mare",
+   "artist": "Giuni Russo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/e/0/7dead10ed4268a5336be33a186c2e725.mp3?hdnea=exp=1787253223~acl=/api/1/1/7/d/e/0/7dead10ed4268a5336be33a186c2e725.mp3*~data=user_id=0,application_id=42~hmac=b27d3fd8ae301d380551a32bb226ea873bbc47ffe4f4294dafada53934332fe0",
+   "deezerUrl": "https://www.deezer.com/track/52911361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94317a1645409025f7abdb991aae796c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "Con te",
+   "artist": "Giuni Russo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/a/0/83ad33d4aa9fecfcdb3793e801a7a222.mp3?hdnea=exp=1787253223~acl=/api/1/1/8/3/a/0/83ad33d4aa9fecfcdb3793e801a7a222.mp3*~data=user_id=0,application_id=42~hmac=8af038fb552051fb267a48bb72d92de104cc26bc82e688cc73453955ca99e7fe",
+   "deezerUrl": "https://www.deezer.com/track/1749559477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36f79dc625531d58faeb927775c3881b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "Il bacio sulla bocca",
+   "artist": "Ivano Fossati",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/5/0/625d3a4f2026a9768e7027b9b01fe1af.mp3?hdnea=exp=1787253223~acl=/api/1/1/6/2/5/0/625d3a4f2026a9768e7027b9b01fe1af.mp3*~data=user_id=0,application_id=42~hmac=e172a091ae334c5dde540b71d46dfb3c1bbd960d594766e14084452623083c9b",
+   "deezerUrl": "https://www.deezer.com/track/14892378",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b90a5df380f165976f7cb88e99e9f8b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "related"
+  },
+  {
+   "title": "Indiopole",
+   "artist": "Veneno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/d/0/b4d6c9008cc92006cf089aa4c9d5c372.mp3?hdnea=exp=1787253223~acl=/api/1/1/b/4/d/0/b4d6c9008cc92006cf089aa4c9d5c372.mp3*~data=user_id=0,application_id=42~hmac=6ec53a9695a08fde5868a28e82a8ebbb4acbd17b0cf53947b341db6f7ea47057",
+   "deezerUrl": "https://www.deezer.com/track/2467520",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cb1050709af7b5749fd799ff06af5a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Indián",
+   "artist": "Ventolin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/0/0/b50ebf075b72b15c8eff7c16fb866b6f.mp3?hdnea=exp=1787253223~acl=/api/1/1/b/5/0/0/b50ebf075b72b15c8eff7c16fb866b6f.mp3*~data=user_id=0,application_id=42~hmac=3d3f7e4a15db73fb644c96a0e9ba124a4726d20fe63248560251eb3018d06c6d",
+   "deezerUrl": "https://www.deezer.com/track/393735342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/278ada37cdf3ba94930e1cbb0fea60e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Índigo (Te Venero)",
+   "artist": "Aydan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/5/0/7551175e1a283aa43d4f8ae837506ef6.mp3?hdnea=exp=1787253223~acl=/api/1/1/7/5/5/0/7551175e1a283aa43d4f8ae837506ef6.mp3*~data=user_id=0,application_id=42~hmac=e0d1fe11549a53212f651c709b38fa671e6a6012a9ba043e90dc51b01b3c7ad6",
+   "deezerUrl": "https://www.deezer.com/track/2542498271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2bc565fab6c22a9da707da50eb8a3748/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Índia Vedete",
+   "artist": "Noporn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/e/0/5ae6710def2a873a6f2d560a9165b9bb.mp3?hdnea=exp=1787253223~acl=/api/1/1/5/a/e/0/5ae6710def2a873a6f2d560a9165b9bb.mp3*~data=user_id=0,application_id=42~hmac=7a510b0bc8e894ddb4e29ca25e334fc255bc687692e2c3539c8a918df8b1c8ec",
+   "deezerUrl": "https://www.deezer.com/track/627182402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37d666a08b89e10f7a2212d2c029f603/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Veneno Paciente",
+   "artist": "Indio Solari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/0/0/200f55a0eb3dcc44854f36d48851fb55.mp3?hdnea=exp=1787253223~acl=/api/1/1/2/0/0/0/200f55a0eb3dcc44854f36d48851fb55.mp3*~data=user_id=0,application_id=42~hmac=0fb40b44be606c9012a62a1d0d61cafd0eef255f72889e4582e19f8a0017e1df",
+   "deezerUrl": "https://www.deezer.com/track/2593678352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c1cba2316559677467b51f00c2d9cad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Dulce Veneno",
+   "artist": "Musicalísimo Fuego Indio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/7/0/a6798359946168c16b857e38f4ad6954.mp3?hdnea=exp=1787253223~acl=/api/1/1/a/6/7/0/a6798359946168c16b857e38f4ad6954.mp3*~data=user_id=0,application_id=42~hmac=8701837ea64664b180272c8097659efc24158ea8a87dfbbb19ef021865241b23",
+   "deezerUrl": "https://www.deezer.com/track/1179656912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/630eccb42baa3125103a69c61b7dc4a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  },
+  {
+   "title": "Amor Veneno",
+   "artist": "Lola Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/3/0/ca3f2a404f9e162087a7af32933144d0.mp3?hdnea=exp=1787253223~acl=/api/1/1/c/a/3/0/ca3f2a404f9e162087a7af32933144d0.mp3*~data=user_id=0,application_id=42~hmac=992324ff1440c0121013e0dea9a088b5dd6bd6b9213ead4a49bce369ac694b97",
+   "deezerUrl": "https://www.deezer.com/track/678661732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28c2da34e412dae5efb64ddac6fae934/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indieveneto",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "kingston-saintandrew",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Original Fat Ting",
+   "artist": "Echo Minott",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/f/0/09fb441145f06e2be40138b87dab6c52.mp3?hdnea=exp=1787252873~acl=/api/1/1/0/9/f/0/09fb441145f06e2be40138b87dab6c52.mp3*~data=user_id=0,application_id=42~hmac=363b557a0d7dc219f85efef40b69a91b1d03030104952ae94a83e10202983221",
+   "deezerUrl": "https://www.deezer.com/track/63397568",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e0bab39061b3fcd349ed4e5b89a7d4a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Dreams Are Made of This",
+   "artist": "Echo Minott",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/6/0/c46cc779187f9d73f0c16aa591002f56.mp3?hdnea=exp=1787252873~acl=/api/1/1/c/4/6/0/c46cc779187f9d73f0c16aa591002f56.mp3*~data=user_id=0,application_id=42~hmac=ede7390c36d8e4d0afd27f9f49e2b0190fdfaf910165d753c5ef6aedc4466521",
+   "deezerUrl": "https://www.deezer.com/track/104546110",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16d2c97419bcb9505ad03e184346da8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lighters",
+   "artist": "Masicka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/2/0/962d020dde6867c82ed1be14ff9cde52.mp3?hdnea=exp=1787252873~acl=/api/1/1/9/6/2/0/962d020dde6867c82ed1be14ff9cde52.mp3*~data=user_id=0,application_id=42~hmac=708a067123b2762d94112b9d9d999a96d555a0b01fd608c5b9084f6e51fc38d0",
+   "deezerUrl": "https://www.deezer.com/track/473199822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/979d124cbfd8dcbc7589b42f82e053d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "related"
+  },
+  {
+   "title": "Melodica Torch",
+   "artist": "E.N Young",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/9/0/6f9ee48d1500e27adbe81c63bbf48e85.mp3?hdnea=exp=1787252873~acl=/api/1/1/6/f/9/0/6f9ee48d1500e27adbe81c63bbf48e85.mp3*~data=user_id=0,application_id=42~hmac=a83591f64b82c45cfc90a217945f45dc7184c58c4892a23c00845d5ec4f2a774",
+   "deezerUrl": "https://www.deezer.com/track/1386946532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a81f2220cdc5165d0fb01e772f562f5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "related"
+  },
+  {
+   "title": "Call of the Righteous",
+   "artist": "Addis Pablo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/7/0/947a610720448a0106ef89e61bde75cc.mp3?hdnea=exp=1787252873~acl=/api/1/1/9/4/7/0/947a610720448a0106ef89e61bde75cc.mp3*~data=user_id=0,application_id=42~hmac=007f41fbce185d698edcd2162cc5851616867150ff5080d769c1b09e0bf08e8e",
+   "deezerUrl": "https://www.deezer.com/track/65120802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd78bcb3c005f2df8004837a714a7259/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "related"
+  },
+  {
+   "title": "Nyabinghi Mountains",
+   "artist": "Green Lion Crew",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/5/0/115cf57e3a21385359c6a7e824bf80ae.mp3?hdnea=exp=1787252873~acl=/api/1/1/1/1/5/0/115cf57e3a21385359c6a7e824bf80ae.mp3*~data=user_id=0,application_id=42~hmac=87534bdc911ab6c6c8afb5a515a97e0920aa698b86cff3e1a681b05b9c889852",
+   "deezerUrl": "https://www.deezer.com/track/1837893337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d041e720894f58a45739167411946218/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldancehall",
+   "why": "related"
+  },
+  {
+   "title": "Spanish Fly",
+   "artist": "Little Twitch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/1/0/34136edd4bedefbfa69ae0cfd4368ba2.mp3?hdnea=exp=1787252874~acl=/api/1/1/3/4/1/0/34136edd4bedefbfa69ae0cfd4368ba2.mp3*~data=user_id=0,application_id=42~hmac=26829457cfb6b9c542d85665ead29824084db1dae614570e1b6686c627a78944",
+   "deezerUrl": "https://www.deezer.com/track/63416511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/851fd38ef641b6f3584f9e3439f49554/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepragga",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bucket A Shit",
+   "artist": "Little Twitch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/b/0/a7baaad293d42aeef50551385d43b203.mp3?hdnea=exp=1787252874~acl=/api/1/1/a/7/b/0/a7baaad293d42aeef50551385d43b203.mp3*~data=user_id=0,application_id=42~hmac=1958278387a8c3e21dde578353c9562313268b4d12c6de555cd272a198b9c193",
+   "deezerUrl": "https://www.deezer.com/track/6698426",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52dce13fa3e081aad9a3862be38251ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepragga",
+   "why": "exemplar"
+  },
+  {
+   "title": "Girl \"E\"",
+   "artist": "Ini Kamoze",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/d/0/d1d618dc2f1b1ba967885cf074eab680.mp3?hdnea=exp=1787252874~acl=/api/1/1/d/1/d/0/d1d618dc2f1b1ba967885cf074eab680.mp3*~data=user_id=0,application_id=42~hmac=60bfe10e35c7a8a00da4b4975ac400db2146d2206efeb8b55c64d1e5224c2751",
+   "deezerUrl": "https://www.deezer.com/track/5275969",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a342bebec92232e98c3cf222b2dce28/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepragga",
+   "why": "exemplar"
+  },
+  {
+   "title": "Booty Bounce (Deekline Remix)",
+   "artist": "LADY WAKS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/8/0/4c89803e9ce7e80e4dd2cc1b314b5429.mp3?hdnea=exp=1787252874~acl=/api/1/1/4/c/8/0/4c89803e9ce7e80e4dd2cc1b314b5429.mp3*~data=user_id=0,application_id=42~hmac=17aba992e31fca6f0a05f9a55c6af374016881560bce7c0e26c47571bb522136",
+   "deezerUrl": "https://www.deezer.com/track/106585452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea7e8fada1d457ad7920d9b20742507c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepragga",
+   "why": "search"
+  },
+  {
+   "title": "WRATH OF THE DEEP (feat. Ragalor)",
+   "artist": "Laga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/3/0/b83cd07981ab0f6d1501c956545db592.mp3?hdnea=exp=1787252874~acl=/api/1/1/b/8/3/0/b83cd07981ab0f6d1501c956545db592.mp3*~data=user_id=0,application_id=42~hmac=1f79ac3895af99bc91da9bbbaba9503b9ec3de465814fd3ed6ea0654b5854810",
+   "deezerUrl": "https://www.deezer.com/track/4092886281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95d2e5428c1491bc0cb883ffec3000ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepragga",
+   "why": "search"
+  },
+  {
+   "title": "Wifey Walk Out",
+   "artist": "Seanizzle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/8/0/1d8d923478bfd739eb2a8aa1c2c35264.mp3?hdnea=exp=1787252875~acl=/api/1/1/1/d/8/0/1d8d923478bfd739eb2a8aa1c2c35264.mp3*~data=user_id=0,application_id=42~hmac=6fa7dbff6470ecceacf08d0937fdd4dd634b675fef1929426c33f9c66743dd11",
+   "deezerUrl": "https://www.deezer.com/track/2634202852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89613e64f337d8fef6800a2d7bc4e25b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "riddim",
+   "why": "exemplar"
+  },
+  {
+   "title": "Discover",
+   "artist": "zj liquid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/7/0/a47bc23896b72d2a717de6837c7e35f2.mp3?hdnea=exp=1787252875~acl=/api/1/1/a/4/7/0/a47bc23896b72d2a717de6837c7e35f2.mp3*~data=user_id=0,application_id=42~hmac=9413b29e9080a28f0c9ae4a44014e34d361f26c3bb955789188fc93a34a595f7",
+   "deezerUrl": "https://www.deezer.com/track/2285533977",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/105059ecf3e69159b2866a24f18ae0fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "riddim",
+   "why": "exemplar"
+  },
+  {
+   "title": "More Than a Friend",
+   "artist": "zj liquid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/6/0/5f648cdb24c92d7f2fa8130309a024cf.mp3?hdnea=exp=1787252875~acl=/api/1/1/5/f/6/0/5f648cdb24c92d7f2fa8130309a024cf.mp3*~data=user_id=0,application_id=42~hmac=93807ca391f28636e719008eb6a4a18e4201f2ebb49f82f26f5e64c345402483",
+   "deezerUrl": "https://www.deezer.com/track/598439432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c9994abe45eeb8c84443ea41b60c662/250x250-000000-80-0-0.jpg",
+   "genreSlug": "riddim",
+   "why": "exemplar"
+  },
+  {
+   "title": "Walk & Wine",
+   "artist": "Seanizzle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51d7c703679857fe6850fa801cb32e2c.mp3?hdnea=exp=1787252875~acl=/api/1/1/5/1/d/0/51d7c703679857fe6850fa801cb32e2c.mp3*~data=user_id=0,application_id=42~hmac=18ed4302d081dac39295b589152d26cf6e2d067a6b78ceff13ba628473b60334",
+   "deezerUrl": "https://www.deezer.com/track/2642131252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72c548f7205ce6385db5aba4ab6304cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "riddim",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dem Nuh Like We",
+   "artist": "Noah Powa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/0/0/ab0eb55a6497fd8bc767b41530f92295.mp3?hdnea=exp=1787252875~acl=/api/1/1/a/b/0/0/ab0eb55a6497fd8bc767b41530f92295.mp3*~data=user_id=0,application_id=42~hmac=e1fbdfc29893a9ecadf302af1cb790b8d55144b446b33be43a54332766e75dfa",
+   "deezerUrl": "https://www.deezer.com/track/527784081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80e7a3863e1a8bd94dcddbfb69c394cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "riddim",
+   "why": "exemplar"
+  },
+  {
+   "title": "In the Spirit",
+   "artist": "Lloyd Charmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/1/0/b21e6216efb39a219494d70bcc8343a9.mp3?hdnea=exp=1787252876~acl=/api/1/1/b/2/1/0/b21e6216efb39a219494d70bcc8343a9.mp3*~data=user_id=0,application_id=42~hmac=34c05a6a8c4a2bd7776e0d0557d7c72bdd5e235babca7c9bb8ec0266baaa28d8",
+   "deezerUrl": "https://www.deezer.com/track/3786014842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8de37a6c0051136f96f3115577bb9ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "earlyreggae",
+   "why": "exemplar"
+  },
+  {
+   "title": "Come See About Me",
+   "artist": "Lloyd Charmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/f/0/62fca168716cfd5051e093ba494501e5.mp3?hdnea=exp=1787252876~acl=/api/1/1/6/2/f/0/62fca168716cfd5051e093ba494501e5.mp3*~data=user_id=0,application_id=42~hmac=71dfd92486a3895c4029e68c68c1ccbb14af347d3de354f2b09bbc492c333423",
+   "deezerUrl": "https://www.deezer.com/track/3786416332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4c99c2d3cfed8648b40267c51ffd2e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "earlyreggae",
+   "why": "exemplar"
+  },
+  {
+   "title": "Guide I Boat",
+   "artist": "Biblical",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/4/0/8f4844e4e374dc42a6077a9d5146f9c8.mp3?hdnea=exp=1787252877~acl=/api/1/1/8/f/4/0/8f4844e4e374dc42a6077a9d5146f9c8.mp3*~data=user_id=0,application_id=42~hmac=32a6c2c40636456584522a4ec939cdfbb2308d480cabb4f8f4f73a53f6dc20c9",
+   "deezerUrl": "https://www.deezer.com/track/378174931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a222828cd370a82c7c8374e076d175a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traditionalreggae",
+   "why": "exemplar"
+  },
+  {
+   "title": "Give Back",
+   "artist": "Ras Karma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/a/0/5ba927e58cba5d31ff4ee19e10fc49b3.mp3?hdnea=exp=1787252877~acl=/api/1/1/5/b/a/0/5ba927e58cba5d31ff4ee19e10fc49b3.mp3*~data=user_id=0,application_id=42~hmac=f27038399524a1e36f609a97fdd2aa866b3fbfecfc72e96bfa29eae5b8493b53",
+   "deezerUrl": "https://www.deezer.com/track/4097038101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ff06567b7d356f271f3ea397a8ee81e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traditionalreggae",
+   "why": "exemplar"
+  }
+ ]
+}

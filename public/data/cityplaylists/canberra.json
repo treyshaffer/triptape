@@ -1,0 +1,78 @@
+{
+ "citySlug": "canberra",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Used To Be Fun",
+   "artist": "Teen Jesus and the Jean Teasers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/d/0/3ad36fade9e0668ec1f7a3d258e79921.mp3?hdnea=exp=1787253174~acl=/api/1/1/3/a/d/0/3ad36fade9e0668ec1f7a3d258e79921.mp3*~data=user_id=0,application_id=42~hmac=daafe6d0699439aea1a59d9d263ef643778bcd915ad3885e446ed05f8237f9fd",
+   "deezerUrl": "https://www.deezer.com/track/2915889921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/01ef52f97997a6477049459519ea9dab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "BALCONY",
+   "artist": "Teen Jesus and the Jean Teasers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/e/0/8be04976e2a1282ec083b47d2b901b8f.mp3?hdnea=exp=1787253174~acl=/api/1/1/8/b/e/0/8be04976e2a1282ec083b47d2b901b8f.mp3*~data=user_id=0,application_id=42~hmac=f1bbe2e6472fb08cccddd1061a24ede74f8db46e0ecba5ea1124902163626cd1",
+   "deezerUrl": "https://www.deezer.com/track/3635098772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32fcea511bf43118decf18894f246423/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Closer",
+   "artist": "The Linda Lindas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/4/0/5049f2ec66b9827f231679baeaed7c25.mp3?hdnea=exp=1787253175~acl=/api/1/1/5/0/4/0/5049f2ec66b9827f231679baeaed7c25.mp3*~data=user_id=0,application_id=42~hmac=726c06ce145bdd8dec01e6fedf93800dd39c53f4f5c3bfa769e9dba0b5e8a6c9",
+   "deezerUrl": "https://www.deezer.com/track/4098006451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd6331644498b778d2846c883a94291e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  },
+  {
+   "title": "Blue",
+   "artist": "NewDad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/a/0/62af3e387df97aa08f6a509d52cb93df.mp3?hdnea=exp=1787253175~acl=/api/1/1/6/2/a/0/62af3e387df97aa08f6a509d52cb93df.mp3*~data=user_id=0,application_id=42~hmac=9c9af0f079636cba2f8aa950b477da884493cf615165405af7377b34de6bef56",
+   "deezerUrl": "https://www.deezer.com/track/1899943787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9e993f55ee366c7d007de4d24568dc4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  },
+  {
+   "title": "California Sun",
+   "artist": "The Linda Lindas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/b/0/f9b81c0b273d53b141eecd9d432704bc.mp3?hdnea=exp=1787253175~acl=/api/1/1/f/9/b/0/f9b81c0b273d53b141eecd9d432704bc.mp3*~data=user_id=0,application_id=42~hmac=922ed26610defd99ed082627a441807cd6fa93ef89656e70d93ef99375759994",
+   "deezerUrl": "https://www.deezer.com/track/3770227242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6303fee37694f77557257b431dcd4827/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  },
+  {
+   "title": "Under My Skin",
+   "artist": "NewDad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/4/0/564a64514df3ed572d62f0105aa7b57c.mp3?hdnea=exp=1787253175~acl=/api/1/1/5/6/4/0/564a64514df3ed572d62f0105aa7b57c.mp3*~data=user_id=0,application_id=42~hmac=f8b65369d9a4e96797c28413a03bf8e4ad44b9e35d50133af35cb136ed443887",
+   "deezerUrl": "https://www.deezer.com/track/2981230921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2d25f60e58c6f7cdfe6076467790964/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  },
+  {
+   "title": "Fur Elise",
+   "artist": "Blondshell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/2/0/8f2378d5207a258e6d408616b5385b62.mp3?hdnea=exp=1787252946~acl=/api/1/1/8/f/2/0/8f2378d5207a258e6d408616b5385b62.mp3*~data=user_id=0,application_id=42~hmac=040d29e605678ec7b68c3d446c58c23eb1ca32fbb018bce2d9d73553e4405825",
+   "deezerUrl": "https://www.deezer.com/track/4142184491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d17fbb003791211783733aa17e398e05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  },
+  {
+   "title": "Docket (feat. Bully)",
+   "artist": "Blondshell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/d/0/dade945992914b71b1204490cd9fae97.mp3?hdnea=exp=1787252946~acl=/api/1/1/d/a/d/0/dade945992914b71b1204490cd9fae97.mp3*~data=user_id=0,application_id=42~hmac=b9b602e215e6b800eede0e49e5097b31d89b75305bd6b5b82dbc2487348b913c",
+   "deezerUrl": "https://www.deezer.com/track/3125242121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f33e11848a32108a3e62f1aa1c00be9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canberraindie",
+   "why": "related"
+  }
+ ]
+}

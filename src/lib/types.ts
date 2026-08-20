@@ -65,6 +65,15 @@ export interface ComboOptions {
   perLegLimit?: number;
   /** RNG seed; same seed + same trip => identical playlist. */
   seed?: number;
+  /**
+   * Taste Lens: keep only genres whose super-genre id is in this list.
+   * Requires `supers`. Undefined/empty => identical output to no lens at all.
+   * A leg left with <2 in-lens candidates falls back to its full pool —
+   * a chapter is never empty just because a city doesn't match your taste.
+   */
+  lens?: string[];
+  /** genre slug -> super-genre id lookup (AppData.supers). */
+  supers?: Record<string, string>;
 }
 
 /** One track on a generated City Tape, with provenance. */

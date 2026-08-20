@@ -1,0 +1,186 @@
+{
+ "citySlug": "buffalo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Speshal (Interlude)",
+   "artist": "38 Spesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/a/0/dca6bc9d330ac53362687624c0b73db4.mp3?hdnea=exp=1787252843~acl=/api/1/1/d/c/a/0/dca6bc9d330ac53362687624c0b73db4.mp3*~data=user_id=0,application_id=42~hmac=5d6952dc7db96a315739afd2f155b48fe1547c444f0f278921e255b75243c3fb",
+   "deezerUrl": "https://www.deezer.com/track/4199534642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a90c0944e52707e23a62f7ecac272d4a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "upstatenyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Had It Coming",
+   "artist": "38 Spesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/6/0/d06ea10e28ce1b42a5f01981768f9e02.mp3?hdnea=exp=1787252843~acl=/api/1/1/d/0/6/0/d06ea10e28ce1b42a5f01981768f9e02.mp3*~data=user_id=0,application_id=42~hmac=2c2cba8081a23a96878c983259e04ff0e2179eeb34e4a9a8ccbb1d29ce1dc73d",
+   "deezerUrl": "https://www.deezer.com/track/2893472361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/640e71cabe9265b00ac7bd4c3b129353/250x250-000000-80-0-0.jpg",
+   "genreSlug": "upstatenyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Who Really The King",
+   "artist": "Benny The Butcher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/5/0/c05c7cfdfef7aba2ba15014c0bac41f0.mp3?hdnea=exp=1787252843~acl=/api/1/1/c/0/5/0/c05c7cfdfef7aba2ba15014c0bac41f0.mp3*~data=user_id=0,application_id=42~hmac=134ab22195eed04242602e247bfb668cde95b1819b9930aeee4237d3616896c0",
+   "deezerUrl": "https://www.deezer.com/track/2910952781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9726370eafb8f6b4b18517f1e6df0d97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "upstatenyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Grease (feat. Dave East)",
+   "artist": "Ot the Real",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/d/0/26d6ce3ac9094868f7a2a0b4fcc89352.mp3?hdnea=exp=1787252843~acl=/api/1/1/2/6/d/0/26d6ce3ac9094868f7a2a0b4fcc89352.mp3*~data=user_id=0,application_id=42~hmac=c7e99711a7d5e0fc7c6908364ed507c16ff727526fd94a1a861237a2a53fbe69",
+   "deezerUrl": "https://www.deezer.com/track/3433291901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/daf44c2a4aa859d624941c413c66c04b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "upstatenyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Piano Love",
+   "artist": "Conway the Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/9/0/5f9601c8943e087b8b7db5ec35f97b3e.mp3?hdnea=exp=1787252844~acl=/api/1/1/5/f/9/0/5f9601c8943e087b8b7db5ec35f97b3e.mp3*~data=user_id=0,application_id=42~hmac=92195b179122dc5e98ef7429edcff00e8db2dc3cadef60ae2f857b45f4a39825",
+   "deezerUrl": "https://www.deezer.com/track/1661301932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41aa6f5a219f9bb8fef8773ceb48a8e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "upstatenyrap",
+   "why": "related"
+  },
+  {
+   "title": "My Love",
+   "artist": "M.A.G.S.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/6/0/9d6ba971d9762f388de0ee6642b6378d.mp3?hdnea=exp=1787252844~acl=/api/1/1/9/d/6/0/9d6ba971d9762f388de0ee6642b6378d.mp3*~data=user_id=0,application_id=42~hmac=677b56221a4f94393d971c6757407a393b057f89847a8087d0f46284915bd0f9",
+   "deezerUrl": "https://www.deezer.com/track/942342362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c03b3c7e9259629a1e78f28e4c8baf45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Golden",
+   "artist": "M.A.G.S.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/e/0/86ee1aba97b85953a15d2b0abd4bcb7b.mp3?hdnea=exp=1787252844~acl=/api/1/1/8/6/e/0/86ee1aba97b85953a15d2b0abd4bcb7b.mp3*~data=user_id=0,application_id=42~hmac=3506f427df7d5e56e81ef55b4e86f87ff0d5e047e99b30b8474b8753c2034fc6",
+   "deezerUrl": "https://www.deezer.com/track/1411519802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eba721d141945b6c9575a1249cdda76e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Perfect People",
+   "artist": "Courtship.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/e/0/d1e6d94646336ad3469f91ca6067256e.mp3?hdnea=exp=1787252845~acl=/api/1/1/d/1/e/0/d1e6d94646336ad3469f91ca6067256e.mp3*~data=user_id=0,application_id=42~hmac=490ed234c388dbc8d4b50d27a2b8321d9581cb6861ca76313347b0471e22270e",
+   "deezerUrl": "https://www.deezer.com/track/946545842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14444c91a66bdb08cb78f83ef691dbbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonyindie",
+   "why": "related"
+  },
+  {
+   "title": "Kate's Not Here (Day Wave & Lawrence Rothman Remix)",
+   "artist": "Lawrence Rothman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/5/0/535fd89c528174ce7061bd045bbdbc77.mp3?hdnea=exp=1787252845~acl=/api/1/1/5/3/5/0/535fd89c528174ce7061bd045bbdbc77.mp3*~data=user_id=0,application_id=42~hmac=259bf7e7fa258e421334b445cf903ae39fbb254312a05b68d289628a5e1d8941",
+   "deezerUrl": "https://www.deezer.com/track/3962936881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5751a0d2a22c341a6c20ec713c52fda/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonyindie",
+   "why": "related"
+  },
+  {
+   "title": "Islands",
+   "artist": "Courtship.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/b/0/5eba7c0cd1860caa8c9300df52347a52.mp3?hdnea=exp=1787252845~acl=/api/1/1/5/e/b/0/5eba7c0cd1860caa8c9300df52347a52.mp3*~data=user_id=0,application_id=42~hmac=bc96525782e0c962df9de188117331a3fbc27eed98fa8c2c4c4003a937bc7fb9",
+   "deezerUrl": "https://www.deezer.com/track/946553462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/473b6257785b03bfb041339d476a3025/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonyindie",
+   "why": "related"
+  },
+  {
+   "title": "Brucifix",
+   "artist": "Conway the Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/a/0/8ba9a78d5aad4798155ec0effda1572c.mp3?hdnea=exp=1787252846~acl=/api/1/1/8/b/a/0/8ba9a78d5aad4798155ec0effda1572c.mp3*~data=user_id=0,application_id=42~hmac=3e573818fba33f038e520ce24b4337975db0f91dbe3bd817b6dc1e79ef5de28d",
+   "deezerUrl": "https://www.deezer.com/track/2235897867",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec83ff8de0a0a926e20df964b34cde46/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Johnny P's Caddy",
+   "artist": "Benny The Butcher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/4/0/3f4bad7b809aca3d5acb4736297cfee3.mp3?hdnea=exp=1787252843~acl=/api/1/1/3/f/4/0/3f4bad7b809aca3d5acb4736297cfee3.mp3*~data=user_id=0,application_id=42~hmac=e4523a5380cf8f4afc24ec7c8487a32bce0c2c0fd0ec294f0a56424992cbaf4b",
+   "deezerUrl": "https://www.deezer.com/track/1634585192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b861d1e94f5d4b4bf2f75b52724f1e93/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalohiphop",
+   "why": "related"
+  },
+  {
+   "title": "EGYPT (Remix)",
+   "artist": "Westside Gunn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/3/0/123fd469b9d72d3aff0647777549158d.mp3?hdnea=exp=1787252846~acl=/api/1/1/1/2/3/0/123fd469b9d72d3aff0647777549158d.mp3*~data=user_id=0,application_id=42~hmac=1f49d075e3dff165ffac8b5c21cc855839c4f6727bbaf7ce90187015abb97843",
+   "deezerUrl": "https://www.deezer.com/track/3348661821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b600724c9f12d4f366a3e185b64937a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalohiphop",
+   "why": "related"
+  },
+  {
+   "title": "327",
+   "artist": "Westside Gunn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/3/0/e736f59679faeabfcf9197d73a24a8f6.mp3?hdnea=exp=1787252846~acl=/api/1/1/e/7/3/0/e736f59679faeabfcf9197d73a24a8f6.mp3*~data=user_id=0,application_id=42~hmac=796c8e57a5ebb9c48f1f220fb20adee36bc70d06b85b8a4a631a65f178109026",
+   "deezerUrl": "https://www.deezer.com/track/922331112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3d640c20a4554b92c9964730c67fdb5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Good Day",
+   "artist": "Mc Buffalo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/5/0/4c51048ef13f5236396b4dd9fae504c1.mp3?hdnea=exp=1787252847~acl=/api/1/1/4/c/5/0/4c51048ef13f5236396b4dd9fae504c1.mp3*~data=user_id=0,application_id=42~hmac=e7cc4a354659e0ff3f47f4c323f1d311a85ae3bdd95b1791be52bd4825e26120",
+   "deezerUrl": "https://www.deezer.com/track/363483111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ec8287e20a37662283279c80592905f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Covered with Sores",
+   "artist": "Cannibal Corpse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/d/0/bad3639cf17f0d65aa961fb942dbdf82.mp3?hdnea=exp=1787252847~acl=/api/1/1/b/a/d/0/bad3639cf17f0d65aa961fb942dbdf82.mp3*~data=user_id=0,application_id=42~hmac=3f478959c35c203feaf3c39928c1c2f76bba6499d00850bdb36bc52128a2122b",
+   "deezerUrl": "https://www.deezer.com/track/70891729",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93340d082a460e906e880801eed523c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonymetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hammer Smashed Face",
+   "artist": "Cannibal Corpse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/c/0/15c4c025a026bde83c22462f48bf10f9.mp3?hdnea=exp=1787252847~acl=/api/1/1/1/5/c/0/15c4c025a026bde83c22462f48bf10f9.mp3*~data=user_id=0,application_id=42~hmac=bfe8ef5477d44d7d7fd6f8979945357fa4a984859f0c77eebce1d0e4060f4f55",
+   "deezerUrl": "https://www.deezer.com/track/70877831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5881ba67a22f3d395ad4d04bc7497b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonymetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Summoning Redemption",
+   "artist": "Morbid Angel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/5/0/d15b11d0c5cc797daec8af7e8c980333.mp3?hdnea=exp=1787252848~acl=/api/1/1/d/1/5/0/d15b11d0c5cc797daec8af7e8c980333.mp3*~data=user_id=0,application_id=42~hmac=bd19712c13c5ff2982d14c8ef7899f620330599aaac7076dcfe927a1b3bd13f2",
+   "deezerUrl": "https://www.deezer.com/track/70979044",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f379ee9f61b2216b2a683bb10ce63220/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonymetal",
+   "why": "related"
+  },
+  {
+   "title": "From Womb to Waste",
+   "artist": "Dying Fetus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/6/0/7267746cd82b5d0e8ec00cb59eda611a.mp3?hdnea=exp=1787252848~acl=/api/1/1/7/2/6/0/7267746cd82b5d0e8ec00cb59eda611a.mp3*~data=user_id=0,application_id=42~hmac=bab814a6e84c9e248ffac80e4c9e05e2228ea22fe7adcdbbdfddaab6c99b56f7",
+   "deezerUrl": "https://www.deezer.com/track/33698691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e03eb6b69e377695520ab4fa8142522d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "buffalonymetal",
+   "why": "related"
+  },
+  {
+   "title": "Worried Shoes",
+   "artist": "Danielson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/0/0/d90f2a10231c1466387be24a91cf0c31.mp3?hdnea=exp=1787252848~acl=/api/1/1/d/9/0/0/d90f2a10231c1466387be24a91cf0c31.mp3*~data=user_id=0,application_id=42~hmac=882ca7ded17c473ae68eefa0b985fa3b5773935ac477482284738b238a6803c5",
+   "deezerUrl": "https://www.deezer.com/track/1898000837",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98ff420dc86c04a99e527692a087582b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "boombap",
+   "why": "exemplar"
+  }
+ ]
+}

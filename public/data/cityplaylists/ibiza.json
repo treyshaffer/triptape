@@ -1,0 +1,24 @@
+{
+ "citySlug": "ibiza",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "50 Mil Pies (Remix)",
+   "artist": "G Deivy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/c/0/cdc08489c6409dded2efb13b1d511529.mp3?hdnea=exp=1787253228~acl=/api/1/1/c/d/c/0/cdc08489c6409dded2efb13b1d511529.mp3*~data=user_id=0,application_id=42~hmac=87eeef35d049764fc12bd2b82d01b75f5ac76ccfd285cfa90483a4070245e9f5",
+   "deezerUrl": "https://www.deezer.com/track/3336308221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4d633f06c96f01d3573a1dbb4f97903/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapitiusa",
+   "why": "search"
+  },
+  {
+   "title": "Pitinaroco",
+   "artist": "Club Musical Oriente Cubano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/5/0/c85df0a24ab3afde6547c787872b00df.mp3?hdnea=exp=1787253228~acl=/api/1/1/c/8/5/0/c85df0a24ab3afde6547c787872b00df.mp3*~data=user_id=0,application_id=42~hmac=8826d30f82a1a83d8f690dbd5a2e6627a200d213edc6594711b8299e6e0fbd5d",
+   "deezerUrl": "https://www.deezer.com/track/809196172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c72cb1f6a3e277352542f43ee1887d9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapitiusa",
+   "why": "search"
+  }
+ ]
+}

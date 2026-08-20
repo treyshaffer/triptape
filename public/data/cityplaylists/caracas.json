@@ -1,0 +1,186 @@
+{
+ "citySlug": "caracas",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Juegas Al Amor",
+   "artist": "Irving Manuel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/8/0/308a9a018564eecc123b78f9fae9e86d.mp3?hdnea=exp=1787252793~acl=/api/1/1/3/0/8/0/308a9a018564eecc123b78f9fae9e86d.mp3*~data=user_id=0,application_id=42~hmac=b4d50a9567ce89163d9d7b3130cf30ffde89ddb990a555d9e06bc7b715f61a65",
+   "deezerUrl": "https://www.deezer.com/track/2404250715",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb61acc87370463bb1aba13bd02029ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsavenezolana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Presagio (En Vivo)",
+   "artist": "Irving Manuel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/4/0/c74b1a844ce01a98902f1d502e4de0a1.mp3?hdnea=exp=1787252793~acl=/api/1/1/c/7/4/0/c74b1a844ce01a98902f1d502e4de0a1.mp3*~data=user_id=0,application_id=42~hmac=681b2c8e4de3701b8b29a5d339cf7ab1c41483172f8f5a3b6b835a7dcb338805",
+   "deezerUrl": "https://www.deezer.com/track/2407448625",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4af82f220338114627763143556a40c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsavenezolana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mi Vecina",
+   "artist": "Grupo Gale",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/e/0/29e91cba6af170938282ab6222673c95.mp3?hdnea=exp=1787252794~acl=/api/1/1/2/9/e/0/29e91cba6af170938282ab6222673c95.mp3*~data=user_id=0,application_id=42~hmac=e18518d9e21b13907dc765a190b2a86a653518553f8101270eddf5d6f9859499",
+   "deezerUrl": "https://www.deezer.com/track/11480652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7fe9cd70b7cadf48066a59ca1a7b419/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsavenezolana",
+   "why": "related"
+  },
+  {
+   "title": "Haremos El Amor",
+   "artist": "Tony Vega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/b/0/f9b1e78ab44f24d3b19cadc051c7c1c9.mp3?hdnea=exp=1787252794~acl=/api/1/1/f/9/b/0/f9b1e78ab44f24d3b19cadc051c7c1c9.mp3*~data=user_id=0,application_id=42~hmac=9dae6ad09015cc78c2eae090a4624f505e2433ba1247b44c8399dadee0594ee3",
+   "deezerUrl": "https://www.deezer.com/track/93817546",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d67b34f92b389efa074883299c58824/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsavenezolana",
+   "why": "related"
+  },
+  {
+   "title": "lo que nunca fuimos",
+   "artist": "Marcelo Rubio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/0/0/9f00765fa1a1c73934df69c9ed8422ee.mp3?hdnea=exp=1787252795~acl=/api/1/1/9/f/0/0/9f00765fa1a1c73934df69c9ed8422ee.mp3*~data=user_id=0,application_id=42~hmac=80c92bcd7cc3c6789a42418a740208dd5ec97d81ff78e41b5c298e1c6a9255ba",
+   "deezerUrl": "https://www.deezer.com/track/2416190745",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b7a22974c83df5f75504888ba6114d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popvenezolano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Completa",
+   "artist": "Amesty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/4/0/df4cc97bbc19055fba2bc643bd3c776d.mp3?hdnea=exp=1787252795~acl=/api/1/1/d/f/4/0/df4cc97bbc19055fba2bc643bd3c776d.mp3*~data=user_id=0,application_id=42~hmac=ccf1015804fb26d3741cc43869d6c5f50ff57087af37a4b1581c5fb67e330b30",
+   "deezerUrl": "https://www.deezer.com/track/1045737552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/615aeda7fb7aed186d1880dfe25abeac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popvenezolano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ella",
+   "artist": "Omar K11",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/4/0/944a87a6654a1b6b0727717ae7efcfea.mp3?hdnea=exp=1787252795~acl=/api/1/1/9/4/4/0/944a87a6654a1b6b0727717ae7efcfea.mp3*~data=user_id=0,application_id=42~hmac=403a6bbe516f503162c859bac5d66b893d09f8478ad30101a62a4c2cc42cbc5a",
+   "deezerUrl": "https://www.deezer.com/track/419454892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a29e517e549c7bdf03a333c1cc6cbadb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popvenezolano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Prueba Conmigo (Remix)",
+   "artist": "Tres Dedos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/9/0/4893384e03bada4c40bdb64ac01bf6f0.mp3?hdnea=exp=1787252795~acl=/api/1/1/4/8/9/0/4893384e03bada4c40bdb64ac01bf6f0.mp3*~data=user_id=0,application_id=42~hmac=4134b717f64c6d4c7b09dd5457af0dba10c8c3e04f6e0406f2f78ae527260c0f",
+   "deezerUrl": "https://www.deezer.com/track/3500888851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e3ee4c1faa437860e4aba825f4d1b9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popvenezolano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sinfonia india, \"Symphony No. 2\"",
+   "artist": "Simón Bolívar Symphony Orchestra of Venezuela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/6/0/b56fdf9044ca8ed4c5d7d6af1cb13b17.mp3?hdnea=exp=1787252796~acl=/api/1/1/b/5/6/0/b56fdf9044ca8ed4c5d7d6af1cb13b17.mp3*~data=user_id=0,application_id=42~hmac=271b6bc405eff02230cbb0fd531004833dfa907c3f4ebdc1ee5d1b63caf73eed",
+   "deezerUrl": "https://www.deezer.com/track/2769781041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d8227e632c79de489708f70ca746616/250x250-000000-80-0-0.jpg",
+   "genreSlug": "venezuelanindie",
+   "why": "search"
+  },
+  {
+   "title": "Rock I (Rojo Sangre)",
+   "artist": "Motherflowers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/7/0/857a0c9f19a7171be06aefd421b2d736.mp3?hdnea=exp=1787252796~acl=/api/1/1/8/5/7/0/857a0c9f19a7171be06aefd421b2d736.mp3*~data=user_id=0,application_id=42~hmac=49f4e8933a4078395347fed2ceaa0f4766057dcdc096864e19e43a2b1acea21b",
+   "deezerUrl": "https://www.deezer.com/track/3550399901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6c9bd6c5120e999c731d1efd52905d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "venezuelanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Clara",
+   "artist": "Americania",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/8/0/32840765b2216d926346a28bf6a57bd6.mp3?hdnea=exp=1787252797~acl=/api/1/1/3/2/8/0/32840765b2216d926346a28bf6a57bd6.mp3*~data=user_id=0,application_id=42~hmac=9c383501d23c71b7d137653564e42e3002cbf433e03f9a96cd0b89d8a36d298a",
+   "deezerUrl": "https://www.deezer.com/track/120420424",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ff8de3909c78471d3a8cb70cd1a2cfc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "caracasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Estoy Afuera, Sal",
+   "artist": "Americania",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/f/0/eafebaf190a017c61b9d0a47f9ce929a.mp3?hdnea=exp=1787252797~acl=/api/1/1/e/a/f/0/eafebaf190a017c61b9d0a47f9ce929a.mp3*~data=user_id=0,application_id=42~hmac=3923999950484c520458ed42536e5e4b0965346c4186ffbf3f02957edae55f06",
+   "deezerUrl": "https://www.deezer.com/track/120420426",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ff8de3909c78471d3a8cb70cd1a2cfc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "caracasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shiva",
+   "artist": "Viniloversus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/6/0/086204002f3bb67bb35b1d9764d6aae8.mp3?hdnea=exp=1787252797~acl=/api/1/1/0/8/6/0/086204002f3bb67bb35b1d9764d6aae8.mp3*~data=user_id=0,application_id=42~hmac=354ec61143042601b2037f1e8a491bba7c26b77b169629b010e5570f25afb350",
+   "deezerUrl": "https://www.deezer.com/track/658989812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b2e57f8717a0bff719bd99e6b9f1343/250x250-000000-80-0-0.jpg",
+   "genreSlug": "caracasindie",
+   "why": "related"
+  },
+  {
+   "title": "Una Mirada Dice Todo y Dice Nada",
+   "artist": "Sentimiento Muerto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/6/0/a56ca8d76080ee0bb622b96f9c8397e9.mp3?hdnea=exp=1787252798~acl=/api/1/1/a/5/6/0/a56ca8d76080ee0bb622b96f9c8397e9.mp3*~data=user_id=0,application_id=42~hmac=441a742b50aa7376cca1e83bff2e433c68809d664277fe80fca746109e2f3164",
+   "deezerUrl": "https://www.deezer.com/track/7346574",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dacc5157a5d35f9985923927c2608767/250x250-000000-80-0-0.jpg",
+   "genreSlug": "venezuelanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Una Extraña Sensación de Soledad",
+   "artist": "Sentimiento Muerto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/c/0/cbc3ac1d75f0817b55825d2b6353ba55.mp3?hdnea=exp=1787252798~acl=/api/1/1/c/b/c/0/cbc3ac1d75f0817b55825d2b6353ba55.mp3*~data=user_id=0,application_id=42~hmac=357cf0298957f98b2052f9e657f2c4901ed8e5416d6011de8177c5aaf4e64e22",
+   "deezerUrl": "https://www.deezer.com/track/7346572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dacc5157a5d35f9985923927c2608767/250x250-000000-80-0-0.jpg",
+   "genreSlug": "venezuelanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Verano",
+   "artist": "Caramelos de Cianuro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/d/0/2dddea2f40950b42bee572e6d1f46cb4.mp3?hdnea=exp=1787252797~acl=/api/1/1/2/d/d/0/2dddea2f40950b42bee572e6d1f46cb4.mp3*~data=user_id=0,application_id=42~hmac=6c5ff6aaa1a06966bdf440286d246403a34552d30d072ab550d50ece6e2aa902",
+   "deezerUrl": "https://www.deezer.com/track/140160301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aadeeaaa9e2b7d14d71c5815e06747d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "venezuelanrock",
+   "why": "related"
+  },
+  {
+   "title": "Amantes",
+   "artist": "Gustavo Elis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d690c8e2956bdb19f2016d35857572a3.mp3?hdnea=exp=1787252799~acl=/api/1/1/d/6/9/0/d690c8e2956bdb19f2016d35857572a3.mp3*~data=user_id=0,application_id=42~hmac=7c309114d869c30566cbd41f34e96c153f48253ee475369fc46ef55beb150362",
+   "deezerUrl": "https://www.deezer.com/track/2818443612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9986d84d04acffd426d888d37d0bf019/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popreggaeton",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mujer De Mi Vida",
+   "artist": "Gustavo Elis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/b/0/cdbee909191a69be5b855a24ac8234c0.mp3?hdnea=exp=1787252799~acl=/api/1/1/c/d/b/0/cdbee909191a69be5b855a24ac8234c0.mp3*~data=user_id=0,application_id=42~hmac=ef16d998001520b765e9e51ea4c669919ec51f6173f1f8023faa19c32b58144c",
+   "deezerUrl": "https://www.deezer.com/track/1208471022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55b55f4385b4583e89b92a50eee7cae6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popreggaeton",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Somos Iguales",
+   "artist": "Victor Drija",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/f/0/2ff346b7a3ae9054ca836dae8180537d.mp3?hdnea=exp=1787252799~acl=/api/1/1/2/f/f/0/2ff346b7a3ae9054ca836dae8180537d.mp3*~data=user_id=0,application_id=42~hmac=1c63b671556f9e7d46e31b808c89730d194e4865e868b90428d96d10a9ab23cc",
+   "deezerUrl": "https://www.deezer.com/track/2725283161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a7c9bfd3c2ea666fb6129f2485e5e1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popreggaeton",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aparentemente",
+   "artist": "Tony Vega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/f/0/cefc490e26df6e759d445e915e019db9.mp3?hdnea=exp=1787252794~acl=/api/1/1/c/e/f/0/cefc490e26df6e759d445e915e019db9.mp3*~data=user_id=0,application_id=42~hmac=05726c7e4ba93f9773f928c8e354a5088ca7b45a1aa93ed0113a643a7c02adc4",
+   "deezerUrl": "https://www.deezer.com/track/15493895",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4705ab1e20456e9f71e763beabdead9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsavenezolana",
+   "why": "related"
+  }
+ ]
+}

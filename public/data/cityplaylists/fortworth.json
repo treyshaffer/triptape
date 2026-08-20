@@ -1,0 +1,24 @@
+{
+ "citySlug": "fortworth",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Some Days",
+   "artist": "Jake Paleschic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/3/0/aa3152a2d0f725e00e38c1b74059ff9f.mp3?hdnea=exp=1787252731~acl=/api/1/1/a/a/3/0/aa3152a2d0f725e00e38c1b74059ff9f.mp3*~data=user_id=0,application_id=42~hmac=9ddaff37c184bd72f93bb7c5f3c2b3886d823422d45b7b369c1315ae9a608d15",
+   "deezerUrl": "https://www.deezer.com/track/2097303927",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec68fd80d143beb042f29b37d013f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortworthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Memories",
+   "artist": "Jake Paleschic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/e/0/34e9834bd1af50867cd5502545a06f5e.mp3?hdnea=exp=1787252731~acl=/api/1/1/3/4/e/0/34e9834bd1af50867cd5502545a06f5e.mp3*~data=user_id=0,application_id=42~hmac=e50448af6f0dc365fd0d59ba42ef88140ff154a3a4ccd9057d6513bf68e8baca",
+   "deezerUrl": "https://www.deezer.com/track/2097303897",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec68fd80d143beb042f29b37d013f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortworthindie",
+   "why": "exemplar"
+  }
+ ]
+}

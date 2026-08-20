@@ -1,0 +1,186 @@
+{
+ "citySlug": "orangecounty",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Memory",
+   "artist": "3lh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/2/0/91246ec1ee5b9e414812777324b2e043.mp3?hdnea=exp=1787253035~acl=/api/1/1/9/1/2/0/91246ec1ee5b9e414812777324b2e043.mp3*~data=user_id=0,application_id=42~hmac=bd3e9e1a75df4e07c740131a5833f42b12e7d4f741cd7bdb764612070e315957",
+   "deezerUrl": "https://www.deezer.com/track/2476709911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b159102781dd1690108730de4e60f59e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Don't Wanna Hold Your Hand",
+   "artist": "3lh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/0/0/690debf0211f05b6924ef3bd783f7b40.mp3?hdnea=exp=1787253035~acl=/api/1/1/6/9/0/0/690debf0211f05b6924ef3bd783f7b40.mp3*~data=user_id=0,application_id=42~hmac=7dc24ba9de84c606d58c792ae79c7b32d58993268570fce2508798234755397d",
+   "deezerUrl": "https://www.deezer.com/track/1681855727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9342e904d05b82786bbe69a283fef36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indian Ocean (feat. Selera)",
+   "artist": "Dendei",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/d/0/fcd9a7b41e1731db679589d809d8b391.mp3?hdnea=exp=1787253035~acl=/api/1/1/f/c/d/0/fcd9a7b41e1731db679589d809d8b391.mp3*~data=user_id=0,application_id=42~hmac=83c645d2008fe147dcd9226aa65e51039e2873afd38ba67fd1b256f185c647a9",
+   "deezerUrl": "https://www.deezer.com/track/3605514692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1c204e3e6a1ce7e49a68fbc2d535661/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Océan indien",
+   "artist": "R.Wan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/5/0/a451f1e43747f2683677535f6dfc7633.mp3?hdnea=exp=1787253035~acl=/api/1/1/a/4/5/0/a451f1e43747f2683677535f6dfc7633.mp3*~data=user_id=0,application_id=42~hmac=5cfd3a3220bf5b7f7fab4b09223287269046166d904128233cf80a6d0b42e19c",
+   "deezerUrl": "https://www.deezer.com/track/1084032862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fbad5eaadd83de25b34736edf3f7161/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Océan Indien",
+   "artist": "NIU RAZA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/5/0/ee548cc6fe2d0ddbcba0d6acd9d8db4e.mp3?hdnea=exp=1787253035~acl=/api/1/1/e/e/5/0/ee548cc6fe2d0ddbcba0d6acd9d8db4e.mp3*~data=user_id=0,application_id=42~hmac=2dfa0d9d5063b8eb5b39f9b1fa93c6ab01139bf04d663c3b83d74c7f2ae69e5f",
+   "deezerUrl": "https://www.deezer.com/track/2406355515",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3daa5ee97c094323abfdfe5438d2ef78/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Indica",
+   "artist": "OC & Verde",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/2/0/d0248f19e744dc4a7b02a880fd50aaf9.mp3?hdnea=exp=1787253035~acl=/api/1/1/d/0/2/0/d0248f19e744dc4a7b02a880fd50aaf9.mp3*~data=user_id=0,application_id=42~hmac=07b073f4a34baba4f8c4ed94c32d0bd38faab23c8fc4a2a1080d09855e4807a8",
+   "deezerUrl": "https://www.deezer.com/track/2745340851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca101a56fab7db5b8822cb231345649b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Love & Happiness (Yemaya Y Ochùn) (Dream Sequence)",
+   "artist": "River Ocean",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/5/0/7e5f7fe723e375f98b1190e74e8d33fd.mp3?hdnea=exp=1787253035~acl=/api/1/1/7/e/5/0/7e5f7fe723e375f98b1190e74e8d33fd.mp3*~data=user_id=0,application_id=42~hmac=b6ce8810de3004255baf13a79786c2b47bfe3e00ba6a2ab7fd2cc4c65a0134ee",
+   "deezerUrl": "https://www.deezer.com/track/3704864422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08203c4c427eff34a5d12bed3ff625c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Love & Happiness (Yemeya Y Ochùn) (House Nation Mix)",
+   "artist": "River Ocean",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/6/0/136d4dbd594dc174792d17c4686847de.mp3?hdnea=exp=1787253035~acl=/api/1/1/1/3/6/0/136d4dbd594dc174792d17c4686847de.mp3*~data=user_id=0,application_id=42~hmac=b862cdb5ea1cfb0d08e3c1ff3b0e3a7761e950694fa5ccf6766a154024023128",
+   "deezerUrl": "https://www.deezer.com/track/3684657222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/153b6676a69efc5e30c9fbf61851dafa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Aashiqana",
+   "artist": "Chaar Diwaari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/9/0/be9b93a2bcfad217c78e1a8d121fd5fc.mp3?hdnea=exp=1787253035~acl=/api/1/1/b/e/9/0/be9b93a2bcfad217c78e1a8d121fd5fc.mp3*~data=user_id=0,application_id=42~hmac=71b420747a8ba92a4aad1bd1efa15ecbd1011519c54656be065d81ae0364d606",
+   "deezerUrl": "https://www.deezer.com/track/3867056941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2b4eceb0455a8a2edf525d2100ad3a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "El Cant dels Ocells",
+   "artist": "Quechua, et son Flûte Indienne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/4/0/cf4345015aa809e121ed7c7c3c425f34.mp3?hdnea=exp=1787253035~acl=/api/1/1/c/f/4/0/cf4345015aa809e121ed7c7c3c425f34.mp3*~data=user_id=0,application_id=42~hmac=fb8622002825602a27fbb839a404eb0d274cebe5ed7b374d3c84c14447932db5",
+   "deezerUrl": "https://www.deezer.com/track/68721883",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d8cb3159cd7d518fa0fca2022c199e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboys and Indians",
+   "artist": "October Country",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/d/0/d1da3017f946144908b302576ad83364.mp3?hdnea=exp=1787253035~acl=/api/1/1/d/1/d/0/d1da3017f946144908b302576ad83364.mp3*~data=user_id=0,application_id=42~hmac=f979436cbcc8eeb76539bde9d699451e260cfc6b5b1fa3d5979f9e8e277634ab",
+   "deezerUrl": "https://www.deezer.com/track/2607461382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b05565e84b546b4d0f6b8008324beff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Stellar Oceans",
+   "artist": "Indigo Rae",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/e/0/f3eca470d07d80a6ff05143d0c3b04cc.mp3?hdnea=exp=1787253035~acl=/api/1/1/f/3/e/0/f3eca470d07d80a6ff05143d0c3b04cc.mp3*~data=user_id=0,application_id=42~hmac=45d259da7ad18364a83bb582c89300a2ddf09493ed34db44d5b53ac2c4021c9c",
+   "deezerUrl": "https://www.deezer.com/track/3106549391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/571d741b8ea8b3fe20f1c78854e29d99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ocindie",
+   "why": "search"
+  },
+  {
+   "title": "Everything Turns Grey",
+   "artist": "Lagwagon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/b/0/efbf1ad35bf061c348e2bd8db4173db6.mp3?hdnea=exp=1787253036~acl=/api/1/1/e/f/b/0/efbf1ad35bf061c348e2bd8db4173db6.mp3*~data=user_id=0,application_id=42~hmac=bed0978889ab97eacdcb4955ad2ed953fc66a3bb1b5e57d0b48532c164d1e580",
+   "deezerUrl": "https://www.deezer.com/track/3471929061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71d5a824cff3f384969cc3ffd3cb0413/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skatepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Violins",
+   "artist": "Lagwagon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/2/0/4e2952e30d05a196beb9a0f085bd74b2.mp3?hdnea=exp=1787253036~acl=/api/1/1/4/e/2/0/4e2952e30d05a196beb9a0f085bd74b2.mp3*~data=user_id=0,application_id=42~hmac=9e702937338562b08b0e4decf0f2124e47d480e4dc984f185b281191e9ea5b03",
+   "deezerUrl": "https://www.deezer.com/track/3696926322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/873805a8f547fcab3dd7940622ed3135/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skatepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Revolution",
+   "artist": "Pennywise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/0/0/5d010ce17a038c30a3b6825c1b768b7c.mp3?hdnea=exp=1787253036~acl=/api/1/1/5/d/0/0/5d010ce17a038c30a3b6825c1b768b7c.mp3*~data=user_id=0,application_id=42~hmac=18d6e8371fd1f9f9cb9b6917bbdaec2d2ad0a78ace4725e89fae9f686aad9b53",
+   "deezerUrl": "https://www.deezer.com/track/378362871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd2ba8b1dcbb72f141fa27ed908fb3cb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skatepunk",
+   "why": "related"
+  },
+  {
+   "title": "Bro Hymn (2005 Remaster)",
+   "artist": "Pennywise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/4/0/ae494478309d6ee67b5612632826d47e.mp3?hdnea=exp=1787253036~acl=/api/1/1/a/e/4/0/ae494478309d6ee67b5612632826d47e.mp3*~data=user_id=0,application_id=42~hmac=811b884dd550e07cab24cb3af68a350400a09c9974f803debe833898ee4bf6ca",
+   "deezerUrl": "https://www.deezer.com/track/378296181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35e49d4e025c850be75bcc14c46655e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skatepunk",
+   "why": "related"
+  },
+  {
+   "title": "I Want To Praise You Lord",
+   "artist": "Maranatha! Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/2/0/562886133ba47fde8aa82cb3f48f137f.mp3?hdnea=exp=1787253038~acl=/api/1/1/5/6/2/0/562886133ba47fde8aa82cb3f48f137f.mp3*~data=user_id=0,application_id=42~hmac=457708318cd8df3b15e5bae9f5456571ce56ef271fc44546fa9d183ce6bade02",
+   "deezerUrl": "https://www.deezer.com/track/60838070",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c616e5a2387c00476b813ba787101ff6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpraise",
+   "why": "search"
+  },
+  {
+   "title": "Amazing Love (Instrumental)",
+   "artist": "Classical Praise Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/6/0/4c687641b137597c2da70d5c2bf8d0a9.mp3?hdnea=exp=1787253038~acl=/api/1/1/4/c/6/0/4c687641b137597c2da70d5c2bf8d0a9.mp3*~data=user_id=0,application_id=42~hmac=a6e4fd5b5eec40a28a7d2799a69e2837c00a9942871ca24317b1ac740b761427",
+   "deezerUrl": "https://www.deezer.com/track/139751167",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e1b9be1eafd6ae54ddd14210560d700/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpraise",
+   "why": "search"
+  },
+  {
+   "title": "Praise Medley (Live)",
+   "artist": "Gospel Goes Classical",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/5/0/a650e13b9f0ce7f2387c418b6bb4ebd5.mp3?hdnea=exp=1787253038~acl=/api/1/1/a/6/5/0/a650e13b9f0ce7f2387c418b6bb4ebd5.mp3*~data=user_id=0,application_id=42~hmac=ca5845918435244a38af8e4b05d76bcf1e76a0e8e2704c98e43b4f9e7954054b",
+   "deezerUrl": "https://www.deezer.com/track/2707064562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef576d675bdce3d15ac42a584474d328/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpraise",
+   "why": "search"
+  },
+  {
+   "title": "Classic Praise Medley",
+   "artist": "Dino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/6/0/666e62c0d06c18527dfc63783b6baa90.mp3?hdnea=exp=1787253038~acl=/api/1/1/6/6/6/0/666e62c0d06c18527dfc63783b6baa90.mp3*~data=user_id=0,application_id=42~hmac=f4e4f92673ef3067fdf75b17a6e703ff56dd5ae04cb79145256875fc3efe535c",
+   "deezerUrl": "https://www.deezer.com/track/4215981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cd9fd34197ab241f3210279b52a34bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpraise",
+   "why": "search"
+  }
+ ]
+}

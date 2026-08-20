@@ -1,0 +1,186 @@
+{
+ "citySlug": "tulsa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Land of the Red Man",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3?hdnea=exp=1787253074~acl=/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3*~data=user_id=0,application_id=42~hmac=78e4dbb718b8c1c85d4d4e72e1d9d51664be9f103d70c1055ac2c9a77cea3daf",
+   "deezerUrl": "https://www.deezer.com/track/74606337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/686d16cd55e6308805dccb2857e796bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Your Water",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/6/0/0c60c94f2234dea7f3b30a16c80ed079.mp3?hdnea=exp=1787253074~acl=/api/1/1/0/c/6/0/0c60c94f2234dea7f3b30a16c80ed079.mp3*~data=user_id=0,application_id=42~hmac=310bbd2c23c59cbfd54d90d8fafd7b7e3b3ab6c0d88bc9966992835455327bfc",
+   "deezerUrl": "https://www.deezer.com/track/3834223691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2ae568194a12f2e435fd254a0b63b4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "27 Okay",
+   "artist": "Fake Indians",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51d435aa96f00cfc12f547b7ed4b8043.mp3?hdnea=exp=1787253075~acl=/api/1/1/5/1/d/0/51d435aa96f00cfc12f547b7ed4b8043.mp3*~data=user_id=0,application_id=42~hmac=428ce3268a897a61b01ad68703695d9fa0b5c2e651d431045e8e037f9dbe133c",
+   "deezerUrl": "https://www.deezer.com/track/2213518037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5b07aca4a03ff29d8e55c347e90f706/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "LA REFE INDIE",
+   "artist": "Okelo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/5/0/4b58e4d6b5f21d9b2bfee3c5026ca4d0.mp3?hdnea=exp=1787253075~acl=/api/1/1/4/b/5/0/4b58e4d6b5f21d9b2bfee3c5026ca4d0.mp3*~data=user_id=0,application_id=42~hmac=0d716577e0b77050b4d072a779d95700947be293e0c8f54c7531702f66d9700d",
+   "deezerUrl": "https://www.deezer.com/track/3616007312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4767760f9ef63f74c145f9fcbf686d7d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Paixon Okultu",
+   "artist": "Djy Indiferente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3?hdnea=exp=1787253075~acl=/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3*~data=user_id=0,application_id=42~hmac=af65f8981fc77986b8ad230ee64408a06bf4e32017d9cecb5e719afc7487a778",
+   "deezerUrl": "https://www.deezer.com/track/1388069222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13da0a40bd5db181f17a64f7ca11221d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboy und Indianer",
+   "artist": "Original Oktoberfest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/1/0/9b1b4e2665b66b044de94ea11b6b8259.mp3?hdnea=exp=1787253075~acl=/api/1/1/9/b/1/0/9b1b4e2665b66b044de94ea11b6b8259.mp3*~data=user_id=0,application_id=42~hmac=5e0c8805082d616cf28212f2da6704ec82184b63f5cad92136fcdfeb76b2c028",
+   "deezerUrl": "https://www.deezer.com/track/493997522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c50221981f7b5a75ef711794d71af7ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "East Indian Traffic",
+   "artist": "Okko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/c/0/48c0634b8dc667e2f329b0d62fd50d37.mp3?hdnea=exp=1787253075~acl=/api/1/1/4/8/c/0/48c0634b8dc667e2f329b0d62fd50d37.mp3*~data=user_id=0,application_id=42~hmac=505be14bb4a1daefeb5dec11a7f2fba1dd565a5841329c05b2a8d74ada300c85",
+   "deezerUrl": "https://www.deezer.com/track/15171219",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9709ae522639b6a4f23db289d6cab0c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboy und Indianer",
+   "artist": "Oktoberfest Musik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3*~data=user_id=0,application_id=42~hmac=26d818282f64ddd13d0f7ea46785c47a992109529cbe44ccaf1c4d5ec1aa88c5",
+   "deezerUrl": "https://www.deezer.com/track/493602902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5940acb86ecd3e65f4b0ed684bb250e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigest Dinner Music",
+   "artist": "Økapi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3*~data=user_id=0,application_id=42~hmac=da039484b6603d7ce2c3a1a59721be4c1ef7bf30e9d00ca19bb843e4a9de1921",
+   "deezerUrl": "https://www.deezer.com/track/2589177292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/360cd7b54de3978025d9e3c0d1a868fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "OK Indicts",
+   "artist": "Leanne Betasamosake Simpson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/0/0/66041863b247e71ce8254e3909fe5fda.mp3?hdnea=exp=1787253075~acl=/api/1/1/6/6/0/0/66041863b247e71ce8254e3909fe5fda.mp3*~data=user_id=0,application_id=42~hmac=2060a0847a2d1955076c2e7772d9775f4de7164caba2faea662e12276ff2cbe3",
+   "deezerUrl": "https://www.deezer.com/track/1201889762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a3e6420090d9cf82574612f91bf6560/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Cross (Indies)",
+   "artist": "eChevz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3?hdnea=exp=1787253075~acl=/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3*~data=user_id=0,application_id=42~hmac=0ba7ff4efb0452f4595b1fcf05c909758cfee1eaa664f48540ce344c4714b7a6",
+   "deezerUrl": "https://www.deezer.com/track/3944283761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a77353dfee6287adeeeec2db9a7ee50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Ok ab gehtz (Wir kommen wieder) (Mike Indigo Edit)",
+   "artist": "DJ Ostkurve",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/4/0/1446771c45ebca53e5143e7f3248156b.mp3?hdnea=exp=1787253075~acl=/api/1/1/1/4/4/0/1446771c45ebca53e5143e7f3248156b.mp3*~data=user_id=0,application_id=42~hmac=a40434d0e66320528d57d6632a153b1b20c062f401cd50e3aa216afd995a63be",
+   "deezerUrl": "https://www.deezer.com/track/71156878",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd9612ff2e7432080b8b15cc8e394e5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "summer on the inside",
+   "artist": "Warner Case",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/b/0/50b60ed2756f65363c0d10709925ef64.mp3?hdnea=exp=1787253075~acl=/api/1/1/5/0/b/0/50b60ed2756f65363c0d10709925ef64.mp3*~data=user_id=0,application_id=42~hmac=b5048237a99792962f12ccff0ab7d96c38c0aee83bcd8b5c1b26edf1357c85c3",
+   "deezerUrl": "https://www.deezer.com/track/2327942135",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20c08166e87731c33af7de93685452af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "SAIK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3?hdnea=exp=1787253075~acl=/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3*~data=user_id=0,application_id=42~hmac=7a21e56e44549387557387eccd191ab69daf43f97064a7eb40ff597ce2631ae2",
+   "deezerUrl": "https://www.deezer.com/track/2338143985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1011a9fadd06e60a07046db6f86b789/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Below",
+   "artist": "Slaid Cleaves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/4/0/81476451e69ba24982cf57c714a09a0f.mp3?hdnea=exp=1787253075~acl=/api/1/1/8/1/4/0/81476451e69ba24982cf57c714a09a0f.mp3*~data=user_id=0,application_id=42~hmac=2c9694845d8d4be92e91217e6e3fbd3959c9271222435ab8be9d02aafbe3a732",
+   "deezerUrl": "https://www.deezer.com/track/13609230",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/588142dd40296bd7975f04c61e39fcc5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "related"
+  },
+  {
+   "title": "A Bank Robber's Nursery Rhyme",
+   "artist": "Goodnight, Texas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/6/0/bb6dea715ee32d9508f72424704f8f0e.mp3?hdnea=exp=1787253074~acl=/api/1/1/b/b/6/0/bb6dea715ee32d9508f72424704f8f0e.mp3*~data=user_id=0,application_id=42~hmac=1b5f6f1a5dbcd1e78e8921548fd00edfe22dc1cccd4d6a82d0956d60abb2ba6d",
+   "deezerUrl": "https://www.deezer.com/track/831901392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77f5d806c75c78eb27fa28902eca380b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "related"
+  },
+  {
+   "title": "The Railroad",
+   "artist": "Goodnight, Texas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/6/0/34657182fcea2a517ccd0efa2b9670e3.mp3?hdnea=exp=1787253074~acl=/api/1/1/3/4/6/0/34657182fcea2a517ccd0efa2b9670e3.mp3*~data=user_id=0,application_id=42~hmac=e2716e856aa7540b3d977908cce760fe5ce7d31696d16d57533d6d836a76d55e",
+   "deezerUrl": "https://www.deezer.com/track/831882112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82cd99fa8360fe51f5ed7583ec4ab6d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "related"
+  },
+  {
+   "title": "Breakfast In Hell",
+   "artist": "Slaid Cleaves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/d/0/28d79cb1c6b81a279565f2847f54aa1c.mp3?hdnea=exp=1787253075~acl=/api/1/1/2/8/d/0/28d79cb1c6b81a279565f2847f54aa1c.mp3*~data=user_id=0,application_id=42~hmac=d9e6dec3bab1f4ff8c40989f58dcf05373f5158527e09642e8e44003800a6243",
+   "deezerUrl": "https://www.deezer.com/track/732003912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cfe19945951145d3449391b745b112d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "related"
+  },
+  {
+   "title": "schon okk",
+   "artist": "indica.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/8/0/3880be0cc0695b5a255dbb797063ac28.mp3?hdnea=exp=1787253075~acl=/api/1/1/3/8/8/0/3880be0cc0695b5a255dbb797063ac28.mp3*~data=user_id=0,application_id=42~hmac=64af692ee6f535d76ff55d74ab923cfe0b54e748683d297bf85f36fa0a114d21",
+   "deezerUrl": "https://www.deezer.com/track/2709138562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/480505377ed0941e38120f388453c7fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Dreamin'",
+   "artist": "Youssoupha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/6/0/bc66bd26bc6d042d8cb20d4a2e151b93.mp3?hdnea=exp=1787253075~acl=/api/1/1/b/c/6/0/bc66bd26bc6d042d8cb20d4a2e151b93.mp3*~data=user_id=0,application_id=42~hmac=495e8110960db0ac0fe7ea5577a318daabdcc850d7a7ca36f38bcd145c21d167",
+   "deezerUrl": "https://www.deezer.com/track/62766453",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9130e55513f5f4bf08e0cab748e819e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  }
+ ]
+}

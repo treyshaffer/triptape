@@ -1,0 +1,87 @@
+{
+ "citySlug": "aberdeen",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "bury you",
+   "artist": "The Xcerts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/8/0/688cf32499924f1ede4c85cb4f615734.mp3?hdnea=exp=1787253183~acl=/api/1/1/6/8/8/0/688cf32499924f1ede4c85cb4f615734.mp3*~data=user_id=0,application_id=42~hmac=e9c961a634ab5aaca147a0c85a33d0487b01029498cc75cb1bd1da90be0e3256",
+   "deezerUrl": "https://www.deezer.com/track/3971999581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58117bb1ce4c7a04241a5225a5c1b711/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "pretty ugly",
+   "artist": "The Xcerts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/4/0/7e4cbda4002999a61250a65d96800378.mp3?hdnea=exp=1787253183~acl=/api/1/1/7/e/4/0/7e4cbda4002999a61250a65d96800378.mp3*~data=user_id=0,application_id=42~hmac=bfbd5ac295929a92848c91d6094110ad7e76f68be8c2b5f58e3033e4ca17f843",
+   "deezerUrl": "https://www.deezer.com/track/3971999601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58117bb1ce4c7a04241a5225a5c1b711/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ruin My Life (feat. Murray Macleod)",
+   "artist": "As It Is",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/e/0/53e16294ce0045f739863d4066728283.mp3?hdnea=exp=1787253183~acl=/api/1/1/5/3/e/0/53e16294ce0045f739863d4066728283.mp3*~data=user_id=0,application_id=42~hmac=0dba805bda964f728a73a31b8b905d5db9f916d308d7e413b135cfb378d3902e",
+   "deezerUrl": "https://www.deezer.com/track/3899565751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42beeb745488870ae71687750a00d403/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crash Land",
+   "artist": "Twin Atlantic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/d/0/71d0f67090b964a815efdced3c75e073.mp3?hdnea=exp=1787253184~acl=/api/1/1/7/1/d/0/71d0f67090b964a815efdced3c75e073.mp3*~data=user_id=0,application_id=42~hmac=0d6275c1d511bfb9e4b4c4ded7b30ad29cee8b490a108f19fa8464f8ad234d59",
+   "deezerUrl": "https://www.deezer.com/track/102769482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6c574d8460beca8d5201adb528dabde/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  },
+  {
+   "title": "Outside",
+   "artist": "Bleeker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/a/0/0faf3e59d0adb87ea68912947228f253.mp3?hdnea=exp=1787253183~acl=/api/1/1/0/f/a/0/0faf3e59d0adb87ea68912947228f253.mp3*~data=user_id=0,application_id=42~hmac=c9a247bbc952578970abe591fc7b1a3e360a2d2ce6f55300e9f0fe21426e466b",
+   "deezerUrl": "https://www.deezer.com/track/3946509981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a7301cb5c4f5c74bbc4f9513e712441/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  },
+  {
+   "title": "Highway",
+   "artist": "Bleeker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/f/0/57f3381aae09f8d2f5c447f44c7e07e9.mp3?hdnea=exp=1787253183~acl=/api/1/1/5/7/f/0/57f3381aae09f8d2f5c447f44c7e07e9.mp3*~data=user_id=0,application_id=42~hmac=26c67093d18b600ada60908bb35cf91ece0a27219180ab2aa1d080cd9e05786a",
+   "deezerUrl": "https://www.deezer.com/track/2350072135",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faa6a8310ad3f2614fd20833e6f58203/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  },
+  {
+   "title": "Time for You to Stand Up",
+   "artist": "Twin Atlantic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/a/0/05adffc1248c699f34b55c4689f22f8e.mp3?hdnea=exp=1787253184~acl=/api/1/1/0/5/a/0/05adffc1248c699f34b55c4689f22f8e.mp3*~data=user_id=0,application_id=42~hmac=67131913ff3bfd3e31cf8d3ed2d66ac7d55c9420933b444ae36ba1ad776840c5",
+   "deezerUrl": "https://www.deezer.com/track/102769472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6c574d8460beca8d5201adb528dabde/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  },
+  {
+   "title": "Re-arrange",
+   "artist": "Biffy Clyro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/5/0/5d558b9e3c2e076bca6c690094dd2be0.mp3?hdnea=exp=1787253183~acl=/api/1/1/5/d/5/0/5d558b9e3c2e076bca6c690094dd2be0.mp3*~data=user_id=0,application_id=42~hmac=40f67326c881af6efa21e3098a4b85c1d4774fdeaf42e8fc39cd36424809637a",
+   "deezerUrl": "https://www.deezer.com/track/128100399",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97abf12efff81fd43d170e81cc514687/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  },
+  {
+   "title": "Mountains",
+   "artist": "Biffy Clyro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/3/0/c83bfa2b703166a9cdcd4a3092c6987b.mp3?hdnea=exp=1787253183~acl=/api/1/1/c/8/3/0/c83bfa2b703166a9cdcd4a3092c6987b.mp3*~data=user_id=0,application_id=42~hmac=570810f8015c072dafe0062c59eb516e8f85c846ac0cce4bee715c40befa434a",
+   "deezerUrl": "https://www.deezer.com/track/4640030",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfcdaddeb211281d220364f83783c7be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aberdeenindie",
+   "why": "related"
+  }
+ ]
+}

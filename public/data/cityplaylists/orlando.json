@@ -1,0 +1,186 @@
+{
+ "citySlug": "orlando",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Second Chances",
+   "artist": "Dial Drive",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/2/0/612d0edb8cd86abd3c597c6016893e32.mp3?hdnea=exp=1787252878~acl=/api/1/1/6/1/2/0/612d0edb8cd86abd3c597c6016893e32.mp3*~data=user_id=0,application_id=42~hmac=6242f932162a48bc3fca5a4af055860d7d1b6c017511623f4e217c7eff52dd84",
+   "deezerUrl": "https://www.deezer.com/track/3918758251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65adfcc57a442d1b5200e2e8c460acd1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "So What",
+   "artist": "Dial Drive",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/0/0/1e040d4ea63c3b048820d622a6baecbc.mp3?hdnea=exp=1787252878~acl=/api/1/1/1/e/0/0/1e040d4ea63c3b048820d622a6baecbc.mp3*~data=user_id=0,application_id=42~hmac=bc9dcf3c2a3a1a890875bfbb2ed99576cec5233eafd1dfd1465917c1b8a0c8e0",
+   "deezerUrl": "https://www.deezer.com/track/3918758301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65adfcc57a442d1b5200e2e8c460acd1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tristeza de un doble A",
+   "artist": "Nina Laisné",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/4/0/b74de8f4758ead4d1c2f2e09a1753b81.mp3?hdnea=exp=1787252879~acl=/api/1/1/b/7/4/0/b74de8f4758ead4d1c2f2e09a1753b81.mp3*~data=user_id=0,application_id=42~hmac=b099e86b9d798b70acfaf5ba08f4efa48b6ab1249eef7970942df8449c950f2f",
+   "deezerUrl": "https://www.deezer.com/track/3491173481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d8e4725b24262293d6bdc44d291959c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "Always Be Together",
+   "artist": "Orlando Roberton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/d/0/a6dd948d2265bcdd39d4d158c64cf4d2.mp3?hdnea=exp=1787252879~acl=/api/1/1/a/6/d/0/a6dd948d2265bcdd39d4d158c64cf4d2.mp3*~data=user_id=0,application_id=42~hmac=fe9ab14274068db4f32f77f1a818275565dba658e579c03ff92598dbefa214a9",
+   "deezerUrl": "https://www.deezer.com/track/2895288351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6176364683261a6bf0d53db2eb5bd9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "Nyolcfél",
+   "artist": "Wavy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/3/0/fa379b88e6bcf0156ebf5171e6c3e50f.mp3?hdnea=exp=1787252879~acl=/api/1/1/f/a/3/0/fa379b88e6bcf0156ebf5171e6c3e50f.mp3*~data=user_id=0,application_id=42~hmac=d9d8ed89dfef2d8a16d46b16eac19094ece834bca44b1b7f482d26ce4f140786",
+   "deezerUrl": "https://www.deezer.com/track/3055325751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffcc8887609fecc0df308e6e2d673f9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "Shifting Drones",
+   "artist": "Jacques Rautenbach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/5/0/095b6d86649c6d4634b58e4bc33db378.mp3?hdnea=exp=1787252879~acl=/api/1/1/0/9/5/0/095b6d86649c6d4634b58e4bc33db378.mp3*~data=user_id=0,application_id=42~hmac=6b2a646954260ce2f2f905216127134f9c4176dde77f0521b9b178d8cc4c370a",
+   "deezerUrl": "https://www.deezer.com/track/1057699052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7e1ee013a146471420ce76fcc66c437/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Pop Anthem",
+   "artist": "Orlando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/d/0/37d5f9d174a98c5f3867bbd33d894429.mp3?hdnea=exp=1787252879~acl=/api/1/1/3/7/d/0/37d5f9d174a98c5f3867bbd33d894429.mp3*~data=user_id=0,application_id=42~hmac=27ca4e3c45eaab36c262794f5d863ffdf039ce15db28c993f4d982c5af613fa8",
+   "deezerUrl": "https://www.deezer.com/track/1775430047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e7ee349c190cf4b0587cd7bb81fbb63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "A Rota do Individuo",
+   "artist": "Orlando Morais",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/2/0/e229c8072c55dacdc4b8c02fa7a6655b.mp3?hdnea=exp=1787252879~acl=/api/1/1/e/2/2/0/e229c8072c55dacdc4b8c02fa7a6655b.mp3*~data=user_id=0,application_id=42~hmac=6dc8986b7ce6c44e745b4cde9cdf2308db199be0f9635fc78a9249dadeea4dda",
+   "deezerUrl": "https://www.deezer.com/track/3229981221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f76438b7ded4fc3e3b8d28a000fa6e58/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "Travel On",
+   "artist": "Charley Orlando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/9/0/069c79dbfbb8b1a9b18bb8c8ab49be53.mp3?hdnea=exp=1787252879~acl=/api/1/1/0/6/9/0/069c79dbfbb8b1a9b18bb8c8ab49be53.mp3*~data=user_id=0,application_id=42~hmac=3411dea55906111331d86e1e0d8a0e316df202247080878992a1edaa4bfde45e",
+   "deezerUrl": "https://www.deezer.com/track/908361082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a10d36242c856a342c6f23118134abdc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "A Rota do Indivíduo",
+   "artist": "Orlando Morais",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/d/0/0ad242fe3d8101a853dd7f10351cced8.mp3?hdnea=exp=1787252879~acl=/api/1/1/0/a/d/0/0ad242fe3d8101a853dd7f10351cced8.mp3*~data=user_id=0,application_id=42~hmac=3694bb59d563b098a0e076dfed1a68bc2bf6013b5a9c26a6ab6ff27f0674db1a",
+   "deezerUrl": "https://www.deezer.com/track/1100506882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84329f9cb6d3cb4a37f4ddca42066002/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orlandoindie",
+   "why": "search"
+  },
+  {
+   "title": "KU 2",
+   "artist": "Spinabenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/9/0/c2937503608a7f1f33019ce1aebc4960.mp3?hdnea=exp=1787252879~acl=/api/1/1/c/2/9/0/c2937503608a7f1f33019ce1aebc4960.mp3*~data=user_id=0,application_id=42~hmac=6dbbaf2e2a920b7d9f68ab80b49b6afa0de4cc31cf1d347c23181a9da9a676da",
+   "deezerUrl": "https://www.deezer.com/track/3720303622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9aa6fe7c2f36c6e55e16444c5f5e1a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Foolio Dead",
+   "artist": "Spinabenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/0/0/1105665f690944a9d717d3f0f07d33b3.mp3?hdnea=exp=1787252879~acl=/api/1/1/1/1/0/0/1105665f690944a9d717d3f0f07d33b3.mp3*~data=user_id=0,application_id=42~hmac=53e9e8a290cbb64a9b29955676046c1f4c171886702dfb2415f51a41ca9e9824",
+   "deezerUrl": "https://www.deezer.com/track/2910211461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/764700465b249fc4691d79cd33fb8578/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Old Wop",
+   "artist": "Whoppa Wit Da Choppa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/1/0/d017ffcb4f567105c9a7c36a0af3d29a.mp3?hdnea=exp=1787252879~acl=/api/1/1/d/0/1/0/d017ffcb4f567105c9a7c36a0af3d29a.mp3*~data=user_id=0,application_id=42~hmac=882cb4398a10a8720825d6af6bef09d411ea48399ba9034fc559e97355af997b",
+   "deezerUrl": "https://www.deezer.com/track/2276310077",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38b3d9fb3798d9ff8f6b98b2d6c80382/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vanish Mode (feat. FastMoney Goon)",
+   "artist": "Whoppa Wit Da Choppa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/0/0/820cbc1b9a6f43a6642526c74500e5fb.mp3?hdnea=exp=1787252879~acl=/api/1/1/8/2/0/0/820cbc1b9a6f43a6642526c74500e5fb.mp3*~data=user_id=0,application_id=42~hmac=9d90cead49d213d2fb91f01b9c3655e0d6de119e384b70227306e46134bc4439",
+   "deezerUrl": "https://www.deezer.com/track/3126730541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8607c22320d77a9f194ebcc0e1f9d4c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "My Old Bitches",
+   "artist": "Rico Cartel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/1/0/1d14d540b05361bb5bb1bd1f4932ccdf.mp3?hdnea=exp=1787252881~acl=/api/1/1/1/d/1/0/1d14d540b05361bb5bb1bd1f4932ccdf.mp3*~data=user_id=0,application_id=42~hmac=a19560dd876608261b1ad1a455924d2e170d3bb6f65eee6f451e2fdbcf11f398",
+   "deezerUrl": "https://www.deezer.com/track/1399866212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0491c80deb32ea3fd3909962b4817b1e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Match Me",
+   "artist": "Rico Cartel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/2/0/e72f6a5f7e9e4cf9e7e31a649f15dff6.mp3?hdnea=exp=1787252881~acl=/api/1/1/e/7/2/0/e72f6a5f7e9e4cf9e7e31a649f15dff6.mp3*~data=user_id=0,application_id=42~hmac=e51cff512068e0fbbe9567e1ab53ba4927c29e62094a8a8abb2cfe53485574da",
+   "deezerUrl": "https://www.deezer.com/track/694732442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5211d2eefffff5004b1203e96412e458/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "RECHTS RAN",
+   "artist": "Ikkimel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/9/0/24994f0f86e3db2f74ceb1bac7de943d.mp3?hdnea=exp=1787252881~acl=/api/1/1/2/4/9/0/24994f0f86e3db2f74ceb1bac7de943d.mp3*~data=user_id=0,application_id=42~hmac=a53ed28858e79acd01039a51a7debd4f9aad79cd19b6e54c851690992db600e8",
+   "deezerUrl": "https://www.deezer.com/track/4015782121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6fd385ed3c03114771f621dd83468a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Mozart Variation (After Serenade, K. 250 \"Haffner\", IV. Rondo, Arr. for Cello & Piano by Florian Christl)",
+   "artist": "Florian Christl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/6/0/ee6962c03ebc6e58412ff3db0dc3ef50.mp3?hdnea=exp=1787252881~acl=/api/1/1/e/e/6/0/ee6962c03ebc6e58412ff3db0dc3ef50.mp3*~data=user_id=0,application_id=42~hmac=2b965cc05d569dc2b0e079ef1534bf72be50fa404d7fef443a5c9efe8986aa71",
+   "deezerUrl": "https://www.deezer.com/track/2894139491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c0a70c38a78589b2fab0cec762694a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Boys in the Band",
+   "artist": "Lambrini Girls",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/3/0/d03ee1892bb86bdffc401eb3e91b31d2.mp3?hdnea=exp=1787252882~acl=/api/1/1/d/0/3/0/d03ee1892bb86bdffc401eb3e91b31d2.mp3*~data=user_id=0,application_id=42~hmac=3a3b9e3c0e71b7bd571e5775e3de580ddadca5e2bab635cb061da95f0c0c6416",
+   "deezerUrl": "https://www.deezer.com/track/2244304357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3876127ff7253b8510f3d5028e0b8ab6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "boyband",
+   "why": "search"
+  },
+  {
+   "title": "Vapors",
+   "artist": "Monstrosity",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/0/0/ba0c795e8fc032ee4937bfc616c459c9.mp3?hdnea=exp=1787252882~acl=/api/1/1/b/a/0/0/ba0c795e8fc032ee4937bfc616c459c9.mp3*~data=user_id=0,application_id=42~hmac=52b879ba9535743a532a740a292152fd10fb1b98f6a500fbef381b8e15ae1d1a",
+   "deezerUrl": "https://www.deezer.com/track/3670749992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c25a1ff8baa39f2641a1134f152f5422/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "exemplar"
+  }
+ ]
+}

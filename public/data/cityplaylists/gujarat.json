@@ -1,0 +1,186 @@
+{
+ "citySlug": "gujarat",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sar Sar Ke",
+   "artist": "Aditya Gadhvi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/3/0/403f34d56e3cbbb17620fcf48eb013fc.mp3?hdnea=exp=1787252967~acl=/api/1/1/4/0/3/0/403f34d56e3cbbb17620fcf48eb013fc.mp3*~data=user_id=0,application_id=42~hmac=cfee42aff0666451b84915eb33c515e59cce7eefbd2ac63545609e5905e3430c",
+   "deezerUrl": "https://www.deezer.com/track/446117262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4ac1ed4f7606988c6c5897833f33d8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Meetha Khaara | Coke Studio Bharat",
+   "artist": "Siddharth Amit Bhavsar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/9/0/e091ce5b92b1f9abaeffa450590b0717.mp3?hdnea=exp=1787252967~acl=/api/1/1/e/0/9/0/e091ce5b92b1f9abaeffa450590b0717.mp3*~data=user_id=0,application_id=42~hmac=b49a2aec7e1f24056b9d1f31f6fe4a1d271461e36e7414580dbae1a79ded4136",
+   "deezerUrl": "https://www.deezer.com/track/3536751281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97cc59aa673b17a6092a46f949139a8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sajna",
+   "artist": "Darshan Raval",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/6/0/b76441cdf7eaff84a51a8825457329cb.mp3?hdnea=exp=1787252967~acl=/api/1/1/b/7/6/0/b76441cdf7eaff84a51a8825457329cb.mp3*~data=user_id=0,application_id=42~hmac=abb1b8cc125f5f9501b1193a43b3dd37d31240e2b99ae561fd6fe2bbca649bf4",
+   "deezerUrl": "https://www.deezer.com/track/3186091681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dda1740a36b5cd64894dfd099c226ff2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Latke Halo",
+   "artist": "Aditya Gadhvi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/0/0/bd052d5c9b571b2c8dfab6078306d261.mp3?hdnea=exp=1787252967~acl=/api/1/1/b/d/0/0/bd052d5c9b571b2c8dfab6078306d261.mp3*~data=user_id=0,application_id=42~hmac=1faa482ef08ed1f23fb81c68c79b924fa39eb9cf6a8a9e28a9c334af4c0c3a8f",
+   "deezerUrl": "https://www.deezer.com/track/3949378801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/333432625b533f986a652d03615502b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "exemplar"
+  },
+  {
+   "title": "RANG MORLA (Vaarso Season 1)",
+   "artist": "Priya Saraiya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/b/0/a5b330c73131053a67863212e6e0d7a6.mp3?hdnea=exp=1787252967~acl=/api/1/1/a/5/b/0/a5b330c73131053a67863212e6e0d7a6.mp3*~data=user_id=0,application_id=42~hmac=db0fb8a09d9d1e0af8033f0979b3bb1b8694d00921c1e893975cc11633734f57",
+   "deezerUrl": "https://www.deezer.com/track/2092560147",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edb2d109f6fd67a1a49e1d31971e7b68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ram Siya Ram",
+   "artist": "Sonu Nigam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/2/0/d32d3c41c21682db10c99f356f490a4a.mp3?hdnea=exp=1787252968~acl=/api/1/1/d/3/2/0/d32d3c41c21682db10c99f356f490a4a.mp3*~data=user_id=0,application_id=42~hmac=684d461846943ae74aaf575e6cbb74a2465f9081a94c76b5fbcc01ae02fa3854",
+   "deezerUrl": "https://www.deezer.com/track/2493294101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/666ae90ef143f37d24de3dc005f83582/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "related"
+  },
+  {
+   "title": "Naina Da Kya Kasoor",
+   "artist": "Amit Trivedi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/4/0/61495f9e60eeaa260a1807b386302a71.mp3?hdnea=exp=1787252967~acl=/api/1/1/6/1/4/0/61495f9e60eeaa260a1807b386302a71.mp3*~data=user_id=0,application_id=42~hmac=745d63a7b200e41c1f389133b3f25260335f6833c258960e9ff90a7f89b9ab8f",
+   "deezerUrl": "https://www.deezer.com/track/3850077501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97ce544dd27cb06916edeb1821bd17ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "related"
+  },
+  {
+   "title": "Gal Mitthi Mitthi",
+   "artist": "Amit Trivedi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/0/0/23047670e4ccc50ee80ca67727d20bc8.mp3?hdnea=exp=1787252967~acl=/api/1/1/2/3/0/0/23047670e4ccc50ee80ca67727d20bc8.mp3*~data=user_id=0,application_id=42~hmac=fdb0dd2acf35a06b016cf2e4504b8319a7944dbbc86e54b3de007a5e91fdf3cb",
+   "deezerUrl": "https://www.deezer.com/track/6599430",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8112e3750cc4bec2353875b5b5b82f08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "related"
+  },
+  {
+   "title": "Aashiq Banaya Aapne (From \"Hate Story Iv\")",
+   "artist": "Himesh Reshammiya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/0/0/100e05827a37e4e0d4044160be38c2ad.mp3?hdnea=exp=1787252968~acl=/api/1/1/1/0/0/0/100e05827a37e4e0d4044160be38c2ad.mp3*~data=user_id=0,application_id=42~hmac=408ac8e1dfc5e36dd96702767aaa2d6a45dce075ab4ba1fedf55d9cce73a3653",
+   "deezerUrl": "https://www.deezer.com/track/3180097351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5377e17bad7489cb7b78384e097b88da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratigarba",
+   "why": "related"
+  },
+  {
+   "title": "Gori Radha Ne Kado Kaan",
+   "artist": "Sachin-Jigar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/e/0/53e2695d55ba5e5417e60f2b1d350372.mp3?hdnea=exp=1787252968~acl=/api/1/1/5/3/e/0/53e2695d55ba5e5417e60f2b1d350372.mp3*~data=user_id=0,application_id=42~hmac=4915af362191aa58c70ac5f988562a6cead612d5bdf1e327cea9bfec44726ffb",
+   "deezerUrl": "https://www.deezer.com/track/3850426381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66fb893c65af94d458bcb6224e932a05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Saibo Re",
+   "artist": "Kirtidan Gadhvi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/8/0/828ede330e53eaba954e0dace70a6b1e.mp3?hdnea=exp=1787252968~acl=/api/1/1/8/2/8/0/828ede330e53eaba954e0dace70a6b1e.mp3*~data=user_id=0,application_id=42~hmac=699b6bdee6db09ab3aec35bdf2eaf043ca93cbc9302a82d15456e9d2015abc8a",
+   "deezerUrl": "https://www.deezer.com/track/2742585801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aeb9d911b8ee34f41ec4e9f63124ecf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hu Taro Popat POP Gujarati Song",
+   "artist": "MAKBULKHAN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/f/0/47fa581323371e8f860855c7549f3d05.mp3?hdnea=exp=1787252969~acl=/api/1/1/4/7/f/0/47fa581323371e8f860855c7549f3d05.mp3*~data=user_id=0,application_id=42~hmac=82f8a66a9436281c56a8b559035191a99bb3026b210b778d520b786fa927167c",
+   "deezerUrl": "https://www.deezer.com/track/3854519241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59d1ca59a078199a77bd099b30f979b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "search"
+  },
+  {
+   "title": "Aaje Toh Sunday Chhe | Pop Song",
+   "artist": "Gujarati Sound Records",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/7/0/fc7361b25f83d22b2b15a1fbc2ad1204.mp3?hdnea=exp=1787252969~acl=/api/1/1/f/c/7/0/fc7361b25f83d22b2b15a1fbc2ad1204.mp3*~data=user_id=0,application_id=42~hmac=b4a02fc00cafb2bfa05d3bb6f3ead0870df31859ac9004101ef0b892a096284f",
+   "deezerUrl": "https://www.deezer.com/track/4134285161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/491e6f0c926f171a94f4b5f0144d4a13/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "search"
+  },
+  {
+   "title": "Pop Skope Gujarati Mashup 2020",
+   "artist": "Goral Trivedi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/c/0/1cc10856b0fd5bba9c364a2414790014.mp3?hdnea=exp=1787252969~acl=/api/1/1/1/c/c/0/1cc10856b0fd5bba9c364a2414790014.mp3*~data=user_id=0,application_id=42~hmac=41b8a87a0e6e23bd9a07ce31594b495fc4a8e9185e382507dfb078ae75b65cf1",
+   "deezerUrl": "https://www.deezer.com/track/2958309761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/507b8f869e2c9eaf6f4cc07c862f24af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "search"
+  },
+  {
+   "title": "Maliye POP Gujarati Song",
+   "artist": "MAKBULKHAN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/2/0/c62e04410d0a631009fb0907d1fc3e96.mp3?hdnea=exp=1787252969~acl=/api/1/1/c/6/2/0/c62e04410d0a631009fb0907d1fc3e96.mp3*~data=user_id=0,application_id=42~hmac=36f77c3481b0eb453a35de8e3280afeb949e7a4e9ff3d84c7f0acd6fb8719d52",
+   "deezerUrl": "https://www.deezer.com/track/3898656091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd92cb2006d15961b295fefa789be032/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "search"
+  },
+  {
+   "title": "Maa Amba Tara Charnoma Shanti (Gujarati Garba-Pop)",
+   "artist": "JG Solanki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/2/0/9727033b7c68cc34e3a8dc4e2543a1de.mp3?hdnea=exp=1787252969~acl=/api/1/1/9/7/2/0/9727033b7c68cc34e3a8dc4e2543a1de.mp3*~data=user_id=0,application_id=42~hmac=3d7a5811ae596213411cf7fb94934ec3d15d2c7c6d62d9dec377bf6fcc8f9827",
+   "deezerUrl": "https://www.deezer.com/track/4155025632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6898bb2708fb8ba0b84c866963b66514/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gujaratipop",
+   "why": "search"
+  },
+  {
+   "title": "Sai Ram Sai Shyam Dukh Bhajan Tero Naam",
+   "artist": "Ravindra Jain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/8/0/458997b58bf7f74c0074b7d08061b2f2.mp3?hdnea=exp=1787252969~acl=/api/1/1/4/5/8/0/458997b58bf7f74c0074b7d08061b2f2.mp3*~data=user_id=0,application_id=42~hmac=4340fc4997c2283dafe58cf5dee4e0f2684408101ad68af25e79bef33f132edc",
+   "deezerUrl": "https://www.deezer.com/track/4081042931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62fb7a8a283b297cfab741bf4b577499/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bhajan",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aad Such",
+   "artist": "Sat Hari Singh Khalsa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/7/0/a6793ef8eb4fc28612cca996b9a5b645.mp3?hdnea=exp=1787252970~acl=/api/1/1/a/6/7/0/a6793ef8eb4fc28612cca996b9a5b645.mp3*~data=user_id=0,application_id=42~hmac=bf7760e7fb6475a6495bf9c0cb865c5c435837b57b71954cd90cf59ba8d55135",
+   "deezerUrl": "https://www.deezer.com/track/91382152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/acded161c3d46fd69a3bc5b63e5d9c82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bhajan",
+   "why": "search"
+  },
+  {
+   "title": "Surdas Bhajan",
+   "artist": "Nadaka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/8/0/8b821651a3757e36942a39a083e18f7d.mp3?hdnea=exp=1787252970~acl=/api/1/1/8/b/8/0/8b821651a3757e36942a39a083e18f7d.mp3*~data=user_id=0,application_id=42~hmac=eeed8cc191731af0d42e0cb4dcdbe69c42f7f26ec7877bbd8461af29bf73af16",
+   "deezerUrl": "https://www.deezer.com/track/8885095",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eac9ade1d8915df2713b3ed95a888cee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bhajan",
+   "why": "search"
+  },
+  {
+   "title": "Shiv Dhun (Shiv Bhajan)",
+   "artist": "Jainen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/6/0/6d686ff39ab484b8c5d82dd77db29aec.mp3?hdnea=exp=1787252970~acl=/api/1/1/6/d/6/0/6d686ff39ab484b8c5d82dd77db29aec.mp3*~data=user_id=0,application_id=42~hmac=ce4f0e23b0e622723e789a73e987af7e1df648e7b727235b290fb10b2f922502",
+   "deezerUrl": "https://www.deezer.com/track/3204221451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/679e0da0cb56b912a536a9ff6f341a04/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bhajan",
+   "why": "search"
+  }
+ ]
+}

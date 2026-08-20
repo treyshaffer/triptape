@@ -1,0 +1,132 @@
+{
+ "citySlug": "leeds",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Alien Virus (West Indian Centre, Leeds)",
+   "artist": "The Bug",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/f/0/10f308b0f9271755fc03174e607efcd8.mp3?hdnea=exp=1787253168~acl=/api/1/1/1/0/f/0/10f308b0f9271755fc03174e607efcd8.mp3*~data=user_id=0,application_id=42~hmac=e07374cd29ad436fa61e4517febc316fd9050dbfca4c7a16adf3c95cad43fb90",
+   "deezerUrl": "https://www.deezer.com/track/3556695361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5c6e03aa9b49368c057d0af6e03a3e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiferente",
+   "artist": "Argentino Ledesma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/9/0/c6992d1b63a3e771d44393b9bceffff5.mp3?hdnea=exp=1787253168~acl=/api/1/1/c/6/9/0/c6992d1b63a3e771d44393b9bceffff5.mp3*~data=user_id=0,application_id=42~hmac=063ce3d9d2c5432304356d4bd94057f57efa2fb340a68751de9042acfd7111d9",
+   "deezerUrl": "https://www.deezer.com/track/61223553",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e24d7569a53f53b8e9d380e6c378afa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Pajaro Campana 2024 (Extended)",
+   "artist": "Indio Rubio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/4/0/6942cac256e59cc709772fc17be1441d.mp3?hdnea=exp=1787253168~acl=/api/1/1/6/9/4/0/6942cac256e59cc709772fc17be1441d.mp3*~data=user_id=0,application_id=42~hmac=f81df6cc08891b7665327fac292f15caaae747bb5c65cc49f206fcc0c2b19980",
+   "deezerUrl": "https://www.deezer.com/track/2852450522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e4a328c91dbf51ec98be46a05277f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "India",
+   "artist": "Ismael Ledesma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/a/0/39acf3647b8ed44098c19ed14da136de.mp3?hdnea=exp=1787253168~acl=/api/1/1/3/9/a/0/39acf3647b8ed44098c19ed14da136de.mp3*~data=user_id=0,application_id=42~hmac=265b9657e097a420c048362befe800833820e3a4bc965891d2b10972ec0b8772",
+   "deezerUrl": "https://www.deezer.com/track/3273373761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90fd9ab24721a2f9d1d270bbfcfefa4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Pajaro Campana 2024",
+   "artist": "Indio Rubio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/8/0/a481f42b8f8658f4df29db6f894573df.mp3?hdnea=exp=1787253168~acl=/api/1/1/a/4/8/0/a481f42b8f8658f4df29db6f894573df.mp3*~data=user_id=0,application_id=42~hmac=191cfa3e96e032a053ef6b9eec41d7c5bcff80c0f3f78a4cbed460bab22e7d7a",
+   "deezerUrl": "https://www.deezer.com/track/2852450512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e4a328c91dbf51ec98be46a05277f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Waves (Guitar Acoustic)",
+   "artist": "Dean Lewis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/1/0/60171aa7bbb33b0e5d90ff87bf83a395.mp3?hdnea=exp=1787253168~acl=/api/1/1/6/0/1/0/60171aa7bbb33b0e5d90ff87bf83a395.mp3*~data=user_id=0,application_id=42~hmac=5c6246d853bf9d363bc4ca5ca83feb9330adb93b5a3da0571922f0555dcdeaf7",
+   "deezerUrl": "https://www.deezer.com/track/389056991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/102871d08cb8c6f6663113bd5415ba32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Hakikat (The Truth)",
+   "artist": "Bruce Leers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/7/0/77738dd9db359f71949eb669dc1843c5.mp3?hdnea=exp=1787253168~acl=/api/1/1/7/7/7/0/77738dd9db359f71949eb669dc1843c5.mp3*~data=user_id=0,application_id=42~hmac=0780e837c898600ff0ebbf5762aab027495f6fda6ba30f0f5f0bae632676c1ec",
+   "deezerUrl": "https://www.deezer.com/track/120521850",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a01f6ff64ff4bb7bca37c48840cac919/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Les Indes Galantes, Suite “Les Fleurs” or “Fête persanne”: III. Ritournelle",
+   "artist": "Thérèse Dussaut",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/c/0/cdcd1a7d869a3d098eab7a80a5c7b14b.mp3?hdnea=exp=1787253168~acl=/api/1/1/c/d/c/0/cdcd1a7d869a3d098eab7a80a5c7b14b.mp3*~data=user_id=0,application_id=42~hmac=0bdbee825eb4fbb1f76ac6cda7752397774b0c1025b5c6dda97e45d46688e2a4",
+   "deezerUrl": "https://www.deezer.com/track/96702664",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1cefff8d027ee67709c6b3bfc76d624/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Les Indes Galantes, Suite “Les Fleurs” or “Fête persanne”: II. Gavotte lente",
+   "artist": "Thérèse Dussaut",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/b/0/86baaf81a91e413662a2f3745e203a12.mp3?hdnea=exp=1787253168~acl=/api/1/1/8/6/b/0/86baaf81a91e413662a2f3745e203a12.mp3*~data=user_id=0,application_id=42~hmac=c4bbe6d8739a0a1a892b430a7ca70f79d85a4535911fb7d4a7436f5e8821dec5",
+   "deezerUrl": "https://www.deezer.com/track/96702662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1cefff8d027ee67709c6b3bfc76d624/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Bruises",
+   "artist": "Lewis Capaldi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/f/0/ddf3be0b13f0cea1548e8d687ebc4580.mp3?hdnea=exp=1787253168~acl=/api/1/1/d/d/f/0/ddf3be0b13f0cea1548e8d687ebc4580.mp3*~data=user_id=0,application_id=42~hmac=c457a74d51510369c5b007200e295add071a79801b45179f2723b46f9cf3c693",
+   "deezerUrl": "https://www.deezer.com/track/389056921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/102871d08cb8c6f6663113bd5415ba32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "La Balada Del Indio",
+   "artist": "Richard Durrant",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/5/0/78544f4be2955961b7a92972fccfed3c.mp3?hdnea=exp=1787253168~acl=/api/1/1/7/8/5/0/78544f4be2955961b7a92972fccfed3c.mp3*~data=user_id=0,application_id=42~hmac=c69c96164aeedf42bb3dcd79f4a57e326f3afc4ff415b00e057dd0d72101a088",
+   "deezerUrl": "https://www.deezer.com/track/353508891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f1d0b0e1babf1f6382412bd775be2f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "ÍNDIO DO URUGUAI (AO VIVO)",
+   "artist": "Dante Ramon Ledesma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/c/0/52cc4582408d56282094c876219d1c8b.mp3?hdnea=exp=1787253168~acl=/api/1/1/5/2/c/0/52cc4582408d56282094c876219d1c8b.mp3*~data=user_id=0,application_id=42~hmac=09ef1c4c9b777fa7ad7b168c6711d41f10c3ba4e6073c0e3c84f680fa04288a7",
+   "deezerUrl": "https://www.deezer.com/track/360576041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c90164e08f2e58bf46ff2a76334d850/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Pedeset Godina",
+   "artist": "Indira Radic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/1/0/2f1d3dd5d49fb0ce229c22a82685a17d.mp3?hdnea=exp=1787253168~acl=/api/1/1/2/f/1/0/2f1d3dd5d49fb0ce229c22a82685a17d.mp3*~data=user_id=0,application_id=42~hmac=fc148f900f401791b0e6cde2779eed39fa8219d93e3bdb8945c64b8f736c08bf",
+   "deezerUrl": "https://www.deezer.com/track/458473262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08cb653c60ab70ee360c71b85e7e421d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  },
+  {
+   "title": "Leeds (Album Version)",
+   "artist": "Indigo Girls",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/c/0/3dc752b5929941e026252d3253064a0b.mp3?hdnea=exp=1787253168~acl=/api/1/1/3/d/c/0/3dc752b5929941e026252d3253064a0b.mp3*~data=user_id=0,application_id=42~hmac=9a4df14ff1c49ad5141f08becd335b70c8d87f6a8eac0495ad47ce839200547f",
+   "deezerUrl": "https://www.deezer.com/track/1014320",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcdbdcb16ed4c7ca21ba5f38638029be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leedsindie",
+   "why": "search"
+  }
+ ]
+}

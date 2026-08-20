@@ -1,0 +1,78 @@
+{
+ "citySlug": "hamilton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Past Life",
+   "artist": "Arkells",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/b/0/5eb6c0a03846abb53562d3c53c5ddcb5.mp3?hdnea=exp=1787253161~acl=/api/1/1/5/e/b/0/5eb6c0a03846abb53562d3c53c5ddcb5.mp3*~data=user_id=0,application_id=42~hmac=a79a77f786187957ec37c8ab1b3c6ce36c1e424c5f54b50a455b26b3f607d978",
+   "deezerUrl": "https://www.deezer.com/track/1741967117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e021f086557a9be89f4789042b53ae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Money",
+   "artist": "Arkells",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/8/0/c38f7f5b39cffdeca483ce31aad620de.mp3?hdnea=exp=1787253161~acl=/api/1/1/c/3/8/0/c38f7f5b39cffdeca483ce31aad620de.mp3*~data=user_id=0,application_id=42~hmac=58d4598192ab50d0c335e543de46fa8135362c9dee5a1565d1604e6b159e3327",
+   "deezerUrl": "https://www.deezer.com/track/3708154592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47fe0c11acf1780e30df3a204151c3ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Human",
+   "artist": "The Killers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/c/0/f9cd663a148cd72a3cc91c491bd8aad5.mp3?hdnea=exp=1787253161~acl=/api/1/1/f/9/c/0/f9cd663a148cd72a3cc91c491bd8aad5.mp3*~data=user_id=0,application_id=42~hmac=122b42603aa5c63cb530595c44224a25d268f1ba8ebdf4b6567cd542b8f0cbd7",
+   "deezerUrl": "https://www.deezer.com/track/71955252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  },
+  {
+   "title": "Keep Going",
+   "artist": "The Revivalists",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/7/0/147c0c12cb4072359c0101b84b3d1851.mp3?hdnea=exp=1787253161~acl=/api/1/1/1/4/7/0/147c0c12cb4072359c0101b84b3d1851.mp3*~data=user_id=0,application_id=42~hmac=df5a83d04a5ebc64886c3af7455cf61d708fecc0ca075059c6d9196da0ad3cc4",
+   "deezerUrl": "https://www.deezer.com/track/135871616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25559212a0f00dabf99735fb002c2c3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  },
+  {
+   "title": "Somebody Told Me",
+   "artist": "The Killers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36ff7a5c2c9fdf53c3d552797d36dc56.mp3?hdnea=exp=1787253161~acl=/api/1/1/3/6/f/0/36ff7a5c2c9fdf53c3d552797d36dc56.mp3*~data=user_id=0,application_id=42~hmac=cd33f33b9748abb0f6c5ec5f2c472e61189cfcfaa6cd2ac67d9a9b0aba1da780",
+   "deezerUrl": "https://www.deezer.com/track/71955236",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  },
+  {
+   "title": "All My Friends",
+   "artist": "The Revivalists",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/f/0/28f5e6b04f4643b66373dd64cd57e79f.mp3?hdnea=exp=1787253161~acl=/api/1/1/2/8/f/0/28f5e6b04f4643b66373dd64cd57e79f.mp3*~data=user_id=0,application_id=42~hmac=cd4e5959206f6c098f1eb38b199ea88d8d1a6ed2288b0787f033476d1ce5ff57",
+   "deezerUrl": "https://www.deezer.com/track/579899372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17a1c35e337f9b6b373479f239f15dc6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  },
+  {
+   "title": "Lemonade",
+   "artist": "Circa Waves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/1/0/761470f0b5e30f63013e7fc61edb6aad.mp3?hdnea=exp=1787252121~acl=/api/1/1/7/6/1/0/761470f0b5e30f63013e7fc61edb6aad.mp3*~data=user_id=0,application_id=42~hmac=bf3003fdaa6287f2dca322b2fd792e7a0fe16bce78a0751ae0c98b154e3331e2",
+   "deezerUrl": "https://www.deezer.com/track/1041027472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d013c3333a994204b798cd3c72510bab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  },
+  {
+   "title": "Sad Happy",
+   "artist": "Circa Waves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/b/0/29b685a8ae4add64a0f826cb5e918e43.mp3?hdnea=exp=1787252121~acl=/api/1/1/2/9/b/0/29b685a8ae4add64a0f826cb5e918e43.mp3*~data=user_id=0,application_id=42~hmac=5981e3f9b06b27e08ef19176593ad37e9409eb9029d1cf604590a3cfdc208767",
+   "deezerUrl": "https://www.deezer.com/track/794914152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82c633573aad88afe0ca0fc3a31d3b50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamiltononindie",
+   "why": "related"
+  }
+ ]
+}

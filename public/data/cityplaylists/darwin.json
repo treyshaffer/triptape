@@ -1,0 +1,186 @@
+{
+ "citySlug": "darwin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Gotta Be Strong (2015 Remaster)",
+   "artist": "Warumpi Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/c/0/e7ca90b0ab3ee9a23536881fa3bec46e.mp3?hdnea=exp=1787253236~acl=/api/1/1/e/7/c/0/e7ca90b0ab3ee9a23536881fa3bec46e.mp3*~data=user_id=0,application_id=42~hmac=64e849d1c16c9776846e937acb0c0c05e973036f0ca62149c60c021b94862264",
+   "deezerUrl": "https://www.deezer.com/track/109981130",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3a96f29fcb5a53be360078900a8db4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blackfella/Whitefella",
+   "artist": "Warumpi Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/6/0/7964511e75b9babad64a17e666898a99.mp3?hdnea=exp=1787253236~acl=/api/1/1/7/9/6/0/7964511e75b9babad64a17e666898a99.mp3*~data=user_id=0,application_id=42~hmac=4c27acb4035e1b6d80b812e99de7bfaec6a4a87cc28e76b44dc3601db8cab733",
+   "deezerUrl": "https://www.deezer.com/track/14612028",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72a4ff66e6ad746ebbe1b47b2c264de7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "FREAK OUT (feat. Briggs & Haiku Hands)",
+   "artist": "Baker Boy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/8/0/1587bc4cb91b747ab9669f5869aaf39a.mp3?hdnea=exp=1787253236~acl=/api/1/1/1/5/8/0/1587bc4cb91b747ab9669f5869aaf39a.mp3*~data=user_id=0,application_id=42~hmac=a7b6d55be23e5fe34563b997109c68dc8075126173a847c11d1024d38cd0d76c",
+   "deezerUrl": "https://www.deezer.com/track/3497940841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/722795a5558e789b3e65ec78480eb04e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "She Only Loves Me When I'm There",
+   "artist": "Ball Park Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/f/0/d0f80493d95cc805b6b5ba6f7fb51517.mp3?hdnea=exp=1787253237~acl=/api/1/1/d/0/f/0/d0f80493d95cc805b6b5ba6f7fb51517.mp3*~data=user_id=0,application_id=42~hmac=6de71050c52aa105f122a18edc6e782968c2502c4cb25dec8c6bb8db9faa6851",
+   "deezerUrl": "https://www.deezer.com/track/1013126702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1bfd23beeb6556025af72d4271a03c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Here",
+   "artist": "Briggs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/2/0/1c290f8507d97faa880bce8ce7e28a3c.mp3?hdnea=exp=1787253236~acl=/api/1/1/1/c/2/0/1c290f8507d97faa880bce8ce7e28a3c.mp3*~data=user_id=0,application_id=42~hmac=58e1816b07ed31f15bb5d1ec3869ddce90ef3d60fafb1602358af5634ef242bb",
+   "deezerUrl": "https://www.deezer.com/track/2476997631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c21f97fc887227b095278fd71151e88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Straight Into The Sun",
+   "artist": "The Cruel Sea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/2/0/b3275643f3967b79840ea984a2181830.mp3?hdnea=exp=1787253236~acl=/api/1/1/b/3/2/0/b3275643f3967b79840ea984a2181830.mp3*~data=user_id=0,application_id=42~hmac=1f86d9100b5e3e85d82b589cabb1915bd1f881e321267c2ddd038145fb991e63",
+   "deezerUrl": "https://www.deezer.com/track/3199163091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8cfe1bff8d19378a4f257f750a9f1ca5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Dear Paco",
+   "artist": "Briggs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/1/0/b31e82762e55654cd2ac7293847c5e92.mp3?hdnea=exp=1787253236~acl=/api/1/1/b/3/1/0/b31e82762e55654cd2ac7293847c5e92.mp3*~data=user_id=0,application_id=42~hmac=add90c96beb3f641e6fcc3b145466f3b8a3981551804f72a3f85f57776d5ddc0",
+   "deezerUrl": "https://www.deezer.com/track/4156269522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e220f16fdbbef40a255d855cc55fe73f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Black Stick",
+   "artist": "The Cruel Sea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/e/0/dee56dd86f729c1ce281327e99db0c83.mp3?hdnea=exp=1787253236~acl=/api/1/1/d/e/e/0/dee56dd86f729c1ce281327e99db0c83.mp3*~data=user_id=0,application_id=42~hmac=0c721e1ffae4aea22abf9faa2022cb88066159368744edd3f45fcc0f2a1c70c8",
+   "deezerUrl": "https://www.deezer.com/track/2279235417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/779dd6fef919617ae757a0cf2b1c5bda/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Exactly How You Are",
+   "artist": "Ball Park Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/b/0/beb44b2906ae88eddfbe85555733971c.mp3?hdnea=exp=1787253237~acl=/api/1/1/b/e/b/0/beb44b2906ae88eddfbe85555733971c.mp3*~data=user_id=0,application_id=42~hmac=665709b10a913dde6f259c225ae3facfec8e2cac078fb3f752a1896a8d7e3d91",
+   "deezerUrl": "https://www.deezer.com/track/946988332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92dce1b63bf198bbb5ab857b1d3a6ee5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "related"
+  },
+  {
+   "title": "Indigenous Australian Music (Meditation and Relaxation), Ocean Sounds",
+   "artist": "Hang Drums for Baby Sleep",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/9/0/21945aa669f80efa70f9851cfe47bafb.mp3?hdnea=exp=1787253237~acl=/api/1/1/2/1/9/0/21945aa669f80efa70f9851cfe47bafb.mp3*~data=user_id=0,application_id=42~hmac=84c7b54fb5d8cd68dcca1f3c96e4e7caecf07ad85045902d4225ce03ce39f8cf",
+   "deezerUrl": "https://www.deezer.com/track/1457792502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a548a50ea5762342cb9f6bc6e107806/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Meditation and Relaxation (Indigenous Australian Music)",
+   "artist": "Relaxing Hang Drum Nature",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/5/0/b7568515d8089f33756c9965ae8a97fc.mp3?hdnea=exp=1787253237~acl=/api/1/1/b/7/5/0/b7568515d8089f33756c9965ae8a97fc.mp3*~data=user_id=0,application_id=42~hmac=73a78ec7cec994431e6486ebc6c58dc6c4ed0ab83a464a8c7b1f9a5e0c4b1afa",
+   "deezerUrl": "https://www.deezer.com/track/1401594502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24aab81a289738cbc48b61fc71a54763/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Sleeping Trees (Indigenous Australian Music), Forest Relaxation",
+   "artist": "Zen Nature Library",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/5/0/6050f7cdc9830116b90105913905e93e.mp3?hdnea=exp=1787253237~acl=/api/1/1/6/0/5/0/6050f7cdc9830116b90105913905e93e.mp3*~data=user_id=0,application_id=42~hmac=b4f9e6f4f8615047b59030b1606bd32f9f6b5ff098dbd4f22fe91e0204be3491",
+   "deezerUrl": "https://www.deezer.com/track/1471151062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa992d2150803ef01bcdcd263e0dbbad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Indigenous Australian Music (Meditation and Relaxation)",
+   "artist": "Hang Drums for Baby Sleep",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/8/0/2784264af34db2083cd5b71a734deb92.mp3?hdnea=exp=1787253237~acl=/api/1/1/2/7/8/0/2784264af34db2083cd5b71a734deb92.mp3*~data=user_id=0,application_id=42~hmac=80980dfccf687a5841e94f6874f5716c9055dac2bd36f01bcc690dbe37262b29",
+   "deezerUrl": "https://www.deezer.com/track/1457806252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6aea1978a7384afe7ebed28f6ff432e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Meditation and Relaxation (Indigenous Australian Music)",
+   "artist": "Nature Queen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/8/0/2488e19301792e805f6b0f439d195a5c.mp3?hdnea=exp=1787253237~acl=/api/1/1/2/4/8/0/2488e19301792e805f6b0f439d195a5c.mp3*~data=user_id=0,application_id=42~hmac=03cfd1b1376b39f6eb00619944eff32a4c74c88636a979b22701f0ddf50b8a65",
+   "deezerUrl": "https://www.deezer.com/track/1457981862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc15fc7ff37b46e9a29360d5c2dd9004/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Indigenous Australian Music - Amazon Forest",
+   "artist": "Re-Relaxation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/4/0/6f430a872c5d5228c173527fe89a4fdd.mp3?hdnea=exp=1787253237~acl=/api/1/1/6/f/4/0/6f430a872c5d5228c173527fe89a4fdd.mp3*~data=user_id=0,application_id=42~hmac=202d2f31d718a4620ceb5756715f3d54aefeb3ad449dbd28f60293e5ff4fc172",
+   "deezerUrl": "https://www.deezer.com/track/1471143502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d842cc8b17f5a3751fece4a8bf068d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Indigenous Australian Music (Meditation and Relaxation)",
+   "artist": "Didgeridoo Meditation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/7/0/6d714dc1c3fe45b6530a20c0eb01990b.mp3?hdnea=exp=1787253237~acl=/api/1/1/6/d/7/0/6d714dc1c3fe45b6530a20c0eb01990b.mp3*~data=user_id=0,application_id=42~hmac=8cba8fc3bdcafd9e18f03e3e4337a33e502053f2346c154a293bf8bc94f77c7a",
+   "deezerUrl": "https://www.deezer.com/track/1526303652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7711db74f5be7d85f6a477fe2c59b578/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Traditional Indigenous Australian Music",
+   "artist": "Aboriginal Australian Charm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/a/0/70a45afddfcc3d157d789390dbdb0610.mp3?hdnea=exp=1787253237~acl=/api/1/1/7/0/a/0/70a45afddfcc3d157d789390dbdb0610.mp3*~data=user_id=0,application_id=42~hmac=7bd9c4d2ce6641ab21eba8b0352e613cad1f754ed9beda39deb7db7a367b0587",
+   "deezerUrl": "https://www.deezer.com/track/2294638015",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a979bb5760d593da8c486aceb7636fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Indigenous Australian Music (Morning Meditation) - Forest",
+   "artist": "Hang Drum World",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/b/0/98b05778446142f51fffc2c373c1a086.mp3?hdnea=exp=1787253237~acl=/api/1/1/9/8/b/0/98b05778446142f51fffc2c373c1a086.mp3*~data=user_id=0,application_id=42~hmac=55fac22211f20b97d663e4ece3068f11bd73a245777f5c4de12658b418aa589f",
+   "deezerUrl": "https://www.deezer.com/track/1471251842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48d1be7575881ca426f3b823eec82835/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Meditation and Relaxation (Indigenous Australian Music) (Rain Ambiance)",
+   "artist": "Relaxing Hang Drum Nature",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/a/0/bdad73acb5e2ad6ddb35e30ae8d873ed.mp3?hdnea=exp=1787253237~acl=/api/1/1/b/d/a/0/bdad73acb5e2ad6ddb35e30ae8d873ed.mp3*~data=user_id=0,application_id=42~hmac=60beb808598fe77e9851672a599945f1f24e933b3927e642c83bfacb44e74561",
+   "deezerUrl": "https://www.deezer.com/track/1401429492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a30c2867d71a3bf3b5630c391cfca29c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  },
+  {
+   "title": "Meditation and Relaxation (Indigenous Australian Music)",
+   "artist": "Didgeridoo Channel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/a/0/c1add7d73ca8e47fc9a89d7ab38421b0.mp3?hdnea=exp=1787253237~acl=/api/1/1/c/1/a/0/c1add7d73ca8e47fc9a89d7ab38421b0.mp3*~data=user_id=0,application_id=42~hmac=c4b6a005ae746a75561ee57efa17093dbc1567883d3d2a564152cd5917cf3fee",
+   "deezerUrl": "https://www.deezer.com/track/1457956572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0dec63ffb0038078e17294088cd93483/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindigenousmusic",
+   "why": "search"
+  }
+ ]
+}

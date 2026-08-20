@@ -1,0 +1,186 @@
+{
+ "citySlug": "helsinki",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sata vuotta (Vain elämää kausi 11)",
+   "artist": "Jannika B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/2/0/2420d4a3376aa1353c8c156dcc4c0753.mp3?hdnea=exp=1787252224~acl=/api/1/1/2/4/2/0/2420d4a3376aa1353c8c156dcc4c0753.mp3*~data=user_id=0,application_id=42~hmac=685070f4cb2799fdc7c237c636666e49146d5f8769eefc5b7207c3fa6954f0e5",
+   "deezerUrl": "https://www.deezer.com/track/3118630561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4931a941c414501be93ad452d5ed2aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mania",
+   "artist": "Jannika B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/0/0/c8075005719a33064c1f5d9e2389e937.mp3?hdnea=exp=1787252224~acl=/api/1/1/c/8/0/0/c8075005719a33064c1f5d9e2389e937.mp3*~data=user_id=0,application_id=42~hmac=f1efaff346e77a3336efe34c39d14e887fa1410b0f6254ac00536fa20cd66c58",
+   "deezerUrl": "https://www.deezer.com/track/1637235572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2380d0d6f9e61078e8f0e3659e7d04a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Koukkuun",
+   "artist": "Ilta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/c/0/12c57d2b97516eb8c6edf1e91fbe39a4.mp3?hdnea=exp=1787252225~acl=/api/1/1/1/2/c/0/12c57d2b97516eb8c6edf1e91fbe39a4.mp3*~data=user_id=0,application_id=42~hmac=5fe487709681f97631a25af571706670b133e97dfb4ae8ea199df49d98483ac2",
+   "deezerUrl": "https://www.deezer.com/track/379625101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7497a86685ea407c59e41bba100f43ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpop",
+   "why": "related"
+  },
+  {
+   "title": "Iha miten vaa",
+   "artist": "Ares",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/9/0/b693c489094390ce58a3723f51359f3e.mp3?hdnea=exp=1787252225~acl=/api/1/1/b/6/9/0/b693c489094390ce58a3723f51359f3e.mp3*~data=user_id=0,application_id=42~hmac=862af093c60c1aeb4a37d79f5ecfc4e0944c2256c66b815e247c1e72c9081c62",
+   "deezerUrl": "https://www.deezer.com/track/3038133561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9f5fad9f06e25caaa3159fa1a8d0f97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishtrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Beyonce",
+   "artist": "Turisti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/d/0/f1d01a2f79a2020c108bd57f25570006.mp3?hdnea=exp=1787252225~acl=/api/1/1/f/1/d/0/f1d01a2f79a2020c108bd57f25570006.mp3*~data=user_id=0,application_id=42~hmac=4530a8e0dddf69e64d9e8861ea80f4f747d8667695d4f6801ea3d7ddd42126c2",
+   "deezerUrl": "https://www.deezer.com/track/3592098182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69fe28e7317de3b290cd910021bbcbd1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishtrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Liike on lääke",
+   "artist": "Turisti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/d/0/eada35fe75468944b15d66282896efc2.mp3?hdnea=exp=1787252225~acl=/api/1/1/e/a/d/0/eada35fe75468944b15d66282896efc2.mp3*~data=user_id=0,application_id=42~hmac=0fb9c864325f08c47ebeb43ae613dd7ba287f023452cb51db24db51f5f23f445",
+   "deezerUrl": "https://www.deezer.com/track/3293176301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b9a0a78cc0ccc641c2275cee76efb67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishtrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Koirakaveri",
+   "artist": "Heikki Kuula",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afef2dfa261f120b6d18a20dd7233d7d.mp3?hdnea=exp=1787252227~acl=/api/1/1/a/f/e/0/afef2dfa261f120b6d18a20dd7233d7d.mp3*~data=user_id=0,application_id=42~hmac=5c0ddcc8fdfb7878771e450a7e1b58b044117e55dc0dabadc569b1f7fa128792",
+   "deezerUrl": "https://www.deezer.com/track/66663341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0789ce8209ac2d9809572d3622efae9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lumi",
+   "artist": "Gasellit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/9/0/269dc5878c1eb3295e61ad9a6cfde30a.mp3?hdnea=exp=1787252227~acl=/api/1/1/2/6/9/0/269dc5878c1eb3295e61ad9a6cfde30a.mp3*~data=user_id=0,application_id=42~hmac=513389b5f79ed48f17046010c9dbd98bcb94dd0821a9da3ca833a49ce91b5840",
+   "deezerUrl": "https://www.deezer.com/track/571874022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b1f27b59f4652a724bc94db5b693b92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Elämä on tentti (feat. Iso-H)",
+   "artist": "Avain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/3/0/9633241bd6e7fcda893070bedbbecdc6.mp3?hdnea=exp=1787252227~acl=/api/1/1/9/6/3/0/9633241bd6e7fcda893070bedbbecdc6.mp3*~data=user_id=0,application_id=42~hmac=7c2f1e114f993ba06aa660454c458c8b2f7ca889c23fc58f8bc16739f8146888",
+   "deezerUrl": "https://www.deezer.com/track/3909767",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4183eb2ffc509310a85c127d25c716f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "En Tiiä Sun Nimee",
+   "artist": "Nikke Ankara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/b/0/14b9c31b60d52e656b0f47cf225b0fcc.mp3?hdnea=exp=1787252228~acl=/api/1/1/1/4/b/0/14b9c31b60d52e656b0f47cf225b0fcc.mp3*~data=user_id=0,application_id=42~hmac=5e37494af324712346d1d67296eaff05681dcae31d0eb8049bc1fd4d9da48af0",
+   "deezerUrl": "https://www.deezer.com/track/490403442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9007912169e03aa06963454e5f9ff800/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishdancepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tempo",
+   "artist": "BESS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/a/0/fdac9c5176349e2d8685d2928a91daa2.mp3?hdnea=exp=1787252228~acl=/api/1/1/f/d/a/0/fdac9c5176349e2d8685d2928a91daa2.mp3*~data=user_id=0,application_id=42~hmac=6a1a192bfaea75adc6c628701af070ffa754cb2063c5b2c0f583f2631ee3387b",
+   "deezerUrl": "https://www.deezer.com/track/810658042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e46b978fb7d4a864e953e46328837d46/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishdancepop",
+   "why": "related"
+  },
+  {
+   "title": "Kyynelii",
+   "artist": "Evelina",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/c/0/9ac1560989123fd337c0847615f50ddf.mp3?hdnea=exp=1787252229~acl=/api/1/1/9/a/c/0/9ac1560989123fd337c0847615f50ddf.mp3*~data=user_id=0,application_id=42~hmac=473672f30d85d6cbe2177df828e927351539eb5e036f33676c9c6debacebbb24",
+   "deezerUrl": "https://www.deezer.com/track/1607248292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f91d4db2a5bfede28c4cb9202b6c609d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishdancepop",
+   "why": "related"
+  },
+  {
+   "title": "Eles Sumiram",
+   "artist": "Clawdemir Jr",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/e/0/25eb27a2f5af8fbcb6bc2401e342b56b.mp3?hdnea=exp=1787252229~acl=/api/1/1/2/5/e/0/25eb27a2f5af8fbcb6bc2401e342b56b.mp3*~data=user_id=0,application_id=42~hmac=c92519d5cc211977cafa7bb0499e9c58e9749ff99d227b6da9d485327d636623",
+   "deezerUrl": "https://www.deezer.com/track/1190557712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73c35ef87a814808103168acaf8560dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirap",
+   "why": "search"
+  },
+  {
+   "title": "Suomipoika",
+   "artist": "Ressu Redford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/a/0/cea81f38055b917dbe47bfc71738e874.mp3?hdnea=exp=1787252229~acl=/api/1/1/c/e/a/0/cea81f38055b917dbe47bfc71738e874.mp3*~data=user_id=0,application_id=42~hmac=4a2057894eea3e879ed90ff792922afacd003d52ea446c51e5e5ae810bc30808",
+   "deezerUrl": "https://www.deezer.com/track/76778358",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e89c0d9320901955b4d044170cda0e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirap",
+   "why": "search"
+  },
+  {
+   "title": "Taru on totta",
+   "artist": "Ismo Alanko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/c/0/ccc832fecb3f6cd17f15749f4393c100.mp3?hdnea=exp=1787252230~acl=/api/1/1/c/c/c/0/ccc832fecb3f6cd17f15749f4393c100.mp3*~data=user_id=0,application_id=42~hmac=f18f036f3756a6a5ee516b89481e2cffa9b6bd675f9553e0227a387cff392761",
+   "deezerUrl": "https://www.deezer.com/track/4070919561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ec3ad38c226b9134a566a8ebfd63dff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Peilikuva (Live)",
+   "artist": "Ismo Alanko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/7/0/d079a652d8e02e84aa81406217ce4641.mp3?hdnea=exp=1787252230~acl=/api/1/1/d/0/7/0/d079a652d8e02e84aa81406217ce4641.mp3*~data=user_id=0,application_id=42~hmac=27801bb53e51bf988e754ebf60184b1de3e6730b869d2841ffe86daa8a1ad44a",
+   "deezerUrl": "https://www.deezer.com/track/395822122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef04a4f66106bb91c5c04fda6a188d6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hullu rakkauden morsian",
+   "artist": "Litku Klemetti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/b/0/71b949e0cc6155e9d47dfa2d353d283a.mp3?hdnea=exp=1787252232~acl=/api/1/1/7/1/b/0/71b949e0cc6155e9d47dfa2d353d283a.mp3*~data=user_id=0,application_id=42~hmac=86da005458a818ef2afbd5d8e1536b44a29880bcf468513351e90b73c29c1099",
+   "deezerUrl": "https://www.deezer.com/track/2545885562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfdbe8a5c17fd5d447c013b5d1892ee1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laulajalauluntekija",
+   "why": "related"
+  },
+  {
+   "title": "Ennätyshelteet",
+   "artist": "Lyyti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/3/0/b43041e675ab8b366ea00db803a13e47.mp3?hdnea=exp=1787252231~acl=/api/1/1/b/4/3/0/b43041e675ab8b366ea00db803a13e47.mp3*~data=user_id=0,application_id=42~hmac=4b31d6397730a88a6ec2a0acf6c9c37d8c598a28fb3ce2eb8b855c4a233651d8",
+   "deezerUrl": "https://www.deezer.com/track/1775827497",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5adca1b3345ae4b10df9adfed69ea022/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laulajalauluntekija",
+   "why": "related"
+  },
+  {
+   "title": "Finish What You Started",
+   "artist": "The Soul Snatchers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/9/0/6f9473f291908cd0b02d84cf4c8c8e18.mp3?hdnea=exp=1787252233~acl=/api/1/1/6/f/9/0/6f9473f291908cd0b02d84cf4c8c8e18.mp3*~data=user_id=0,application_id=42~hmac=62b3cffa2e91503f2defb50ba6507af2df92079453e8e3129d7f96fa0aa4fee3",
+   "deezerUrl": "https://www.deezer.com/track/619263272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57ad585f83c36231906cf519866c918c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishsoul",
+   "why": "search"
+  },
+  {
+   "title": "Désormais",
+   "artist": "Ben L'Oncle Soul",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/b/0/40b5bc77ef7cd4461e7de3d963b74e8a.mp3?hdnea=exp=1787252233~acl=/api/1/1/4/0/b/0/40b5bc77ef7cd4461e7de3d963b74e8a.mp3*~data=user_id=0,application_id=42~hmac=5fa748d575af05804999c62dbcc306e71552aee370ab0404fc0b06db9a6138f7",
+   "deezerUrl": "https://www.deezer.com/track/1761323767",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8537418f9467002ceaf10426ab81b65c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishsoul",
+   "why": "search"
+  }
+ ]
+}

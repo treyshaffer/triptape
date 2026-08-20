@@ -1,0 +1,186 @@
+{
+ "citySlug": "brooklyn",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Wretched Wisdom",
+   "artist": "Krallice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/3/0/7b3314b5ee4be5417c73ec8b4851d434.mp3?hdnea=exp=1787253038~acl=/api/1/1/7/b/3/0/7b3314b5ee4be5417c73ec8b4851d434.mp3*~data=user_id=0,application_id=42~hmac=6a502c3bb21c2cfd5a9ec130d76c79f9fff022f648fe5acf84ca60ed8e7adac8",
+   "deezerUrl": "https://www.deezer.com/track/130842796",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/285480333a2a1f8ef62bf9693c3f0451/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "IIIIIIIII",
+   "artist": "Krallice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/9/0/fb9252efa4ddaf2f87fea07ab5fe89f4.mp3?hdnea=exp=1787253038~acl=/api/1/1/f/b/9/0/fb9252efa4ddaf2f87fea07ab5fe89f4.mp3*~data=user_id=0,application_id=42~hmac=0d4b4e872b9af47282a5119d93b44bf6c80280ccf9513a85695ff5afcf6f0a32",
+   "deezerUrl": "https://www.deezer.com/track/73423675",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e393a50f61bb9c5511eff348117ffc8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "pi¶ipi¶ipi¶i alëca",
+   "artist": "Trhä",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/7/0/757c4ab6cbab2510eb31d97e17f79656.mp3?hdnea=exp=1787253039~acl=/api/1/1/7/5/7/0/757c4ab6cbab2510eb31d97e17f79656.mp3*~data=user_id=0,application_id=42~hmac=5c722e31f21ad26726b0ffd463df2dca49c5dc86564472897ec6bec3581d98de",
+   "deezerUrl": "https://www.deezer.com/track/3437373071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eedafedf3d06c059dd04553feae982af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "related"
+  },
+  {
+   "title": "Kaiserjägerlied",
+   "artist": "Minenwerfer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/b/0/90bc5f36b4e0f7756c3bfb96276b9f60.mp3?hdnea=exp=1787253039~acl=/api/1/1/9/0/b/0/90bc5f36b4e0f7756c3bfb96276b9f60.mp3*~data=user_id=0,application_id=42~hmac=527272861cb9de99a903a8b2fa080d94c126a4e2649793967e15105e72b86d54",
+   "deezerUrl": "https://www.deezer.com/track/1484782592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9bc1e067128cfaa49c4b57b120f6b5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "related"
+  },
+  {
+   "title": "Dragging the Dead Through Mountain Passes",
+   "artist": "Minenwerfer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/6/0/da6e9b66a35c9cff20699a8613b5d064.mp3?hdnea=exp=1787253039~acl=/api/1/1/d/a/6/0/da6e9b66a35c9cff20699a8613b5d064.mp3*~data=user_id=0,application_id=42~hmac=189f5520220e65c09a35f2e25117930d520b7bd27bdfba5a15294c511dabe603",
+   "deezerUrl": "https://www.deezer.com/track/1484782572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9bc1e067128cfaa49c4b57b120f6b5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "related"
+  },
+  {
+   "title": "halëlhër",
+   "artist": "Trhä",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/e/0/40e0fda160770531397d83d6c193ede9.mp3?hdnea=exp=1787253039~acl=/api/1/1/4/0/e/0/40e0fda160770531397d83d6c193ede9.mp3*~data=user_id=0,application_id=42~hmac=ced87405108600d04e72761fd8b0f43c70b2fb1e83058e869c0f60a5ee541fb1",
+   "deezerUrl": "https://www.deezer.com/track/2151732337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/529ed79b87b56ba2742cd6fb5ab5f36f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "related"
+  },
+  {
+   "title": "Nice to Meat You",
+   "artist": "Banane Metalik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/f/0/70fc56be0bc91e2686d9e9f1703e301d.mp3?hdnea=exp=1787253039~acl=/api/1/1/7/0/f/0/70fc56be0bc91e2686d9e9f1703e301d.mp3*~data=user_id=0,application_id=42~hmac=213c7ca6b660adc7c9c10a1b18e9cf21eb952521ece8fcad08c05d294e3cc973",
+   "deezerUrl": "https://www.deezer.com/track/3761163",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb12dbd12655fbd586ecd55698a3a811/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "search"
+  },
+  {
+   "title": "Ny Metal",
+   "artist": "Irate (NYC)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/d/0/7edbbaa2e9d43a3504e7129f7a463ecd.mp3?hdnea=exp=1787253039~acl=/api/1/1/7/e/d/0/7edbbaa2e9d43a3504e7129f7a463ecd.mp3*~data=user_id=0,application_id=42~hmac=5b798650ab03019671ca7388b469f7f4bd8acb85ee969b5eb0a35705de1dcb91",
+   "deezerUrl": "https://www.deezer.com/track/78277443",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95ec63efd6ab50b4f2c87d0e0b2ea310/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "search"
+  },
+  {
+   "title": "Werewolf",
+   "artist": "Skybox",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/d/0/cbd26c529595ac2d4c065dc1bfee99bb.mp3?hdnea=exp=1787253039~acl=/api/1/1/c/b/d/0/cbd26c529595ac2d4c065dc1bfee99bb.mp3*~data=user_id=0,application_id=42~hmac=7c2ab005809cdd872daf256cad9a2b04c970d7dcdb678da9ed4f81c7e24abce2",
+   "deezerUrl": "https://www.deezer.com/track/8572520",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cba5866945b4c8488a6753cac2946aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Various Kitchen Utensils",
+   "artist": "Skybox",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/d/0/02d5d05caafe6369770615ab5d22b390.mp3?hdnea=exp=1787253039~acl=/api/1/1/0/2/d/0/02d5d05caafe6369770615ab5d22b390.mp3*~data=user_id=0,application_id=42~hmac=7145c143c9e33fdd3053d5bf557f45b375139cbea1c31eb312afc37bf01e8798",
+   "deezerUrl": "https://www.deezer.com/track/8572512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cba5866945b4c8488a6753cac2946aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sceptic Heart",
+   "artist": "Black Red Gold",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/5/0/4b5e6929f88ad6144e23496dbb4a711b.mp3?hdnea=exp=1787253040~acl=/api/1/1/4/b/5/0/4b5e6929f88ad6144e23496dbb4a711b.mp3*~data=user_id=0,application_id=42~hmac=3ee245f492f71bd99f147d3f957ecae745f65f7450a9f340bf64059ff16c123e",
+   "deezerUrl": "https://www.deezer.com/track/1239435412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc965049a2e76910b3a7fffee0aa30d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "search"
+  },
+  {
+   "title": "Mythical Cowboys",
+   "artist": "Dead Pioneers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/9/0/d891b7629241bb24882862ae5ed44792.mp3?hdnea=exp=1787253040~acl=/api/1/1/d/8/9/0/d891b7629241bb24882862ae5ed44792.mp3*~data=user_id=0,application_id=42~hmac=00659dcd9562e9fa41b67a17b90c383250b5ac695d0791bbd904070df6f0db47",
+   "deezerUrl": "https://www.deezer.com/track/3135814371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65a18616e213f16a8f29107918b36837/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "search"
+  },
+  {
+   "title": "The Worst Among Us",
+   "artist": "Dead Pioneers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/5/0/bc5f0194dbd54c0402b983452043e9bb.mp3?hdnea=exp=1787253040~acl=/api/1/1/b/c/5/0/bc5f0194dbd54c0402b983452043e9bb.mp3*~data=user_id=0,application_id=42~hmac=64afee4d55c384120b113e6e74e200adcf7708966afc998990c781701aed7edd",
+   "deezerUrl": "https://www.deezer.com/track/3913411551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65afb2c2338eb2f3e78c74a6cbcf85cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "search"
+  },
+  {
+   "title": "Down on Your Knees",
+   "artist": "The Popguns",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/c/0/91c6acb9a69bb30dfd211e2e67064148.mp3?hdnea=exp=1787253040~acl=/api/1/1/9/1/c/0/91c6acb9a69bb30dfd211e2e67064148.mp3*~data=user_id=0,application_id=42~hmac=8ca45154a298773aeb9695266782196b33d3303699ed577dc3134db7a98075a2",
+   "deezerUrl": "https://www.deezer.com/track/3627062512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83a7f13b81cb9afbd2d03558deff9330/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepindiepop",
+   "why": "search"
+  },
+  {
+   "title": "Healthy Moon",
+   "artist": "DIIV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/d/0/d7dc997fda36aec7d47efb85738c5fe9.mp3?hdnea=exp=1787252142~acl=/api/1/1/d/7/d/0/d7dc997fda36aec7d47efb85738c5fe9.mp3*~data=user_id=0,application_id=42~hmac=65f2efa28eb4fe7b77d8ef0e1f01707d78a97deb947ab8a9cc1e5ed5f25753ef",
+   "deezerUrl": "https://www.deezer.com/track/4157732512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bcbb4b54551bcf4f2e5ebd0602d3d59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "When You Sleep (Live at the Murmrr Theatre)",
+   "artist": "DIIV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/2/0/b82f5af1cefa0b3f6496366c819d8a1e.mp3?hdnea=exp=1787252142~acl=/api/1/1/b/8/2/0/b82f5af1cefa0b3f6496366c819d8a1e.mp3*~data=user_id=0,application_id=42~hmac=1840d53814a6c343ccc73db1b84c787f8e17e044ca0b350b3a892ff0e32bb45d",
+   "deezerUrl": "https://www.deezer.com/track/4157701532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1bd76d6b98963b2ef082b37be3e482e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Wanted You to Feel the Same",
+   "artist": "The Radio Dept.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/4/0/ad4ba68716d5e1779e7c08a3ee5487d6.mp3?hdnea=exp=1787252143~acl=/api/1/1/a/d/4/0/ad4ba68716d5e1779e7c08a3ee5487d6.mp3*~data=user_id=0,application_id=42~hmac=895694a715cce0c2b3bae4e9807eec7c0adcac82f9e73915062ef76681266b73",
+   "deezerUrl": "https://www.deezer.com/track/1883205827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62157e7824e6203a745f461bf143221f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "related"
+  },
+  {
+   "title": "Sleeping in",
+   "artist": "The Radio Dept.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/6/0/446933ab9210a368a5de940b7e9ad0a2.mp3?hdnea=exp=1787252143~acl=/api/1/1/4/4/6/0/446933ab9210a368a5de940b7e9ad0a2.mp3*~data=user_id=0,application_id=42~hmac=cb1563ad4b0690ffc92b54fac208c07a132d9bbb7602e20a5aa0d5484d08a0cd",
+   "deezerUrl": "https://www.deezer.com/track/1883205887",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62157e7824e6203a745f461bf143221f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "related"
+  },
+  {
+   "title": "Machine Gun",
+   "artist": "Slowdive",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/1/0/57197d3f840e0ddc3fc2fd8859fbbd1a.mp3?hdnea=exp=1787252143~acl=/api/1/1/5/7/1/0/57197d3f840e0ddc3fc2fd8859fbbd1a.mp3*~data=user_id=0,application_id=42~hmac=260a047348658857c750bbc910fa81b33d8765b66ea6b9fdf4a2460e41c4e589",
+   "deezerUrl": "https://www.deezer.com/track/7599570",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd7f0cc0ef7bf616439b83341c5a80f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "related"
+  },
+  {
+   "title": "Zdrajca metalu",
+   "artist": "Nocny Kochanek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/e/0/fde044b36d0850e0d394027d5b021f04.mp3?hdnea=exp=1787253039~acl=/api/1/1/f/d/e/0/fde044b36d0850e0d394027d5b021f04.mp3*~data=user_id=0,application_id=42~hmac=c4e10e235be87de3523b9c59a07a564b440b0ce1142332c17658d07127e144b6",
+   "deezerUrl": "https://www.deezer.com/track/139145915",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad003eadda4cbf1ca20ba1673d49c6bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycmetal",
+   "why": "search"
+  }
+ ]
+}

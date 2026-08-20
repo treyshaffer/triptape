@@ -1,0 +1,78 @@
+{
+ "citySlug": "springfield",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "My Kink Is Karma",
+   "artist": "Chappell Roan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/a/0/dda0dcab081ae6fbf8ff3c42ac2d2ec5.mp3?hdnea=exp=1787253218~acl=/api/1/1/d/d/a/0/dda0dcab081ae6fbf8ff3c42ac2d2ec5.mp3*~data=user_id=0,application_id=42~hmac=eb9b18fa8603a21e6d1c49e643ebf8cbb2d856b15b00ea0830b575234e37c3fa",
+   "deezerUrl": "https://www.deezer.com/track/2454854805",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71486ce8b24f612c4887efa0f79a9f66/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Casual",
+   "artist": "Chappell Roan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/3/0/303db397f8e40d5762750712ca340127.mp3?hdnea=exp=1787253218~acl=/api/1/1/3/0/3/0/303db397f8e40d5762750712ca340127.mp3*~data=user_id=0,application_id=42~hmac=4b1e8b3fab833988b79efe49fc7516becd83a1fbc67736a55f56786ca7428f08",
+   "deezerUrl": "https://www.deezer.com/track/2454854775",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71486ce8b24f612c4887efa0f79a9f66/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Serotonin",
+   "artist": "girl in red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/d/0/52de456b772ca214f91d1cc56740eb4b.mp3?hdnea=exp=1787253219~acl=/api/1/1/5/2/d/0/52de456b772ca214f91d1cc56740eb4b.mp3*~data=user_id=0,application_id=42~hmac=c1c1033f947a17f2a8c813853fb5b1623ca1d17d993cc4de9a280ca7b1106a78",
+   "deezerUrl": "https://www.deezer.com/track/1875541047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aff96cdfd707738e129ffe6249dba209/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  },
+  {
+   "title": "bad idea!",
+   "artist": "girl in red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/6/0/416ee852420d6ede93666c76cf475c99.mp3?hdnea=exp=1787253219~acl=/api/1/1/4/1/6/0/416ee852420d6ede93666c76cf475c99.mp3*~data=user_id=0,application_id=42~hmac=e74b8eea8629f62487cb264b16db3faca7f762f1130437c2e7f932c1b3e4d90c",
+   "deezerUrl": "https://www.deezer.com/track/1898878067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7da1589e31f64327ef05fd10f20bd29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  },
+  {
+   "title": "Maniac",
+   "artist": "Conan Gray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/9/0/e69b8b86ef445d264db281e615d518fe.mp3?hdnea=exp=1787253219~acl=/api/1/1/e/6/9/0/e69b8b86ef445d264db281e615d518fe.mp3*~data=user_id=0,application_id=42~hmac=af63e637d7aec48c0b33190b1b00c6795f34b6642c570e99bc5d5d6634a7f423",
+   "deezerUrl": "https://www.deezer.com/track/903771372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a5209aec8e37012eb07eb6ef01fa7e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  },
+  {
+   "title": "Heather",
+   "artist": "Conan Gray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/c/0/b5cfb18a3e62693393c84e7d30ffc028.mp3?hdnea=exp=1787253219~acl=/api/1/1/b/5/c/0/b5cfb18a3e62693393c84e7d30ffc028.mp3*~data=user_id=0,application_id=42~hmac=80c9f2580445aa4065fbefbe3c454f871f9a0c080bd8fb1133825eae8fbe6360",
+   "deezerUrl": "https://www.deezer.com/track/903771442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a5209aec8e37012eb07eb6ef01fa7e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  },
+  {
+   "title": "honeybee",
+   "artist": "Olivia Rodrigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/0/0/d505762de4d01cac622b7b60f88faa4e.mp3?hdnea=exp=1787253219~acl=/api/1/1/d/5/0/0/d505762de4d01cac622b7b60f88faa4e.mp3*~data=user_id=0,application_id=42~hmac=2caa6763ab0953c05f0adcde9ae8cfcd652bdeb053da969a823c997e5f69bad0",
+   "deezerUrl": "https://www.deezer.com/track/4078104901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  },
+  {
+   "title": "drop dead",
+   "artist": "Olivia Rodrigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/c/0/9bce6e5f8476769b3dbee336d0bc784e.mp3?hdnea=exp=1787253219~acl=/api/1/1/9/b/c/0/9bce6e5f8476769b3dbee336d0bc784e.mp3*~data=user_id=0,application_id=42~hmac=152b8ef60a31cf7153931a79c879a730f6cd45e168021924e4c668b9abed38fa",
+   "deezerUrl": "https://www.deezer.com/track/4078104861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "springfieldmoindie",
+   "why": "related"
+  }
+ ]
+}

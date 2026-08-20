@@ -1,0 +1,87 @@
+{
+ "citySlug": "omaha",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Clairaudients (Kill or Be Killed)",
+   "artist": "Bright Eyes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/9/0/719314c5f4dd731ebededa65e568d63a.mp3?hdnea=exp=1787253114~acl=/api/1/1/7/1/9/0/719314c5f4dd731ebededa65e568d63a.mp3*~data=user_id=0,application_id=42~hmac=90200ee935921fe99aaf0d30a334f4b7da199ddd102646a14c3837d99e59c26b",
+   "deezerUrl": "https://www.deezer.com/track/1357792822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2e531b34e2b1f7eaa6a4bcdef538523/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lover I Don't Have to Love",
+   "artist": "Bright Eyes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/6/0/af6709e0516863251435ff8bca10be33.mp3?hdnea=exp=1787253114~acl=/api/1/1/a/f/6/0/af6709e0516863251435ff8bca10be33.mp3*~data=user_id=0,application_id=42~hmac=e667116dcfe88719ad5a1a98c1b5f80be67599f9a5d02010c043a0a62ea1061f",
+   "deezerUrl": "https://www.deezer.com/track/1357767712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fed05f13d0a90eaee9789c5af0cd903/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Devil's Spoke",
+   "artist": "Laura Marling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/7/0/527ede35f7058cb72b863e0bb3f06822.mp3?hdnea=exp=1787253114~acl=/api/1/1/5/2/7/0/527ede35f7058cb72b863e0bb3f06822.mp3*~data=user_id=0,application_id=42~hmac=501b2f8de8f850487835a5d00f58d07bdb80a74097d1c20308327cf3ee2b9c1e",
+   "deezerUrl": "https://www.deezer.com/track/5522764",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02926b843f93d3026718df75a84bb51d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  },
+  {
+   "title": "Your Only Doll (Dora)",
+   "artist": "Laura Marling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/0/0/9c0bd8993fc572dcb312a8ad29c4a76c.mp3?hdnea=exp=1787253114~acl=/api/1/1/9/c/0/0/9c0bd8993fc572dcb312a8ad29c4a76c.mp3*~data=user_id=0,application_id=42~hmac=fc4e675e835031c3b931774c18ed2796890ea2aa81169315feebd6650ba12a2d",
+   "deezerUrl": "https://www.deezer.com/track/3356833",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c64f31a430dbfe36913866519126690/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  },
+  {
+   "title": "Happier (Indiefeels Remix)",
+   "artist": "Omar Rudberg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/0/0/fe00e6e9e9a041247d301ddc98d34ba7.mp3?hdnea=exp=1787253115~acl=/api/1/1/f/e/0/0/fe00e6e9e9a041247d301ddc98d34ba7.mp3*~data=user_id=0,application_id=42~hmac=b4e4777165de037163a49a550fd78c791c05b3182fa1428114648844e5d96a16",
+   "deezerUrl": "https://www.deezer.com/track/3571802451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04c247a4ef94bbc67cfb69a6a94beec1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "search"
+  },
+  {
+   "title": "Hypochondriac",
+   "artist": "Fenne Lily",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/1/0/9f1b6a40a5669751bc8795a1fb1c96fe.mp3?hdnea=exp=1787252194~acl=/api/1/1/9/f/1/0/9f1b6a40a5669751bc8795a1fb1c96fe.mp3*~data=user_id=0,application_id=42~hmac=a3779b152285bc05f7d686889ee1783faac67d4543c4e58e6f6d93a441d0fb97",
+   "deezerUrl": "https://www.deezer.com/track/876346182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44c0a9d88be84de34ea4731d04cb1d26/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  },
+  {
+   "title": "Seventeen",
+   "artist": "Sharon Van Etten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/2/0/072c497839347e0ee8958122af4624c6.mp3?hdnea=exp=1787252955~acl=/api/1/1/0/7/2/0/072c497839347e0ee8958122af4624c6.mp3*~data=user_id=0,application_id=42~hmac=72477b5278da2fd22462461368e63cdd85c3f0aedbf9dd5d4f8445f944ee63ae",
+   "deezerUrl": "https://www.deezer.com/track/603343372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36c31d3fb48ae8eb169924925c53ed99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  },
+  {
+   "title": "Every Time the Sun Comes Up",
+   "artist": "Sharon Van Etten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/a/0/96af509b57ddc1434f4de79d43b6a3ee.mp3?hdnea=exp=1787252955~acl=/api/1/1/9/6/a/0/96af509b57ddc1434f4de79d43b6a3ee.mp3*~data=user_id=0,application_id=42~hmac=5a76cca518030d1881ed8bc1379ba72f902c9a3a264a2f67bd09d3e6d7062a57",
+   "deezerUrl": "https://www.deezer.com/track/78240216",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b67de2d74bc0d16ebea93f33633b36ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  },
+  {
+   "title": "Lights Light Up",
+   "artist": "Fenne Lily",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/1/0/c914523cc6f293471f3fea6eb8e68d7b.mp3?hdnea=exp=1787252194~acl=/api/1/1/c/9/1/0/c914523cc6f293471f3fea6eb8e68d7b.mp3*~data=user_id=0,application_id=42~hmac=4e333a6ef0761744fd655e09eb9f380ccead92be88a74cfd640e0ef975ca2632",
+   "deezerUrl": "https://www.deezer.com/track/2465376205",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88f81a5e9d1ed8385e6fd5788c31ba36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "omahaindie",
+   "why": "related"
+  }
+ ]
+}

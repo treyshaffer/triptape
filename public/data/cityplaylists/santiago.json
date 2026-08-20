@@ -1,0 +1,186 @@
+{
+ "citySlug": "santiago",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Apasionados",
+   "artist": "Garras de Amor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/a/0/10a6828483c1159b0be16b9e45c81752.mp3?hdnea=exp=1787252417~acl=/api/1/1/1/0/a/0/10a6828483c1159b0be16b9e45c81752.mp3*~data=user_id=0,application_id=42~hmac=821b67daaf6861d2b14e4ed3aaa436d5ff929c959e7e6d24087eac5b2da59a42",
+   "deezerUrl": "https://www.deezer.com/track/67738300",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/048a51fe05d29338fde265ddb5ccda84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiachilena",
+   "why": "exemplar"
+  },
+  {
+   "title": "Condéname",
+   "artist": "Garras de Amor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/9/0/159a47d7296078b6915caaad5aa9eac5.mp3?hdnea=exp=1787252417~acl=/api/1/1/1/5/9/0/159a47d7296078b6915caaad5aa9eac5.mp3*~data=user_id=0,application_id=42~hmac=57b5c86e8b337c9674ee583faede18d6c27a45feef1b09417793c6fcff5dc333",
+   "deezerUrl": "https://www.deezer.com/track/67738296",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/048a51fe05d29338fde265ddb5ccda84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiachilena",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ámame",
+   "artist": "Amerika'n Sound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/c/0/01cd87fb38c7fd5abedd70b55d185089.mp3?hdnea=exp=1787252417~acl=/api/1/1/0/1/c/0/01cd87fb38c7fd5abedd70b55d185089.mp3*~data=user_id=0,application_id=42~hmac=2c7df5bc373b5544a7bc7e0f30ad75ef805a2cb1c214b2bcf6e29da89e25aebe",
+   "deezerUrl": "https://www.deezer.com/track/3833882821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f77fec3d2507b47dd176ccc4a5ee530b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiachilena",
+   "why": "related"
+  },
+  {
+   "title": "De Paso",
+   "artist": "Matiah Chinaski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/e/0/0ae03fa6e2aacbd990281b83ebd421d0.mp3?hdnea=exp=1787252418~acl=/api/1/1/0/a/e/0/0ae03fa6e2aacbd990281b83ebd421d0.mp3*~data=user_id=0,application_id=42~hmac=7e9142a4bbcdb9ed24c7524ffe1636258ce73f6de69c1202f39842235db7c451",
+   "deezerUrl": "https://www.deezer.com/track/1277044192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40e638b2ce085aeadf4ed864f1c11ef0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapchileno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Déjalos",
+   "artist": "Matiah Chinaski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/4/0/6947bd81b7eb7e6689f15a38a4ad8823.mp3?hdnea=exp=1787252418~acl=/api/1/1/6/9/4/0/6947bd81b7eb7e6689f15a38a4ad8823.mp3*~data=user_id=0,application_id=42~hmac=45d072d58c530c2b651f5e2ef343fa5c399cca81a2a1e4cbe51995a9bb277900",
+   "deezerUrl": "https://www.deezer.com/track/1277044262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40e638b2ce085aeadf4ed864f1c11ef0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapchileno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ramona Pineda",
+   "artist": "Chalino Sanchez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/5/0/ca5571fc6269ed3e16725508cf177ba3.mp3?hdnea=exp=1787252418~acl=/api/1/1/c/a/5/0/ca5571fc6269ed3e16725508cf177ba3.mp3*~data=user_id=0,application_id=42~hmac=52854154f0cb7dab688460be2aa1d5bbc25d3aec839cb9ad91551bc0aee28398",
+   "deezerUrl": "https://www.deezer.com/track/2566114862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23572875fa93b4f549ac52b7009efda6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapchileno",
+   "why": "search"
+  },
+  {
+   "title": "Avatal24K",
+   "artist": "Carlitos Junior",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/6/0/996ca48532d70dcc88ffb17fd168bd0e.mp3?hdnea=exp=1787252419~acl=/api/1/1/9/9/6/0/996ca48532d70dcc88ffb17fd168bd0e.mp3*~data=user_id=0,application_id=42~hmac=898b9ba8a0209dcc69f66979e1bcd9768d714c202d57b7a1607ca300f92965da",
+   "deezerUrl": "https://www.deezer.com/track/1607334252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e84c871fef7f743a3f99c6c3b924898a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaetonchileno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Me Miran Feo",
+   "artist": "Carlitos Junior",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/a/0/54aa96c31b03450e98de9561fd5231b5.mp3?hdnea=exp=1787252419~acl=/api/1/1/5/4/a/0/54aa96c31b03450e98de9561fd5231b5.mp3*~data=user_id=0,application_id=42~hmac=adf14c2070a178139d191916dc75ff13c041321bf750774e541e266af4e7cbca",
+   "deezerUrl": "https://www.deezer.com/track/1607314492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0401ed6f1b22cc7b232b4bd3b7bb4f2e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaetonchileno",
+   "why": "exemplar"
+  },
+  {
+   "title": "AuRA PERRe0",
+   "artist": "Pailita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/0/0/5d050da8a5db229abc6554ead323d4e7.mp3?hdnea=exp=1787252419~acl=/api/1/1/5/d/0/0/5d050da8a5db229abc6554ead323d4e7.mp3*~data=user_id=0,application_id=42~hmac=ee16dc86730b4c1327207f1b87dcb521c4b5a64b4e4ccfc9b6ee6c9dafb3b9e7",
+   "deezerUrl": "https://www.deezer.com/track/4205682132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/747178fd392b72de734a09439940dc84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaetonchileno",
+   "why": "related"
+  },
+  {
+   "title": "Arriba",
+   "artist": "Chini and The Technicians",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/4/0/b946c3209fcede4f3354a1ac86eba459.mp3?hdnea=exp=1787252420~acl=/api/1/1/b/9/4/0/b946c3209fcede4f3354a1ac86eba459.mp3*~data=user_id=0,application_id=42~hmac=01860e57ae6dc2b31c6ec1d12f2fae44a629f172b4fdc3eaa51abe99e56aca93",
+   "deezerUrl": "https://www.deezer.com/track/3252661891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93f204970ff2672752226b8e970fd253/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cita a Ciegas",
+   "artist": "Chini and The Technicians",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/c/0/bccd5b3267410f82cd503c66a9d94377.mp3?hdnea=exp=1787252420~acl=/api/1/1/b/c/c/0/bccd5b3267410f82cd503c66a9d94377.mp3*~data=user_id=0,application_id=42~hmac=8548fa5d6be17afd65e11f90334208b501ab181a0d5b72eb0baabc25e6734292",
+   "deezerUrl": "https://www.deezer.com/track/3252660481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47e259c3e9785ede30a5a88bd7264b47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Indio Enamorado",
+   "artist": "Banda Nk la Reyna de las Chilenas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/9/0/bb91a460fedcb1989770d6fb8cbc8f81.mp3?hdnea=exp=1787252420~acl=/api/1/1/b/b/9/0/bb91a460fedcb1989770d6fb8cbc8f81.mp3*~data=user_id=0,application_id=42~hmac=44767455ee7c6a50942dd80654104a3e827c09e2268fc46522a95b1e32a5155a",
+   "deezerUrl": "https://www.deezer.com/track/1193841882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91581ba26e4e49f433b6d6ef8b8292e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanindie",
+   "why": "search"
+  },
+  {
+   "title": "Humedad",
+   "artist": "Javiera & Los Imposibles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/a/0/e6acc1e33b6b8ece7f32fea50ab223b3.mp3?hdnea=exp=1787252420~acl=/api/1/1/e/6/a/0/e6acc1e33b6b8ece7f32fea50ab223b3.mp3*~data=user_id=0,application_id=42~hmac=c3b0b3fd07fa48fd060400e88f94499f99b226eac8c14294e99e1b018fbf45dc",
+   "deezerUrl": "https://www.deezer.com/track/3224894331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/704ea6e088e54fadd6f6123e8e73699a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Poder del Mar (Album Version)",
+   "artist": "Javiera & Los Imposibles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/f/0/08f7a15f62f0074f3bed047e2b5adf40.mp3?hdnea=exp=1787252420~acl=/api/1/1/0/8/f/0/08f7a15f62f0074f3bed047e2b5adf40.mp3*~data=user_id=0,application_id=42~hmac=479bfe8ce22b2dfaba4e71bd13e80ee9d758f698fc60307ceb0b33790f3d4441",
+   "deezerUrl": "https://www.deezer.com/track/67163978",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be65ac028729a8c7c040a60390649b1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tropezar Al Andar",
+   "artist": "Lucybell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/0/0/d605113eaee601e40244a8732f3de5fd.mp3?hdnea=exp=1787252421~acl=/api/1/1/d/6/0/0/d605113eaee601e40244a8732f3de5fd.mp3*~data=user_id=0,application_id=42~hmac=b2ccf26da986f0e74b66f135404402b3cb51cb1e8034a6a64b081d6fc24e288e",
+   "deezerUrl": "https://www.deezer.com/track/2337134465",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d975eadb3b2673ae3d65eeeaf6bfaa9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanrock",
+   "why": "related"
+  },
+  {
+   "title": "Proud To Be Dead",
+   "artist": "Defleshed",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/2/0/5f2b665b4da85fe249186ff2ab274f0f.mp3?hdnea=exp=1787252424~acl=/api/1/1/5/f/2/0/5f2b665b4da85fe249186ff2ab274f0f.mp3*~data=user_id=0,application_id=42~hmac=a8d61223f6b97dda77cf70f1bd5d1f6b6de1bd8e8e42a89a58a1572f4d3ae399",
+   "deezerUrl": "https://www.deezer.com/track/2952075491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f115f5513086520affb0becd326ce5ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanmetal",
+   "why": "related"
+  },
+  {
+   "title": "Bent out of Shape",
+   "artist": "Defleshed",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/f/0/41fcf175e061822d38b36a1d6f5a67b2.mp3?hdnea=exp=1787252424~acl=/api/1/1/4/1/f/0/41fcf175e061822d38b36a1d6f5a67b2.mp3*~data=user_id=0,application_id=42~hmac=da02ac4958e39163912e17ba8115cfddea21580f60604b50dc58a583167d00d5",
+   "deezerUrl": "https://www.deezer.com/track/1877832547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ef40d1875368318054e60a3e45bfd99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanmetal",
+   "why": "related"
+  },
+  {
+   "title": "Redemption",
+   "artist": "Introtyl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/1/0/2817e41a364c0c098a172c5fdf6d9570.mp3?hdnea=exp=1787252424~acl=/api/1/1/2/8/1/0/2817e41a364c0c098a172c5fdf6d9570.mp3*~data=user_id=0,application_id=42~hmac=50e137338d43d2e31f945ba1f7f637d520d1326a09e5728ce16239e5f5ddadd7",
+   "deezerUrl": "https://www.deezer.com/track/1645183342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37d7c1d4908c35f05c60ded23e67ffdb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chileanmetal",
+   "why": "related"
+  },
+  {
+   "title": "Planet Caravan",
+   "artist": "Machuca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/b/0/8eb97b2c2ea1d1e4abee197d92d3d351.mp3?hdnea=exp=1787252425~acl=/api/1/1/8/e/b/0/8eb97b2c2ea1d1e4abee197d92d3d351.mp3*~data=user_id=0,application_id=42~hmac=794783d5853463d5a2d22e0263662078e9f00aee17ddd7760c83f16f1db7a786",
+   "deezerUrl": "https://www.deezer.com/track/108403174",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f37de0fbef440131c8ed7b550b0b49e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punkchileno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Papi ¿Dónde Está El Funk?",
+   "artist": "Los Tetas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/c/0/acc46b95fbc61de648396fb462c510ba.mp3?hdnea=exp=1787252425~acl=/api/1/1/a/c/c/0/acc46b95fbc61de648396fb462c510ba.mp3*~data=user_id=0,application_id=42~hmac=e7532109df554b0d8546428cafa1db267d54f6b330c5a44a754ba080508dcd1f",
+   "deezerUrl": "https://www.deezer.com/track/978370012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c6d51a42242ae0b51bac89b79082241/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punkchileno",
+   "why": "related"
+  }
+ ]
+}

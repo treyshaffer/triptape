@@ -1,0 +1,24 @@
+{
+ "citySlug": "dresden",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Mandy Goes to Med School",
+   "artist": "The Dresden Dolls",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/3/0/82378b0fcdd0f360a39abe065ce1953c.mp3?hdnea=exp=1787253173~acl=/api/1/1/8/2/3/0/82378b0fcdd0f360a39abe065ce1953c.mp3*~data=user_id=0,application_id=42~hmac=12a6d7e5d3c7150f87a67adaac0a3cdb545f273d4e172cc700f5eb4fa8976637",
+   "deezerUrl": "https://www.deezer.com/track/508674882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a2b160e78b4331a0371401046b564b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dresdenindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo",
+   "artist": "Silbermond",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/0/0/24088681d9ee7b9fa6edd70c539e5133.mp3?hdnea=exp=1787253173~acl=/api/1/1/2/4/0/0/24088681d9ee7b9fa6edd70c539e5133.mp3*~data=user_id=0,application_id=42~hmac=075b62c0214dde0d06e84742f6a9f1485a8a9b1d636718f964f3a8eda8b5f2ca",
+   "deezerUrl": "https://www.deezer.com/track/425442552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c74f66feb5666303a7acb4fd21f26e33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dresdenindie",
+   "why": "search"
+  }
+ ]
+}

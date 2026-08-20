@@ -1,0 +1,186 @@
+{
+ "citySlug": "baltimore",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Palms Itchin' (feat. YBS Skola)",
+   "artist": "Young Moose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/9/0/949269ee4524443870452a49d7ab69cc.mp3?hdnea=exp=1787252954~acl=/api/1/1/9/4/9/0/949269ee4524443870452a49d7ab69cc.mp3*~data=user_id=0,application_id=42~hmac=ff55d395852b5fd946edb582f502b8a42462d52a7a8cd462a3966edd5b94f40f",
+   "deezerUrl": "https://www.deezer.com/track/900718062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7918f2835bbc036f3b618728ded4255b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Forgiveness (Freestyle)",
+   "artist": "YG Teck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/e/0/27ea36af7890a98a3c225c004f6de3b7.mp3?hdnea=exp=1787252954~acl=/api/1/1/2/7/e/0/27ea36af7890a98a3c225c004f6de3b7.mp3*~data=user_id=0,application_id=42~hmac=e7374fa313ad7481534bb52c0d318464077b82270d9d9f55a7fdb6b041868350",
+   "deezerUrl": "https://www.deezer.com/track/668000332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/506066519e313f7432302b031f8623c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Role Model",
+   "artist": "YG Teck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/5/0/cd52b0ea324a22d1cd38a9530d7d8cff.mp3?hdnea=exp=1787252954~acl=/api/1/1/c/d/5/0/cd52b0ea324a22d1cd38a9530d7d8cff.mp3*~data=user_id=0,application_id=42~hmac=f3020a4b2efc71f28e61f01ed941a1019b9d7e111f880efc3a558ed4353f75aa",
+   "deezerUrl": "https://www.deezer.com/track/692237672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80b792c146cda5eeac3f2bb10fb04890/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dumb Dumb",
+   "artist": "Young Moose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/e/0/ecefc204efc2d8356a2664a7ce06c759.mp3?hdnea=exp=1787252954~acl=/api/1/1/e/c/e/0/ecefc204efc2d8356a2664a7ce06c759.mp3*~data=user_id=0,application_id=42~hmac=fd8871351bc715303f089772eeb6968e4d6e0a553a1f9390fc54bd9a67ed9a27",
+   "deezerUrl": "https://www.deezer.com/track/94174892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be67dbbe2c1ecd87607ae9c1f31fc312/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Triumphant, or Nature Will Prevail, Z. 582: Oh! How Happy's He",
+   "artist": "Custer LaRue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/3/0/423f4bf9d9c0502c957773cd63d4a2f3.mp3?hdnea=exp=1787252954~acl=/api/1/1/4/2/3/0/423f4bf9d9c0502c957773cd63d4a2f3.mp3*~data=user_id=0,application_id=42~hmac=40df93614eec90664db6037884382b3818b6ab5e3cc59f9235540a4068ae26b7",
+   "deezerUrl": "https://www.deezer.com/track/2788560372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4226d0bc9f183e7ce7b1d4921637fbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Ballad To Hip Hop",
+   "artist": "Avery",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/e/0/2ce13fc6cb3c7a70b93987602d96cdf6.mp3?hdnea=exp=1787252954~acl=/api/1/1/2/c/e/0/2ce13fc6cb3c7a70b93987602d96cdf6.mp3*~data=user_id=0,application_id=42~hmac=378df92552ecb9ddbb877ee399a9e632a319fed77aa8c6aabfb1f81fa495050c",
+   "deezerUrl": "https://www.deezer.com/track/1793432477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf5d88e64980742376be491c11aedbf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Rain On Me Remix (Explicit)",
+   "artist": "Ashanti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/a/0/eaa6371eadea76e5f55dd6daada9cffc.mp3?hdnea=exp=1787252954~acl=/api/1/1/e/a/a/0/eaa6371eadea76e5f55dd6daada9cffc.mp3*~data=user_id=0,application_id=42~hmac=dbef30e37897be8de6ab8e78703e470c342075577f0d26c44e145c10bece1265",
+   "deezerUrl": "https://www.deezer.com/track/2233615",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/401f8a640b701051cf351b8a7b7b898d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Silent Night",
+   "artist": "Dru Hill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/f/0/e2f20511b8efc89955d6cc5e964965fe.mp3?hdnea=exp=1787252954~acl=/api/1/1/e/2/f/0/e2f20511b8efc89955d6cc5e964965fe.mp3*~data=user_id=0,application_id=42~hmac=71dc7c53b9f8bd606499b254671bd98f10aaeeb49bda61a3c6e190cfe01b036c",
+   "deezerUrl": "https://www.deezer.com/track/431663692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d2befd60fd8464da57a0c0cce9ef0bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimorehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Shriek",
+   "artist": "Wye Oak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/9/0/1f9b7ab5a06983126e40cfc903a011f5.mp3?hdnea=exp=1787252955~acl=/api/1/1/1/f/9/0/1f9b7ab5a06983126e40cfc903a011f5.mp3*~data=user_id=0,application_id=42~hmac=41bda1b395b885baaf813585e998f122136535ec31573d71212793f5a0c297fc",
+   "deezerUrl": "https://www.deezer.com/track/3551732911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fe0854f09b416d8c41e1d1ac3237974/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Civilian (Demo)",
+   "artist": "Wye Oak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/d/0/a1dfe71861c87060ac8e5fc2a624c273.mp3?hdnea=exp=1787252955~acl=/api/1/1/a/1/d/0/a1dfe71861c87060ac8e5fc2a624c273.mp3*~data=user_id=0,application_id=42~hmac=7c92b86d5bb6387ef461598fe5944a03178cb9fc524bf3bf95cffbdab6dcd117",
+   "deezerUrl": "https://www.deezer.com/track/3552281321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cb43516c11ec9a976ff85b0f25cbb1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fire Escape",
+   "artist": "Half Moon Run",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/1/0/241eab8b3b11d8669d1da6dea7186180.mp3?hdnea=exp=1787252955~acl=/api/1/1/2/4/1/0/241eab8b3b11d8669d1da6dea7186180.mp3*~data=user_id=0,application_id=42~hmac=4676cb9c056ac59fe5b8323b4a0a5e8ea5fafba5faddbc61cd7237619de6418b",
+   "deezerUrl": "https://www.deezer.com/track/3025713641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82e24d09c6df5541f5e60c363db4aa5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Full Circle",
+   "artist": "Half Moon Run",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/8/0/fc8fd6c128ae43ef98181c87413705f7.mp3?hdnea=exp=1787252955~acl=/api/1/1/f/c/8/0/fc8fd6c128ae43ef98181c87413705f7.mp3*~data=user_id=0,application_id=42~hmac=2a701d199bbfef03cacd8966e40e39aa6d7a377618a5d479db005e7c29bb7706",
+   "deezerUrl": "https://www.deezer.com/track/3025713541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82e24d09c6df5541f5e60c363db4aa5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Our Love",
+   "artist": "Sharon Van Etten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/6/0/e36d7e6f1191f97f48a03709381cde36.mp3?hdnea=exp=1787252955~acl=/api/1/1/e/3/6/0/e36d7e6f1191f97f48a03709381cde36.mp3*~data=user_id=0,application_id=42~hmac=539e75b2b5c8c84a984cdc0647734d5501743b91ad2ba874a479af1a84ce9e22",
+   "deezerUrl": "https://www.deezer.com/track/78240209",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b67de2d74bc0d16ebea93f33633b36ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Seventeen",
+   "artist": "Sharon Van Etten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/2/0/072c497839347e0ee8958122af4624c6.mp3?hdnea=exp=1787252955~acl=/api/1/1/0/7/2/0/072c497839347e0ee8958122af4624c6.mp3*~data=user_id=0,application_id=42~hmac=72477b5278da2fd22462461368e63cdd85c3f0aedbf9dd5d4f8445f944ee63ae",
+   "deezerUrl": "https://www.deezer.com/track/603343372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36c31d3fb48ae8eb169924925c53ed99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Ada",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/7/0/227903fc1163d4be8cfee51a0e79d9b0.mp3?hdnea=exp=1787252372~acl=/api/1/1/2/2/7/0/227903fc1163d4be8cfee51a0e79d9b0.mp3*~data=user_id=0,application_id=42~hmac=21a2f74dcfe4011e2c64ba7b3d9efccca2e25ddeb402fb2b28f4387851a2f66b",
+   "deezerUrl": "https://www.deezer.com/track/66539292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b1fade0c56f1a3f09cc447177c7ea64/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Fake Empire",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/b/0/21b63c0538fd2c41b7bb9ed4ef4c4fca.mp3?hdnea=exp=1787252372~acl=/api/1/1/2/1/b/0/21b63c0538fd2c41b7bb9ed4ef4c4fca.mp3*~data=user_id=0,application_id=42~hmac=ad7fcc5ec3e7bc3182e73519e1b5bf14bae11bf8fb93f14c56d13c1fc74bab4a",
+   "deezerUrl": "https://www.deezer.com/track/66539282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b1fade0c56f1a3f09cc447177c7ea64/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baltimoreindie",
+   "why": "related"
+  },
+  {
+   "title": "Higher (feat. Fatman Scoop)",
+   "artist": "DJ Sliink",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/c/0/4cc6d1ca51df1e2da858e6018bcbb4fa.mp3?hdnea=exp=1787252956~acl=/api/1/1/4/c/c/0/4cc6d1ca51df1e2da858e6018bcbb4fa.mp3*~data=user_id=0,application_id=42~hmac=da7abcda2b04ac921be35adadd26e8f97bbaeeb393fbbe837e0d2af261f18292",
+   "deezerUrl": "https://www.deezer.com/track/120362194",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5eb4cd5b10fc785a90045d21f1e2fa0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bmore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jiggiest in Jerz Reloaded (feat. Bandmanrill)",
+   "artist": "DJ Sliink",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/1/0/8c135a2a52215301c2876a2b5754cfc0.mp3?hdnea=exp=1787252956~acl=/api/1/1/8/c/1/0/8c135a2a52215301c2876a2b5754cfc0.mp3*~data=user_id=0,application_id=42~hmac=76c49b841595f376ddb0c68f217fd1c22dd0d3469c62cc2f69d37e7230dc25e1",
+   "deezerUrl": "https://www.deezer.com/track/2436561095",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca539798a344db79ec4fce3dd15a280a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bmore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cupid's Chokehold (Club Mix)",
+   "artist": "Gym Class Heroes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/6/0/6363534c7c89a8d05b95b2d16b5aacdb.mp3?hdnea=exp=1787252956~acl=/api/1/1/6/3/6/0/6363534c7c89a8d05b95b2d16b5aacdb.mp3*~data=user_id=0,application_id=42~hmac=2ca2369677951ab365f1b7d224565482d8e5442b7abfdd2a66f586d83db68f0d",
+   "deezerUrl": "https://www.deezer.com/track/2223942467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/799e75e9248f67023d6257c8750b0e8d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bmore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back It Up",
+   "artist": "Marshmello",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/f/0/0afc7a57aa65fc1527db8c5314f00af6.mp3?hdnea=exp=1787252956~acl=/api/1/1/0/a/f/0/0afc7a57aa65fc1527db8c5314f00af6.mp3*~data=user_id=0,application_id=42~hmac=4709dbc2f5f3ba304540e3d303e22242b2a833d58f693811a83ea09e9c9e907d",
+   "deezerUrl": "https://www.deezer.com/track/1382603602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f71884bbdeb738be96a5fcc49f373ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bmore",
+   "why": "exemplar"
+  }
+ ]
+}

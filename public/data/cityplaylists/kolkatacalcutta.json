@@ -1,0 +1,186 @@
+{
+ "citySlug": "kolkatacalcutta",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Rajeshwari Dutta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/b/0/b1b1b52f4d1d9180aefb52749f3c6249.mp3?hdnea=exp=1787252523~acl=/api/1/1/b/1/b/0/b1b1b52f4d1d9180aefb52749f3c6249.mp3*~data=user_id=0,application_id=42~hmac=5257aa4348f447a3632813fbf0ad95f25fe2047be90e9fca817b4ee5afed55fe",
+   "deezerUrl": "https://www.deezer.com/track/1222203772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/465f94911e5baaf2b232300270c34076/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Arzoo",
+   "artist": "Sangeet & Siddharth Haldipur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/6/0/86690bd2bae763c4cc749bef32be297a.mp3?hdnea=exp=1787252523~acl=/api/1/1/8/6/6/0/86690bd2bae763c4cc749bef32be297a.mp3*~data=user_id=0,application_id=42~hmac=42b5af8a2ad072e928b2469e6e6af2859c7d1a41a1e84cdeda6d56f11108cda9",
+   "deezerUrl": "https://www.deezer.com/track/16543905",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c89eafc38fd47cf669b113eb4801345/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "KD No 1",
+   "artist": "V. Harikrishna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/0/0/1e01bb4ac5015c11dfa8f1122cc0ffcb.mp3?hdnea=exp=1787252523~acl=/api/1/1/1/e/0/0/1e01bb4ac5015c11dfa8f1122cc0ffcb.mp3*~data=user_id=0,application_id=42~hmac=cc08461ec0f159d76d2a3ba632e5cb6dc6c6108d048f38c20893afb48cc85b38",
+   "deezerUrl": "https://www.deezer.com/track/1996441277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d106085fa785647cef9c74bf68a5dfa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Bratati Bandyopadhyay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/1/0/911b2ddc3e62676961c3f90edcbc68d8.mp3?hdnea=exp=1787252523~acl=/api/1/1/9/1/1/0/911b2ddc3e62676961c3f90edcbc68d8.mp3*~data=user_id=0,application_id=42~hmac=a39fa6fa6c2a9743ede2f3560cdb476db1ecdb36d9e181d94a68a6b68b3d35a9",
+   "deezerUrl": "https://www.deezer.com/track/1686883777",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d98c884758c18afde70d499a940be5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Mayabono Biharini",
+   "artist": "Somlata Acharyya Chowdhury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/1/0/2d1bc226e989545d6ebfe32cdd54512b.mp3?hdnea=exp=1787252523~acl=/api/1/1/2/d/1/0/2d1bc226e989545d6ebfe32cdd54512b.mp3*~data=user_id=0,application_id=42~hmac=584a3483de94637665246070157315e672978d84091b6b344cd6c8ec4298dda2",
+   "deezerUrl": "https://www.deezer.com/track/3261689521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d4dcc6aa4565c4e2b6c8368b5331f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westbengalipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "O Je Mane Na Mana",
+   "artist": "Somlata Acharyya Chowdhury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/f/0/5cf823379a7d68c3b58d7e5fffac4e4d.mp3?hdnea=exp=1787252523~acl=/api/1/1/5/c/f/0/5cf823379a7d68c3b58d7e5fffac4e4d.mp3*~data=user_id=0,application_id=42~hmac=15310577be9e4aaf85cc85db7f821e583a2931c02ab611730f3576949907f87b",
+   "deezerUrl": "https://www.deezer.com/track/940574062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d189c37432cf62d8426fb8fdecc8e67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westbengalipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mother India",
+   "artist": "Banaras Baba & Kolkata Kid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/a/0/9baa43f8e77f5250e7f62456ec0621a2.mp3?hdnea=exp=1787252524~acl=/api/1/1/9/b/a/0/9baa43f8e77f5250e7f62456ec0621a2.mp3*~data=user_id=0,application_id=42~hmac=67d997b1e6a5887c667b55d5de223de381ebf5ac8529de222ca6a11a3d490df4",
+   "deezerUrl": "https://www.deezer.com/track/1425473152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/11e1e9e309c1233a6d4db39cc4259ee6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kolkataindie",
+   "why": "search"
+  },
+  {
+   "title": "Folge 112: Der bengalische Tiger, Teil 22",
+   "artist": "Sherlock Holmes Chronicles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/7/0/f6718aa22d3c6690bdd5ca3108e14812.mp3?hdnea=exp=1787252525~acl=/api/1/1/f/6/7/0/f6718aa22d3c6690bdd5ca3108e14812.mp3*~data=user_id=0,application_id=42~hmac=18d769de8a6f46f975598bdd48fe65f7251f31675b3de4e31fb2be9bb2008b45",
+   "deezerUrl": "https://www.deezer.com/track/3429402301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92a004c64bd07cb6de2507d318af2fa6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bengalifolk",
+   "why": "search"
+  },
+  {
+   "title": "Bengali Folksong",
+   "artist": "Hariprasad Chaurasia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/3/0/f73358c727f1332f95118eab9720caa2.mp3?hdnea=exp=1787252525~acl=/api/1/1/f/7/3/0/f73358c727f1332f95118eab9720caa2.mp3*~data=user_id=0,application_id=42~hmac=e8a8d894329d0d6fa908a0318b0f1523f05b9e73dac259a5df9d9dcc62764d6e",
+   "deezerUrl": "https://www.deezer.com/track/12020262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0945fec9bde1f0d457abdc2471decdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bengalifolk",
+   "why": "search"
+  },
+  {
+   "title": "Keu Kotha Rakheni",
+   "artist": "Minar Rahman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/d/0/f5d498d7095c8bfbefba8c2005461680.mp3?hdnea=exp=1787252525~acl=/api/1/1/f/5/d/0/f5d498d7095c8bfbefba8c2005461680.mp3*~data=user_id=0,application_id=42~hmac=206653a5bad5395edb4298dbe429162b4c489b867c7ecd941707994c9fffa0a4",
+   "deezerUrl": "https://www.deezer.com/track/2210231417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd440254703bee6b84f523a252f83b5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ki Tomar Naam",
+   "artist": "Minar Rahman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/9/0/cc911c9fcbd97bff6c48646279978790.mp3?hdnea=exp=1787252525~acl=/api/1/1/c/c/9/0/cc911c9fcbd97bff6c48646279978790.mp3*~data=user_id=0,application_id=42~hmac=78e4d54152480fe37270d097a714d5186c14c3389a77c742367dd4241be4b72e",
+   "deezerUrl": "https://www.deezer.com/track/408463292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08a3cb80ccc80d256edd131a59797ca5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hindustani Classical Music",
+   "artist": "Indian Music Prime",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/3/0/333ddcfc187cf88b78cdf801dd0a3ad3.mp3?hdnea=exp=1787252526~acl=/api/1/1/3/3/3/0/333ddcfc187cf88b78cdf801dd0a3ad3.mp3*~data=user_id=0,application_id=42~hmac=2eb27558e279e98a3b59fabf7b815d48e94f2b4380c9b36ad59b886c1c00826e",
+   "deezerUrl": "https://www.deezer.com/track/885433922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/255113985af08ba998c53d62ba6c3278/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustaniclassical",
+   "why": "search"
+  },
+  {
+   "title": "TANPURA SCALE, Pt. 4",
+   "artist": "Hindustani Classical World",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/6/0/fe66546df4db366f82d206925789ec70.mp3?hdnea=exp=1787252526~acl=/api/1/1/f/e/6/0/fe66546df4db366f82d206925789ec70.mp3*~data=user_id=0,application_id=42~hmac=177f888aeed8eb0504f2d299c997fcc015f5003cb5311bf6b03db5eddf9fca7a",
+   "deezerUrl": "https://www.deezer.com/track/1794725067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f04388712c15686e047fdcf8dec7e2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustaniclassical",
+   "why": "search"
+  },
+  {
+   "title": "Raga Durga - Raga Durga - Matta Taal",
+   "artist": "Pt. Hariprasad Chaurasia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/d/0/6ad787435c66e740e01d05987352eeff.mp3?hdnea=exp=1787252527~acl=/api/1/1/6/a/d/0/6ad787435c66e740e01d05987352eeff.mp3*~data=user_id=0,application_id=42~hmac=f7a947c291a4a717b4f0d5d3742606341398f90035373f33e38ee9bd4ffdd89c",
+   "deezerUrl": "https://www.deezer.com/track/112065484",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a0cf0408a3d9fffcd883927d8a6cdad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustaniinstrumental",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hori in Kukubh Bilawal",
+   "artist": "Ali Akbar Khan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/d/0/bddfc022718df7fb5f354f6c1e3ba4e8.mp3?hdnea=exp=1787252527~acl=/api/1/1/b/d/d/0/bddfc022718df7fb5f354f6c1e3ba4e8.mp3*~data=user_id=0,application_id=42~hmac=60164d23fcc3c22d0d87bc8bfd5e1e6896207e2193bac6f78e8ed68d25b208fc",
+   "deezerUrl": "https://www.deezer.com/track/64067962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46372f661574c022d51fcbe298e22aaa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustaniinstrumental",
+   "why": "related"
+  },
+  {
+   "title": "Dances With Wood",
+   "artist": "Mickey Hart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/f/0/39f98b5d29f94045304bded9d97776a7.mp3?hdnea=exp=1787252528~acl=/api/1/1/3/9/f/0/39f98b5d29f94045304bded9d97776a7.mp3*~data=user_id=0,application_id=42~hmac=e644707b552e5d6c121517875cbff3e2a1a0e6fa443056a7baeda11651021262",
+   "deezerUrl": "https://www.deezer.com/track/3632103902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f432de535a24effd80264811a524397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tabla",
+   "why": "exemplar"
+  },
+  {
+   "title": "J Bhai",
+   "artist": "Dave Holland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/4/0/f14c3f4f24e6866ed25a207c2941b801.mp3?hdnea=exp=1787252528~acl=/api/1/1/f/1/4/0/f14c3f4f24e6866ed25a207c2941b801.mp3*~data=user_id=0,application_id=42~hmac=9a4cc2532f2bb0c2482952e6092a029a1518e8b2d232d4560bf1040ca5e0a5d6",
+   "deezerUrl": "https://www.deezer.com/track/720046552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57dfe54124c79d176b8d4a4aa7105cfa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tabla",
+   "why": "exemplar"
+  },
+  {
+   "title": "Majhe majhe tobo dekha pai",
+   "artist": "Borno Chakroborty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/7/0/6f7cfea30a6145daf99a344c8e5c294c.mp3?hdnea=exp=1787252523~acl=/api/1/1/6/f/7/0/6f7cfea30a6145daf99a344c8e5c294c.mp3*~data=user_id=0,application_id=42~hmac=37d18fdc55787d43b7b9cdfb667612ffd625cc10cfe7595c2e52a624e507bdd7",
+   "deezerUrl": "https://www.deezer.com/track/853408462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5886a0aefc915f3073cb067989432655/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Ustad Amjad Ali Khan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/6/0/8a6450c1fcd1b025f36b7ce1cb6d3a38.mp3?hdnea=exp=1787252523~acl=/api/1/1/8/a/6/0/8a6450c1fcd1b025f36b7ce1cb6d3a38.mp3*~data=user_id=0,application_id=42~hmac=d3d816302a15136b01cdfd8c4fe025b9b0a28b5cf86de5a2e84f373bb6a29125",
+   "deezerUrl": "https://www.deezer.com/track/4061345421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db621d787325e41c46ccf96a2f238d76/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Bikash Ranjan Bhattacharya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/4/0/9f4ed06cdc88d7fd0daa2e91132912b4.mp3?hdnea=exp=1787252523~acl=/api/1/1/9/f/4/0/9f4ed06cdc88d7fd0daa2e91132912b4.mp3*~data=user_id=0,application_id=42~hmac=17863086b9c4c31199676fcaa9f45710e167094cf6f7aef0adea65b5111481d7",
+   "deezerUrl": "https://www.deezer.com/track/517824992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/443cc64015bef240680ad192892b767f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  }
+ ]
+}

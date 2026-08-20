@@ -1,0 +1,186 @@
+{
+ "citySlug": "southtyrol",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Solang die Hütt'n kracht",
+   "artist": "Brugger Buam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/f/0/41f49c790ac0f7f7db2c58acc60a039d.mp3?hdnea=exp=1787253029~acl=/api/1/1/4/1/f/0/41f49c790ac0f7f7db2c58acc60a039d.mp3*~data=user_id=0,application_id=42~hmac=50a1d741b2c02a0f47f19deff3ea609b841e23d5414b8390dc780d9609ae26ae",
+   "deezerUrl": "https://www.deezer.com/track/15498165",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84a2b26fa43c4447bf4ae4ce0c58a3c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "zillertal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rosalie",
+   "artist": "Zillertaler Schürzenjager",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/a/0/5ba3c17e346f08821bec2cf2959f4d2e.mp3?hdnea=exp=1787253030~acl=/api/1/1/5/b/a/0/5ba3c17e346f08821bec2cf2959f4d2e.mp3*~data=user_id=0,application_id=42~hmac=6bfb29173634cfd2fc7e9917dfa39b68d1987532020f14d9ec82fdc89c62f337",
+   "deezerUrl": "https://www.deezer.com/track/15486022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7023b4885eca2f8e42d4a91d6b7fd74c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "zillertal",
+   "why": "search"
+  },
+  {
+   "title": "Zillertaler Hochzeitsblues",
+   "artist": "Zillertaler Schürzenjager",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/d/0/9fdbce04ca3a24285932b37a377323aa.mp3?hdnea=exp=1787253030~acl=/api/1/1/9/f/d/0/9fdbce04ca3a24285932b37a377323aa.mp3*~data=user_id=0,application_id=42~hmac=6ca17f9ef3990bfb2c8f82b7c8d49f0d70a5ebcf65bf96e13b6f62fc0a70c1da",
+   "deezerUrl": "https://www.deezer.com/track/15505563",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecdb7db981f60bf2ebc07c29cd9ba028/250x250-000000-80-0-0.jpg",
+   "genreSlug": "zillertal",
+   "why": "search"
+  },
+  {
+   "title": "Dem Land Tirol Die Treue",
+   "artist": "Alpentrio Tirol",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/b/0/46b226ce1875ec113891f3ff9d9ca8dd.mp3?hdnea=exp=1787252670~acl=/api/1/1/4/6/b/0/46b226ce1875ec113891f3ff9d9ca8dd.mp3*~data=user_id=0,application_id=42~hmac=063cf8816af734f9357ae607943e0ebd07ed23203eb96d3ac343ab262b6ede1e",
+   "deezerUrl": "https://www.deezer.com/track/1139842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c26ce6c82f406253d3d46334b258ba3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ich Hab Tirol Mein Herz Geschenkt",
+   "artist": "Alpentrio Tirol",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/a/0/e0a4c9cf95add5d1d1d4f52347a2fd7f.mp3?hdnea=exp=1787252670~acl=/api/1/1/e/0/a/0/e0a4c9cf95add5d1d1d4f52347a2fd7f.mp3*~data=user_id=0,application_id=42~hmac=ef4b1127a2097ecce30ef75907e17250b22328da4efd2c1a0bb932e5387effde",
+   "deezerUrl": "https://www.deezer.com/track/1139834",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c26ce6c82f406253d3d46334b258ba3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "exemplar"
+  },
+  {
+   "title": "Das Mädchen mit den erloschenen Augen",
+   "artist": "Kastelruther Spatzen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/1/0/af16e8dde1064e65274004bedde75563.mp3?hdnea=exp=1787252671~acl=/api/1/1/a/f/1/0/af16e8dde1064e65274004bedde75563.mp3*~data=user_id=0,application_id=42~hmac=a80ff1cd8bb9647683fe8e98d343340e36e9ceca29633df31456c8aff4e094a9",
+   "deezerUrl": "https://www.deezer.com/track/518467922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a357c04a13a33c682dac99fd89684c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Urig, Fetzig, Boarisch",
+   "artist": "Die Grubertaler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/a/0/baa3b13b6f514980e6d98f00dc7c374c.mp3?hdnea=exp=1787252671~acl=/api/1/1/b/a/a/0/baa3b13b6f514980e6d98f00dc7c374c.mp3*~data=user_id=0,application_id=42~hmac=9849beb65703a4a28d73f5ec9f212b0e5d85f8a256c3c09a4150ef0281dcceb3",
+   "deezerUrl": "https://www.deezer.com/track/15361245",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c7e0afe182fdfe0317ce5b33634e318/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Hey Reini spiel ins oans",
+   "artist": "Die Grubertaler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/1/0/7b144da7d180bf15a2563d904abcc5e6.mp3?hdnea=exp=1787252671~acl=/api/1/1/7/b/1/0/7b144da7d180bf15a2563d904abcc5e6.mp3*~data=user_id=0,application_id=42~hmac=702c4768cc2f5bd353ee60486d28aa225cf2d24d83789f76c2930a6f5c797a6a",
+   "deezerUrl": "https://www.deezer.com/track/15361502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eaea2a706258bef6ac4a9bb04aa33457/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Deutschrock ist meine Religion",
+   "artist": "Störte.Priester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/d/0/96d3d3e7a3a37191bdfc189e45517d2e.mp3?hdnea=exp=1787253030~acl=/api/1/1/9/6/d/0/96d3d3e7a3a37191bdfc189e45517d2e.mp3*~data=user_id=0,application_id=42~hmac=bae833c3d842660698fd2ab7ca48e9fa2c46e58a168834b097af0edf5f1e8e48",
+   "deezerUrl": "https://www.deezer.com/track/78643975",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c40027bed65d71691b4a7d79410b644a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deutschrock",
+   "why": "search"
+  },
+  {
+   "title": "Alles aus Liebe",
+   "artist": "Deutschrock Projekt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/3/0/563b02d6c702d30d5d0222f8d9e01d0f.mp3?hdnea=exp=1787253030~acl=/api/1/1/5/6/3/0/563b02d6c702d30d5d0222f8d9e01d0f.mp3*~data=user_id=0,application_id=42~hmac=19b5b4800ae61b06f83db145df6832c4c28955482ce5c967f9bdca3d122f1374",
+   "deezerUrl": "https://www.deezer.com/track/17590611",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8e6e04970195e1f31adeab8d1f8621a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deutschrock",
+   "why": "search"
+  },
+  {
+   "title": "Deutschrock ist meine Religion (Karaoke Version)",
+   "artist": "Störte.Priester",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/d/0/e8de05b822c419453b89a084848d385d.mp3?hdnea=exp=1787253030~acl=/api/1/1/e/8/d/0/e8de05b822c419453b89a084848d385d.mp3*~data=user_id=0,application_id=42~hmac=55b9dbabd762603d634529c8818d7e02f88896f88092855b6773f79bec5c6405",
+   "deezerUrl": "https://www.deezer.com/track/78643991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c40027bed65d71691b4a7d79410b644a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deutschrock",
+   "why": "search"
+  },
+  {
+   "title": "Schatten über'm Rosenhof",
+   "artist": "Kastelruther Spatzen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/e/0/b2e9f9e16f7971c5e076b2d4e426518f.mp3?hdnea=exp=1787252671~acl=/api/1/1/b/2/e/0/b2e9f9e16f7971c5e076b2d4e426518f.mp3*~data=user_id=0,application_id=42~hmac=a9dd3656dcf9dc4d95f6b4a33824f161aa37a8ef6feb7c68f5aa5a8a0ec04526",
+   "deezerUrl": "https://www.deezer.com/track/2267562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97ae76b484bda8899f16f890cf8b3e9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Friends",
+   "artist": "Klostertaler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/5/0/9b54d45ec5f7afd89f37215ded4bfe2d.mp3?hdnea=exp=1787252671~acl=/api/1/1/9/b/5/0/9b54d45ec5f7afd89f37215ded4bfe2d.mp3*~data=user_id=0,application_id=42~hmac=5955047f20fd40f91161799c63c532017a19e7583a8e44a64d1f06168bd14765",
+   "deezerUrl": "https://www.deezer.com/track/2576090372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fe892d01c18c6efad948bcdfcb24059/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Oh la la",
+   "artist": "Klostertaler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/8/0/fd8a258ffd73b0a924cfd30e857607d5.mp3?hdnea=exp=1787252671~acl=/api/1/1/f/d/8/0/fd8a258ffd73b0a924cfd30e857607d5.mp3*~data=user_id=0,application_id=42~hmac=c02e69da71178da850c4bc217956ed8bca1b47384af015f976946045ce59b3c9",
+   "deezerUrl": "https://www.deezer.com/track/15486257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e027af3b2bbd1f0b7cb1ead6ce61514/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "related"
+  },
+  {
+   "title": "Kommt ein Vogel geflogen",
+   "artist": "Deutsches Volksmusikensemble",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/f/0/e6fd0e86655a118f0a0c30ded4a55ffe.mp3?hdnea=exp=1787252671~acl=/api/1/1/e/6/f/0/e6fd0e86655a118f0a0c30ded4a55ffe.mp3*~data=user_id=0,application_id=42~hmac=be849a40dc903ae699f088190fd5257cc3599df64ab24619d107304b475d8f52",
+   "deezerUrl": "https://www.deezer.com/track/66383352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8822d3438079644fe0424297c55afba4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "search"
+  },
+  {
+   "title": "Auf einem Baum ein Kuckuck sass",
+   "artist": "Deutsches Volksmusikensemble",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/4/0/5f4198964cd348e83a7cd56bff67bf2f.mp3?hdnea=exp=1787252671~acl=/api/1/1/5/f/4/0/5f4198964cd348e83a7cd56bff67bf2f.mp3*~data=user_id=0,application_id=42~hmac=9201b79143e0d3172944a8bba8e4a7b5185bda08bb5ad1d566136f51b9013bdb",
+   "deezerUrl": "https://www.deezer.com/track/66383356",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8822d3438079644fe0424297c55afba4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "search"
+  },
+  {
+   "title": "Hard, Style & Volksmusik (Reloaded)",
+   "artist": "Harris & Ford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/8/0/ae8aa7edcb01ca033b0401adf1559d70.mp3?hdnea=exp=1787252671~acl=/api/1/1/a/e/8/0/ae8aa7edcb01ca033b0401adf1559d70.mp3*~data=user_id=0,application_id=42~hmac=dba05e983e2cbaa910968c63a67246950b335c8b29d5c9eee1a2640af04ea4d1",
+   "deezerUrl": "https://www.deezer.com/track/3573738541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28cbfdb3496627ab9c72baee8c89a1b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "search"
+  },
+  {
+   "title": "Volksmusik for President",
+   "artist": "Tiroler Mander",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/f/0/0efa5a2e779227d2f86a320434f9dfc4.mp3?hdnea=exp=1787252671~acl=/api/1/1/0/e/f/0/0efa5a2e779227d2f86a320434f9dfc4.mp3*~data=user_id=0,application_id=42~hmac=352456278c960dec4cfb3af5ea1099c267267d02b2e4585479d3176a4b51215b",
+   "deezerUrl": "https://www.deezer.com/track/89117071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22dba71f681fe54499471f678be8b5cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "search"
+  },
+  {
+   "title": "Hard, Style & Volksmusik (feat. Addnfahrer)",
+   "artist": "Harris & Ford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/b/0/b6baa853d9183ba6362764029bdf4b0a.mp3?hdnea=exp=1787252671~acl=/api/1/1/b/6/b/0/b6baa853d9183ba6362764029bdf4b0a.mp3*~data=user_id=0,application_id=42~hmac=c6f7f9a5adfa8197b6f7784692033096dbba0b90e7b323a9e0b91152945f7ea8",
+   "deezerUrl": "https://www.deezer.com/track/565337442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19cf0b1289f3a4649d12cebbda0af20a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "volksmusik",
+   "why": "search"
+  },
+  {
+   "title": "Deutschrock stirbt nie",
+   "artist": "Grenzenlos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/f/0/e6f8c488a26fa27bf468e9b33b844995.mp3?hdnea=exp=1787253030~acl=/api/1/1/e/6/f/0/e6f8c488a26fa27bf468e9b33b844995.mp3*~data=user_id=0,application_id=42~hmac=7c9fafa8a37dc98b13f794b1457fa8b6dc709e7e7993896675e1f2a7fca8d3f5",
+   "deezerUrl": "https://www.deezer.com/track/2139685867",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5958a36f99416dc1e00014e821c71452/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deutschrock",
+   "why": "search"
+  }
+ ]
+}

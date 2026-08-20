@@ -1,0 +1,186 @@
+{
+ "citySlug": "galway",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Through The Looking Glass",
+   "artist": "The Clockworks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/e/0/cfe64bfff97f937b9f99a8c039ec92c4.mp3?hdnea=exp=1787253089~acl=/api/1/1/c/f/e/0/cfe64bfff97f937b9f99a8c039ec92c4.mp3*~data=user_id=0,application_id=42~hmac=ac1fd6468223d9b871b7f86393c1d23bb899401f7fda51b75b086fc476b0137a",
+   "deezerUrl": "https://www.deezer.com/track/3775528732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/827a7fcd984b3880cdcc8d7740cfa44c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Well Well Wellness",
+   "artist": "The Clockworks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/5/0/c75081fa806874c570837908e7480b80.mp3?hdnea=exp=1787253089~acl=/api/1/1/c/7/5/0/c75081fa806874c570837908e7480b80.mp3*~data=user_id=0,application_id=42~hmac=bd252d4980c66d09759f680bfe523a6caecfbd836b4fa1c02e743b0f02b82ce4",
+   "deezerUrl": "https://www.deezer.com/track/3775528722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/827a7fcd984b3880cdcc8d7740cfa44c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Dollywaggon",
+   "artist": "Life",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/f/0/8bf5e7bfc1a4f67d7d270938da11f939.mp3?hdnea=exp=1787253090~acl=/api/1/1/8/b/f/0/8bf5e7bfc1a4f67d7d270938da11f939.mp3*~data=user_id=0,application_id=42~hmac=4c097370bd92501f1f308186f34989b3f8da22052de1929c9b97e128bec45e13",
+   "deezerUrl": "https://www.deezer.com/track/3734488462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07c079507e82f98eec66cece307b9fa4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "Bygones",
+   "artist": "DEADLETTER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/8/0/248101f84bd070e4d593cc12ed81c75f.mp3?hdnea=exp=1787253089~acl=/api/1/1/2/4/8/0/248101f84bd070e4d593cc12ed81c75f.mp3*~data=user_id=0,application_id=42~hmac=f98c23def83682335ca599485d8d177de203302b2483dd9c4a60a36d65822f01",
+   "deezerUrl": "https://www.deezer.com/track/2737668201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/972d9ba6f28b5c51b9f5382fbb0e67f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "It Comes Creeping",
+   "artist": "DEADLETTER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/f/0/90f5f858c792eeadb6de492280ace158.mp3?hdnea=exp=1787253089~acl=/api/1/1/9/0/f/0/90f5f858c792eeadb6de492280ace158.mp3*~data=user_id=0,application_id=42~hmac=acfb933aab4de9d51932d0a636709a3242e1d0143db388aed0b7f57feafeaef4",
+   "deezerUrl": "https://www.deezer.com/track/3611471052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0de523f72b096d62d3ec9c974419df94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "Moral Fibre",
+   "artist": "Life",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/5/0/2e5f0abde5dbaa7579cd47cd3e218cfc.mp3?hdnea=exp=1787253090~acl=/api/1/1/2/e/5/0/2e5f0abde5dbaa7579cd47cd3e218cfc.mp3*~data=user_id=0,application_id=42~hmac=dad56a9d0acd20fecb6da525bec52206ddcff1bd232a73e7a69fc1c9e79fe6e1",
+   "deezerUrl": "https://www.deezer.com/track/688703352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75a506a04251f2aa54068c79f04399dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "Tossico indipendente",
+   "artist": "Francesco Gabbani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/4/0/c94d7e6a6c54688eb13d7eb55e3a5ede.mp3?hdnea=exp=1787253090~acl=/api/1/1/c/9/4/0/c94d7e6a6c54688eb13d7eb55e3a5ede.mp3*~data=user_id=0,application_id=42~hmac=6a2acc383f7b11f3f1d15629a254fca57df180a449260a775eb147990b65922b",
+   "deezerUrl": "https://www.deezer.com/track/3788170752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0cb46dd514261197b3d825fc362132f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Reservation (Re-Recorded)",
+   "artist": "Paul Revere & The Raiders",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/e/0/5ee4c72b889be9981c0d3dc176443557.mp3?hdnea=exp=1787253090~acl=/api/1/1/5/e/e/0/5ee4c72b889be9981c0d3dc176443557.mp3*~data=user_id=0,application_id=42~hmac=8099520d4b83103caa10cb0bb6a8a57a19d155d8c05f0a3e3d00729fb9d41ad7",
+   "deezerUrl": "https://www.deezer.com/track/84709657",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1e6b66d56ad2768e4cbd7f889645fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "search"
+  },
+  {
+   "title": "Padraig O'Keefe's / the Lost Indian / Roddy McDonald's (Live)",
+   "artist": "We Banjo 3",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/f/0/c9f7fa59aeb863d3b6232f18179e515b.mp3?hdnea=exp=1787253090~acl=/api/1/1/c/9/f/0/c9f7fa59aeb863d3b6232f18179e515b.mp3*~data=user_id=0,application_id=42~hmac=7d115cd90f6743a41da4416c9e775771488d85f1900a50d642b27f45b8538650",
+   "deezerUrl": "https://www.deezer.com/track/130322354",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b11d43a553b15dc546c77df817640b98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "search"
+  },
+  {
+   "title": "STAY DOWN, LAZARUS",
+   "artist": "BIG SPECIAL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/9/0/029f127e26742148858f250c3b14078e.mp3?hdnea=exp=1787252331~acl=/api/1/1/0/2/9/0/029f127e26742148858f250c3b14078e.mp3*~data=user_id=0,application_id=42~hmac=f3e28ed10f9de110e97e1afbf105a5d53b46afae228f8811331f2d2cee977082",
+   "deezerUrl": "https://www.deezer.com/track/2994101711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e77b751b0a6fc584ee56d0dbf6dbed41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "BLACK DOG / WHITE HORSE",
+   "artist": "BIG SPECIAL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/d/0/ced96be143fde8f8b05303c72196ff21.mp3?hdnea=exp=1787252331~acl=/api/1/1/c/e/d/0/ced96be143fde8f8b05303c72196ff21.mp3*~data=user_id=0,application_id=42~hmac=e6fded89c9c43e1c53661510de6dbc90fd8a4083689cf5382db3b0462fa3686e",
+   "deezerUrl": "https://www.deezer.com/track/2695448722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abc3b5572a2e41f373d846d510fa2174/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "related"
+  },
+  {
+   "title": "Galaxy Of Light",
+   "artist": "All India Radio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/7/0/f9784e06f7e59869f416a5d2f38209f0.mp3?hdnea=exp=1787253090~acl=/api/1/1/f/9/7/0/f9784e06f7e59869f416a5d2f38209f0.mp3*~data=user_id=0,application_id=42~hmac=df48c100f66e8b9d685d153c9133edafd4a9e0d056df9f9bd7c7ce02170576b8",
+   "deezerUrl": "https://www.deezer.com/track/119642274",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/309308193dfc1ecc2a579f094bb3fcb9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "search"
+  },
+  {
+   "title": "Ta-Was-Ne (Elevation)",
+   "artist": "Sacred Spirit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/0/0/f00db9e6de2fbf89bbf5a3844b9b7507.mp3?hdnea=exp=1787253090~acl=/api/1/1/f/0/0/0/f00db9e6de2fbf89bbf5a3844b9b7507.mp3*~data=user_id=0,application_id=42~hmac=0711ae965071d96a33c9bfb36985da5b9f48677bf38a0946918e8f51fcaa1b61",
+   "deezerUrl": "https://www.deezer.com/track/3132987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4009d6c558b2617bac5eabcb6ac41e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "galwayindie",
+   "why": "search"
+  },
+  {
+   "title": "Boys of the Lough, Devils of Dublin, Reel with the Beryl",
+   "artist": "Catherine McEvoy, Caoimhín Ó Raghallaigh & Mícheál Ó Raghallaigh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/b/0/49b25adf9320ae31c46af26ee298afac.mp3?hdnea=exp=1787253090~acl=/api/1/1/4/9/b/0/49b25adf9320ae31c46af26ee298afac.mp3*~data=user_id=0,application_id=42~hmac=e3368b3e0456cb6ac982b66f6b790795ae68d65228b42bc347a4796bce4d0aa1",
+   "deezerUrl": "https://www.deezer.com/track/83326268",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b71a166091acfdf9c06c5e2f8a166e2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Tinkers Stick, Sunny Banks, The Virginia",
+   "artist": "Catherine McEvoy, Caoimhín Ó Raghallaigh & Mícheál Ó Raghallaigh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/b/0/47b052ebdd8d6ccda15d0ae2680344a0.mp3?hdnea=exp=1787253090~acl=/api/1/1/4/7/b/0/47b052ebdd8d6ccda15d0ae2680344a0.mp3*~data=user_id=0,application_id=42~hmac=d5f66cd13725b444bfdb4fd7b753bc53ed0f3301bca17693051ad25da8dd0d48",
+   "deezerUrl": "https://www.deezer.com/track/83326280",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b71a166091acfdf9c06c5e2f8a166e2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Green Groves of Erin/The Flowers of Red Hill",
+   "artist": "The Bothy Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/f/0/85fc86d5ca2e01a941801221f0d9d7ba.mp3?hdnea=exp=1787253090~acl=/api/1/1/8/5/f/0/85fc86d5ca2e01a941801221f0d9d7ba.mp3*~data=user_id=0,application_id=42~hmac=531b6797dc7c83469adbc808665b7cc2a7a4d3880ca2c8df1f0d3a83befcb097",
+   "deezerUrl": "https://www.deezer.com/track/628949672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf8ab40a3394d7a73efe109c1091d72d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "related"
+  },
+  {
+   "title": "The Tar Road to Sligo/Paddy Clancy's",
+   "artist": "The Bothy Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/6/0/7767c765fe8564ac3eaa05858df88d4b.mp3?hdnea=exp=1787253090~acl=/api/1/1/7/7/6/0/7767c765fe8564ac3eaa05858df88d4b.mp3*~data=user_id=0,application_id=42~hmac=440f6c5631b61a9e9aae3592d0da13025eb2dd77123a32d09739a8c53410ceca",
+   "deezerUrl": "https://www.deezer.com/track/628949732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf8ab40a3394d7a73efe109c1091d72d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "related"
+  },
+  {
+   "title": "Rocks of Bawn. (Song)",
+   "artist": "Kilfenora Céilí Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/4/0/ab4afb7abee3f029f0fea69bf78ffe35.mp3?hdnea=exp=1787253091~acl=/api/1/1/a/b/4/0/ab4afb7abee3f029f0fea69bf78ffe35.mp3*~data=user_id=0,application_id=42~hmac=e6d56fd269737b3e77e3cba294c4f6f3383e89c97770c33a001265d8f2b1a234",
+   "deezerUrl": "https://www.deezer.com/track/96634054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40dcef1fdbbfc2371fb42d3fac01e5e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "related"
+  },
+  {
+   "title": "Kilfenora jig",
+   "artist": "Jean-François Quéméner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/8/0/1a8f6579a757ce433fe77ed84f73efe6.mp3?hdnea=exp=1787253091~acl=/api/1/1/1/a/8/0/1a8f6579a757ce433fe77ed84f73efe6.mp3*~data=user_id=0,application_id=42~hmac=8e7d55d6b8f0199ba16f2b6f27efcacd9b210d991169bdfc4db58b22b550c9fb",
+   "deezerUrl": "https://www.deezer.com/track/7690290",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a662d23678c27a2136f8f7d334587ee7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "related"
+  },
+  {
+   "title": "Gravel Walk",
+   "artist": "Gemma Hasson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/6/0/d36f9cffdada909306153f502a7e5981.mp3?hdnea=exp=1787253091~acl=/api/1/1/d/3/6/0/d36f9cffdada909306153f502a7e5981.mp3*~data=user_id=0,application_id=42~hmac=928f957bca6ad010f7e12eafec0aafbad25d763fbd51e4828b10d6a306e0d78b",
+   "deezerUrl": "https://www.deezer.com/track/6914299",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a71d3b131dd1bb2f3e546fa687e9db60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jigandreel",
+   "why": "related"
+  }
+ ]
+}

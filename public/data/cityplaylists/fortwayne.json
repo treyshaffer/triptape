@@ -1,0 +1,60 @@
+{
+ "citySlug": "fortwayne",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Friend Like You",
+   "artist": "Fielder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/b/0/13b8294a22ca77205d9eed5edaf35614.mp3?hdnea=exp=1787253122~acl=/api/1/1/1/3/b/0/13b8294a22ca77205d9eed5edaf35614.mp3*~data=user_id=0,application_id=42~hmac=c01c63ae0793cc838c7b32cc87bcbf5dedd9fc266b294c043b3dd4aed337f86d",
+   "deezerUrl": "https://www.deezer.com/track/3348589281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41173abf9361fd5d23dac25edaaae2b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Still Yours",
+   "artist": "Addison Agen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/d/0/60d889175d0dfb05f85d58cc617d1748.mp3?hdnea=exp=1787253122~acl=/api/1/1/6/0/d/0/60d889175d0dfb05f85d58cc617d1748.mp3*~data=user_id=0,application_id=42~hmac=8deea60bebad0c7ea202100054b33dfcce783535bff9b726636bddcf75d9e5bf",
+   "deezerUrl": "https://www.deezer.com/track/1262564932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f30c7231f95b9c10dbca46feedc08c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Good Things Come",
+   "artist": "Fielder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/3/0/de3c9e3fa953afff4917c16f1b9d7f34.mp3?hdnea=exp=1787253122~acl=/api/1/1/d/e/3/0/de3c9e3fa953afff4917c16f1b9d7f34.mp3*~data=user_id=0,application_id=42~hmac=4a1ae0959fc2d473a2886abf1dc7ffbc0371f10e8cd485674a3fa4230917ef2e",
+   "deezerUrl": "https://www.deezer.com/track/3348589221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41173abf9361fd5d23dac25edaaae2b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Beneath Your Beautiful (The Voice Performance)",
+   "artist": "Addison Agen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/e/0/11ec11e4810268553b5213cf59807ffd.mp3?hdnea=exp=1787253122~acl=/api/1/1/1/1/e/0/11ec11e4810268553b5213cf59807ffd.mp3*~data=user_id=0,application_id=42~hmac=fcf455914003ba7887a17e81bf82b4102642cc01d98745c16f98e015b2b5b280",
+   "deezerUrl": "https://www.deezer.com/track/1762633597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32e2c95176f194948986e78f7d0f0ac8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Le vaisseau fantôme, Act I: “Hojohe ! - Kein Zweifel ! Sieben Meilen fort”",
+   "artist": "George London",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/b/0/b6bcbc770ccd7c0f2fe19062afcb5f08.mp3?hdnea=exp=1787253122~acl=/api/1/1/b/6/b/0/b6bcbc770ccd7c0f2fe19062afcb5f08.mp3*~data=user_id=0,application_id=42~hmac=dae771a545986c3dcb97297c2b5065c689ae86a1ea3369c16e3fca57f88e9f5c",
+   "deezerUrl": "https://www.deezer.com/track/68475447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/565555662771129397ecd01989d5b035/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "search"
+  },
+  {
+   "title": "Corazón",
+   "artist": "GIMS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/c/0/e9c544a7267cea25d636a924e805f4d6.mp3?hdnea=exp=1787253122~acl=/api/1/1/e/9/c/0/e9c544a7267cea25d636a924e805f4d6.mp3*~data=user_id=0,application_id=42~hmac=f44890b36c94d5a617aeae73ad2ac7774242bc5ae1208ae70f0b3d6901cc6da8",
+   "deezerUrl": "https://www.deezer.com/track/3315004901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7176e39c2bf781142131e28ac8988ad2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortwayneindie",
+   "why": "search"
+  }
+ ]
+}

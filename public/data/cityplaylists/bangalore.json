@@ -1,0 +1,186 @@
+{
+ "citySlug": "bangalore",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Paralyse",
+   "artist": "Pineapple Express",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/f/0/e5fe28bd966badc81f9917aaa19e94c1.mp3?hdnea=exp=1787252924~acl=/api/1/1/e/5/f/0/e5fe28bd966badc81f9917aaa19e94c1.mp3*~data=user_id=0,application_id=42~hmac=873b4e2b375e1e0b3d140318d1b6f61b04e2d8fa381a48034b6d1044f901714f",
+   "deezerUrl": "https://www.deezer.com/track/2479156211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22031aa2b833b9f6b879f6ddf0e5fc98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bangaloreindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vultures",
+   "artist": "Pineapple Express",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/4/0/c44bbd0a8f0227b425e9df27a8d3ba95.mp3?hdnea=exp=1787252924~acl=/api/1/1/c/4/4/0/c44bbd0a8f0227b425e9df27a8d3ba95.mp3*~data=user_id=0,application_id=42~hmac=900d491aec1102d084d530c6c8c706c82bf8ff90034dcd0be44cd5f51ab6874f",
+   "deezerUrl": "https://www.deezer.com/track/2479156181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22031aa2b833b9f6b879f6ddf0e5fc98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bangaloreindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ginkgo Biloba (Bangalore - India)",
+   "artist": "EYM Trio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/7/0/ca7e63d2aabc654f1d35a82cc58d14c2.mp3?hdnea=exp=1787252925~acl=/api/1/1/c/a/7/0/ca7e63d2aabc654f1d35a82cc58d14c2.mp3*~data=user_id=0,application_id=42~hmac=0e167a0dcdacc70947c75f69b2dfd9a50588cd9e3898cec940427a4c818b6974",
+   "deezerUrl": "https://www.deezer.com/track/4096475131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e32d9e37863751cbd3d78d0bdc360aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bangaloreindie",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "Lisa Loeb & Nine Stories",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/7/0/d97d20c3d671607362f7100989aacda1.mp3?hdnea=exp=1787252925~acl=/api/1/1/d/9/7/0/d97d20c3d671607362f7100989aacda1.mp3*~data=user_id=0,application_id=42~hmac=832fcdc64f8adcef75a93bc6252fefd05b3ec1dad81789cab48f8fac62817975",
+   "deezerUrl": "https://www.deezer.com/track/2506529",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf433145580798f23c4eaf671772f6b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "Moondog",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/c/0/69c4020e88d38b66d60a660db692a2a3.mp3?hdnea=exp=1787252925~acl=/api/1/1/6/9/c/0/69c4020e88d38b66d60a660db692a2a3.mp3*~data=user_id=0,application_id=42~hmac=3f09bf90e310bc1dbe69a0ce5c86aa415ad45f1fd7248fb4d71ff1042b5d9617",
+   "deezerUrl": "https://www.deezer.com/track/704368082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f29dc82862220cdaabc4c3fd144cc64/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "J. Roosevelt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/b/0/2fb97b238c094145ff41b90d8e94e23e.mp3?hdnea=exp=1787252925~acl=/api/1/1/2/f/b/0/2fb97b238c094145ff41b90d8e94e23e.mp3*~data=user_id=0,application_id=42~hmac=5f68b8f4ab1022ff406170d80a9a5df960b9f107e9ba5a83ecc94c87449f8813",
+   "deezerUrl": "https://www.deezer.com/track/1444566642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ad10766d8131afe25df4f6ef72c44bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood Nights",
+   "artist": "Winslow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/4/0/764713f90ae232ae6d2c2ca54142d680.mp3?hdnea=exp=1787252925~acl=/api/1/1/7/6/4/0/764713f90ae232ae6d2c2ca54142d680.mp3*~data=user_id=0,application_id=42~hmac=9a343708064c858de262ad5329de1c09b67e5e95e38eb8dfc742547f0c098845",
+   "deezerUrl": "https://www.deezer.com/track/2255475497",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d892830594055ca8db95dff211b462cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "Daphne Gale",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/d/0/99d7d6ca6aa1d0e7082bb89509fc5575.mp3?hdnea=exp=1787252925~acl=/api/1/1/9/9/d/0/99d7d6ca6aa1d0e7082bb89509fc5575.mp3*~data=user_id=0,application_id=42~hmac=3b170f7373eaff0d3a7dcba868c22ced6163fe2b8e6cd59cfe200e72823cfdb8",
+   "deezerUrl": "https://www.deezer.com/track/2477082521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4b3daff339df2990ac1e16594f7eefe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "No Age",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/6/0/a6638497435dc40beea6555b18ff4297.mp3?hdnea=exp=1787252925~acl=/api/1/1/a/6/6/0/a6638497435dc40beea6555b18ff4297.mp3*~data=user_id=0,application_id=42~hmac=ffdc353483a60fb08f6b7c5325693169a6c6cccda6b8bc1cdb7313e90a409498",
+   "deezerUrl": "https://www.deezer.com/track/871804362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ba593ba7bf9d71ec25f0713aee0752a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood and Jasmine",
+   "artist": "Terry Oldfield",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/6/0/2a664cf6003ff082db86d908fa575c81.mp3?hdnea=exp=1787252925~acl=/api/1/1/2/a/6/0/2a664cf6003ff082db86d908fa575c81.mp3*~data=user_id=0,application_id=42~hmac=62a31f2ea6af8569349397d8b6c602dccb5c63e2b71a523eaec30c998b6a6768",
+   "deezerUrl": "https://www.deezer.com/track/1983525627",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fde0c9d4a6da66b1c5ecd929c735399/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood",
+   "artist": "Twinfield",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/b/0/27bf8047369ae469393790d59391e169.mp3?hdnea=exp=1787252925~acl=/api/1/1/2/7/b/0/27bf8047369ae469393790d59391e169.mp3*~data=user_id=0,application_id=42~hmac=f63a8fdaf090d271e7840602a9f2b003b90edab77c493f088c3e46de801fe9ae",
+   "deezerUrl": "https://www.deezer.com/track/3006904651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4dcdebd1ff7a82f513b4f795a032a0b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Dust",
+   "artist": "Advaita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b1562e0803a5db9fb6c3b9d1197ab541.mp3?hdnea=exp=1787252819~acl=/api/1/1/b/1/5/0/b1562e0803a5db9fb6c3b9d1197ab541.mp3*~data=user_id=0,application_id=42~hmac=f574d86a12099937daa546597f0b3daf583a1bcade6e997111f613cfdda43ad9",
+   "deezerUrl": "https://www.deezer.com/track/770721222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34963521b7bda6c636c25a4a4dcfe594/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Calm",
+   "artist": "Govinda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/3/0/6a302969c2cf172f9a4f0769a55879d5.mp3?hdnea=exp=1787252820~acl=/api/1/1/6/a/3/0/6a302969c2cf172f9a4f0769a55879d5.mp3*~data=user_id=0,application_id=42~hmac=7e4c744ee61494605ef542dca9196c1d859a4e73f10225a7e80ec9db10afbb6b",
+   "deezerUrl": "https://www.deezer.com/track/11171551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a05cdcee2857903772d58803d94b4964/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianrock",
+   "why": "related"
+  },
+  {
+   "title": "Other Side",
+   "artist": "Aswekeepsearching",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dce338ff06ea311db5589b52da3a9bbf.mp3?hdnea=exp=1787252818~acl=/api/1/1/d/c/e/0/dce338ff06ea311db5589b52da3a9bbf.mp3*~data=user_id=0,application_id=42~hmac=61084d0d9f47d4d63e6597aa0975e020f4adc9af17842accc33e5b7864092e24",
+   "deezerUrl": "https://www.deezer.com/track/759328602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/54870673b55865b60d06c940e32a8969/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "SANDALWOOD (feat. Brother Portrait, Asé & Karma)",
+   "artist": "Dylan James Moore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/9/0/0e906fbd4de09d336dce4c0143d869fd.mp3?hdnea=exp=1787252925~acl=/api/1/1/0/e/9/0/0e906fbd4de09d336dce4c0143d869fd.mp3*~data=user_id=0,application_id=42~hmac=4187ba533cf104996a1c8fd6bf2b40fe162938d3045b53a79b487ba8e0c2b465",
+   "deezerUrl": "https://www.deezer.com/track/2340465595",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b0f51c03731761cd67453af3ff6eee7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Ardin Doo (The Beautiful Sandalwood Table)",
+   "artist": "Enkhjargal Dandarvaanchig",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/9/0/80965eacceee21c9da37f94b8c8cd2d3.mp3?hdnea=exp=1787252925~acl=/api/1/1/8/0/9/0/80965eacceee21c9da37f94b8c8cd2d3.mp3*~data=user_id=0,application_id=42~hmac=ae74f158c60abf25e0cc3e7e4bd94499aff8f61d4d4baf926e7c2072f9cc09a2",
+   "deezerUrl": "https://www.deezer.com/track/1671407602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fb09807d1d6f6e3c07f333fa5917a03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood, Ivory and Summit",
+   "artist": "LI YILEI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/1/0/b3118a4bb982f2dc02c8401fbc2e618a.mp3?hdnea=exp=1787252925~acl=/api/1/1/b/3/1/0/b3118a4bb982f2dc02c8401fbc2e618a.mp3*~data=user_id=0,application_id=42~hmac=81fce83d0d0bc9e06a161e1b3250e36fccabce389ccc9b173f527f51fabdf363",
+   "deezerUrl": "https://www.deezer.com/track/2583454002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60befd53011e722be39aa4afc9fa77bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Come Paint My Breasts With Sandalwood",
+   "artist": "Mychael Danna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/0/0/a500333fcc6799d4a97c5aef5238a6da.mp3?hdnea=exp=1787252925~acl=/api/1/1/a/5/0/0/a500333fcc6799d4a97c5aef5238a6da.mp3*~data=user_id=0,application_id=42~hmac=80cb92ed1ccf19250e1fdba5212c87f6181c3a66413f1800fe2643d6bb9fb2c1",
+   "deezerUrl": "https://www.deezer.com/track/8966817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f00672fa11f3fe2ffb4896359404ca53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandalwood I",
+   "artist": "Jonny Greenwood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/f/0/6ef3f2e3c6266976203408b35982253c.mp3?hdnea=exp=1787252925~acl=/api/1/1/6/e/f/0/6ef3f2e3c6266976203408b35982253c.mp3*~data=user_id=0,application_id=42~hmac=bbb720492761a2260de0d96f4cac082bb8ffcc184b40957a13d833c272125caf",
+   "deezerUrl": "https://www.deezer.com/track/443552642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b12f3c7aaaa9b7a5b5559dfc4e638d89/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  },
+  {
+   "title": "Sandwood Down To Kyle",
+   "artist": "John Renbourn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/9/0/ad935b1cc92db0b2b016037708aed80f.mp3?hdnea=exp=1787252925~acl=/api/1/1/a/d/9/0/ad935b1cc92db0b2b016037708aed80f.mp3*~data=user_id=0,application_id=42~hmac=11235dfcd0add5f4149092559ac1370f8b549f658f60c487abcd6c8f531359de",
+   "deezerUrl": "https://www.deezer.com/track/3786372862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/795c5060e37086f37b3f6422a3bb3da0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sandalwood",
+   "why": "search"
+  }
+ ]
+}

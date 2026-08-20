@@ -1,0 +1,186 @@
+{
+ "citySlug": "bergen",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Karoline",
+   "artist": "Fjorden baby!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/b/0/eebe28009d61bca93427cc3ba9380efc.mp3?hdnea=exp=1787252734~acl=/api/1/1/e/e/b/0/eebe28009d61bca93427cc3ba9380efc.mp3*~data=user_id=0,application_id=42~hmac=2ae1a63570c4683c19d9d91d9924d09c8ed0aecbc7f98ecfaa92cfd8ed705cee",
+   "deezerUrl": "https://www.deezer.com/track/420404062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9526ed058cf36596526ebec6dd8b38a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bergenindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Guy Gerber",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/3/0/9739e4f6058d41f50321811032acb56d.mp3?hdnea=exp=1787252734~acl=/api/1/1/9/7/3/0/9739e4f6058d41f50321811032acb56d.mp3*~data=user_id=0,application_id=42~hmac=67c3533e43a9c2b45fc8d62c59c90856fef186a2142313f846158c00b048cb31",
+   "deezerUrl": "https://www.deezer.com/track/2206914357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7d455931c585ae964c08d47bfed4233/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bergenindie",
+   "why": "search"
+  },
+  {
+   "title": "Offenbach: La Périchole, Act 1: Complainte de l'Espagnol et de la jeune Indienne. \"Le conquérant dit à la jeune Indienne\" (La Péri",
+   "artist": "Michel Plasson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/f/0/b1f5916d1ba0f4579b5856f981029007.mp3?hdnea=exp=1787252734~acl=/api/1/1/b/1/f/0/b1f5916d1ba0f4579b5856f981029007.mp3*~data=user_id=0,application_id=42~hmac=d3a7532d82ef6dba00af9db9c6f596bc60610ef6ca355978fedca5270acddbd9",
+   "deezerUrl": "https://www.deezer.com/track/3128855721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4904965837f7a077a0619f8baeb47f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bergenindie",
+   "why": "search"
+  },
+  {
+   "title": "Chanter pour ceux qui sont loin de chez eux",
+   "artist": "Lââm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/8/0/20890dfb4dd6b4464d3764d26d99bb7a.mp3?hdnea=exp=1787252734~acl=/api/1/1/2/0/8/0/20890dfb4dd6b4464d3764d26d99bb7a.mp3*~data=user_id=0,application_id=42~hmac=2e9898f3963a869982c003e36252d5c7f8106c8b66038433548eca3dc167594d",
+   "deezerUrl": "https://www.deezer.com/track/1495554532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46ea992dbcec9cf700225680bef4975f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bergenindie",
+   "why": "search"
+  },
+  {
+   "title": "La Virgen Del Carmen",
+   "artist": "Los Hermanos Zuleta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/e/0/87ed17b790a21277551fb31a6915f901.mp3?hdnea=exp=1787252734~acl=/api/1/1/8/7/e/0/87ed17b790a21277551fb31a6915f901.mp3*~data=user_id=0,application_id=42~hmac=60ba1b3742eaa68cdb532c2997fcdb34fcdb6efd72140b4d7738465a5e9c3afa",
+   "deezerUrl": "https://www.deezer.com/track/71769098",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be7b0346f56cacf4071f81d51d970542/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bergenindie",
+   "why": "search"
+  },
+  {
+   "title": "Still Water (live in studio)",
+   "artist": "Rendezvous Point",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/7/0/c27f54bcc3f2247cd64fbfdc9f925a40.mp3?hdnea=exp=1787252257~acl=/api/1/1/c/2/7/0/c27f54bcc3f2247cd64fbfdc9f925a40.mp3*~data=user_id=0,application_id=42~hmac=98cc5e3f3d4378fc5814212024fcca7f157a7d75115ba652d22be430459feb44",
+   "deezerUrl": "https://www.deezer.com/track/3175580211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b8565dac8deaab0379166c4a1de683c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpoprap",
+   "why": "search"
+  },
+  {
+   "title": "Indie Rock Is Emo for Twenty Somethings",
+   "artist": "Filthy Earth Boy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/5/0/875e5fefcb65d927f99a27146bf5e0aa.mp3?hdnea=exp=1787252257~acl=/api/1/1/8/7/5/0/875e5fefcb65d927f99a27146bf5e0aa.mp3*~data=user_id=0,application_id=42~hmac=2507ec5fc72df986c180e900ee7c67a5ca77d3082765670f5c1e636bab2eeb2c",
+   "deezerUrl": "https://www.deezer.com/track/1164720152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fbf59c1087172ef790d2a27bbfd75fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianindie",
+   "why": "search"
+  },
+  {
+   "title": "Norwegian Sun",
+   "artist": "Vasco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/8/0/ca8eb566fb86a2b75f490a188f59657e.mp3?hdnea=exp=1787252257~acl=/api/1/1/c/a/8/0/ca8eb566fb86a2b75f490a188f59657e.mp3*~data=user_id=0,application_id=42~hmac=d4699fc5973aef66a3cf7b5fe825ee8269677ff059bfcd689d2c65d61b2d73d0",
+   "deezerUrl": "https://www.deezer.com/track/132901700",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59af1afd8470864ce1a1aa5666cd35ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianindie",
+   "why": "search"
+  },
+  {
+   "title": "Lovte dæ",
+   "artist": "Sondre Justad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/3/0/583e003032401e3e69289369c85e417d.mp3?hdnea=exp=1787252252~acl=/api/1/1/5/8/3/0/583e003032401e3e69289369c85e417d.mp3*~data=user_id=0,application_id=42~hmac=112eb52cab28479693d6de7da8fb2fc30d5e566bafd9571fe874f491ab7a7cef",
+   "deezerUrl": "https://www.deezer.com/track/2675346282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffde7c51ca3ca924191e8396c842da57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tida vi bare va - Live fra Oslo Spektrum",
+   "artist": "Sondre Justad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/e/0/7be6950e39b3c173707275a21391dbae.mp3?hdnea=exp=1787252252~acl=/api/1/1/7/b/e/0/7be6950e39b3c173707275a21391dbae.mp3*~data=user_id=0,application_id=42~hmac=178d07720523439ee96d04fc53c2b139f39d556afd50cb8e5c16c421f517559d",
+   "deezerUrl": "https://www.deezer.com/track/3603820882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2bb8e5d686edf9915a97036b3eaa8d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sledge Hammered Heart",
+   "artist": "Totalselfhatred",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/e/0/ffe025315897de282201212f4013271d.mp3?hdnea=exp=1787252735~acl=/api/1/1/f/f/e/0/ffe025315897de282201212f4013271d.mp3*~data=user_id=0,application_id=42~hmac=4b0ed2d371d76efcb32cc58ead906bc2b91e4442481113834ccb32f379eb75ef",
+   "deezerUrl": "https://www.deezer.com/track/1097026",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0910282e407432d394d2cc3f7024246f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "paganblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "At War With Myself",
+   "artist": "Totalselfhatred",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/6/0/386a448778758c695cc8621819129e5f.mp3?hdnea=exp=1787252735~acl=/api/1/1/3/8/6/0/386a448778758c695cc8621819129e5f.mp3*~data=user_id=0,application_id=42~hmac=0091c557776b50bc26a34f263d51883a7090b48cb52bf893b6c4a10ae1d2b896",
+   "deezerUrl": "https://www.deezer.com/track/10107596",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d29319c6ed9dbe9525b7b1fa60064cac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "paganblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Når himmelen faller ned",
+   "artist": "Anne Grete Preus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/f/0/aaf97afe58ce7de9ce4975459d677ba7.mp3?hdnea=exp=1787252736~acl=/api/1/1/a/a/f/0/aaf97afe58ce7de9ce4975459d677ba7.mp3*~data=user_id=0,application_id=42~hmac=4b2484517dbaaf5645294ff3e22959fe2dd99062beac9c62e2a15032a04f7885",
+   "deezerUrl": "https://www.deezer.com/track/3612742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4280adfc9850ca4f43c42c396d2346b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norskeviser",
+   "why": "exemplar"
+  },
+  {
+   "title": "Our School Nativity",
+   "artist": "Nativity! The Musical Original Cast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/0/0/f1066ce72508b449ad644a51c06681de.mp3?hdnea=exp=1787252737~acl=/api/1/1/f/1/0/0/f1066ce72508b449ad644a51c06681de.mp3*~data=user_id=0,application_id=42~hmac=1944383fdb1d1d6a04853c7fefcfad5120136ffc7997b65594b3842efe0b7114",
+   "deezerUrl": "https://www.deezer.com/track/455732632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e432de821a859c04c63bc3b426086ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norskeviser",
+   "why": "related"
+  },
+  {
+   "title": "En Vinter Efter Kommer",
+   "artist": "Djevel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/e/0/f5e15d488db7f99ef40a02d275999964.mp3?hdnea=exp=1787252737~acl=/api/1/1/f/5/e/0/f5e15d488db7f99ef40a02d275999964.mp3*~data=user_id=0,application_id=42~hmac=7818e66802cfc5ab8526a42a4c8c2aa9c1c598af0ce61835dea51a7e1b9cefe2",
+   "deezerUrl": "https://www.deezer.com/track/3074462171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fbba5ccbe979277ecd79d72b885227b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inferno",
+   "artist": "Kampfar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/6/0/e86c0ca1344a4ce727805773f738e44d.mp3?hdnea=exp=1787252739~acl=/api/1/1/e/8/6/0/e86c0ca1344a4ce727805773f738e44d.mp3*~data=user_id=0,application_id=42~hmac=9d2ccf26e971a3bb1e604968446a039b19ce44642994ea1c140cb352e4c3c6ce",
+   "deezerUrl": "https://www.deezer.com/track/2833915502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ae01ee43f0b6c6535384213c507c628/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "All About You",
+   "artist": "Madden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/e/0/8ae9e0dcb3f27ee3e02f63c6095b8fbb.mp3?hdnea=exp=1787252252~acl=/api/1/1/8/a/e/0/8ae9e0dcb3f27ee3e02f63c6095b8fbb.mp3*~data=user_id=0,application_id=42~hmac=f6c28df8a8b2599b9d34d0f5de506fb30f4e5243b32b6f9f6df3b5c417a174dd",
+   "deezerUrl": "https://www.deezer.com/track/419542912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b98a2cf8f85037891b32d4ba8fe5f17/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "related"
+  },
+  {
+   "title": "Happy Tears",
+   "artist": "Chris Holsten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/c/0/12c8ea2b64739a0c4d623cd54dc18f8a.mp3?hdnea=exp=1787252252~acl=/api/1/1/1/2/c/0/12c8ea2b64739a0c4d623cd54dc18f8a.mp3*~data=user_id=0,application_id=42~hmac=12d0c49c5b93f47bd5ae1bca52f8e16d23a1f2fad73d4cddc263a2c0067f1478",
+   "deezerUrl": "https://www.deezer.com/track/594691172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0548bd914b67d5d7e145998eb3c9d285/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "related"
+  },
+  {
+   "title": "Alle vil til himmelen",
+   "artist": "Emma Steinbakken",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/f/0/5cfb877cddc80f7ae5f14cb877ef2bc3.mp3?hdnea=exp=1787252253~acl=/api/1/1/5/c/f/0/5cfb877cddc80f7ae5f14cb877ef2bc3.mp3*~data=user_id=0,application_id=42~hmac=05c88e7e5a9db65f0721512fcf8b452e2c73034f6e41015e30dc3176b2400bc3",
+   "deezerUrl": "https://www.deezer.com/track/3374727471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef9a2d79ba0c8849f3d6ba3bea65e883/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "related"
+  },
+  {
+   "title": "E du her",
+   "artist": "Kristian Kristensen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/a/0/93a2250a3f78629892c14523694ce8bd.mp3?hdnea=exp=1787252253~acl=/api/1/1/9/3/a/0/93a2250a3f78629892c14523694ce8bd.mp3*~data=user_id=0,application_id=42~hmac=386527fb9ed4d39a1b28a1aaa668b746bfc318276080cc4f3e32b2a71a059771",
+   "deezerUrl": "https://www.deezer.com/track/415452762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f95e3ac6ae597890c415d7cc48c9a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "related"
+  }
+ ]
+}

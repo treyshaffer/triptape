@@ -1,0 +1,186 @@
+{
+ "citySlug": "monterrey",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Que Manera De Perder (En Vivo)",
+   "artist": "Relampaguitos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/0/0/750c81b023cdfd24f31158a6c81c88ca.mp3?hdnea=exp=1787252674~acl=/api/1/1/7/5/0/0/750c81b023cdfd24f31158a6c81c88ca.mp3*~data=user_id=0,application_id=42~hmac=a15d49b4f3a6011be881388733543b9d01582bf2d7084b03017000cb765d124f",
+   "deezerUrl": "https://www.deezer.com/track/3555428271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3db59c78b6f9c0d0d3237600ad48c56d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "exemplar"
+  },
+  {
+   "title": "Corazón Rebelde",
+   "artist": "Relampaguitos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/2/0/9e2bb6f80de2073eb53f898f9d415ab3.mp3?hdnea=exp=1787252674~acl=/api/1/1/9/e/2/0/9e2bb6f80de2073eb53f898f9d415ab3.mp3*~data=user_id=0,application_id=42~hmac=7300c0f507ff0cb4f400f596f4671392ca6f0d9eb2ddf94e9a2c881a1604aa97",
+   "deezerUrl": "https://www.deezer.com/track/970917322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0b87e6a278375e403287795f0fc5897/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "exemplar"
+  },
+  {
+   "title": "Qué Más Te Puedo Dar",
+   "artist": "Bobby Pulido",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/4/0/a443b78ef44b67b85eb56ad1382a6256.mp3?hdnea=exp=1787252674~acl=/api/1/1/a/4/4/0/a443b78ef44b67b85eb56ad1382a6256.mp3*~data=user_id=0,application_id=42~hmac=d4aac574ba965fb24cf0b884e7fd8a6cf51057311935ccbc76155193b4cfc377",
+   "deezerUrl": "https://www.deezer.com/track/3403626",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/578c0f3fd1efaa093f0aeec4b2797cc7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "related"
+  },
+  {
+   "title": "Popurrí Cadetes : Arturo Garza Treviño/ El Vengador del 30-06/ El Asesino",
+   "artist": "Los Viejones De Linares",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/2/0/6027a47a74bd11268190c5556e5c1b0a.mp3?hdnea=exp=1787252675~acl=/api/1/1/6/0/2/0/6027a47a74bd11268190c5556e5c1b0a.mp3*~data=user_id=0,application_id=42~hmac=1331d85bb7347cf66ffe6ce4cf6a40d9409986748ef49572e302cf725b7996e8",
+   "deezerUrl": "https://www.deezer.com/track/2494370501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0afe4eb256e2cfd69a4bffad377d628f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "related"
+  },
+  {
+   "title": "Se Murió De Amor",
+   "artist": "Bobby Pulido",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/6/0/f46e6d1226d6dc87965d9043a97b114a.mp3?hdnea=exp=1787252674~acl=/api/1/1/f/4/6/0/f46e6d1226d6dc87965d9043a97b114a.mp3*~data=user_id=0,application_id=42~hmac=d50db095a96878a1e92f9b84b8c4edca8616c97a08d3dc8426e6e4e5d972f046",
+   "deezerUrl": "https://www.deezer.com/track/3403558",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da3eb82dcb0c86314c6df552a53599cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "related"
+  },
+  {
+   "title": "Busca Otro Amor",
+   "artist": "Los Viejones De Linares",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/5/0/905d99ced1580a161faaa2dd81e27ff5.mp3?hdnea=exp=1787252675~acl=/api/1/1/9/0/5/0/905d99ced1580a161faaa2dd81e27ff5.mp3*~data=user_id=0,application_id=42~hmac=70f2671f4ad39a44b1cafcb6f4d8292626a5f6cd7700f8e7fc6fc343281d63c4",
+   "deezerUrl": "https://www.deezer.com/track/1004276882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/073ec59f54b221fff7f2d5dfa028328e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaneoleonesa",
+   "why": "related"
+  },
+  {
+   "title": "De Nadie",
+   "artist": "Pequeño Fénix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/0/0/d30a05c8417994bcacead98b1c0ebf0a.mp3?hdnea=exp=1787252675~acl=/api/1/1/d/3/0/0/d30a05c8417994bcacead98b1c0ebf0a.mp3*~data=user_id=0,application_id=42~hmac=e030cc71d0fe29f341de7b5f27b26f24526cb3f0ce5b3d19ebbd18c2471bb593",
+   "deezerUrl": "https://www.deezer.com/track/2659785112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34c6c3305176a0786e3dbb4ffc65e92c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "monterreyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Juego",
+   "artist": "Pequeño Fénix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/b/0/77ba1ed56df8ef40c8255be15caa10a4.mp3?hdnea=exp=1787252675~acl=/api/1/1/7/7/b/0/77ba1ed56df8ef40c8255be15caa10a4.mp3*~data=user_id=0,application_id=42~hmac=c6c8ff932bd250be12981380ca6c11139f75d925a233f7bba4b629b6e05a8338",
+   "deezerUrl": "https://www.deezer.com/track/2747752061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8213e07b2741275a45f913ff9eb559a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "monterreyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tie a Yellow Ribbon Round the Old Oak Tree / Song of India / It Happened in Monterey",
+   "artist": "Joe \"Fingers\" Webster & His River City Jazzmen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/e/0/17ec5ef17e83ae075900036f6ae938bb.mp3?hdnea=exp=1787252676~acl=/api/1/1/1/7/e/0/17ec5ef17e83ae075900036f6ae938bb.mp3*~data=user_id=0,application_id=42~hmac=dbdb630bbcd77601d4d7ed200e1a627b25594cb873285ab82ffa0b24b4854dc1",
+   "deezerUrl": "https://www.deezer.com/track/69721054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cb614b04baf0d23ee4f38efc3fb51b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "monterreyindie",
+   "why": "search"
+  },
+  {
+   "title": "Miles From Monterey",
+   "artist": "West Indian Girl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/0/0/c50d79f517e5c924f9d6c6908ff629b6.mp3?hdnea=exp=1787252676~acl=/api/1/1/c/5/0/0/c50d79f517e5c924f9d6c6908ff629b6.mp3*~data=user_id=0,application_id=42~hmac=20c164744f939ae6cb9a6081a26145f6ab57358948b20f06c8683ec1ecf6bf7b",
+   "deezerUrl": "https://www.deezer.com/track/3218024",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96a5b0ae42cd43f6941254c087f2dcf9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "monterreyindie",
+   "why": "search"
+  },
+  {
+   "title": "La India Juquileña",
+   "artist": "Alvaro Monterrubio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/8/0/8288dcc6854a5c359368c39fabec93f7.mp3?hdnea=exp=1787252676~acl=/api/1/1/8/2/8/0/8288dcc6854a5c359368c39fabec93f7.mp3*~data=user_id=0,application_id=42~hmac=4371a8f3f80e03b96ed67d8920ea8c68584fe15549b36dd7bec4ac27c28658e1",
+   "deezerUrl": "https://www.deezer.com/track/1454649832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc78ee2a00d09304d4f24a14085e5f35/250x250-000000-80-0-0.jpg",
+   "genreSlug": "monterreyindie",
+   "why": "search"
+  },
+  {
+   "title": "VIRGO",
+   "artist": "Go Golden Junk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/e/0/66eb03d18f3c473e77a8a5a7156777cf.mp3?hdnea=exp=1787252676~acl=/api/1/1/6/6/e/0/66eb03d18f3c473e77a8a5a7156777cf.mp3*~data=user_id=0,application_id=42~hmac=10714df7b45cc7c948e1840bedccb67629aef861789a53e8d4abfcc4f2f742c2",
+   "deezerUrl": "https://www.deezer.com/track/1977425137",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e76a01d62b26e01d7073c775b57f553d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapmexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Model Fucker",
+   "artist": "Go Golden Junk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/0/0/3c0a8d98256792671d25535b631bf33a.mp3?hdnea=exp=1787252676~acl=/api/1/1/3/c/0/0/3c0a8d98256792671d25535b631bf33a.mp3*~data=user_id=0,application_id=42~hmac=7b6faaf8f446956be23df4d083b31d7b54a58b493eca2de3a603396eaddbf6be",
+   "deezerUrl": "https://www.deezer.com/track/1004696742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31c72a0ae73f2f3cc875a2c38e0de9a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapmexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Como Quieres",
+   "artist": "Grupo Enigma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/f/0/2dff7d0a28fbcdc8e91beeffae9b6ae2.mp3?hdnea=exp=1787252677~acl=/api/1/1/2/d/f/0/2dff7d0a28fbcdc8e91beeffae9b6ae2.mp3*~data=user_id=0,application_id=42~hmac=30aeaca92542ba22de4505559b0c2f67641feb2aebecf738d939e436e83332e0",
+   "deezerUrl": "https://www.deezer.com/track/355498651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c829fde6623c3f83ad46e89cad96b57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texmex",
+   "why": "exemplar"
+  },
+  {
+   "title": "Enseñame a Vivir",
+   "artist": "Grupo Enigma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/9/0/a5937f2649fffeec807233641df09852.mp3?hdnea=exp=1787252677~acl=/api/1/1/a/5/9/0/a5937f2649fffeec807233641df09852.mp3*~data=user_id=0,application_id=42~hmac=16233bad2c3d5e3f3ccd6a09be21e508d20b3513102feb9949b6b8eb0f4af21a",
+   "deezerUrl": "https://www.deezer.com/track/355498631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c829fde6623c3f83ad46e89cad96b57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texmex",
+   "why": "exemplar"
+  },
+  {
+   "title": "El País de No Pasa Nada",
+   "artist": "Maldita Vecindad Y Los Hijos Del 5to. Patio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/9/0/2498127feb7b2b696135de6df1a309bb.mp3?hdnea=exp=1787252678~acl=/api/1/1/2/4/9/0/2498127feb7b2b696135de6df1a309bb.mp3*~data=user_id=0,application_id=42~hmac=13ae535b109da8f10e4a1b183e6b9663078fbd6e5cd9ac64cd9a6ebae4f4f5f6",
+   "deezerUrl": "https://www.deezer.com/track/1375293272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/722d5db3b7ec203f43fa1be770e323f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockenespanol",
+   "why": "exemplar"
+  },
+  {
+   "title": "Un Gran Circo (En Concierto Vive Latino 2014)",
+   "artist": "Maldita Vecindad Y Los Hijos Del 5to. Patio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/a/0/40a11d14cb7c32db676b3d246c0970af.mp3?hdnea=exp=1787252678~acl=/api/1/1/4/0/a/0/40a11d14cb7c32db676b3d246c0970af.mp3*~data=user_id=0,application_id=42~hmac=5aa4254721136915688c80f327645c5fd2b6c90d50629e9be20f7e63ccb67938",
+   "deezerUrl": "https://www.deezer.com/track/1375292822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f9f691986c43d2077dbf8da48464567/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockenespanol",
+   "why": "exemplar"
+  },
+  {
+   "title": "Muevelo",
+   "artist": "Fey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dce6c0b6776362a3e5d3bc7349a68c10.mp3?hdnea=exp=1787252282~acl=/api/1/1/d/c/e/0/dce6c0b6776362a3e5d3bc7349a68c10.mp3*~data=user_id=0,application_id=42~hmac=2858de6af42565c06f4258a18dad98449ea216242bf61c95a4fea73776f27270",
+   "deezerUrl": "https://www.deezer.com/track/6696786",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b921de26e83071af8e3f31371829e8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanpop",
+   "why": "related"
+  },
+  {
+   "title": "Plomo",
+   "artist": "Eptos Uno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/8/0/9185496a98cbe83f738e2b3f608f9a99.mp3?hdnea=exp=1787252680~acl=/api/1/1/9/1/8/0/9185496a98cbe83f738e2b3f608f9a99.mp3*~data=user_id=0,application_id=42~hmac=b9453363a65d6cfbdd89330e249d41bad37a58e5102f12f86ec1b51a5503b84f",
+   "deezerUrl": "https://www.deezer.com/track/142151773",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14e4b975f387c32bd96604a7e87db4db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Qué Tiene Él (En Vivo)",
+   "artist": "La Maquinaria Norteña",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/d/0/ead448637f10a89dea1ac1836b94ea87.mp3?hdnea=exp=1787252681~acl=/api/1/1/e/a/d/0/ead448637f10a89dea1ac1836b94ea87.mp3*~data=user_id=0,application_id=42~hmac=318e35de6358a16da08f15cc1ac9c4bc7252a4aeb76fbdb6f5474b2f61700e84",
+   "deezerUrl": "https://www.deezer.com/track/1352275402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/567e54f160a5f3fd35ededcefec4f803/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norteno",
+   "why": "exemplar"
+  }
+ ]
+}

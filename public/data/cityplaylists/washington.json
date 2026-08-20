@@ -1,0 +1,186 @@
+{
+ "citySlug": "washington",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Familiar",
+   "artist": "Government Issue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/1/0/511c8a9d0ee4d2fd0ad0c373d640532e.mp3?hdnea=exp=1787253012~acl=/api/1/1/5/1/1/0/511c8a9d0ee4d2fd0ad0c373d640532e.mp3*~data=user_id=0,application_id=42~hmac=e28c6a2817bce0e0469380506a780141f2bd7dff6f623fa08402ae49d8f9fdba",
+   "deezerUrl": "https://www.deezer.com/track/3620131622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5286d277fa948178b7e98ea721e2116e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Where You Live",
+   "artist": "Government Issue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/1/0/f51e9d4de3122ddbdcba601a7dc340dc.mp3?hdnea=exp=1787253012~acl=/api/1/1/f/5/1/0/f51e9d4de3122ddbdcba601a7dc340dc.mp3*~data=user_id=0,application_id=42~hmac=68c630621b2807c2ee6c5227e1790a04c5bd69b002c593cd297bedd2c6840a21",
+   "deezerUrl": "https://www.deezer.com/track/3620130762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23ebb3d98143e9cf9aa884463680797d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Thanks",
+   "artist": "Uniform Choice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/8/0/ef80a81df15327d66f752458b3184fd6.mp3?hdnea=exp=1787253012~acl=/api/1/1/e/f/8/0/ef80a81df15327d66f752458b3184fd6.mp3*~data=user_id=0,application_id=42~hmac=8d147ce4b39a12075d9639b9a2a74b0e13ba299160c26565347e41e9da972387",
+   "deezerUrl": "https://www.deezer.com/track/139856181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4500adc6e9ea3762d98445d0060364a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "In My Eyes (Out of Step Outtake)",
+   "artist": "Minor Threat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/4/0/554dbb6e73ca8af92909a9916d78f4f8.mp3?hdnea=exp=1787253012~acl=/api/1/1/5/5/4/0/554dbb6e73ca8af92909a9916d78f4f8.mp3*~data=user_id=0,application_id=42~hmac=5fdf574643c4bb41c78c066e6b1eb0da46f087ebf798c757229b9f9a1d8aa626",
+   "deezerUrl": "https://www.deezer.com/track/2549010882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87e8b069e502eae77f8e37b882c9fb51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "Big Man, Small Mind",
+   "artist": "Uniform Choice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/d/0/bcd2d2ed9eadb496a007c91b90bf1788.mp3?hdnea=exp=1787253012~acl=/api/1/1/b/c/d/0/bcd2d2ed9eadb496a007c91b90bf1788.mp3*~data=user_id=0,application_id=42~hmac=0a629c135e9eb5f7be91aa88eabbf377a019b5b211dfc7b8335e88ce1974f513",
+   "deezerUrl": "https://www.deezer.com/track/139856185",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4500adc6e9ea3762d98445d0060364a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "Richard Hung Himself",
+   "artist": "D.I.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/5/0/1e5359db3d8be0082987d4ff9297e239.mp3?hdnea=exp=1787253012~acl=/api/1/1/1/e/5/0/1e5359db3d8be0082987d4ff9297e239.mp3*~data=user_id=0,application_id=42~hmac=311643d8cbfc7ff0d7e3d4af026aa52e83089bf3e7af2728a551e93f59b6dabe",
+   "deezerUrl": "https://www.deezer.com/track/8937667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5985218a1ec6018283dafe474aa9720c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "Pervert Nurse",
+   "artist": "D.I.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/4/0/6d48256adf6180091e1766b3e0faa445.mp3?hdnea=exp=1787253012~acl=/api/1/1/6/d/4/0/6d48256adf6180091e1766b3e0faa445.mp3*~data=user_id=0,application_id=42~hmac=530826dd3a487a20f6280878530244d2f4f6a9abb4de6f2d9a0da4019fa0fdbd",
+   "deezerUrl": "https://www.deezer.com/track/11878307",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a216079ba8de7191322a5e9afcf659f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "Good Guys (Don't Wear White)",
+   "artist": "Minor Threat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/3/0/453e59a4f627be5432379dc0f99eeb19.mp3?hdnea=exp=1787253012~acl=/api/1/1/4/5/3/0/453e59a4f627be5432379dc0f99eeb19.mp3*~data=user_id=0,application_id=42~hmac=07345db4f9fea3ea32d6114e1710395dabf21a04bb80ccbcd571b44c05b9c499",
+   "deezerUrl": "https://www.deezer.com/track/1717942387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e841f4c6dc3a2620e99340c7a1fb916/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dchardcore",
+   "why": "related"
+  },
+  {
+   "title": "Tell Me (feat. The Honeynut Horns)",
+   "artist": "Oh He Dead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/d/0/85d338bb6e0763cc43671b0fcf58aa97.mp3?hdnea=exp=1787253013~acl=/api/1/1/8/5/d/0/85d338bb6e0763cc43671b0fcf58aa97.mp3*~data=user_id=0,application_id=42~hmac=b8d1cdc476c34ae3d65c89ed6f3d09e722ead7e962596c441d54c07f3cfc97b2",
+   "deezerUrl": "https://www.deezer.com/track/2666646902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9f886b2b216d9b4094b4d4dda5f7c1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Strange Love",
+   "artist": "Oh He Dead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/1/0/8910c730b207d7e321668bab576235bd.mp3?hdnea=exp=1787253013~acl=/api/1/1/8/9/1/0/8910c730b207d7e321668bab576235bd.mp3*~data=user_id=0,application_id=42~hmac=0d92f47dc44b41cb292ef435bef050736582250b7589d4ea02fc3a9c42cd7c82",
+   "deezerUrl": "https://www.deezer.com/track/2859077852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea861fcb1fa0bb193752c6429666b7b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Highroad",
+   "artist": "Sir Woman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/a/0/01a678863ecbb4b52de8043eb021f447.mp3?hdnea=exp=1787253013~acl=/api/1/1/0/1/a/0/01a678863ecbb4b52de8043eb021f447.mp3*~data=user_id=0,application_id=42~hmac=ef1e15319ea3f09bc1028e2813c20fea10e0d5489a430afdad5081efa7884f4a",
+   "deezerUrl": "https://www.deezer.com/track/2852823702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c14af234cd642fbd8f941b4742a5806/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "related"
+  },
+  {
+   "title": "Your Name",
+   "artist": "Melt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/4/0/ba475187b8d76d5e84b0296db4ad627d.mp3?hdnea=exp=1787253013~acl=/api/1/1/b/a/4/0/ba475187b8d76d5e84b0296db4ad627d.mp3*~data=user_id=0,application_id=42~hmac=f63d2b8b35b1738798a0e91b5541dbf6656555c1c6180a2fa6f20c299463b770",
+   "deezerUrl": "https://www.deezer.com/track/2904839641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ad643e8e963ca9d07559a141c9aa9ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "related"
+  },
+  {
+   "title": "Good Man",
+   "artist": "Maverick Sabre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/b/0/ceb366e97a15c1c8eec42b00346d4aa5.mp3?hdnea=exp=1787253014~acl=/api/1/1/c/e/b/0/ceb366e97a15c1c8eec42b00346d4aa5.mp3*~data=user_id=0,application_id=42~hmac=0e2628d92e8508221995a84937b8a5ae39abaf00f7434b6685ac6d5153c0aba6",
+   "deezerUrl": "https://www.deezer.com/track/1538942352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7addbeafb10834b49a72aadea10f9bf9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "related"
+  },
+  {
+   "title": "Fake Romantic",
+   "artist": "Melt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/5/0/3951fc179e5832ba6077a4239c8615e5.mp3?hdnea=exp=1787253013~acl=/api/1/1/3/9/5/0/3951fc179e5832ba6077a4239c8615e5.mp3*~data=user_id=0,application_id=42~hmac=7f72e212f40e6bd9447f3c7002f9b8bfcd69150679adb0fc9dfba6e9cd9664c8",
+   "deezerUrl": "https://www.deezer.com/track/2904839621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ad643e8e963ca9d07559a141c9aa9ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "related"
+  },
+  {
+   "title": "Slow Down",
+   "artist": "Maverick Sabre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/7/0/bf7bf1c1a8156e6f73da8217352e38ec.mp3?hdnea=exp=1787253014~acl=/api/1/1/b/f/7/0/bf7bf1c1a8156e6f73da8217352e38ec.mp3*~data=user_id=0,application_id=42~hmac=5dfb547dec11ed7f29d4d8514947b469c39382aece0e3af154d78e19d9277382",
+   "deezerUrl": "https://www.deezer.com/track/601372062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8396a5c3493eb4f1e1beb8740a0f116/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dcindie",
+   "why": "related"
+  },
+  {
+   "title": "E.U. Freeze / Roll Call",
+   "artist": "E.U.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/1/0/f015bc880907e56af61d19ec1fb8d198.mp3?hdnea=exp=1787253014~acl=/api/1/1/f/0/1/0/f015bc880907e56af61d19ec1fb8d198.mp3*~data=user_id=0,application_id=42~hmac=8735062c3bd4f510c5a051a540dc50cc3995d988090537f8913310ca53c2bde8",
+   "deezerUrl": "https://www.deezer.com/track/62806395",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a4aee71005c36c72644a789b1070bf2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gogo",
+   "why": "exemplar"
+  },
+  {
+   "title": "It's All Imagination",
+   "artist": "Experience Unlimited",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/a/0/eca529ae6cb39f97abf5e34de04ca9a1.mp3?hdnea=exp=1787253014~acl=/api/1/1/e/c/a/0/eca529ae6cb39f97abf5e34de04ca9a1.mp3*~data=user_id=0,application_id=42~hmac=9b82284b62aa752cb35ecdaab302d133aa333ddd3d53965980a276cef312edc8",
+   "deezerUrl": "https://www.deezer.com/track/1014498892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61798627557154199bfe3ce292ceb8fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gogo",
+   "why": "exemplar"
+  },
+  {
+   "title": "E.U. Freeze",
+   "artist": "E.U.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/1/0/c8150b12e7496e817817398e74a9db83.mp3?hdnea=exp=1787253014~acl=/api/1/1/c/8/1/0/c8150b12e7496e817817398e74a9db83.mp3*~data=user_id=0,application_id=42~hmac=4741dffb25c50a879c27e8e74d78034f2d3dfe1e4a9e0d1dfa9fa05af3da4542",
+   "deezerUrl": "https://www.deezer.com/track/93583656",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a028438865ca413101bb9d7f6679704c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gogo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Funky Consciousness",
+   "artist": "Experience Unlimited",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/0/0/070e45e3135ea3dc360760f6d4f42cf5.mp3?hdnea=exp=1787253014~acl=/api/1/1/0/7/0/0/070e45e3135ea3dc360760f6d4f42cf5.mp3*~data=user_id=0,application_id=42~hmac=609ce46c01b26d9f9914f8cf6c5c7adbf114aff00e79cc3b1fad0fc6b7f34c00",
+   "deezerUrl": "https://www.deezer.com/track/1014498952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61798627557154199bfe3ce292ceb8fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gogo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hit Me Off",
+   "artist": "New Edition",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/1/0/2f1a317abfb465b2c45f3a7917c48320.mp3?hdnea=exp=1787253015~acl=/api/1/1/2/f/1/0/2f1a317abfb465b2c45f3a7917c48320.mp3*~data=user_id=0,application_id=42~hmac=c9bb429b451fdedf2e35c20e01658a22a7680bbaa6efca32a98c022edc1b8da4",
+   "deezerUrl": "https://www.deezer.com/track/3015180",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fe3461a27cef70b7be0cb65e4cd4165/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gogo",
+   "why": "related"
+  }
+ ]
+}

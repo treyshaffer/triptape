@@ -34,6 +34,25 @@ export function alpha(hex: string, a: number): string {
 }
 
 /**
+ * Same hue, brightened until it is readable on a DARK background.
+ *
+ * The white-page redesign replaced this with `ink()` for the trip UI, but the
+ * dark surfaces merged from `main` (TripMap, WorldMap, StopTracks) still render
+ * on near-black and still import it — so it stays exported rather than being
+ * removed out from under them. Delete it only once those three are gone or
+ * restyled.
+ */
+export function lift(hex: string, min = 0.62): string {
+  const [r, g, b] = hexToRgb(hex);
+  const l = luminance(hex);
+  if (l >= min) return `rgb(${r}, ${g}, ${b})`;
+  // t = how far to blend toward white so that lerped brightness hits `min`.
+  const t = Math.min(1, (min - l) / (1 - l));
+  const mix = (c: number) => Math.round(c + (255 - c) * t);
+  return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
+}
+
+/**
  * Same hue, darkened until it is readable on a white background.
  * Blends toward black just enough to come under `max` perceived brightness.
  */

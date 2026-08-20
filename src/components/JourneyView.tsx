@@ -45,6 +45,7 @@ export default function JourneyView({ items, seed, playingUrl, onPlay, onPlayAll
     sub: string | null,
     url: string | null,
     tag: string,
+    translated = false,
   ) => {
     const playing = !!url && url === playingUrl;
     return (
@@ -63,6 +64,14 @@ export default function JourneyView({ items, seed, playingUrl, onPlay, onPlayAll
           <span className="truncate text-sm font-medium" style={{ color: lift(color) }}>{name}</span>
           {sub && <p className="truncate text-xs text-slate-500">{sub}</p>}
         </div>
+        {translated && (
+          <span
+            className="shrink-0 cursor-help rounded-full border border-slate-700 bg-slate-950/60 px-1.5 py-px text-[9px] tracking-wide text-slate-400"
+            title="no native match for your lens — the city's closest genre stands in"
+          >
+            ≈ closest match here
+          </span>
+        )}
         <span className="shrink-0 rounded-full border border-slate-700 px-1.5 py-px text-[9px] tracking-wide text-slate-500 uppercase">
           {tag}
         </span>
@@ -117,6 +126,7 @@ export default function JourneyView({ items, seed, playingUrl, onPlay, onPlayAll
                         it.stop.genre.example,
                         it.stop.genre.previewUrl,
                         it.stop.isBridge ? '⌁ bridge' : superLabel(it.stop.genre.slug),
+                        it.stop.via === 'translated',
                       )
                     : null,
                 )}

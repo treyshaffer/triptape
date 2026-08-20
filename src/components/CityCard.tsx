@@ -32,6 +32,8 @@ export interface CityCardProps {
    * the owner of the lens state answers the question.
    */
   isDimmed?(genre: CityGenre): boolean;
+  /** The genre's family colour, shared with the filter rail. */
+  familyColor?(genre: CityGenre): string | undefined;
   /** The genre currently open in the drawer, if it belongs to this city. */
   openGenreSlug?: string | null;
 }
@@ -52,6 +54,7 @@ export default function CityCard({
   onOpenGenre,
   openGenreSlug,
   isDimmed,
+  familyColor,
 }: CityCardProps) {
   const [showAll, setShowAll] = useState(false);
 
@@ -130,6 +133,7 @@ export default function CityCard({
             selected={genre.slug === openGenreSlug}
             playing={Boolean(genre.previewUrl) && genre.previewUrl === playingUrl}
             dimmed={isDimmed?.(genre)}
+            familyColor={familyColor?.(genre)}
             onSelect={() => onOpenGenre(genre)}
           />
         ))}

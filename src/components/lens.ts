@@ -9,7 +9,7 @@ export function toggleLens(selected: string[], id: string): string[] {
   return selected.includes(id) ? selected.filter(x => x !== id) : [...selected, id];
 }
 
-import { oklchHue, paletteForHue } from './tint';
+import { oklchHue, PALETTE_BY_HUE } from './tint';
 
 /**
  * Fallback colour per super-genre, used before the data loads and for any
@@ -68,11 +68,28 @@ export function lensColors(
     sum[superId].y += Math.sin(h);
   }
 
+  const ids = Object.keys(sum);
+  if (ids.length === 0) return {};
+
+  // Rank the families by mean hue, then deal them colours evenly around the
+  // wheel in that order.
+  //
+  // Snapping each family to its NEAREST palette colour was the obvious version
+  // and it failed badly: everynoise hues bunch in the yellow-greens, so five of
+  // the eight families landed on the same moss and the rail had four colours
+  // for eight filters. Spreading by rank keeps what the hues actually tell us —
+  // the warm families still sort warm relative to the cool ones — while
+  // guaranteeing every family is visually its own thing.
+  const byHue = ids.sort((a, b) => {
+    const ha = Math.atan2(sum[a].y, sum[a].x);
+    const hb = Math.atan2(sum[b].y, sum[b].x);
+    return ha - hb;
+  });
+
+  const step = PALETTE_BY_HUE.length / byHue.length;
   const out: Record<string, string> = {};
-  for (const [id, v] of Object.entries(sum)) {
-    // A family with no dominant hue (vectors cancelling out) gets the
-    // hand-assigned fallback rather than a meaningless angle.
-    out[id] = Math.hypot(v.x, v.y) < 1e-6 ? lensColor(id) : paletteForHue(Math.atan2(v.y, v.x));
-  }
+  byHue.forEach((id, i) => {
+    out[id] = PALETTE_BY_HUE[Math.round(i * step) % PALETTE_BY_HUE.length];
+  });
   return out;
 }

@@ -13,6 +13,14 @@ export interface GenreChipProps {
    * narrows what the mix draws on, it does not take genres away from you.
    */
   dimmed?: boolean;
+  /**
+   * The colour of this genre's family, matching the filter rail. Within one
+   * city the genres are usually near neighbours on the everynoise wheel — all
+   * of Paris's top six are olive — so colouring by genre alone gave a row of
+   * tags that looked identical. The dot carries the family instead, which is
+   * distinct by construction and says which filter would catch this tag.
+   */
+  familyColor?: string;
   onSelect(): void;
 }
 
@@ -24,7 +32,14 @@ export interface GenreChipProps {
  * of waiting for the embed to load. `selected` and `playing` are separate
  * because the sampler can walk on to another genre while this one stays chosen.
  */
-export default function GenreChip({ genre, selected, playing, dimmed, onSelect }: GenreChipProps) {
+export default function GenreChip({
+  genre,
+  selected,
+  playing,
+  dimmed,
+  familyColor,
+  onSelect,
+}: GenreChipProps) {
   const color = ink(genre.color);
   const active = selected || playing;
 
@@ -61,7 +76,7 @@ export default function GenreChip({ genre, selected, playing, dimmed, onSelect }
       <span
         aria-hidden="true"
         className="grid size-3 shrink-0 place-items-center rounded-full text-[7px] leading-none text-white"
-        style={{ background: color }}
+        style={{ background: familyColor ?? color }}
       >
         {genre.previewUrl && (
           <span

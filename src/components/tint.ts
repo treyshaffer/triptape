@@ -13,6 +13,7 @@ export {
   cityWash,
   oklchHue,
   paletteForHue,
+  PALETTE_BY_HUE,
   LEG_COLORS,
   legColor,
 } from '../ui/tokens';

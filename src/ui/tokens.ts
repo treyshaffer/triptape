@@ -230,3 +230,12 @@ export function paletteForHue(h: number): string {
   }
   return best;
 }
+
+/**
+ * The palette in hue order. Lets a caller walk the colour wheel rather than
+ * the declaration order, which is what makes an evenly-spread assignment
+ * possible.
+ */
+export const PALETTE_BY_HUE: string[] = [...CITY_PALETTE].sort(
+  (a, b) => oklchHue(a).h - oklchHue(b).h,
+);

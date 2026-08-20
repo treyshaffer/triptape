@@ -37,6 +37,8 @@ export interface TripTapeProps {
   onLensChange(next: string[]): void;
   /** True for genres outside a non-empty lens — dims the city tags. */
   isDimmed?(genre: CityGenre): boolean;
+  /** The genre's family colour, shared with the filter rail. */
+  familyColor?(genre: CityGenre): string | undefined;
 }
 
 type View = 'list' | 'map';
@@ -107,6 +109,7 @@ export default function TripTape({
   lens,
   onLensChange,
   isDimmed,
+  familyColor,
 }: TripTapeProps) {
   const [started, setStarted] = useState(false);
   const [view, setView] = useState<View>('list');
@@ -248,6 +251,7 @@ export default function TripTape({
         onOpenGenre={genre => openGenre(city, genre)}
         openGenreSlug={drawer?.citySlug === city.slug ? drawer.genreSlug : null}
         isDimmed={isDimmed}
+        familyColor={familyColor}
       />
     );
   }

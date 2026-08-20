@@ -15,7 +15,7 @@ export default function SpotifyEmbed({ playlistId, genreName }: SpotifyEmbedProp
     return (
       <div className="flex h-[352px] flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-slate-800 bg-slate-950/40 px-6 text-center">
         <span className="text-3xl" aria-hidden="true">
-          🎧
+          ♪
         </span>
         <p className="text-sm text-slate-400">
           No “Sound of” playlist for{' '}

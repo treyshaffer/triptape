@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { NowPlayingMeta } from '../lib/audio';
 import type { Track } from '../lib/types';
 import { alpha, Badge, PlayButton } from '../ui';
 
@@ -8,7 +9,8 @@ export interface StopTracksProps {
   /** Provider-backed loader (Deezer live or bundled local, caller decides). */
   loadTracks(slug: string): Promise<Track[]>;
   playingUrl: string | null;
-  onPlay(url: string | null): void;
+  /** Runtime-fetched tracks are unknown to the global resolver — meta rides along. */
+  onPlay(url: string | null, meta?: NowPlayingMeta): void;
 }
 
 /**
@@ -47,7 +49,9 @@ export default function StopTracks({ genreSlug, genreColor, loadTracks, playingU
               color={genreColor}
               size="sm"
               label={`${playing ? 'Stop' : 'Play'} ${t.title} by ${t.artist}`}
-              onClick={() => onPlay(playing ? null : t.previewUrl)}
+              onClick={() =>
+                onPlay(playing ? null : t.previewUrl, { title: t.title, subtitle: t.artist, color: genreColor })
+              }
             />
             <span className="truncate text-slate-300">{t.title}</span>
             <span className="truncate text-slate-500">— {t.artist}</span>

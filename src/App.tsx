@@ -105,18 +105,18 @@ export default function App() {
     (city: City) => {
       if (!data) return;
       player.playAll(
-        buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(s => s.genre.previewUrl),
+        buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8, lens, supers: data.supers }).map(s => s.genre.previewUrl),
       );
     },
-    [data, seed],
+    [data, seed, lens],
   );
 
   /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
   const cityMixes = useMemo(() => {
     const m = new Map<string, TripStop[]>();
-    if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
+    if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8, lens, supers: data.supers }));
     return m;
-  }, [data, legCities, seed]);
+  }, [data, legCities, seed, lens]);
   useEffect(() => {
     if (!data) return;
     const genreByUrl = new Map(
@@ -283,7 +283,7 @@ export default function App() {
             stops={stops}
             seed={seed}
             playingUrl={playingUrl}
-            onPlay={url => player.toggle(url)}
+            onPlay={(url, meta) => player.toggle(url, meta)}
             onRemix={() => dispatch({ type: 'remix' })}
             onPlayAll={() => player.playAll(stops.map(s => s.genre.previewUrl))}
             loadTracks={provider ? loadTracks : undefined}

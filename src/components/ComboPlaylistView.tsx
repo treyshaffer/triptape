@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import type { NowPlayingMeta } from '../lib/audio';
 import type { Track, TripStop } from '../lib/types';
 import StopTracks from './StopTracks';
 import { alpha, Badge, Button, legColor, lift, PlayButton, ScoreBar, Section } from '../ui';
@@ -8,7 +9,7 @@ export interface ComboPlaylistViewProps {
   /** Same seed + same trip => identical playlist, so it is surfaced in the UI. */
   seed: number;
   playingUrl: string | null;
-  onPlay(url: string | null): void;
+  onPlay(url: string | null, meta?: NowPlayingMeta): void;
   onRemix(): void;
   onPlayAll(): void;
   /** When provided, stops can expand into provider-resolved track lists. */

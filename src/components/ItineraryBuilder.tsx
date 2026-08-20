@@ -71,6 +71,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   }, [highlight]);
 
   function add(slug: string) {
+    if (legs.includes(slug)) return; // revisits make an empty chapter (dedup gives the first visit every genre)
     onChange([...legs, slug]);
     setQuery('');
     setOpen(false);

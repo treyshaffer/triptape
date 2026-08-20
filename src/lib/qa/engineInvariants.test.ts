@@ -426,3 +426,75 @@ describe('buildTripMix — "The Sound of <city>" sampler (one-leg reuse, App.tsx
     }
   });
 });
+
+describe('buildTripMix — the weighted draw is honest (goals 2 and 5)', () => {
+  const g = (slug: string, score: number): CityGenre => ({
+    slug, name: slug, score, color: '#888888',
+    previewUrl: `https://p/${slug}`, example: `A "${slug}"`, popularity: 1,
+  });
+  const synth = (slug: string, gs: CityGenre[]): City =>
+    ({ name: slug, slug, fullName: slug, region: '', country: 'X', genres: gs });
+
+  it('includes a candidate more often the higher it scores', () => {
+    // 10 candidates scoring 1.0 down to 0.1, 5 drawn per mix, 1,500 seeds.
+    const city = synth('c', Array.from({ length: 10 }, (_, i) => g(`s${i}`, 1 - i * 0.1)));
+    const SEEDS = 1500;
+    const hits = new Map<string, number>();
+    for (let seed = 1; seed <= SEEDS; seed++) {
+      for (const stop of buildTripMix([city], data.genres, {}, { seed, perLegLimit: 5 })) {
+        hits.set(stop.genre.slug, (hits.get(stop.genre.slug) ?? 0) + 1);
+      }
+    }
+    const rate = (i: number) => (hits.get(`s${i}`) ?? 0) / SEEDS;
+    // Monotonic, with a little slack for sampling noise between neighbours.
+    for (let i = 1; i < 10; i++) {
+      expect(rate(i), `s${i} (${rate(i).toFixed(3)}) outdrew s${i - 1} (${rate(i - 1).toFixed(3)})`)
+        .toBeLessThanOrEqual(rate(i - 1) + 0.05);
+    }
+    expect(rate(0)).toBeGreaterThan(0.8);
+    expect(rate(9)).toBeLessThan(0.15);
+    expect(rate(0) - rate(9), 'the draw barely distinguishes strong from weak genres').toBeGreaterThan(0.5);
+  });
+
+  it('normalizes per leg so a low-scoring city is not crowded out', () => {
+    // Same shape of catalogue, an order of magnitude apart in raw score.
+    const loud = synth('loud', Array.from({ length: 10 }, (_, i) => g(`L${i}`, 1 - i * 0.05)));
+    const quiet = synth('quiet', Array.from({ length: 10 }, (_, i) => g(`Q${i}`, 0.1 - i * 0.005)));
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const stops = buildTripMix([loud, quiet], data.genres, {}, { seed, perLegLimit: 4 });
+      expect(stops.filter(s => s.legIndex === 1).length, `seed ${seed} starved the quiet city`).toBe(4);
+    }
+  });
+
+  it('does not divide by zero when every candidate scores zero', () => {
+    const flat = synth('flat', ['a', 'b', 'c'].map(s => g(s, 0)));
+    const stops = buildTripMix([flat], data.genres, {}, { seed: 1, perLegLimit: 2 });
+    expect(stops).toHaveLength(2);
+    expect(new Set(stops.map(s => s.genre.slug)).size).toBe(2);
+    expect(stops.every(s => Number.isFinite(s.genre.score))).toBe(true);
+  });
+});
+
+describe('indexData', () => {
+  it('flattens an empty dataset without throwing', () => {
+    const empty = indexData([], {}, {});
+    expect(empty.cities).toEqual([]);
+    expect(empty.cityBySlug.size).toBe(0);
+    expect(empty.playlists).toEqual({});
+  });
+
+  it('indexes every city by slug, last one winning on a collision', () => {
+    const mkCity = (slug: string, genre: string): City => ({
+      name: slug, slug, fullName: slug, region: '', country: 'X',
+      genres: [{ slug: genre, name: genre, score: 1, color: '#888888', previewUrl: null, example: null, popularity: null }],
+    });
+    const idx = indexData([mkCity('d', 'a'), mkCity('d', 'b')], {}, {});
+    expect(idx.cities).toHaveLength(2);
+    expect(idx.cityBySlug.size).toBe(1);
+    expect(idx.cityBySlug.get('d')!.genres[0].slug).toBe('b');
+  });
+
+  it('keeps the genre map by reference rather than copying it', () => {
+    expect(indexData([], genreMap, {}).genres).toBe(genreMap);
+  });
+});

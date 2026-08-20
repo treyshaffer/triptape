@@ -776,11 +776,11 @@ export default function DevGallery() {
           title="1 · ItineraryBuilder"
           note="Type to search (↑/↓ to move, ↵ to add, ⌫ on an empty box removes the last stop). Chips reorder with ◀ ▶."
         >
-          <ItineraryBuilder cities={cityOptions} legs={legs} onChange={setLegs} />
+          <ItineraryBuilder cities={cityOptions} search={q => cityOptions.filter(c => c.name.toLowerCase().includes(q.toLowerCase()))} legs={legs} onChange={setLegs} />
         </Panel>
 
         <Panel title="1b · ItineraryBuilder — empty state" note="Shows the suggested-trip shortcut.">
-          <ItineraryBuilder cities={cityOptions} legs={emptyLegs} onChange={setEmptyLegs} />
+          <ItineraryBuilder cities={cityOptions} search={q => cityOptions.filter(c => c.name.toLowerCase().includes(q.toLowerCase()))} legs={emptyLegs} onChange={setEmptyLegs} />
         </Panel>
 
         <Panel

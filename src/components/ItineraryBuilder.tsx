@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { foldAccents } from '../lib/data';
 
 /** Slim projection of `City` — the builder never needs the full genre arrays. */
 export interface ItineraryCity {
@@ -11,44 +10,16 @@ export interface ItineraryCity {
 
 export interface ItineraryBuilderProps {
   cities: ItineraryCity[];
+  /** Ranked typeahead results for a query (lib/data.ts#searchCities, projected). */
+  search(query: string): ItineraryCity[];
   /** Ordered city slugs. */
   legs: string[];
   onChange(legs: string[]): void;
 }
 
-const MAX_RESULTS = 8;
 const SUGGESTED = ['paris', 'amsterdam', 'berlin'];
 
-/**
- * PROP-CONTRACT NOTE (integrator): filtering lives here rather than in the
- * parent, so the ranking is duplicated from `lib/data.ts#searchCities`
- * (name-prefix > word-prefix > substring > country-prefix, ties broken by
- * genre richness). If you would rather have one implementation, change the prop
- * to accept `search(query): ItineraryCity[]` and delete `rank()` below —
- * happy either way, just did not want to widen types.ts unilaterally.
- */
-function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
-  const q = foldAccents(query.trim());
-  if (!q) return [];
-  const scored: Array<[number, ItineraryCity]> = [];
-  for (const c of cities) {
-    const name = foldAccents(c.name);
-    const country = foldAccents(c.country);
-    let tier: number | null = null;
-    if (name.startsWith(q)) tier = 0;
-    else if (name.split(/\s+/).some(w => w.startsWith(q))) tier = 1;
-    else if (name.includes(q)) tier = 2;
-    else if (country.startsWith(q)) tier = 3;
-    else if (country.includes(q)) tier = 4;
-    if (tier !== null) scored.push([tier * 1000 - c.genreCount, c]);
-  }
-  return scored
-    .sort((a, b) => a[0] - b[0])
-    .slice(0, MAX_RESULTS)
-    .map(([, c]) => c);
-}
-
-export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBuilderProps) {
+export default function ItineraryBuilder({ cities, search, legs, onChange }: ItineraryBuilderProps) {
   const [query, setQuery] = useState('');
   const [highlight, setHighlight] = useState(0);
   const [open, setOpen] = useState(false);
@@ -58,8 +29,8 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
   // Cities already on the itinerary aren't offered again — legs are unique by construction.
   const results = useMemo(
-    () => rank(cities, query).filter(c => !legs.includes(c.slug)),
-    [cities, query, legs],
+    () => search(query).filter(c => !legs.includes(c.slug)),
+    [search, query, legs],
   );
 
   // The suggested trip only makes sense if all three cities exist in the data.

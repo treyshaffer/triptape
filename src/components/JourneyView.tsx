@@ -1,8 +1,6 @@
 import type { JourneyItem } from '../lib/types';
-import { alpha, lift } from './tint';
+import { alpha, lift, legColor } from './tint';
 
-const LEG_COLORS = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24', '#fb7185', '#2dd4bf'];
-const legColor = (i: number) => LEG_COLORS[i % LEG_COLORS.length];
 
 export interface JourneyViewProps {
   items: JourneyItem[];

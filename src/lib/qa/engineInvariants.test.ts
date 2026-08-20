@@ -262,10 +262,11 @@ describe('searchCities — ranking contract', () => {
     expect(searchCities(cities, 'a').length).toBeLessThanOrEqual(8);
   });
 
-  it('matches country only by prefix, never mid-word', () => {
-    const set = [mk('Nowhere', 'United Kingdom', 3)];
+  it('matches country by prefix first, substring as the final tier', () => {
+    const set = [mk('Nowhere', 'United Kingdom', 3), mk('Uni City', 'Elsewhere', 3)];
     expect(searchCities(set, 'united')).toHaveLength(1);
-    expect(searchCities(set, 'kingdom')).toHaveLength(0);
+    expect(searchCities(set, 'kingdom')).toHaveLength(1); // substring tier (matches the live typeahead)
+    expect(searchCities(set, 'uni')[0].name).toBe('Uni City'); // name tiers still outrank country
   });
 
   it('finds every demo-route city by its own name', () => {

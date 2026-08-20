@@ -60,17 +60,27 @@ export default function LensPicker({
         <span
           className={
             rail
-              ? 'text-[10px] font-medium tracking-[0.14em] text-slate-400 uppercase'
+              ? 'text-[10px] font-medium tracking-[0.14em] whitespace-nowrap text-slate-400 uppercase'
               : 'mr-1 text-xs text-slate-400'
           }
         >
           Filter by genre
         </span>
-        {rail && active && onClear && (
+        {/*
+         * Always laid out, only sometimes visible. Mounting "clear" on demand
+         * made the header outgrow the 10rem rail and wrap, which shunted every
+         * row below it down a line the moment you picked a filter. Reserving
+         * the space costs nothing and the rail stays perfectly still.
+         */}
+        {rail && onClear && (
           <button
             type="button"
             onClick={onClear}
-            className={btnGhost}
+            aria-hidden={!active}
+            tabIndex={active ? 0 : -1}
+            className={`${btnGhost} whitespace-nowrap transition-opacity duration-200 ${
+              active ? 'opacity-100' : 'pointer-events-none opacity-0'
+            }`}
           >
             clear
           </button>

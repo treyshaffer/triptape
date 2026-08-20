@@ -102,12 +102,22 @@ export default function CityCard({
         >
           {city.name}
         </h2>
-        <p className="mt-3 flex items-center justify-center gap-2 text-[11px] font-medium tracking-[0.22em] text-slate-600 uppercase">
-          <span
-            aria-hidden="true"
-            className="inline-block size-1.5 rounded-full"
-            style={{ background: dot }}
-          />
+        {/*
+         * The city's colour as a rule under its name, rather than a dot beside
+         * the country. The dot read as though it belonged to the country —
+         * France does not have a colour here, Paris does — and a mark sitting
+         * directly under the name is unambiguous about what it labels. Fading
+         * at both ends keeps it a signature rather than a divider.
+         */}
+        <span
+          aria-hidden="true"
+          className="mx-auto mt-4 block h-[3px] w-14 rounded-full"
+          style={{
+            background: `linear-gradient(90deg, transparent, ${dot} 25%, ${dot} 75%, transparent)`,
+          }}
+        />
+
+        <p className="mt-4 text-[11px] font-medium tracking-[0.22em] text-slate-600 uppercase">
           {city.country}
         </p>
       </header>

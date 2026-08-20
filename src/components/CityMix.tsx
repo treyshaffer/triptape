@@ -32,6 +32,19 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
 
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-100">
+      {/* Hoisted and deduped by React 19, so the three cards in the carousel
+          share one copy. Reduced motion drops the animation entirely rather
+          than shortening it. */}
+      <style href="triptape-deal" precedence="medium">{`
+        @keyframes triptape-deal {
+          from { opacity: 0; transform: translateY(3px); }
+          to { opacity: 1; transform: none; }
+        }
+        .triptape-deal { animation: triptape-deal 240ms ease-out both; }
+        @media (prefers-reduced-motion: reduce) {
+          .triptape-deal { animation: none; }
+        }
+      `}</style>
       {/* Same palette as the city header, tying the playlist to its city. */}
       <div
         aria-hidden="true"
@@ -65,9 +78,21 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
           return (
             <li
               key={`${genre.slug}-${i}`}
-              className="flex items-center gap-4 px-5 py-3 transition duration-200 hover:bg-slate-50/70"
-              style={playing ? { background: alpha(genre.color, 0.07) } : undefined}
+              // Rows are keyed by genre, so a new lens deals a new hand in.
+              // Capped stagger: 8 rows should feel brisk, not choreographed.
+              className="triptape-deal relative flex items-center gap-4 px-5 py-3 transition duration-200 hover:bg-slate-50/70"
+              style={{
+                animationDelay: `${Math.min(i, 8) * 28}ms`,
+                ...(playing ? { background: alpha(genre.color, 0.07) } : {}),
+              }}
             >
+              {/* Playhead: the sounding row wears its own genre's colour. */}
+              <span
+                aria-hidden="true"
+                className="absolute inset-y-0 left-0 w-[3px] transition-opacity duration-200"
+                style={{ background: color, opacity: playing ? 1 : 0 }}
+              />
+
               <span className="w-5 shrink-0 text-right text-xs text-slate-300 tabular-nums">
                 {i + 1}
               </span>

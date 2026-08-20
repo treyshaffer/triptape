@@ -1,10 +1,11 @@
 import { Children, useCallback, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
+import { ink } from './tint';
 
 export interface TripCarouselProps {
   /** One node per leg — index-aligned with `legLabels`. */
   children: ReactNode[];
-  legLabels: { city: string; country: string }[];
+  legLabels: { city: string; country: string; color?: string }[];
 }
 
 /**
@@ -84,6 +85,13 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
               className={`h-1 cursor-pointer rounded-full transition-all duration-200 ${
                 i === active ? 'w-8 bg-slate-900' : 'w-4 bg-slate-200 hover:bg-slate-400'
               }`}
+              // Only the active dot takes colour: a full row of coloured dots
+              // reads as decoration, one reads as "you are here".
+              style={
+                i === active && legLabels[i]?.color
+                  ? { background: ink(legLabels[i].color) }
+                  : undefined
+              }
             />
           ))}
         </div>

@@ -142,3 +142,64 @@ test('an itinerary can be reordered and emptied again', async ({ page }) => {
   await remove.first().click({ force: true });
   await expect(page.getByRole('button', { name: /^remove /i })).toHaveCount(1);
 });
+
+
+test('the taste lens narrows the trip without losing the city', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await addCity(page, 'berlin');
+  await startTrip(page);
+
+  // The lens controls are the aria-pressed buttons OUTSIDE a leg region.
+  const lenses = page.locator('button[aria-pressed]');
+  const inLeg = genreTags(page);
+  const lensCount = (await lenses.count()) - (await inLeg.count());
+  test.skip(lensCount <= 0, 'no taste lens in this build');
+
+  const heading = page.getByRole('heading', { name: /the sound of/i }).first();
+  await expect(heading).toBeVisible();
+
+  const lens = lenses.first();
+  await lens.click();
+  await expect(lens).toHaveAttribute('aria-pressed', 'true');
+  await expect(heading).toBeVisible();
+
+  await lens.click();
+  await expect(lens).toHaveAttribute('aria-pressed', 'false');
+  expect(errors, `errors while toggling the lens:\n${errors.join('\n')}`).toEqual([]);
+});
+
+test('the list/map toggle survives a round trip', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await startTrip(page);
+
+  const map = page.getByRole('button', { name: /^map$/i });
+  test.skip(!(await map.isVisible().catch(() => false)), 'no map view in this build');
+
+  const leg = page.getByRole('region', { name: /^Leg 1/ });
+  await expect(leg).toBeVisible();
+
+  await map.click();
+  await expect(leg).toHaveCount(0);
+
+  await page.getByRole('button', { name: /^list$/i }).click();
+  await expect(page.getByRole('region', { name: /^Leg 1/ })).toBeVisible();
+  expect(errors, `errors while switching views:\n${errors.join('\n')}`).toEqual([]);
+});
+
+test('the genre drawer opens and closes with Escape', async ({ page }) => {
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await startTrip(page);
+
+  await genreTags(page).first().click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  // Escaping the drawer must leave you back on the city, not on a blank page.
+  await expect(page.getByRole('heading', { name: /the sound of/i }).first()).toBeVisible();
+});

@@ -15,21 +15,27 @@ function emit() {
   for (const l of listeners) l();
 }
 
+/**
+ * Trip-radio: fall through to the next queued preview, if any.
+ * toggle() clears the queue (manual actions cancel radio), so stash
+ * the remainder and restore it after advancing.
+ */
+function advance() {
+  const rest = [...queue];
+  const next = rest.shift() ?? null;
+  currentUrl = null;
+  if (next) {
+    player.toggle(next);
+    queue = rest;
+  } else emit();
+}
+
 function ensureEl(): HTMLAudioElement {
   if (!el) {
     el = new Audio();
-    el.addEventListener('ended', () => {
-      // Trip-radio: fall through to the next queued preview, if any.
-      // toggle() clears the queue (manual actions cancel radio), so stash
-      // the remainder and restore it after advancing.
-      const rest = [...queue];
-      const next = rest.shift() ?? null;
-      currentUrl = null;
-      if (next) {
-        player.toggle(next);
-        queue = rest;
-      } else emit();
-    });
+    el.addEventListener('ended', advance);
+    // A preview whose url has rotted must not strand the rest of the trip.
+    el.addEventListener('error', advance);
   }
   return el;
 }
@@ -49,9 +55,9 @@ export const player = {
     const a = ensureEl();
     a.src = url;
     a.play().catch(() => {
-      // Autoplay policy or dead url — clear state rather than showing a stuck ▶
-      currentUrl = null;
-      emit();
+      // Autoplay policy or dead url — never show a stuck ▶; if a trip is
+      // running, skip the bad preview rather than ending the radio there.
+      advance();
     });
     currentUrl = url;
     emit();

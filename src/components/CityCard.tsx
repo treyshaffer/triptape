@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { City, CityGenre, TripStop } from '../lib/types';
 import GenreChip from './GenreChip';
 import CityMix from './CityMix';
+import { alpha, spectrum } from './tint';
 
 const VISIBLE_TAGS = 6;
 
@@ -50,14 +51,34 @@ export default function CityCard({
   const hidden = city.genres.length - VISIBLE_TAGS;
   const tags = showAll ? city.genres : city.genres.slice(0, VISIBLE_TAGS);
 
+  const palette = city.genres.map(g => g.color);
+  const top = city.genres[0]?.color;
+
   return (
-    <section>
-      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+    <section className="relative">
+      {/* The city's own colour, barely there — enough to feel different from
+          the next city without turning the page into a theme. */}
+      {top && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-10 -left-10 h-40 w-80 rounded-full blur-3xl"
+          style={{ background: alpha(top, 0.1) }}
+        />
+      )}
+
+      <div className="relative flex flex-wrap items-baseline gap-x-3 gap-y-1">
         <h2 className="text-3xl font-semibold tracking-tight text-slate-900">{city.name}</h2>
         <span className="text-base text-slate-400">{city.country}</span>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-1.5">
+      {/* The city's palette in one line: its top genres, in rank order. */}
+      <div
+        aria-hidden="true"
+        className="relative mt-3 h-[3px] w-24 rounded-full"
+        style={{ background: spectrum(palette) }}
+      />
+
+      <div className="relative mt-4 flex flex-wrap items-center gap-1.5">
         {tags.map(genre => (
           <GenreChip
             key={genre.slug}
@@ -79,7 +100,7 @@ export default function CityCard({
         )}
       </div>
 
-      <div className="mt-6">
+      <div className="relative mt-6">
         <CityMix
           cityName={city.name}
           stops={cityMix}

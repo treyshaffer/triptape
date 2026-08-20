@@ -886,7 +886,7 @@ export default function DevGallery() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900">
-      <div className="fixed top-3 right-3 z-[60] flex gap-1 rounded-full border border-slate-200 bg-white/90 p-1 text-xs shadow-sm backdrop-blur">
+      <div className="fixed bottom-3 left-3 z-[70] flex gap-1 rounded-full border border-slate-200 bg-white/90 p-1 text-xs shadow-sm backdrop-blur">
         {(['app', 'components'] as const).map(t => (
           <button
             key={t}

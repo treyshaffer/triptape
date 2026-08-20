@@ -5,14 +5,34 @@ export interface DrawerProps {
   open: boolean;
   title?: string;
   onClose(): void;
+  /**
+   * Space to keep clear at the bottom, in rem — the transport bar's height when
+   * it is showing. The bar is fixed and sits above this panel, so without it the
+   * last of the drawer's content would be permanently under the transport.
+   */
+  bottomInset?: number;
+  /** Hairline accent along the top edge — a CSS color or gradient. */
+  accent?: string;
   children: ReactNode;
 }
 
 /**
- * Side panel on wide screens, bottom sheet on narrow ones — the map keeps its
- * full width either way, so you can still see where you are while you listen.
+ * Side panel on wide screens, bottom sheet on narrow ones.
+ *
+ * The two layouts handle the transport bar differently on purpose. On mobile
+ * the sheet lifts to sit *above* the bar, because a bottom sheet and a bottom
+ * bar competing for the same edge is unreadable. On desktop the bar crosses the
+ * panel's bottom edge — it is global chrome and stays clickable — so the panel
+ * just pads its content out of the way instead.
  */
-export default function Drawer({ open, title, onClose, children }: DrawerProps) {
+export default function Drawer({
+  open,
+  title,
+  onClose,
+  bottomInset = 0,
+  accent,
+  children,
+}: DrawerProps) {
   // Escape closes from anywhere, including while focus is inside the embed.
   useEffect(() => {
     if (!open) return;
@@ -38,14 +58,24 @@ export default function Drawer({ open, title, onClose, children }: DrawerProps) 
         aria-modal="false"
         aria-label={title ?? 'Details'}
         aria-hidden={!open}
-        className={`fixed z-50 flex flex-col border-slate-200 bg-white transition-transform duration-200 ${
-          'inset-x-0 bottom-0 max-h-[85vh] rounded-t-2xl border-t'
-        } md:inset-y-0 md:right-0 md:left-auto md:max-h-none md:w-[26rem] md:rounded-none md:border-t-0 md:border-l ${
+        style={{
+          // Only the sheet lifts; the desktop panel stays full-height and pads.
+          '--inset': `${bottomInset}rem`,
+        } as React.CSSProperties}
+        className={`fixed inset-x-0 bottom-[var(--inset)] z-50 flex max-h-[calc(85vh-var(--inset))] flex-col rounded-t-2xl border-t border-slate-200 bg-white transition-[transform,bottom] duration-200 md:inset-y-0 md:right-0 md:bottom-0 md:left-auto md:max-h-none md:w-[26rem] md:rounded-none md:border-t-0 md:border-l ${
           open
             ? 'translate-y-0 md:translate-x-0'
-            : 'pointer-events-none translate-y-full md:translate-y-0 md:translate-x-full'
+            : 'pointer-events-none translate-y-[calc(100%+var(--inset))] md:translate-y-0 md:translate-x-full'
         }`}
       >
+        {accent && (
+          <div
+            aria-hidden="true"
+            className="h-[3px] w-full shrink-0 md:h-full md:w-[3px] md:absolute md:inset-y-0 md:left-0"
+            style={{ background: accent }}
+          />
+        )}
+
         <header className="flex shrink-0 items-center justify-end px-4 pt-4">
           <button
             type="button"
@@ -56,7 +86,11 @@ export default function Drawer({ open, title, onClose, children }: DrawerProps) 
             <span aria-hidden="true">✕</span>
           </button>
         </header>
-        <div className="min-h-0 flex-1 overflow-y-auto px-6 pt-2 pb-8">{children}</div>
+
+        {/* Mobile already sits above the bar, so only desktop pads for it. */}
+        <div className="min-h-0 flex-1 overflow-y-auto px-6 pt-2 pb-8 md:pb-[calc(2rem+var(--inset))]">
+          {children}
+        </div>
       </aside>
     </>
   );

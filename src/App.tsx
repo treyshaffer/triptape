@@ -9,6 +9,7 @@ import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import TripMap from './components/TripMap';
+import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
 export default function App() {
@@ -78,6 +79,20 @@ export default function App() {
 
       <main className="mx-auto max-w-5xl space-y-8 px-6">
         <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={setLegs} />
+
+        <WorldMap
+          cities={data.cities}
+          geo={data.geo}
+          playingUrl={playingUrl}
+          onListen={city =>
+            player.playAll(
+              buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(
+                s => s.genre.previewUrl,
+              ),
+            )
+          }
+          onAddToTrip={slug => setLegs(l => (l.includes(slug) ? l : [...l, slug]))}
+        />
 
         {legCities.length > 0 && (
           <TripCarousel legLabels={legCities.map(c => ({ city: c.name, country: c.country }))}>

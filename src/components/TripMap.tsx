@@ -1,7 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { GenreInfo, TripStop } from '../lib/types';
-import { alpha, lift, legColor } from './tint';
+import { alpha, lift } from './tint';
 
+// NOTE: a third leg palette, tuned for this dark canvas — it does NOT match the
+// one in WorldMap/ComboPlaylistView, so a stop is a different colour here.
+// Reconcile if TripMap ever joins the main flow.
+const LEG_COLORS = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24', '#fb7185', '#2dd4bf'];
+const legColor = (i: number) => LEG_COLORS[i % LEG_COLORS.length];
 
 export interface TripMapProps {
   stops: TripStop[];
@@ -129,7 +134,7 @@ export default function TripMap({ stops, genres, playingUrl, onPlay }: TripMapPr
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
       <header className="border-b border-slate-800 px-5 py-4 sm:px-6">
-        <h2 className="text-xl font-semibold tracking-tight">The route through music-space</h2>
+        <h2 className="text-xl font-semibold tracking-tight text-slate-100">The route through music-space</h2>
         <p className="mt-0.5 text-sm text-slate-400">
           Every dot is one of 6,291 genres on the everynoise similarity map — your mix is the line.
           Dashed hops cross between cities; ⌁ bridges land where their sounds meet.

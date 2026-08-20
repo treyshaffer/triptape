@@ -1,10 +1,31 @@
 @import "tailwindcss";
 
-/* Bottom-bar marquee: text drifts only when it overflows its window. */
-.marquee-window { display: flex; overflow: hidden; }
-.marquee-text { white-space: nowrap; min-width: 100%; animation: marquee 14s linear infinite; }
-.marquee-window:hover .marquee-text { animation-play-state: paused; }
-@keyframes marquee {
-  0%, 15% { transform: translateX(0); }
-  85%, 100% { transform: translateX(min(0px, calc(100% - 100cqw))); }
+/**
+ * Swapping one city card for another. Opacity only: the card is already a
+ * large coloured block, and moving it as well read as a zoom rather than a
+ * transition. The playlist rows underneath still deal in, which is where the
+ * sense of motion should come from.
+ */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/**
+ * The city card entering below the map. Deliberately short and small-travel:
+ * the map shrinking is the main motion, this only softens the arrival.
+ */
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }

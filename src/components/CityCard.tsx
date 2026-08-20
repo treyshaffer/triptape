@@ -1,186 +1,162 @@
 import { useState } from 'react';
-import type { City, CityTape, TripStop } from '../lib/types';
-import CityTapePanel from './CityTapePanel';
+import type { City, CityGenre, TripStop } from '../lib/types';
 import GenreChip from './GenreChip';
-import SpotifyEmbed from './SpotifyEmbed';
-import { alpha, lift } from './tint';
+import CityMix from './CityMix';
+import { alpha, cityColor, cityWash } from './tint';
+import { focusRing } from './styles';
 
-const COLLAPSED_COUNT = 8;
+const VISIBLE_TAGS = 6;
+
+export interface PlaylistTarget {
+  playlistId: string | null;
+  label: string;
+}
 
 export interface CityCardProps {
   city: City;
+  /**
+   * "The Sound of <city>": the engine's weighted walk across the city's genres.
+   * This is the main playlist of the view — not a per-genre one.
+   */
+  cityMix: TripStop[];
+  /** Play the city mix from the top, auto-advancing. */
+  onPlayCityMix(): void;
   /** previewUrl of whatever is currently playing app-wide, or null. */
   playingUrl: string | null;
   onPlay(url: string | null): void;
+  /** Clicking a tag opens that genre on its own, in a drawer. */
+  onOpenGenre(genre: CityGenre): void;
   /**
-   * PROP-CONTRACT NOTE (integrator): `slug` here is the GENRE slug, not the city
-   * slug — public/data/playlists.json is keyed by genre slug ("londonrap"), and
-   * the embed shows the "Sound of <genre>" playlist for the selected genre.
-   * The prop name in the spec is just `slug`; wire it as
-   * `slug => appData.playlists[slug] ?? null`.
+   * True for genres outside the active Taste Lens. Kept as a predicate rather
+   * than a lens id so this component never has to know what a super-genre is —
+   * the owner of the lens state answers the question.
    */
-  playlistIdFor(slug: string): string | null;
-  /**
-   * "The Sound of <city>" sampler: a weighted draw over the city's genres
-   * (engine-generated — a city card is just a one-leg trip). Ordered as it plays.
-   */
-  cityMix?: TripStop[];
-  /** Start the sampler radio (auto-advances through cityMix previews). */
-  onPlayCityMix?(): void;
-  /** Generated City Tape for this city, if one has been built. */
-  tape?: CityTape | null;
-  /** Play the whole tape (radio). */
-  onPlayTape?(): void;
+  isDimmed?(genre: CityGenre): boolean;
+  /** The genre's family colour, shared with the filter rail. */
+  familyColor?(genre: CityGenre): string | undefined;
+  /** The genre currently open in the drawer, if it belongs to this city. */
+  openGenreSlug?: string | null;
 }
 
 /**
- * One city in the trip: its genres ranked by affinity, and a Spotify embed for
- * whichever genre is selected (top genre by default).
+ * One city: its name, its genres as tags, and its own playlist underneath.
  *
- * Genre lists range from 1 entry (Okinawa) to 165 (London), so the list
- * collapses past 8 and the column scrolls rather than pushing the embed off
- * screen.
+ * The city's sound is the thing on the page. A genre tag is a way *out* of
+ * that into a single genre — it opens a drawer rather than replacing what you
+ * are looking at, so you never lose the city while exploring it.
  */
-export default function CityCard({ city, playingUrl, onPlay, playlistIdFor, cityMix = [], onPlayCityMix, tape, onPlayTape }: CityCardProps) {
-  const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
+export default function CityCard({
+  city,
+  cityMix,
+  onPlayCityMix,
+  playingUrl,
+  onPlay,
+  onOpenGenre,
+  openGenreSlug,
+  isDimmed,
+  familyColor,
+}: CityCardProps) {
   const [showAll, setShowAll] = useState(false);
-  // null = no explicit choice; default to the tape once it exists (it loads async).
-  const [userTab, setUserTab] = useState<'tape' | 'playlist' | null>(null);
-  const rightTab: 'tape' | 'playlist' = userTab ?? (tape ? 'tape' : 'playlist');
-  const showTape = rightTab === 'tape' && !!tape;
 
-  // Falling back to genres[0] when the slug isn't found also self-heals when the
-  // `city` prop swaps out from under us — no effect needed.
-  const selected = city.genres.find(g => g.slug === selectedSlug) ?? city.genres[0];
-  const hidden = city.genres.length - COLLAPSED_COUNT;
-  const visible = showAll ? city.genres : city.genres.slice(0, COLLAPSED_COUNT);
-  const mixPlaying = cityMix.some(s => s.genre.previewUrl && s.genre.previewUrl === playingUrl);
-  const playableMix = cityMix.filter(s => s.genre.previewUrl).length;
+  const hidden = city.genres.length - VISIBLE_TAGS;
+  const tags = showAll ? city.genres : city.genres.slice(0, VISIBLE_TAGS);
 
-  if (!selected) {
-    return (
-      <section className="rounded-2xl border border-slate-800 bg-slate-900 p-6 text-slate-400">
-        <h2 className="text-xl font-semibold text-slate-100">{city.name}</h2>
-        <p className="mt-2 text-sm">No genre data for this city.</p>
-      </section>
-    );
-  }
+  const dot = cityColor(city.slug);
+  const wash = cityWash(city.genres.map(g => g.color));
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900 transition duration-200">
-      <header
-        className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-b border-slate-800 px-5 py-5 sm:px-6"
-        style={{
-          background: `linear-gradient(120deg, ${alpha(selected.color, 0.14)}, transparent 60%)`,
-        }}
-      >
-        <div className="min-w-0">
-          <h2 className="truncate text-2xl font-semibold tracking-tight text-slate-100">
-            {city.name}
-          </h2>
-          <p className="mt-0.5 truncate text-sm text-slate-400">
-            {city.region && city.region !== city.country ? `${city.region} · ` : ''}
-            {city.country}
-          </p>
-        </div>
-        <div className="flex shrink-0 items-center gap-3">
-          <button
-            type="button"
-            onClick={() => (mixPlaying ? onPlay(null) : onPlayCityMix?.())}
-            disabled={playableMix === 0 || !onPlayCityMix}
-            className="cursor-pointer rounded-full px-4 py-2 text-sm font-semibold transition duration-200 disabled:cursor-not-allowed disabled:opacity-40"
-            style={{
-              background: alpha(selected.color, mixPlaying ? 0.35 : 0.18),
-              border: `1px solid ${alpha(selected.color, 0.5)}`,
-              color: lift(selected.color),
-            }}
-            title={`A weighted ${playableMix}-track sampler across ${city.name}'s genres`}
-          >
-            <span aria-hidden="true">{mixPlaying ? '⏹' : '▶'}</span>{' '}
-            {mixPlaying ? 'Stop sampler' : `Play the Sound of ${city.name}`}
-          </button>
-          <span className="rounded-full border border-slate-700/70 bg-slate-950/50 px-3 py-1 font-mono text-[11px] tracking-wide text-slate-400 tabular-nums">
-            {city.genres.length} {city.genres.length === 1 ? 'genre' : 'genres'}
-          </span>
-        </div>
+    <section className="relative isolate">
+      {/*
+       * The city's palette as light rather than as a stripe. This replaced a
+       * 3px band across the top of the playlist card, which stopped dead at the
+       * card's border and made the colour look boxed in.
+       *
+       * Three separate soft blobs, not one blended gradient. Blending the whole
+       * palette into a single sweep was the first attempt and it goes grey:
+       * averaging six unrelated hues lands on mud, which read as a haze over
+       * the rows rather than as colour. Overlapping blobs keep each hue
+       * recognisable where it sits and only mix where they meet.
+       *
+       * Every stop reaches transparent inside its own box, so there is no mask
+       * and no blur — which also means nothing can spill onto a neighbouring
+       * component, and the carousel clipping its legs is a non-issue.
+       */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 -top-8 -z-10 h-[440px]"
+        style={{ background: wash }}
+      />
+
+      <header className="pt-10 text-center">
+        {/*
+         * Near-black at a large size still sat flat against a coloured wash —
+         * same value, no separation. Two things lift it without resorting to a
+         * decorative face: a white halo pushes the wash away from the glyph
+         * edges, and a short drop in the city's own colour gives the letters
+         * depth and ties the name to the colour language used everywhere else.
+         * Both are shadows, so the text itself stays near-black and keeps its
+         * contrast — nothing here trades legibility for effect.
+         */}
+        <h2
+          className="text-6xl font-bold tracking-tighter text-slate-900"
+          style={{
+            textShadow: `0 0 32px rgba(255,255,255,0.9), 0 0 8px rgba(255,255,255,0.7), 0 2px 0 ${alpha(dot, 0.22)}`,
+          }}
+        >
+          {city.name}
+        </h2>
+        {/*
+         * The city's colour as a rule under its name, rather than a dot beside
+         * the country. The dot read as though it belonged to the country —
+         * France does not have a colour here, Paris does — and a mark sitting
+         * directly under the name is unambiguous about what it labels. Fading
+         * at both ends keeps it a signature rather than a divider.
+         */}
+        <span
+          aria-hidden="true"
+          className="mx-auto mt-4 block h-[3px] w-14 rounded-full"
+          style={{
+            background: `linear-gradient(90deg, transparent, ${dot} 25%, ${dot} 75%, transparent)`,
+          }}
+        />
+
+        <p className="mt-4 text-[11px] font-medium tracking-[0.22em] text-slate-600 uppercase">
+          {city.country}
+        </p>
       </header>
 
-      <div className="grid gap-6 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,380px)]">
-        <div className="min-w-0">
-          <p className="mb-2 text-[10px] font-semibold tracking-[0.2em] text-slate-500 uppercase">
-            The sound of {city.name}
-          </p>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-1.5">
+        {tags.map(genre => (
+          <GenreChip
+            key={genre.slug}
+            genre={genre}
+            selected={genre.slug === openGenreSlug}
+            playing={Boolean(genre.previewUrl) && genre.previewUrl === playingUrl}
+            dimmed={isDimmed?.(genre)}
+            familyColor={familyColor?.(genre)}
+            onSelect={() => onOpenGenre(genre)}
+          />
+        ))}
 
-          <div className="-mx-1 max-h-[420px] space-y-1 overflow-y-auto px-1 lg:max-h-[352px]">
-            {visible.map(genre => (
-              <GenreChip
-                key={genre.slug}
-                genre={genre}
-                selected={genre.slug === selected.slug}
-                playing={Boolean(genre.previewUrl) && genre.previewUrl === playingUrl}
-                onSelect={() => setSelectedSlug(genre.slug)}
-                onPlay={() =>
-                  onPlay(genre.previewUrl === playingUrl ? null : genre.previewUrl)
-                }
-              />
-            ))}
-          </div>
+        {hidden > 0 && (
+          <button
+            type="button"
+            onClick={() => setShowAll(v => !v)}
+            className={`cursor-pointer rounded-full px-2 py-1 text-xs text-slate-600 transition duration-200 hover:text-slate-900 ${focusRing}`}
+          >
+            {showAll ? 'show fewer' : `+${hidden} more`}
+          </button>
+        )}
+      </div>
 
-          {hidden > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowAll(v => !v)}
-              className="mt-3 w-full cursor-pointer rounded-xl border border-slate-800 bg-slate-950/40 px-3 py-2 text-xs font-medium text-slate-400 transition duration-200 hover:border-slate-700 hover:bg-slate-800/60 hover:text-slate-200"
-            >
-              {showAll ? '▲ Show top 8' : `▼ Show all ${city.genres.length} genres (+${hidden})`}
-            </button>
-          )}
-        </div>
-
-        <div className="min-w-0">
-          <div className="mb-2 flex items-baseline justify-between gap-2">
-            {tape ? (
-              <div className="flex gap-1 rounded-full border border-slate-800 bg-slate-950/50 p-0.5 text-[10px] font-semibold tracking-wide uppercase">
-                {(['tape', 'playlist'] as const).map(t => (
-                  <button
-                    key={t}
-                    type="button"
-                    onClick={() => setUserTab(t)}
-                    className={`cursor-pointer rounded-full px-2.5 py-1 transition duration-200 ${
-                      rightTab === t ? 'bg-slate-700 text-slate-100' : 'text-slate-500 hover:text-slate-300'
-                    }`}
-                  >
-                    {t === 'tape' ? '✦ City Tape' : 'Spotify playlist'}
-                  </button>
-                ))}
-              </div>
-            ) : (
-              <p className="text-[10px] font-semibold tracking-[0.2em] text-slate-500 uppercase">Now sampling</p>
-            )}
-            {!showTape && (
-              <span
-                className="truncate text-xs font-semibold"
-                style={{ color: lift(selected.color) }}
-              >
-                {selected.name}
-              </span>
-            )}
-          </div>
-          {showTape && tape ? (
-            <CityTapePanel
-              tape={tape}
-              genreColors={Object.fromEntries(city.genres.map(g => [g.slug, g.color]))}
-              playingUrl={playingUrl}
-              onPlay={onPlay}
-              onPlayAll={() => onPlayTape?.()}
-            />
-          ) : (
-            <SpotifyEmbed
-              playlistId={playlistIdFor(selected.slug)}
-              genreName={selected.name}
-            />
-          )}
-        </div>
+      <div className="mt-6">
+        <CityMix
+          cityName={city.name}
+          stops={cityMix}
+          playingUrl={playingUrl}
+          onPlay={onPlay}
+          onPlayAll={onPlayCityMix}
+        />
       </div>
     </section>
   );

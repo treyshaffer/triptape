@@ -16,15 +16,21 @@ let dead = new Set<string>();
 class FakeAudio {
   static last: FakeAudio | null = null;
   src = '';
+  onerror: Handler | null = null;
   private handlers = new Map<string, Handler[]>();
   constructor() { FakeAudio.last = this; }
   addEventListener(type: string, fn: Handler) {
     this.handlers.set(type, [...(this.handlers.get(type) ?? []), fn]);
   }
-  listensFor(type: string) { return (this.handlers.get(type) ?? []).length > 0; }
+  listensFor(type: string) {
+    return type === 'error' ? this.onerror !== null : (this.handlers.get(type) ?? []).length > 0;
+  }
   play() { return dead.has(this.src) ? Promise.reject(new Error('404')) : playResult(); }
   pause() {}
-  emit(type: string) { for (const fn of this.handlers.get(type) ?? []) fn(); }
+  emit(type: string) {
+    if (type === 'error') this.onerror?.();
+    for (const fn of this.handlers.get(type) ?? []) fn();
+  }
 }
 
 vi.stubGlobal('Audio', FakeAudio);
@@ -97,6 +103,17 @@ describe('player — a rotted preview url', () => {
     el().emit('ended');
     await flush();
     expect(player.current).toBeNull();
+  });
+
+  it('advances exactly ONE track when a dead url fires both error event and play() rejection', async () => {
+    // Real browsers fire the media 'error' event AND reject play() for the
+    // same failed load; unguarded, that double-advances and skips a live track.
+    dead = new Set(['https://p/2.mp3']);
+    player.playAll(['https://p/1.mp3', 'https://p/2.mp3', 'https://p/3.mp3', 'https://p/4.mp3']);
+    el().emit('ended');       // 1 ends -> tries dead 2: play() rejection queued...
+    el().emit('error');       // ...and the error event fires for the same load
+    await flush();            // rejection microtask lands after
+    expect(player.current, 'double-advance skipped a live track').toBe('https://p/3.mp3');
   });
 
   it('notifies subscribers exactly once per surviving stop', async () => {

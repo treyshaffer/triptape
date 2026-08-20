@@ -27,6 +27,8 @@ export interface PlayerState {
 
 let el: HTMLAudioElement | null = null;
 let currentUrl: string | null = null;
+/** Bumped on every load/stop; failure handlers only advance if their token is current. */
+let loadToken = 0;
 let currentMeta: NowPlayingMeta | null = null;
 let queue: Array<{ url: string; meta?: NowPlayingMeta }> = [];
 let resolver: ((url: string) => NowPlayingMeta | null) | null = null;
@@ -62,12 +64,22 @@ function advance() {
   }
 }
 
+/**
+ * A dead url fires BOTH the element 'error' event and the play() rejection;
+ * without a guard each would advance() and one rotted preview skips two
+ * tracks. Both triggers carry the token of the load they belong to and only
+ * the first one with a current token advances.
+ */
+function advanceOnce(token: number) {
+  if (token !== loadToken) return;
+  loadToken++;
+  advance();
+}
+
 function ensureEl(): HTMLAudioElement {
   if (!el) {
     el = new Audio();
     el.addEventListener('ended', advance);
-    // A preview whose url has rotted must not strand the rest of the trip.
-    el.addEventListener('error', advance);
     for (const ev of ['timeupdate', 'durationchange', 'play', 'pause']) el.addEventListener(ev, emit);
   }
   return el;
@@ -93,11 +105,15 @@ export const player = {
     queue = []; // manual action always cancels a running queue
     if (!url || url === currentUrl) return player.stop();
     const a = ensureEl();
+    const token = ++loadToken;
     a.src = url;
+    // Per-load handler (reassigned each load) so a stale error for a previous
+    // src can never advance past the track that replaced it.
+    a.onerror = () => advanceOnce(token);
     a.play().catch(() => {
       // Autoplay policy or dead url — never show a stuck ▶; if a trip is
       // running, skip the bad preview rather than ending the radio there.
-      advance();
+      advanceOnce(token);
     });
     currentUrl = url;
     currentMeta = meta ?? resolver?.(url) ?? null;
@@ -109,6 +125,7 @@ export const player = {
     el.paused ? el.play().catch(() => {}) : el.pause();
   },
   stop() {
+    loadToken++; // stale failure handlers must not advance after a stop
     queue = [];
     el?.pause();
     currentUrl = null;

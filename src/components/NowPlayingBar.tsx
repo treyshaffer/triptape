@@ -38,6 +38,7 @@ export default function NowPlayingBar({ label, onStop }: NowPlayingBarProps) {
           <button
             type="button"
             onClick={onStop}
+            tabIndex={open ? 0 : -1}
             className="shrink-0 cursor-pointer rounded-full border border-slate-700 px-4 py-1.5 text-sm font-medium text-slate-300 transition duration-200 hover:border-slate-500 hover:bg-slate-800 hover:text-slate-100"
           >
             <span aria-hidden="true">⏹</span> Stop

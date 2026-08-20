@@ -1,4 +1,4 @@
-import { mulberry32, weightedPick } from './random';
+import { mulberry32, weightedPick } from './random.ts';
 import type { City, CityGenre, ComboOptions, GenreInfo, TripStop } from './types';
 
 /**

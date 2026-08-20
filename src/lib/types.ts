@@ -94,3 +94,23 @@ export interface CityTape {
   seed: number;
   tracks: TapeTrack[];
 }
+
+/** A playable waypoint on the walk between two cities' chapters (Journey Tape). */
+export interface TransitStop {
+  /** City slugs of the seam this transit belongs to. */
+  fromCity: string;
+  toCity: string;
+  genreSlug: string;
+  name: string;
+  color: string;
+  previewUrl: string;
+  example: string | null;
+  playlistId: string | null;
+  /** 0..1 position along the seam walk (endpoints excluded). */
+  t: number;
+}
+
+/** The full journey: city stops interleaved with transit walks at the seams. */
+export type JourneyItem =
+  | { kind: 'stop'; stop: TripStop }
+  | { kind: 'transit'; transit: TransitStop };

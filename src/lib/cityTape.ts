@@ -1,4 +1,4 @@
-import { mulberry32 } from './random';
+import { mulberry32 } from './random.ts';
 import type { CityGenre, CityTape, TapeTrack } from './types';
 
 /**

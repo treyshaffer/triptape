@@ -7,10 +7,62 @@ import type { Page, Locator } from '@playwright/test';
  * "the app no longer offers X" rather than "selector broke".
  */
 
-/** Cut the noise from the Spotify embed: never loaded, never asserted on. */
+/**
+ * Block the Spotify *embed iframe* only.
+ *
+ * Deliberately NOT blocking the preview CDN (p.scdn.co): the player auto-skips
+ * a preview whose audio fails to load, so aborting those requests silently
+ * suppresses every "playing" state and makes playback look broken when it is
+ * not. Learned the hard way — three playback tests failed against a healthy app.
+ */
 export async function blockThirdParty(page: Page) {
   await page.route('**://open.spotify.com/**', route => route.abort());
-  await page.route('**://*.scdn.co/**', route => route.abort());
+}
+
+/**
+ * Serve every 30s preview as a short silent WAV.
+ *
+ * Playback state is only entered once the audio element can actually play, so
+ * tests that assert "this is now playing" are otherwise hostage to the real
+ * Spotify CDN — they pass alone and fail under parallel load. This makes them
+ * deterministic and offline-safe. Whether the real urls are alive is a separate,
+ * explicit check ("the preview urls behind the demo trip are actually alive").
+ */
+export async function stubPreviewAudio(page: Page) {
+  const body = silentWav();
+  await page.route('**://*.scdn.co/**', route =>
+    route.fulfill({ status: 200, contentType: 'audio/wav', body }),
+  );
+  await page.route('**://*.dzcdn.net/**', route =>
+    route.fulfill({ status: 200, contentType: 'audio/wav', body }),
+  );
+}
+
+/**
+ * 30s of 8kHz mono silence — deliberately the length of a real preview.
+ *
+ * A short clip is worse than useless here: it fires `ended` almost immediately,
+ * the player auto-advances to the next track, and any assertion about what is
+ * currently playing races the auto-advance.
+ */
+function silentWav(): Buffer {
+  const samples = 8000 * 30;
+  const buf = Buffer.alloc(44 + samples);
+  buf.write('RIFF', 0);
+  buf.writeUInt32LE(36 + samples, 4);
+  buf.write('WAVE', 8);
+  buf.write('fmt ', 12);
+  buf.writeUInt32LE(16, 16);
+  buf.writeUInt16LE(1, 20); // PCM
+  buf.writeUInt16LE(1, 22); // mono
+  buf.writeUInt32LE(8000, 24);
+  buf.writeUInt32LE(8000, 28);
+  buf.writeUInt16LE(1, 32);
+  buf.writeUInt16LE(8, 34); // 8-bit
+  buf.write('data', 36);
+  buf.writeUInt32LE(samples, 40);
+  buf.fill(128, 44); // 8-bit PCM silence is 0x80
+  return buf;
 }
 
 /** Console errors worth failing on — ignores the noise we deliberately cause. */

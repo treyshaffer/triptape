@@ -5,6 +5,10 @@
  *   npm run build:tapes -- paris amsterdam berlin     # demo cities (default)
  *   npm run build:tapes -- --all                      # all 314 (throttled,
  *                                                     # resumable via cache)
+ *   npm run build:tapes -- --fresh paris amsterdam berlin
+ *     Deezer preview urls expire after a few hours; --fresh re-fetches so the
+ *     demo cities' tapes carry live audio. (Real fix: store deezer track ids
+ *     and resolve previews at play time — same MusicProvider seam.)
  *
  * Sourcing per genre (Deezer, no auth): the everynoise exemplar artist's top
  * tracks, 3 related artists' top tracks, and a genre-name search. Every HTTP
@@ -34,9 +38,11 @@ const SEED = 1;
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 let lastCall = 0;
 
+const FRESH = flags.has('--fresh'); // bypass cache reads: Deezer preview urls expire after a few hours
+
 async function deezer(path: string): Promise<any> {
   const key = CACHE + createHash('sha1').update(path).digest('hex') + '.json';
-  if (existsSync(key)) return JSON.parse(readFileSync(key, 'utf8'));
+  if (!FRESH && existsSync(key)) return JSON.parse(readFileSync(key, 'utf8'));
   const wait = lastCall + 150 - Date.now(); // ~6 req/s, under Deezer's 50/5s quota
   if (wait > 0) await sleep(wait);
   lastCall = Date.now();

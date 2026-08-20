@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { ink } from './tint';
 
 /** Slim projection of `City` — the builder never needs the full genre arrays. */
 export interface ItineraryCity {
@@ -6,6 +7,12 @@ export interface ItineraryCity {
   name: string;
   country: string;
   genreCount: number;
+  /**
+   * The city's defining genre colour. Optional — the rail falls back to slate.
+   * Used only as a dot on the route rail, so the itinerary picks up colour as
+   * you build it without the control becoming a colour chart.
+   */
+  color?: string;
 }
 
 export interface ItineraryBuilderProps {
@@ -61,9 +68,22 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
   const results = useMemo(() => rank(cities, query), [cities, query]);
 
-  // Keep the highlighted option inside the scrollable dropdown.
+  // Keep the highlighted option inside the scrollable dropdown — by scrolling
+  // the dropdown, never the page. scrollIntoView walks up and scrolls EVERY
+  // scrollable ancestor, so arrowing down to a result that sits past the fold
+  // would yank the whole document out from under you. Rect deltas rather than
+  // offsetTop so this holds regardless of which ancestor is positioned.
   useEffect(() => {
-    listRef.current?.children[highlight]?.scrollIntoView({ block: 'nearest' });
+    const list = listRef.current;
+    const option = list?.children[highlight];
+    if (!list || !option) return;
+    const listBox = list.getBoundingClientRect();
+    const optionBox = option.getBoundingClientRect();
+    if (optionBox.top < listBox.top) {
+      list.scrollTop -= listBox.top - optionBox.top;
+    } else if (optionBox.bottom > listBox.bottom) {
+      list.scrollTop += optionBox.bottom - listBox.bottom;
+    }
   }, [highlight]);
 
   // What Add (and Enter) would commit: whatever the list is pointing at.
@@ -73,7 +93,9 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
     onChange([...legs, slug]);
     setQuery('');
     setOpen(false);
-    inputRef.current?.focus();
+    // preventScroll: adding a stop grows the card and pushes the field down;
+    // a plain focus() would scroll the page to chase it.
+    inputRef.current?.focus({ preventScroll: true });
   }
 
   function removeAt(i: number) {
@@ -100,7 +122,10 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
               <li key={`${slug}-${i}`} className="group relative flex items-center gap-3 px-3 py-2.5">
                 {/* Route rail: a dot per stop, joined to the row below. */}
                 <span className="relative flex w-2 shrink-0 justify-center" aria-hidden="true">
-                  <span className="size-2 rounded-full bg-slate-900" />
+                  <span
+                    className="size-2 rounded-full bg-slate-900"
+                    style={c?.color ? { background: ink(c.color) } : undefined}
+                  />
                   <span className="absolute top-2 left-1/2 h-[calc(100%+0.75rem)] w-px -translate-x-1/2 bg-slate-200" />
                 </span>
 

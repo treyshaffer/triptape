@@ -103,6 +103,7 @@ export default function TripTape({
         name: c.name,
         country: c.country,
         genreCount: c.genres.length,
+        color: c.genres[0]?.color,
       })),
     [cities],
   );
@@ -251,7 +252,13 @@ export default function TripTape({
 
         {view === 'list' ? (
           <div className="mx-auto max-w-3xl">
-            <TripCarousel legLabels={stops.map(c => ({ city: c.name, country: c.country }))}>
+            <TripCarousel
+              legLabels={stops.map(c => ({
+                city: c.name,
+                country: c.country,
+                color: c.genres[0]?.color,
+              }))}
+            >
               {stops.map(city => (
                 <div key={city.slug}>{cityCard(city)}</div>
               ))}

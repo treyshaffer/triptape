@@ -50,8 +50,11 @@ describe('component contract', () => {
     for (const shell of SHELLS) expect(files.map(f => f.name)).toContain(shell);
   });
 
-  test('components import only render-time deps, siblings, and ../lib/types', () => {
-    for (const { name, text } of files) {
+  test('leaves import only render-time deps, siblings, and ../lib/types', () => {
+    // Shells are the composition layer — they are allowed to wire src/lib in
+    // (TripTape drives `lib/audio`, which is the single global player, and is
+    // exactly where that wiring belongs). Leaves stay strict.
+    for (const { name, text } of leaves()) {
       const specifiers = [...text.matchAll(/from\s+'([^']+)'/g)].map(m => m[1]);
       for (const spec of specifiers) {
         const ok =

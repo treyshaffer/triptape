@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { foldAccents } from '../lib/data';
 
 /** Slim projection of `City` — the builder never needs the full genre arrays. */
 export interface ItineraryCity {
@@ -27,12 +28,12 @@ const SUGGESTED = ['paris', 'amsterdam', 'berlin'];
  * happy either way, just did not want to widen types.ts unilaterally.
  */
 function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
-  const q = query.trim().toLowerCase();
+  const q = foldAccents(query.trim());
   if (!q) return [];
   const scored: Array<[number, ItineraryCity]> = [];
   for (const c of cities) {
-    const name = c.name.toLowerCase();
-    const country = c.country.toLowerCase();
+    const name = foldAccents(c.name);
+    const country = foldAccents(c.country);
     let tier: number | null = null;
     if (name.startsWith(q)) tier = 0;
     else if (name.split(/\s+/).some(w => w.startsWith(q))) tier = 1;

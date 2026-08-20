@@ -498,3 +498,31 @@ describe('indexData', () => {
     expect(indexData([], genreMap, {}).genres).toBe(genreMap);
   });
 });
+
+describe('searchCities — accent folding', () => {
+  it('finds the placeholder\'s own suggestion, "São Paulo"', () => {
+    // ItineraryBuilder's placeholder reads: Search a city — Paris, Tokyo, São Paulo…
+    // The dataset stores it ASCII, so an accented query used to return nothing.
+    expect(searchCities(cities, 'São Paulo').map(c => c.slug)).toContain('saopaulo');
+    expect(searchCities(cities, 'são').map(c => c.slug)).toContain('saopaulo');
+    expect(searchCities(cities, 'sao paulo').map(c => c.slug)).toContain('saopaulo');
+  });
+
+  it('finds accented city names from an ASCII query', () => {
+    for (const [query, slug] of [['malmo', 'Malmö'], ['umea', 'Umeå'], ['orebro', 'Örebro']] as const) {
+      const names = searchCities(cities, query).map(c => c.name);
+      expect(names, `typing "${query}" should find ${slug}`).toContain(slug);
+    }
+  });
+
+  it('still finds an accented city typed with its accents', () => {
+    expect(searchCities(cities, 'Malmö').map(c => c.name)).toContain('Malmö');
+    expect(searchCities(cities, 'Örebro').map(c => c.name)).toContain('Örebro');
+  });
+
+  it('leaves unaccented ranking untouched', () => {
+    expect(searchCities(cities, 'paris').map(c => c.slug)).toContain('paris');
+    expect(searchCities(cities, 'berlin').map(c => c.slug)).toContain('berlin');
+    expect(searchCities(cities, 'qqzzxx')).toEqual([]);
+  });
+});

@@ -39,17 +39,24 @@ export async function loadData(): Promise<AppData> {
 }
 
 /**
+ * Fold accents so the typeahead matches in both directions: typing `malmo`
+ * finds "Malmö", and typing `São Paulo` finds the dataset's ASCII "Sao Paulo".
+ */
+export const foldAccents = (s: string): string =>
+  s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+
+/**
  * Rank cities for the itinerary typeahead.
  * name-prefix beats word-prefix beats substring; country matches rank last.
  * Ties break by genre richness so the interesting cities surface first.
  */
 export function searchCities(cities: City[], query: string, limit = 8): City[] {
-  const q = query.trim().toLowerCase();
+  const q = foldAccents(query.trim());
   if (!q) return [];
   const scored: Array<[number, City]> = [];
   for (const c of cities) {
-    const name = c.name.toLowerCase();
-    const country = c.country.toLowerCase();
+    const name = foldAccents(c.name);
+    const country = foldAccents(c.country);
     let rank: number | null = null;
     if (name.startsWith(q)) rank = 0;
     else if (name.split(/\s+/).some(w => w.startsWith(q))) rank = 1;

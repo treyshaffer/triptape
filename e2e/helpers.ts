@@ -77,7 +77,12 @@ export async function startTrip(page: Page) {
  * a selectable tag has to keep, whatever it is called next.
  */
 export function genreTags(page: Page): Locator {
-  return page.locator('button[aria-pressed]');
+  // Scoped to a leg, not page-wide: the Taste Lens controls are also
+  // aria-pressed buttons, so an unscoped query picks a lens instead of a tag.
+  return page
+    .getByRole('region', { name: /^Leg \d+/ })
+    .first()
+    .locator('button[aria-pressed]');
 }
 
 /** Any control that looks like a play/stop transport, however it is labelled. */

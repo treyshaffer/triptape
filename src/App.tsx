@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTripState } from './state/tripState';
+import { legColor } from './ui';
 import { loadCityTape, loadData, loadLandOutline, searchCities, type AppData, type LandOutline } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
@@ -150,17 +151,43 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 pb-24 text-slate-100">
-      <header className="mx-auto max-w-5xl px-6 pt-10 pb-6">
-        <h1 className="text-3xl font-bold tracking-tight">
-          TripTape
-        </h1>
-        <p className="mt-1 text-slate-400">
-          Hear your trip before you take it — soundtracks built from what locals actually listen to.
-        </p>
+      {/* Slim sticky navbar: brand + the live trip (leg-colored, in order) + edit shortcut.
+          Mirrors the NowPlayingBar's translucent treatment so the app is framed top and bottom. */}
+      <header className="sticky top-0 z-30 border-b border-slate-800/60 bg-slate-900/80 backdrop-blur">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-1 px-6 py-3">
+          <h1 className="text-xl font-bold tracking-tight">TripTape</h1>
+          {legCities.length > 0 ? (
+            <nav aria-label="Current trip" className="ml-auto flex min-w-0 items-center gap-3">
+              <p className="truncate text-sm">
+                {legCities.map((c, i) => (
+                  <span key={c.slug}>
+                    {i > 0 && (
+                      <span className="mx-1.5 text-slate-600" aria-hidden="true">→</span>
+                    )}
+                    <span className="font-medium" style={{ color: legColor(i) }}>{c.name}</span>
+                  </span>
+                ))}
+              </p>
+              <button
+                type="button"
+                onClick={() => document.getElementById('itinerary')?.scrollIntoView({ behavior: 'smooth' })}
+                className="shrink-0 cursor-pointer rounded-full border border-slate-700 px-3 py-1 text-xs font-medium text-slate-400 transition duration-200 hover:border-slate-500 hover:text-slate-200"
+              >
+                Edit trip
+              </button>
+            </nav>
+          ) : (
+            <p className="ml-auto hidden truncate text-sm text-slate-500 sm:block">
+              Hear your trip before you take it — soundtracks built from what locals actually listen to.
+            </p>
+          )}
+        </div>
       </header>
 
-      <main className="mx-auto max-w-5xl space-y-8 px-6">
-        <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={legs => dispatch({ type: 'set-legs', legs })} />
+      <main className="mx-auto max-w-5xl space-y-8 px-6 pt-8">
+        <div id="itinerary" className="scroll-mt-16">
+          <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={legs => dispatch({ type: 'set-legs', legs })} />
+        </div>
 
         <LensPicker supers={SUPER_GENRES} selected={lens} onChange={lens => dispatch({ type: 'set-lens', lens })} />
 

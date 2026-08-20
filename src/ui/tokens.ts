@@ -12,7 +12,17 @@ export const legColor = (i: number): string =>
 const FALLBACK: [number, number, number] = [148, 163, 184]; // slate-400
 
 export function hexToRgb(hex: string): [number, number, number] {
-  const m = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i.exec(hex?.trim() ?? '');
+  const input = hex?.trim() ?? '';
+  // Also accept the `rgb(r, g, b)` strings `lift()` returns, so the helpers
+  // compose: `alpha(lift(c))` reads naturally but used to miss the hex regex
+  // and fall through to FALLBACK — which painted every WorldMap city dot
+  // slate-400 instead of its top genre's colour.
+  const rgb = /^rgba?\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})/i.exec(input);
+  if (rgb) {
+    const clamp = (n: string) => Math.max(0, Math.min(255, Number(n)));
+    return [clamp(rgb[1]), clamp(rgb[2]), clamp(rgb[3])];
+  }
+  const m = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i.exec(input);
   if (!m) return FALLBACK;
   let h = m[1];
   if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];

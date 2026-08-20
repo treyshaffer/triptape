@@ -30,7 +30,9 @@ describe('hexToRgb', () => {
   });
 
   it('falls back to slate-400 for anything unparseable', () => {
-    for (const bad of ['', '#12345', 'rgb(1,2,3)', '#gggggg', 'nope']) {
+    // NB: 'rgb(r,g,b)' is deliberately NOT here — it is parseable now, so the
+    // helpers compose (see 'helper composition' below).
+    for (const bad of ['', '#12345', '#gggggg', 'nope', 'rgb(oops)']) {
       expect(hexToRgb(bad), bad).toEqual([148, 163, 184]);
     }
   });
@@ -100,5 +102,45 @@ describe('lift', () => {
     for (const g of Object.values(genreMap)) {
       if (luminance(g.color) >= 0.62) expect(lift(g.color)).toBe(`rgb(${hexToRgb(g.color).join(', ')})`);
     }
+  });
+});
+
+describe('helper composition', () => {
+  it('parses the rgb() strings lift() produces, so helpers compose', () => {
+    // Regression: WorldMap wrote alpha(lift(color), a) — every city dot came
+    // out slate-400 because alpha() only understood hex.
+    expect(hexToRgb('rgb(255, 136, 0)')).toEqual([255, 136, 0]);
+    expect(hexToRgb('rgb(0,0,0)')).toEqual([0, 0, 0]);
+    expect(hexToRgb('rgba(12, 34, 56, 0.5)')).toEqual([12, 34, 56]);
+  });
+
+  it('keeps alpha(lift(c)) faithful to the original hue', () => {
+    for (const hex of ['#1b0f5c', '#ff8800', '#0a0a44', '#ffee88']) {
+      const direct = rgb(lift(hex));
+      const composed = alpha(lift(hex), 0.85).match(/\d+/g)!.slice(0, 3).map(Number);
+      expect(composed, `alpha(lift(${hex})) lost the colour`).toEqual(direct);
+      expect(composed, `alpha(lift(${hex})) fell back to slate-400`).not.toEqual([148, 163, 184]);
+    }
+  });
+
+  it('keeps luminance(lift(c)) meaningful instead of a constant', () => {
+    const dark = luminance(lift('#000000'));
+    const bright = luminance(lift('#ffffff'));
+    expect(bright).toBeGreaterThan(dark);
+    expect(dark, 'still returning the slate-400 fallback constant').not.toBeCloseTo(0.631, 3);
+  });
+
+  it('colours every real city dot with its top genre, never the fallback', () => {
+    // WorldMap paints alpha(lift(city.genres[0].color)) per city.
+    for (const c of cities) {
+      const painted = alpha(lift(c.genres[0].color), 0.85).match(/\d+/g)!.slice(0, 3).map(Number);
+      const expected = rgb(lift(c.genres[0].color));
+      expect(painted, `${c.slug} dot is not its genre colour`).toEqual(expected);
+    }
+  });
+
+  it('still falls back for genuinely unparseable input', () => {
+    expect(hexToRgb('rgb(oops)')).toEqual([148, 163, 184]);
+    expect(hexToRgb('')).toEqual([148, 163, 184]);
   });
 });

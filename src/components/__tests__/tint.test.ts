@@ -2,7 +2,24 @@ import { describe, test, expect } from 'vitest';
 import { alpha, hexToRgb, ink, luminance } from '../tint';
 import { cities, genres } from './fixtures';
 
+/**
+ * The neutral tint.ts falls back to has flipped between slate-400 and slate-500
+ * as the page went dark → white → dark. Pinning the *behaviour* (one stable
+ * neutral, never NaN) rather than the literal keeps this from breaking on every
+ * palette change — QA-core's copy of this assertion has broken twice already.
+ */
+const FALLBACK = hexToRgb('not-a-color');
+
 describe('tint', () => {
+  test('the fallback is a real, stable rgb triple', () => {
+    expect(FALLBACK).toHaveLength(3);
+    for (const ch of FALLBACK) {
+      expect(Number.isInteger(ch)).toBe(true);
+      expect(ch).toBeGreaterThanOrEqual(0);
+      expect(ch).toBeLessThanOrEqual(255);
+    }
+  });
+
   test('parses every real everynoise color in the shipping data', () => {
     const colors = [
       ...cities.flatMap(c => c.genres.map(g => g.color)),
@@ -49,11 +66,11 @@ describe('tint', () => {
     expect(hexToRgb('aabbcc')).toEqual([170, 187, 204]);
   });
 
-  test('garbage colors fall back to slate-500 rather than NaN', () => {
+  test('garbage colors fall back to the neutral rather than NaN', () => {
     for (const bad of ['', 'not-a-color', '#12', '#1234567', 'rgb(1,2,3)']) {
-      expect(hexToRgb(bad)).toEqual([100, 116, 139]);
+      expect(hexToRgb(bad)).toEqual(FALLBACK);
     }
-    expect(alpha('nope', 0.5)).toBe('rgba(100, 116, 139, 0.5)');
+    expect(alpha('nope', 0.5)).toBe(`rgba(${FALLBACK.join(', ')}, 0.5)`);
     expect(Number.isNaN(luminance('nope'))).toBe(false);
   });
 

@@ -61,12 +61,26 @@ export async function addCity(page: Page, query: string): Promise<string> {
  * some render the trip as you type, so a missing button is not a failure.
  */
 export async function startTrip(page: Page) {
-  const go = page.getByRole('button', { name: /^(go|start|build|see the trip)\b/i }).first();
+  const go = page
+    .getByRole('button', { name: /^(go|listen|hear|start|build|see the trip)\b/i })
+    .first();
   if (await go.isVisible().catch(() => false)) await go.click();
   await page.waitForTimeout(300);
 }
 
-/** Every genre tag / pill that offers a preview, by its accessible name. */
-export function previewToggles(page: Page): Locator {
-  return page.getByRole('button', { name: /(play|stop).*(preview|30 second)/i });
+/**
+ * The genre tags on a city card.
+ *
+ * Anchored on `aria-pressed` rather than on copy or an aria-label: the tag has
+ * been a play toggle, then a select toggle, then both, and its accessible name
+ * has been "Play a preview of X", then just "X". `aria-pressed` is the one thing
+ * a selectable tag has to keep, whatever it is called next.
+ */
+export function genreTags(page: Page): Locator {
+  return page.locator('button[aria-pressed]');
+}
+
+/** Any control that looks like a play/stop transport, however it is labelled. */
+export function transportControls(page: Page): Locator {
+  return page.getByRole('button', { name: /\b(play|stop|pause|preview)\b/i });
 }

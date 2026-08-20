@@ -3,7 +3,7 @@ import {
   addCity,
   blockThirdParty,
   collectConsoleErrors,
-  previewToggles,
+  genreTags,
   searchBox,
   startTrip,
   typeQuery,
@@ -106,7 +106,7 @@ test('genre tags are interactive and clicking one changes something', async ({ p
   await addCity(page, 'paris');
   await startTrip(page);
 
-  const tags = previewToggles(page);
+  const tags = genreTags(page);
   await expect(tags.first()).toBeVisible();
 
   const before = await page.locator('body').innerText();

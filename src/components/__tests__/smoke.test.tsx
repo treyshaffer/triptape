@@ -15,6 +15,8 @@ import {
   cities,
   city,
   cityPlaylistFor,
+  genrePlaylistFor,
+  geo,
   itineraryCities,
   parisAmsterdamBerlinStops,
   soundOf,
@@ -46,7 +48,7 @@ describe('render smoke', () => {
 
   test('GenreChip renders a real CityGenre', () => {
     const genre = city('paris').genres[0];
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
     expect(screen.getByText(genre.name)).toBeTruthy();
   });
 
@@ -105,10 +107,21 @@ describe('render smoke', () => {
   });
 
   test('TripTape renders the landing state with the real city list', () => {
-    render(<TripTape cities={cities} cityPlaylist={cityPlaylistFor} />);
+    render(
+      <TripTape
+        cities={cities}
+        geo={geo}
+        cityPlaylist={cityPlaylistFor}
+        genrePlaylist={genrePlaylistFor}
+        playingUrl={null}
+        onPlay={noop}
+        legs={[]}
+        onLegsChange={noop}
+      />,
+    );
     expect(screen.getByRole('heading', { name: 'TripTape' })).toBeTruthy();
     expect(screen.getByRole('combobox')).toBeTruthy();
     // Nothing preloaded: no trip, so no Go.
-    expect(screen.queryByRole('button', { name: 'Go' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Listen' })).toBeNull();
   });
 });

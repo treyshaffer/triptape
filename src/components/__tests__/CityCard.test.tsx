@@ -23,28 +23,40 @@ describe('GenreChip', () => {
   test('renders the genre and surfaces its example as the tooltip', () => {
     const genre = city('paris').genres[0];
     expect(genre.example).toBeTruthy();
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
-    expect(screen.getByText(genre.name)).toBeTruthy();
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
+    expect(screen.getByRole('button', { name: genre.name })).toBeTruthy();
     expect(screen.getByRole('button').getAttribute('title')).toBe(genre.example);
   });
 
-  test('playing=true relabels the pill as a stop control', () => {
+  test('clicking the pill fires onSelect', async () => {
+    const user = userEvent.setup();
     const genre = city('paris').genres[0];
-    render(<GenreChip genre={genre} playing onPlay={noop} />);
-    expect(screen.getByRole('button', { name: `Stop a preview of ${genre.name}` })).toBeTruthy();
+    const onSelect = vi.fn();
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={onSelect} />);
+    await user.click(screen.getByRole('button', { name: genre.name }));
+    expect(onSelect).toHaveBeenCalledTimes(1);
   });
 
-  test('a genre with no previewUrl renders as a plain, disabled label', async () => {
-    const user = userEvent.setup();
-    const genre = withoutPreview(city('paris').genres[0]);
-    const onPlay = vi.fn();
-    render(<GenreChip genre={genre} playing={false} onPlay={onPlay} />);
+  test('selected is exposed to assistive tech, separately from playing', () => {
+    const genre = city('paris').genres[0];
+    const { rerender } = render(
+      <GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />,
+    );
+    expect(screen.getByRole('button').getAttribute('aria-pressed')).toBe('false');
 
-    const pill = screen.getByRole('button', { name: `${genre.name} — no preview available` });
-    expect(pill.hasAttribute('disabled')).toBe(true);
-    expect(screen.getByText(genre.name)).toBeTruthy();
-    await user.click(pill);
-    expect(onPlay).not.toHaveBeenCalled();
+    // The sampler can walk on to another genre while this one stays chosen, so
+    // `selected` must not be inferred from `playing`.
+    rerender(<GenreChip genre={genre} selected playing={false} onSelect={noop} />);
+    expect(screen.getByRole('button').getAttribute('aria-pressed')).toBe('true');
+  });
+
+  test('a genre with no previewUrl is still selectable — it just has no transport', () => {
+    const genre = withoutPreview(city('paris').genres[0]);
+    const onSelect = vi.fn();
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={onSelect} />);
+    const pill = screen.getByRole('button', { name: genre.name });
+    expect(pill.hasAttribute('disabled')).toBe(false);
+    expect(pill.textContent).toContain(genre.name);
   });
 });
 

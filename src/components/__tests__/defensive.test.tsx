@@ -38,7 +38,7 @@ describe('long names', () => {
     const genre = withName(base, LONGEST_REAL_GENRE);
 
     const { unmount } = render(
-      <GenreChip genre={genre} playing={false} onPlay={noop} />,
+      <GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />,
     );
     expect(screen.getByText(LONGEST_REAL_GENRE).className).toContain('truncate');
     unmount();
@@ -58,10 +58,10 @@ describe('long names', () => {
 
   test('a 300-char genre name does not throw anywhere', () => {
     const genre = withName(city('paris').genres[0], ABSURD);
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
     expect(screen.getByText(ABSURD)).toBeTruthy();
     // The a11y labels interpolate the name — they must still be well-formed.
-    expect(screen.getByRole('button', { name: `Play a preview of ${ABSURD}` })).toBeTruthy();
+    expect(screen.getByRole('button', { name: ABSURD })).toBeTruthy();
   });
 
   test('the longest real city name renders in the card header', () => {
@@ -92,7 +92,7 @@ describe('degenerate scores', () => {
   // that out-of-range scores from the engine cannot crash a render.
   test('a zero score renders', () => {
     const genre: CityGenre = { ...city('paris').genres[0], score: 0 };
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
     expect(screen.getByText(genre.name)).toBeTruthy();
   });
 
@@ -112,9 +112,9 @@ describe('degenerate scores', () => {
     expect(screen.getByText(genre.name)).toBeTruthy();
   });
 
-  test('a genre with a null example omits the tooltip and the example line', () => {
+  test('a genre with a null example omits the tooltip', () => {
     const genre: CityGenre = { ...city('paris').genres[0], example: null };
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
     expect(screen.getByRole('button').hasAttribute('title')).toBe(false);
   });
 });

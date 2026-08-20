@@ -20,6 +20,11 @@ export const playlists = data['../../../public/data/playlists.json'] as Record<
   string,
   { sound: string; all: string[] }
 >;
+/** slug -> lat/lon from the GeoNames join; 314/314 cities. */
+export const geo = data['../../../public/data/citygeo.json'] as Record<
+  string,
+  { lat: number; lon: number }
+>;
 
 /** playlists.json shape flattened to the `Record<slug, id>` cityPlaylist.ts wants. */
 export const soundOf: Record<string, string> = Object.fromEntries(
@@ -84,14 +89,17 @@ export function cardProps(c: City, onPlay: (url: string | null) => void, playing
   return {
     city: c,
     cityPlaylist: cityPlaylistFor(c),
-    genrePlaylist: (g: CityGenre) => ({
-      playlistId: soundOf[g.slug] ?? null,
-      label: `the sound of ${g.name}`,
-    }),
+    genrePlaylist: genrePlaylistFor,
     playingUrl,
     onPlay,
   };
 }
+
+/** A genre-level playlist resolver, wired the way the app wires it. */
+export const genrePlaylistFor = (g: CityGenre) => ({
+  playlistId: soundOf[g.slug] ?? null,
+  label: `the sound of ${g.name}`,
+});
 
 /** The `cityPlaylist` prop TripTape takes, wired the way the app wires it. */
 export function cityPlaylistFor(c: City): { playlistId: string | null; label: string } {

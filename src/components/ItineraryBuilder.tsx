@@ -16,7 +16,6 @@ export interface ItineraryBuilderProps {
 }
 
 const MAX_RESULTS = 7;
-const SUGGESTED = ['paris', 'amsterdam', 'berlin'];
 
 /**
  * PROP-CONTRACT NOTE (integrator): filtering lives here rather than in the
@@ -47,10 +46,10 @@ function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
 }
 
 /**
- * The whole landing experience: one box, type a city, hit enter.
- *
- * Chosen cities read back as the trip itself — Paris → Amsterdam → Berlin —
- * rather than as a list of form rows.
+ * A multi-city trip builder, in the shape of a multi-city flight search: the
+ * stops you have added are rows, and the row below them is always the next
+ * empty search field. Type a city, press Add, and it becomes the row above the
+ * search — so the control always looks like the trip it is describing.
  */
 export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBuilderProps) {
   const [query, setQuery] = useState('');
@@ -62,16 +61,13 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
   const results = useMemo(() => rank(cities, query), [cities, query]);
 
-  // The suggested trip only makes sense if all three cities exist in the data.
-  const suggestion = useMemo(() => {
-    const found = SUGGESTED.map(s => bySlug.get(s));
-    return found.every(Boolean) ? (found as ItineraryCity[]) : null;
-  }, [bySlug]);
-
   // Keep the highlighted option inside the scrollable dropdown.
   useEffect(() => {
     listRef.current?.children[highlight]?.scrollIntoView({ block: 'nearest' });
   }, [highlight]);
+
+  // What Add (and Enter) would commit: whatever the list is pointing at.
+  const pick = results[highlight] ?? results[0] ?? null;
 
   function add(slug: string) {
     onChange([...legs, slug]);
@@ -95,162 +91,167 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
   const showList = open && query.trim().length > 0;
 
   return (
-    <div className="relative">
-      <div className="relative">
-        <input
-          ref={inputRef}
-          type="text"
-          value={query}
-          role="combobox"
-          aria-expanded={showList}
-          aria-controls="itinerary-city-results"
-          aria-autocomplete="list"
-          aria-label="Search for a city"
-          aria-activedescendant={
-            showList && results[highlight] ? `city-opt-${results[highlight].slug}` : undefined
-          }
-          placeholder="Add a city"
-          onChange={e => {
-            setQuery(e.target.value);
-            // Reset here rather than in an effect on `query`: a new query means a
-            // new result list, and the first row should be the Enter target.
-            setHighlight(0);
-            setOpen(true);
-          }}
-          onFocus={() => setOpen(true)}
-          onBlur={() => setOpen(false)}
-          onKeyDown={e => {
-            if (e.key === 'ArrowDown') {
-              e.preventDefault();
-              setOpen(true);
-              setHighlight(h => (results.length ? (h + 1) % results.length : 0));
-            } else if (e.key === 'ArrowUp') {
-              e.preventDefault();
-              setOpen(true);
-              setHighlight(h => (results.length ? (h - 1 + results.length) % results.length : 0));
-            } else if (e.key === 'Enter') {
-              e.preventDefault();
-              const pick = results[highlight];
-              if (pick) add(pick.slug);
-            } else if (e.key === 'Escape') {
-              setOpen(false);
-            } else if (e.key === 'Backspace' && query === '' && legs.length > 0) {
-              removeAt(legs.length - 1);
-            }
-          }}
-          className="w-full rounded-full border border-slate-200 bg-white py-4 pr-5 pl-14 text-lg text-slate-900 shadow-sm outline-none transition duration-200 placeholder:text-slate-400 hover:shadow-md focus:border-slate-300 focus:shadow-md"
-        />
-        <span
-          className="pointer-events-none absolute top-1/2 left-5 -translate-y-1/2 text-xl text-slate-300"
-          aria-hidden="true"
-        >
-          ⌕
-        </span>
+    <div>
+      <div className="rounded-2xl border border-slate-200 bg-white p-2 shadow-sm transition duration-200 hover:shadow-md">
+        <ol>
+          {legs.map((slug, i) => {
+            const c = bySlug.get(slug);
+            return (
+              <li key={`${slug}-${i}`} className="group relative flex items-center gap-3 px-3 py-2.5">
+                {/* Route rail: a dot per stop, joined to the row below. */}
+                <span className="relative flex w-2 shrink-0 justify-center" aria-hidden="true">
+                  <span className="size-2 rounded-full bg-slate-900" />
+                  <span className="absolute top-2 left-1/2 h-[calc(100%+0.75rem)] w-px -translate-x-1/2 bg-slate-200" />
+                </span>
 
-        {showList && (
-          <ul
-            ref={listRef}
-            id="itinerary-city-results"
-            role="listbox"
-            aria-label="City results"
-            className="absolute inset-x-0 top-full z-30 mt-2 max-h-80 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-1.5 shadow-xl shadow-slate-900/5"
-          >
-            {results.length === 0 && (
-              <li className="px-4 py-3 text-sm text-slate-400">
-                Nothing matches “{query.trim()}”.
-              </li>
-            )}
-            {results.map((c, i) => (
-              <li key={c.slug}>
+                <span className="w-5 shrink-0 font-mono text-xs tabular-nums text-slate-300">
+                  {i + 1}
+                </span>
+
+                <span className="min-w-0 flex-1 truncate">
+                  <span className="text-slate-900">{c?.name ?? slug}</span>
+                  {c && <span className="ml-2 text-sm text-slate-400">{c.country}</span>}
+                </span>
+
+                <span className="flex shrink-0 items-center gap-0.5 opacity-0 transition duration-200 group-hover:opacity-100 focus-within:opacity-100">
+                  <button
+                    type="button"
+                    onClick={() => move(i, -1)}
+                    disabled={i === 0}
+                    aria-label={`Move ${c?.name ?? slug} earlier`}
+                    className="flex size-7 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-0"
+                  >
+                    <span aria-hidden="true">↑</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => move(i, 1)}
+                    disabled={i === legs.length - 1}
+                    aria-label={`Move ${c?.name ?? slug} later`}
+                    className="flex size-7 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-0"
+                  >
+                    <span aria-hidden="true">↓</span>
+                  </button>
+                </span>
+
+                {/* Always visible: removing a stop is the other half of Add. */}
                 <button
                   type="button"
-                  id={`city-opt-${c.slug}`}
-                  role="option"
-                  aria-selected={i === highlight}
-                  // Keep focus in the input so onBlur does not close the list first.
-                  onMouseDown={e => e.preventDefault()}
-                  onMouseEnter={() => setHighlight(i)}
-                  onClick={() => add(c.slug)}
-                  className={`flex w-full cursor-pointer items-baseline gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
-                    i === highlight ? 'bg-slate-50' : ''
-                  }`}
+                  onClick={() => removeAt(i)}
+                  aria-label={`Remove ${c?.name ?? slug}`}
+                  className="flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-200 text-slate-400 transition duration-200 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
                 >
-                  <span className="truncate text-slate-900">{c.name}</span>
-                  <span className="shrink-0 text-sm text-slate-400">{c.country}</span>
-                  {legs.includes(c.slug) && (
-                    <span className="ml-auto shrink-0 text-xs text-slate-300">added</span>
-                  )}
+                  <span aria-hidden="true">−</span>
                 </button>
               </li>
-            ))}
-          </ul>
-        )}
-      </div>
+            );
+          })}
+        </ol>
 
-      {legs.length === 0
-        ? suggestion && (
-            <p className="mt-5 text-center text-sm text-slate-400">
-              or{' '}
-              <button
-                type="button"
-                onClick={() => onChange(SUGGESTED)}
-                className="cursor-pointer text-slate-500 underline decoration-slate-200 underline-offset-4 transition duration-200 hover:text-slate-900 hover:decoration-slate-400"
-              >
-                {suggestion.map(c => c.name).join(' → ')}
-              </button>
-            </p>
-          )
-        : (
-          <ol className="mt-6 flex flex-wrap items-center justify-center gap-x-1 gap-y-2">
-            {legs.map((slug, i) => {
-              const c = bySlug.get(slug);
-              return (
-                <li key={`${slug}-${i}`} className="flex items-center gap-1">
-                  {i > 0 && (
-                    <span className="px-1 text-slate-300" aria-hidden="true">
-                      →
-                    </span>
-                  )}
-                  <span className="group flex items-center gap-1 rounded-full bg-slate-100 py-1.5 pr-1.5 pl-3.5 transition duration-200 hover:bg-slate-200/70">
-                    <span className="max-w-44 truncate text-sm text-slate-900">
-                      {c?.name ?? slug}
-                    </span>
+        {/* The next stop: always the last row, always empty. */}
+        <div className="relative flex items-center gap-3 px-3 py-2.5">
+          <span className="flex w-2 shrink-0 justify-center" aria-hidden="true">
+            <span className="size-2 rounded-full border border-slate-300 bg-white" />
+          </span>
 
-                    <span className="flex items-center opacity-0 transition duration-200 group-hover:opacity-100 focus-within:opacity-100">
-                      <button
-                        type="button"
-                        onClick={() => move(i, -1)}
-                        disabled={i === 0}
-                        aria-label={`Move ${c?.name ?? slug} earlier`}
-                        className="flex size-5 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-white hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
-                      >
-                        <span aria-hidden="true">←</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => move(i, 1)}
-                        disabled={i === legs.length - 1}
-                        aria-label={`Move ${c?.name ?? slug} later`}
-                        className="flex size-5 cursor-pointer items-center justify-center rounded-full text-[10px] text-slate-500 transition duration-200 hover:bg-white hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-25 disabled:hover:bg-transparent"
-                      >
-                        <span aria-hidden="true">→</span>
-                      </button>
-                    </span>
+          <span className="w-5 shrink-0 font-mono text-xs tabular-nums text-slate-300">
+            {legs.length + 1}
+          </span>
 
-                    <button
-                      type="button"
-                      onClick={() => removeAt(i)}
-                      aria-label={`Remove ${c?.name ?? slug}`}
-                      className="flex size-5 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-white hover:text-slate-900"
-                    >
-                      <span aria-hidden="true">✕</span>
-                    </button>
-                  </span>
+          <input
+            ref={inputRef}
+            type="text"
+            value={query}
+            role="combobox"
+            aria-expanded={showList}
+            aria-controls="itinerary-city-results"
+            aria-autocomplete="list"
+            aria-label="Add a city to your trip"
+            aria-activedescendant={
+              showList && results[highlight] ? `city-opt-${results[highlight].slug}` : undefined
+            }
+            placeholder={legs.length === 0 ? 'Where are you starting?' : 'Add another city'}
+            onChange={e => {
+              setQuery(e.target.value);
+              // Reset here rather than in an effect on `query`: a new query means a
+              // new result list, and the first row should be the Enter target.
+              setHighlight(0);
+              setOpen(true);
+            }}
+            onFocus={() => setOpen(true)}
+            onBlur={() => setOpen(false)}
+            onKeyDown={e => {
+              if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                setOpen(true);
+                setHighlight(h => (results.length ? (h + 1) % results.length : 0));
+              } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                setOpen(true);
+                setHighlight(h => (results.length ? (h - 1 + results.length) % results.length : 0));
+              } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (pick) add(pick.slug);
+              } else if (e.key === 'Escape') {
+                setOpen(false);
+              } else if (e.key === 'Backspace' && query === '' && legs.length > 0) {
+                removeAt(legs.length - 1);
+              }
+            }}
+            className="min-w-0 flex-1 bg-transparent py-1 text-slate-900 outline-none placeholder:text-slate-400"
+          />
+
+          <button
+            type="button"
+            disabled={!pick}
+            // Keep focus in the input so onBlur does not close the list first.
+            onMouseDown={e => e.preventDefault()}
+            onClick={() => pick && add(pick.slug)}
+            className="shrink-0 cursor-pointer rounded-full bg-slate-900 px-4 py-1.5 text-sm font-medium text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+          >
+            Add
+          </button>
+
+          {showList && (
+            <ul
+              ref={listRef}
+              id="itinerary-city-results"
+              role="listbox"
+              aria-label="City results"
+              className="absolute inset-x-0 top-full z-30 mt-1 max-h-80 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-1.5 shadow-xl shadow-slate-900/5"
+            >
+              {results.length === 0 && (
+                <li className="px-4 py-3 text-sm text-slate-400">
+                  Nothing matches “{query.trim()}”.
                 </li>
-              );
-            })}
-          </ol>
-        )}
+              )}
+              {results.map((c, i) => (
+                <li key={c.slug}>
+                  <button
+                    type="button"
+                    id={`city-opt-${c.slug}`}
+                    role="option"
+                    aria-selected={i === highlight}
+                    // Keep focus in the input so onBlur does not close the list first.
+                    onMouseDown={e => e.preventDefault()}
+                    onMouseEnter={() => setHighlight(i)}
+                    onClick={() => add(c.slug)}
+                    className={`flex w-full cursor-pointer items-baseline gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
+                      i === highlight ? 'bg-slate-50' : ''
+                    }`}
+                  >
+                    <span className="truncate text-slate-900">{c.name}</span>
+                    <span className="shrink-0 text-sm text-slate-400">{c.country}</span>
+                    {legs.includes(c.slug) && (
+                      <span className="ml-auto shrink-0 text-xs text-slate-300">added</span>
+                    )}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
     </div>
   );
 }

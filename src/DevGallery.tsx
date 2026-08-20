@@ -19,7 +19,6 @@ import GenreChip from './components/GenreChip';
 import SpotifyEmbed from './components/SpotifyEmbed';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import NowPlayingBar from './components/NowPlayingBar';
-import { pickCityPlaylist } from './components/cityPlaylist';
 
 // Real rows lifted verbatim from public/data/cities.json so the gallery stresses
 // the actual shape (and the actual extremes: Okinawa has 1 genre, London 165).
@@ -624,13 +623,6 @@ const FIXTURE_PLAYLISTS: Record<string, string> = {
   "britishgrindcore": "7hPv9n2p7juD8FpGxnvQpX",
 };
 
-/** The engine seam, standing in until src/lib owns it. */
-function cityPlaylist(city: City): { playlistId: string | null; label: string } {
-  const picked = pickCityPlaylist(city, FIXTURE_PLAYLISTS);
-  if (picked) return { playlistId: picked.playlistId, label: `the sound of ${picked.genre.name}` };
-  return { playlistId: null, label: `the sound of ${city.genres[0]?.name ?? city.name}` };
-}
-
 function genrePlaylist(genre: CityGenre): { playlistId: string | null; label: string } {
   return {
     playlistId: FIXTURE_PLAYLISTS[genre.slug] ?? null,
@@ -693,6 +685,22 @@ function buildStops(slugs: string[], seed: number): TripStop[] {
   return stops;
 }
 
+/**
+ * Fixture stand-in for the engine's weighted city sampler. The real one
+ * (lib/comboPlaylist#buildTripMix) draws by score; this just takes the top
+ * genres in order, which is enough to render the playlist.
+ */
+function fixtureCityMix(city: City): TripStop[] {
+  return city.genres.slice(0, 8).map(genre => ({
+    legIndex: 0,
+    citySlug: city.slug,
+    cityName: city.name,
+    genre,
+    playlistId: FIXTURE_PLAYLISTS[genre.slug] ?? null,
+    isBridge: false,
+  }));
+}
+
 function Panel({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
   return (
     <section className="mt-16 first:mt-0">
@@ -717,10 +725,11 @@ function CityCardDemo({
   return (
     <CityCard
       city={city}
-      cityPlaylist={cityPlaylist(city)}
-      genrePlaylist={genrePlaylist}
+      cityMix={fixtureCityMix(city)}
+      onPlayCityMix={() => onPlay(fixtureCityMix(city).find(s => s.genre.previewUrl)?.genre.previewUrl ?? null)}
       playingUrl={playingUrl}
       onPlay={onPlay}
+      onOpenGenre={g => onPlay(g.previewUrl)}
     />
   );
 }
@@ -863,7 +872,10 @@ function GalleryApp() {
       onLegsChange={setLegs}
       playingUrl={playingUrl}
       onPlay={setPlayingUrl}
-      cityPlaylist={cityPlaylist}
+      cityMixFor={fixtureCityMix}
+      onPlayCityMix={city =>
+        setPlayingUrl(fixtureCityMix(city).find(s => s.genre.previewUrl)?.genre.previewUrl ?? null)
+      }
       genrePlaylist={genrePlaylist}
     />
   );

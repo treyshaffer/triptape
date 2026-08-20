@@ -1,23 +1,25 @@
 /**
  * DevGallery — the UI session's visual test page.
  *
- * Not part of the shipped app: it renders every component in src/components
- * against real rows from public/data/*.json, including the awkward ones
- * (a 1-genre city, a 165-genre city, a genre with no "Sound of" playlist).
+ * Defaults to the real app (TripTape) so the landing page is what you see on
+ * load. Flip to "Components" for each piece in isolation against real rows
+ * from public/data/*.json, including the awkward ones (a 1-genre city, a
+ * 165-genre city, a genre with no playlist).
  *
  * To view it, temporarily point src/App.tsx at this file. Do not commit that.
  */
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
-import type { City, CityGenre, TripStop } from './lib/types';
+import type { City, TripStop } from './lib/types';
 
+import TripTape from './components/TripTape';
 import ItineraryBuilder from './components/ItineraryBuilder';
-import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import GenreChip from './components/GenreChip';
 import SpotifyEmbed from './components/SpotifyEmbed';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import NowPlayingBar from './components/NowPlayingBar';
+import { pickCityPlaylist } from './components/cityPlaylist';
 
 // Real rows lifted verbatim from public/data/cities.json so the gallery stresses
 // the actual shape (and the actual extremes: Okinawa has 1 genre, London 165).
@@ -622,58 +624,40 @@ const FIXTURE_PLAYLISTS: Record<string, string> = {
   "britishgrindcore": "7hPv9n2p7juD8FpGxnvQpX",
 };
 
-const playlistIdFor = (genreSlug: string): string | null =>
-  FIXTURE_PLAYLISTS[genreSlug] ?? null;
+/** The engine seam, standing in until src/lib owns it. */
+function cityPlaylist(city: City): { playlistId: string | null; label: string } {
+  const picked = pickCityPlaylist(city, FIXTURE_PLAYLISTS);
+  if (picked) return { playlistId: picked.playlistId, label: `the sound of ${picked.genre.name}` };
+  return { playlistId: null, label: `the sound of ${city.genres[0]?.name ?? city.name}` };
+}
 
 const CITY_BY_SLUG = new Map(FIXTURE_CITIES.map(c => [c.slug, c]));
 
-/** previewUrl -> `genre — example`, for the NowPlayingBar label. */
-const LABEL_BY_URL = new Map<string, string>();
-for (const c of FIXTURE_CITIES) {
-  for (const g of c.genres) {
-    if (g.previewUrl) LABEL_BY_URL.set(g.previewUrl, `${g.name} — ${g.example ?? c.name}`);
-  }
-}
-
-/**
- * Stand-in for the real combo engine (which lives on `main`, off-limits here).
- * Same contract though: deterministic in `seed`, per-leg picks, plus a bridge
- * stop at each seam — enough to exercise every branch of ComboPlaylistView.
- */
-function buildStops(legs: string[], seed: number): TripStop[] {
+/** Stand-in for the combo engine — enough to exercise ComboPlaylistView. */
+function buildStops(slugs: string[], seed: number): TripStop[] {
   let x = (seed * 2654435761) % 2147483647;
   const next = () => (x = (x * 48271) % 2147483647) / 2147483647;
 
   const stops: TripStop[] = [];
-  legs.forEach((slug, legIndex) => {
+  slugs.forEach((slug, legIndex) => {
     const city = CITY_BY_SLUG.get(slug);
     if (!city) return;
-
     const pool = city.genres.slice(0, Math.min(12, city.genres.length));
-    const picks: CityGenre[] = [];
     const taken = new Set<string>();
-    while (picks.length < Math.min(3, pool.length)) {
-      const g = pool[Math.floor(next() * pool.length)];
-      if (!taken.has(g.slug)) {
-        taken.add(g.slug);
-        picks.push(g);
-      }
-    }
-    picks.sort((a, b) => b.score - a.score);
+    while (taken.size < Math.min(3, pool.length)) taken.add(pool[Math.floor(next() * pool.length)].slug);
 
-    for (const genre of picks) {
+    for (const genre of pool.filter(g => taken.has(g.slug))) {
       stops.push({
         legIndex,
         citySlug: city.slug,
         cityName: city.name,
         genre,
-        playlistId: playlistIdFor(genre.slug),
+        playlistId: FIXTURE_PLAYLISTS[genre.slug] ?? null,
         isBridge: false,
       });
     }
 
-    // Seam smoother: a mid-pack genre from the *next* city, played early.
-    const nextCity = CITY_BY_SLUG.get(legs[legIndex + 1] ?? '');
+    const nextCity = CITY_BY_SLUG.get(slugs[legIndex + 1] ?? '');
     if (nextCity) {
       const genre = nextCity.genres[Math.min(nextCity.genres.length - 1, 1 + Math.floor(next() * 4))];
       stops.push({
@@ -681,7 +665,7 @@ function buildStops(legs: string[], seed: number): TripStop[] {
         citySlug: nextCity.slug,
         cityName: nextCity.name,
         genre,
-        playlistId: playlistIdFor(genre.slug),
+        playlistId: FIXTURE_PLAYLISTS[genre.slug] ?? null,
         isBridge: true,
       });
     }
@@ -691,48 +675,43 @@ function buildStops(legs: string[], seed: number): TripStop[] {
 
 function Panel({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
   return (
-    <section className="mt-14 first:mt-0">
-      <div className="mb-4 border-b border-slate-800 pb-3">
-        <h2 className="text-sm font-semibold tracking-[0.2em] text-slate-500 uppercase">{title}</h2>
-        {note && <p className="mt-1 text-sm text-slate-500">{note}</p>}
+    <section className="mt-16 first:mt-0">
+      <div className="mb-5 border-b border-slate-100 pb-3">
+        <h2 className="text-xs font-medium tracking-[0.18em] text-slate-400 uppercase">{title}</h2>
+        {note && <p className="mt-1.5 text-sm text-slate-400">{note}</p>}
       </div>
       {children}
     </section>
   );
 }
 
-export default function DevGallery() {
-  const [legs, setLegs] = useState<string[]>(['paris', 'amsterdam', 'berlin']);
-  const [emptyLegs, setEmptyLegs] = useState<string[]>([]);
+function CityCardDemo({
+  city,
+  playingUrl,
+  onPlay,
+}: {
+  city: City;
+  playingUrl: string | null;
+  onPlay(url: string | null): void;
+}) {
+  const { playlistId, label } = cityPlaylist(city);
+  return (
+    <CityCard
+      city={city}
+      playlistId={playlistId}
+      playlistLabel={label}
+      playingUrl={playingUrl}
+      onPlay={onPlay}
+    />
+  );
+}
+
+function Components() {
+  const [legs, setLegs] = useState<string[]>([]);
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [seed, setSeed] = useState(7);
-  const [chipSelected, setChipSelected] = useState('frenchhiphop');
 
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-
-  // The gallery plays previews for real — that is the only way to see the
-  // NowPlayingBar and the chip ⏸ state behave together.
-  useEffect(() => {
-    const a = (audioRef.current ??= new Audio());
-    const onEnd = () => setPlayingUrl(null);
-    a.addEventListener('ended', onEnd);
-    return () => {
-      a.removeEventListener('ended', onEnd);
-      a.pause();
-    };
-  }, []);
-
-  useEffect(() => {
-    const a = (audioRef.current ??= new Audio());
-    if (playingUrl) {
-      a.src = playingUrl;
-      void a.play().catch(() => undefined);
-    } else {
-      a.pause();
-    }
-  }, [playingUrl]);
-
-  const cityOptions = useMemo(
+  const options = useMemo(
     () =>
       FIXTURE_CITIES.map(c => ({
         slug: c.slug,
@@ -743,184 +722,113 @@ export default function DevGallery() {
     [],
   );
 
-  const tripCities = useMemo(
-    () => legs.map(s => CITY_BY_SLUG.get(s)).filter((c): c is City => Boolean(c)),
-    [legs],
-  );
-
-  const stops = useMemo(() => buildStops(legs, seed), [legs, seed]);
+  const stops = useMemo(() => buildStops(['paris', 'amsterdam', 'berlin'], seed), [seed]);
 
   const paris = CITY_BY_SLUG.get('paris')!;
   const okinawa = CITY_BY_SLUG.get('okinawa')!;
   const london = CITY_BY_SLUG.get('london-england')!;
-  const demoGenre = paris.genres.find(g => g.slug === 'frenchhiphop') ?? paris.genres[0];
-  const noPreviewGenre: CityGenre = { ...paris.genres[2], previewUrl: null };
+  const demo = paris.genres[0];
+
+  const label = useMemo(() => {
+    if (!playingUrl) return null;
+    for (const c of FIXTURE_CITIES) {
+      const g = c.genres.find(x => x.previewUrl === playingUrl);
+      if (g) return `${g.name} — ${g.example ?? c.name}`;
+    }
+    return 'Preview';
+  }, [playingUrl]);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
-      <header className="border-b border-slate-800 bg-slate-950/90 px-6 py-6 backdrop-blur">
-        <div className="mx-auto max-w-6xl">
-          <p className="font-mono text-[10px] tracking-[0.3em] text-emerald-400 uppercase">
-            TripTape · component gallery
-          </p>
-          <h1 className="mt-1 text-3xl font-semibold tracking-tight">Dev Gallery</h1>
-          <p className="mt-1 text-sm text-slate-400">
-            Every component, wired to real everynoise rows. Fixtures:{' '}
-            {FIXTURE_CITIES.map(c => `${c.name} (${c.genres.length})`).join(' · ')}
-          </p>
+    <div className="mx-auto max-w-3xl px-6 pt-16 pb-32">
+      <Panel
+        title="ItineraryBuilder"
+        note="Starts empty. ↑/↓ to move, ↵ to add, ⌫ on an empty box removes the last stop. Hover a chip to reorder or remove."
+      >
+        <ItineraryBuilder cities={options} legs={legs} onChange={setLegs} />
+      </Panel>
+
+      <Panel
+        title="CityCard — one playlist per city"
+        note="Genres are tags next to the name; tapping one auditions a preview but never swaps the playlist. Okinawa has 1 genre, London 165."
+      >
+        <div className="space-y-16">
+          {[paris, okinawa, london].map(city => (
+            <CityCardDemo
+              key={city.slug}
+              city={city}
+              playingUrl={playingUrl}
+              onPlay={setPlayingUrl}
+            />
+          ))}
         </div>
-      </header>
+      </Panel>
 
-      <main className="mx-auto max-w-6xl px-6 pt-10 pb-32">
-        <Panel
-          title="1 · ItineraryBuilder"
-          note="Type to search (↑/↓ to move, ↵ to add, ⌫ on an empty box removes the last stop). Chips reorder with ◀ ▶."
-        >
-          <ItineraryBuilder cities={cityOptions} legs={legs} onChange={setLegs} />
-        </Panel>
-
-        <Panel title="1b · ItineraryBuilder — empty state" note="Shows the suggested-trip shortcut.">
-          <ItineraryBuilder cities={cityOptions} legs={emptyLegs} onChange={setEmptyLegs} />
-        </Panel>
-
-        <Panel
-          title="2 + 3 · TripCarousel of CityCards"
-          note="Snap-scrolls one leg at a time; arrows, dots, and ←/→ all drive it. Each CityCard picks its own genre for the embed."
-        >
-          {tripCities.length > 0 ? (
-            <TripCarousel
-              legLabels={tripCities.map(c => ({ city: c.name, country: c.country }))}
-            >
-              {tripCities.map(city => (
-                <CityCard
-                  key={city.slug}
-                  city={city}
-                  playingUrl={playingUrl}
-                  onPlay={setPlayingUrl}
-                  playlistIdFor={playlistIdFor}
-                />
-              ))}
-            </TripCarousel>
-          ) : (
-            <p className="rounded-2xl border border-dashed border-slate-800 px-4 py-10 text-center text-sm text-slate-500">
-              Add a city above to populate the carousel.
-            </p>
-          )}
-        </Panel>
-
-        <Panel
-          title="3b · CityCard extremes"
-          note="Okinawa has exactly one genre (no “show all”, no crowding). London has 165 (list scrolls, embed stays put)."
-        >
-          <div className="space-y-6">
-            <CityCard
-              city={okinawa}
-              playingUrl={playingUrl}
-              onPlay={setPlayingUrl}
-              playlistIdFor={playlistIdFor}
-            />
-            <CityCard
-              city={london}
-              playingUrl={playingUrl}
-              onPlay={setPlayingUrl}
-              playlistIdFor={playlistIdFor}
-            />
-          </div>
-        </Panel>
-
-        <Panel
-          title="4 · GenreChip states"
-          note="Idle / selected / playing / no-preview (disabled). Colors are the raw everynoise hexes, lifted for contrast."
-        >
-          <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900 p-5 sm:grid-cols-2">
-            {paris.genres.slice(0, 3).map(g => (
-              <GenreChip
-                key={g.slug}
-                genre={g}
-                selected={g.slug === chipSelected}
-                playing={Boolean(g.previewUrl) && g.previewUrl === playingUrl}
-                onSelect={() => setChipSelected(g.slug)}
-                onPlay={() => setPlayingUrl(g.previewUrl === playingUrl ? null : g.previewUrl)}
-              />
-            ))}
+      <Panel title="GenreChip" note="Tag with a preview toggle. The last one has no preview, so it is inert.">
+        <div className="flex flex-wrap gap-1.5">
+          {paris.genres.slice(0, 5).map(g => (
             <GenreChip
-              genre={noPreviewGenre}
-              selected={false}
-              playing={false}
-              onSelect={() => setChipSelected(noPreviewGenre.slug)}
-              onPlay={() => undefined}
+              key={g.slug}
+              genre={g}
+              playing={Boolean(g.previewUrl) && g.previewUrl === playingUrl}
+              onPlay={() => setPlayingUrl(g.previewUrl === playingUrl ? null : g.previewUrl)}
             />
-          </div>
-        </Panel>
-
-        <Panel
-          title="5 · SpotifyEmbed"
-          note="Left: a real playlist id. Right: the null-id fallback that links out to Spotify search."
-        >
-          <div className="grid gap-6 lg:grid-cols-2">
-            <div className="rounded-2xl border border-slate-800 bg-slate-900 p-5">
-              <SpotifyEmbed
-                playlistId={playlistIdFor(demoGenre.slug)}
-                genreName={demoGenre.name}
-              />
-            </div>
-            <div className="rounded-2xl border border-slate-800 bg-slate-900 p-5">
-              <SpotifyEmbed playlistId={null} genreName="okinawan pop" />
-            </div>
-          </div>
-        </Panel>
-
-        <Panel
-          title="6 · ComboPlaylistView"
-          note="Remix re-seeds the mix. Bridge rows carry the ⌁ marker; hover it for the explanation."
-        >
-          <ComboPlaylistView
-            stops={stops}
-            seed={seed}
-            playingUrl={playingUrl}
-            onPlay={setPlayingUrl}
-            onRemix={() => setSeed(s => s + 1)}
-            onPlayAll={() => {
-              const first = stops.find(s => s.genre.previewUrl);
-              setPlayingUrl(first?.genre.previewUrl ?? null);
-            }}
+          ))}
+          <GenreChip
+            genre={{ ...paris.genres[5], previewUrl: null }}
+            playing={false}
+            onPlay={() => undefined}
           />
-        </Panel>
+        </div>
+      </Panel>
 
-        <Panel title="6b · ComboPlaylistView — empty" note="What an itinerary with no stops looks like.">
-          <ComboPlaylistView
-            stops={[]}
-            seed={seed}
-            playingUrl={playingUrl}
-            onPlay={setPlayingUrl}
-            onRemix={() => setSeed(s => s + 1)}
-            onPlayAll={() => undefined}
-          />
-        </Panel>
+      <Panel title="SpotifyEmbed" note="A real playlist id, and the null-id fallback that links out to search.">
+        <div className="grid gap-6 sm:grid-cols-2">
+          <SpotifyEmbed playlistId={FIXTURE_PLAYLISTS[demo.slug] ?? null} genreName={demo.name} />
+          <SpotifyEmbed playlistId={null} genreName="okinawan pop" />
+        </div>
+      </Panel>
 
-        <Panel
-          title="7 · NowPlayingBar"
-          note="Pinned to the bottom of the viewport whenever something is playing — hit ▶ on any chip above."
-        >
-          <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900 p-5">
-            <button
-              type="button"
-              onClick={() => setPlayingUrl(demoGenre.previewUrl)}
-              className="cursor-pointer rounded-full bg-emerald-500 px-4 py-2 text-sm font-semibold text-emerald-950 transition duration-200 hover:bg-emerald-400"
-            >
-              ▶ Play “{demoGenre.name}”
-            </button>
-            <span className="text-sm text-slate-500">
-              {playingUrl ? 'Bar is visible at the bottom →' : 'Bar is hidden (label is null).'}
-            </span>
-          </div>
-        </Panel>
-      </main>
+      <Panel title="ComboPlaylistView" note="Off the main flow for now — the blended cross-city mix.">
+        <ComboPlaylistView
+          stops={stops}
+          seed={seed}
+          playingUrl={playingUrl}
+          onPlay={setPlayingUrl}
+          onRemix={() => setSeed(s => s + 1)}
+          onPlayAll={() => setPlayingUrl(stops.find(s => s.genre.previewUrl)?.genre.previewUrl ?? null)}
+        />
+      </Panel>
 
-      <NowPlayingBar
-        label={playingUrl ? (LABEL_BY_URL.get(playingUrl) ?? 'Unknown track') : null}
-        onStop={() => setPlayingUrl(null)}
-      />
+      <NowPlayingBar label={label} onStop={() => setPlayingUrl(null)} />
+    </div>
+  );
+}
+
+export default function DevGallery() {
+  const [tab, setTab] = useState<'app' | 'components'>('app');
+
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+      <div className="fixed top-3 right-3 z-[60] flex gap-1 rounded-full border border-slate-200 bg-white/90 p-1 text-xs shadow-sm backdrop-blur">
+        {(['app', 'components'] as const).map(t => (
+          <button
+            key={t}
+            type="button"
+            onClick={() => setTab(t)}
+            className={`cursor-pointer rounded-full px-3 py-1 transition duration-200 ${
+              tab === t ? 'bg-slate-900 text-white' : 'text-slate-500 hover:text-slate-900'
+            }`}
+          >
+            {t === 'app' ? 'App' : 'Components'}
+          </button>
+        ))}
+      </div>
+
+      {tab === 'app' ? (
+        <TripTape cities={FIXTURE_CITIES} cityPlaylist={cityPlaylist} />
+      ) : (
+        <Components />
+      )}
     </div>
   );
 }

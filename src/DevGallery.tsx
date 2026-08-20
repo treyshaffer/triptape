@@ -19,6 +19,9 @@ import GenreChip from './components/GenreChip';
 import SpotifyEmbed from './components/SpotifyEmbed';
 import ComboPlaylistView from './components/ComboPlaylistView';
 import NowPlayingBar from './components/NowPlayingBar';
+import LensPicker from './components/LensPicker';
+import { toggleLens } from './components/lens';
+import { SUPER_GENRES } from './lib/superGenres';
 
 // Real rows lifted verbatim from public/data/cities.json so the gallery stresses
 // the actual shape (and the actual extremes: Okinawa has 1 genre, London 165).
@@ -739,6 +742,7 @@ function Components() {
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const [seed, setSeed] = useState(7);
   const [chipSelected, setChipSelected] = useState<string | null>(null);
+  const [lensDemo, setLensDemo] = useState<string[]>([]);
 
   const options = useMemo(
     () =>
@@ -815,6 +819,21 @@ function Components() {
         </div>
       </Panel>
 
+      <Panel
+        title="LensPicker"
+        note="Multi-select. Empty means no lens — unfiltered, not empty."
+      >
+        <LensPicker
+          lenses={SUPER_GENRES}
+          selected={lensDemo}
+          onToggle={id => setLensDemo(toggleLens(lensDemo, id))}
+          onClear={() => setLensDemo([])}
+        />
+        <p className="mt-3 text-xs text-slate-400">
+          selected: {lensDemo.length ? lensDemo.join(', ') : '(none — unfiltered)'}
+        </p>
+      </Panel>
+
       <Panel title="SpotifyEmbed" note="A real playlist id, and the null-id fallback that links out to search.">
         <div className="grid gap-6 sm:grid-cols-2">
           <SpotifyEmbed playlistId={FIXTURE_PLAYLISTS[demo.slug] ?? null} genreName={demo.name} />
@@ -841,6 +860,7 @@ function Components() {
 /** TripTape with the fixture data wired to it — the app as it really runs. */
 function GalleryApp() {
   const [legs, setLegs] = useState<string[]>([]);
+  const [lens, setLens] = useState<string[]>([]);
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
@@ -877,6 +897,9 @@ function GalleryApp() {
         setPlayingUrl(fixtureCityMix(city).find(s => s.genre.previewUrl)?.genre.previewUrl ?? null)
       }
       genrePlaylist={genrePlaylist}
+      lenses={SUPER_GENRES}
+      lens={lens}
+      onLensChange={setLens}
     />
   );
 }

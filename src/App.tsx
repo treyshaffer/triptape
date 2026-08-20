@@ -1,122 +1,140 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { loadData, type AppData } from './lib/data';
+import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
+import { buildTripMix } from './lib/comboPlaylist';
+import { player, useNowPlaying } from './lib/audio';
+import type { City, TripStop } from './lib/types';
+import ItineraryBuilder from './components/ItineraryBuilder';
+import TripCarousel from './components/TripCarousel';
+import CityCard from './components/CityCard';
+import ComboPlaylistView from './components/ComboPlaylistView';
+import TripMap from './components/TripMap';
+import WorldMap from './components/WorldMap';
+import NowPlayingBar from './components/NowPlayingBar';
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
+  const [data, setData] = useState<AppData | null>(null);
+  const [legs, setLegs] = useState<string[]>([]);
+  const [seed, setSeed] = useState(1);
+  const playingUrl = useNowPlaying();
+
+  useEffect(() => {
+    loadData().then(setData).catch(err => console.error('data load failed', err));
+  }, []);
+
+  const providerKind: ProviderKind =
+    new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
+  const provider = useMemo(() => (data ? getProvider(data, providerKind) : null), [data, providerKind]);
+  const loadTracks = useCallback(
+    (slug: string) => provider!.tracksForGenre(slug, 5),
+    [provider],
+  );
+
+  const itineraryCities = useMemo(
+    () => data?.cities.map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length })) ?? [],
+    [data],
+  );
+  const legCities = useMemo(
+    () => (data ? legs.map(s => data.cityBySlug.get(s)).filter((c): c is City => !!c) : []),
+    [data, legs],
+  );
+  const stops = useMemo(
+    () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
+    [data, legCities, seed],
+  );
+  /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
+  const cityMixes = useMemo(() => {
+    const m = new Map<string, TripStop[]>();
+    if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
+    return m;
+  }, [data, legCities, seed]);
+  /** previewUrl -> "genre — Artist "Track"" for the transport bar. */
+  const nowPlayingLabel = useMemo(() => {
+    if (!playingUrl || !data) return null;
+    for (const c of legCities) {
+      const g = c.genres.find(g => g.previewUrl === playingUrl);
+      if (g) return `${g.name}${g.example ? ` — ${g.example}` : ''}`;
+    }
+    return 'preview';
+  }, [playingUrl, data, legCities]);
+
+  if (!data) {
+    return (
+      <div className="grid min-h-screen place-items-center bg-slate-950 text-slate-400">
+        Loading the sounds of 314 cities…
+      </div>
+    );
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="min-h-screen bg-slate-950 pb-24 text-slate-100">
+      <header className="mx-auto max-w-5xl px-6 pt-10 pb-6">
+        <h1 className="text-3xl font-bold tracking-tight">
+          TripTape <span aria-hidden>🎧✈️</span>
+        </h1>
+        <p className="mt-1 text-slate-400">
+          Hear your trip before you take it — soundtracks built from what locals actually listen to.
+        </p>
+      </header>
 
-      <div className="ticks"></div>
+      <main className="mx-auto max-w-5xl space-y-8 px-6">
+        <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={setLegs} />
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        <WorldMap
+          cities={data.cities}
+          geo={data.geo}
+          playingUrl={playingUrl}
+          onListen={city =>
+            player.playAll(
+              buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(
+                s => s.genre.previewUrl,
+              ),
+            )
+          }
+          onAddToTrip={slug => setLegs(l => (l.includes(slug) ? l : [...l, slug]))}
+        />
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        {legCities.length > 0 && (
+          <TripCarousel legLabels={legCities.map(c => ({ city: c.name, country: c.country }))}>
+            {legCities.map(c => (
+              <CityCard
+                key={c.slug}
+                city={c}
+                playingUrl={playingUrl}
+                onPlay={url => player.toggle(url)}
+                playlistIdFor={slug => provider?.playlistForGenre(slug) ?? null}
+                cityMix={cityMixes.get(c.slug) ?? []}
+                onPlayCityMix={() =>
+                  player.playAll((cityMixes.get(c.slug) ?? []).map(s => s.genre.previewUrl))
+                }
+              />
+            ))}
+          </TripCarousel>
+        )}
+
+        {stops.length > 0 && (
+          <TripMap
+            stops={stops}
+            genres={data.genres}
+            playingUrl={playingUrl}
+            onPlay={url => player.toggle(url)}
+          />
+        )}
+
+        {stops.length > 0 && (
+          <ComboPlaylistView
+            stops={stops}
+            seed={seed}
+            playingUrl={playingUrl}
+            onPlay={url => player.toggle(url)}
+            onRemix={() => setSeed(s => s + 1)}
+            onPlayAll={() => player.playAll(stops.map(s => s.genre.previewUrl))}
+            loadTracks={provider ? loadTracks : undefined}
+          />
+        )}
+      </main>
+
+      <NowPlayingBar label={nowPlayingLabel} onStop={() => player.stop()} />
+    </div>
+  );
 }
-
-export default App

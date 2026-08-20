@@ -321,3 +321,63 @@ describe('bundled dataset — extended contract', () => {
     expect(data.playlists[slug]).toBe(raw.sound);
   });
 });
+
+describe('buildTripMix — remix and robustness', () => {
+  it('changes the mix on every consecutive Remix click for a genre-rich trip', () => {
+    // App.tsx remixes with `setSeed(s => s + 1)`, so neighbouring seeds are the
+    // ones a demo actually hits — a no-op click reads as a broken button.
+    const legs = ROUTES[0];
+    for (let seed = 1; seed <= 20; seed++) {
+      const a = mix(legs, { seed }).map(s => s.genre.slug).join('|');
+      const b = mix(legs, { seed: seed + 1 }).map(s => s.genre.slug).join('|');
+      expect(a, `seed ${seed} and ${seed + 1} produce the same mix`).not.toBe(b);
+    }
+  });
+
+  it('accepts seed 0 and negative or fractional seeds without throwing', () => {
+    for (const seed of [0, -1, -2147483648, 1.5, 2 ** 31]) {
+      const stops = mix(ROUTES[0], { seed });
+      expect(stops.length, `seed ${seed}`).toBeGreaterThan(0);
+      expect(mix(ROUTES[0], { seed }), `seed ${seed} is not reproducible`).toEqual(stops);
+    }
+  });
+
+  it('survives a genre map that is missing entries', () => {
+    for (const genres of [{}, Object.fromEntries(Object.entries(data.genres).slice(0, 50))]) {
+      const stops = buildTripMix(ROUTES[0], genres, data.playlists, { seed: 1 });
+      expect(stops.length).toBeGreaterThan(0);
+      const order = stops.map(s => s.legIndex);
+      expect(order).toEqual([...order].sort((a, b) => a - b));
+      ROUTES[0].forEach((_, i) => {
+        const chapter = stops.filter(s => s.legIndex === i);
+        expect(chapter.filter(s => s.isBridge).length).toBeLessThanOrEqual(i === 0 ? 0 : 1);
+      });
+    }
+  });
+
+  it('keeps later legs intact when a city contributes nothing', () => {
+    const empty: City = { name: 'Ghost', slug: 'ghost', fullName: 'Ghost', region: '', country: 'X', genres: [] };
+    const legs = [by('paris'), empty, by('berlin')];
+    const stops = mix(legs, { seed: 1 });
+    expect(stops.filter(s => s.legIndex === 1)).toEqual([]);
+    expect(stops.filter(s => s.legIndex === 2).length).toBeGreaterThan(0);
+    const order = stops.map(s => s.legIndex);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
+
+  it('holds every invariant on a long 12-leg itinerary', () => {
+    const legs = Array.from({ length: 12 }, (_, i) => cities[i * 13]);
+    const stops = mix(legs, { seed: 4 });
+    const order = stops.map(s => s.legIndex);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+    const slugs = stops.map(s => s.genre.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    legs.forEach((_, i) => {
+      const chapter = stops.filter(s => s.legIndex === i);
+      expect(chapter.length, `leg ${i} is empty`).toBeGreaterThan(0);
+      const bridges = chapter.filter(s => s.isBridge);
+      expect(bridges.length).toBeLessThanOrEqual(i === 0 ? 0 : 1);
+      if (bridges.length) expect(chapter[0].isBridge).toBe(true);
+    });
+  });
+});

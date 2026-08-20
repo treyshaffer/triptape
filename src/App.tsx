@@ -8,6 +8,7 @@ import { buildTripTape, type TripTapeEntry } from './lib/tripTape';
 import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
+import LensPicker from './components/LensPicker';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
@@ -17,22 +18,24 @@ import TripTapeView from './components/TripTapeView';
 import WorldMap from './components/WorldMap';
 import NowPlayingBar from './components/NowPlayingBar';
 
-/** Trip + seed live in the URL so a reload (or a shared link) restores the demo. */
-function readUrlState(): { legs: string[]; seed: number } {
+/** Trip + seed + lens live in the URL so a reload (or a shared link) restores the demo. */
+function readUrlState(): { legs: string[]; seed: number; lens: string[] } {
   const q = new URLSearchParams(window.location.search);
   const legs = [...new Set((q.get('trip') ?? '').split(',').filter(Boolean))];
   const seed = Number(q.get('seed')) || 1;
-  return { legs, seed };
+  const known = new Set(SUPER_GENRES.map(s => s.id));
+  const lens = (q.get('lens') ?? '').split(',').filter(id => known.has(id));
+  return { legs, seed, lens };
 }
 
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
-  const [legs, setLegs] = useState<string[]>(() => readUrlState().legs);
-  const [seed, setSeed] = useState(() => readUrlState().seed);
+  const [initialUrl] = useState(readUrlState);
+  const [legs, setLegs] = useState<string[]>(initialUrl.legs);
+  const [seed, setSeed] = useState(initialUrl.seed);
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const [tripView, setTripView] = useState<'mix' | 'journey'>('mix');
-  // Taste Lens selection — the LensPicker (ui branch) binds its setter here.
-  const [lens] = useState<string[]>([]);
+  const [lens, setLens] = useState<string[]>(initialUrl.lens);
   const playingUrl = useNowPlaying();
   const playerState = usePlayerState();
 
@@ -52,9 +55,10 @@ export default function App() {
     const q = new URLSearchParams(window.location.search);
     legs.length ? q.set('trip', legs.join(',')) : q.delete('trip');
     seed !== 1 ? q.set('seed', String(seed)) : q.delete('seed');
+    lens.length ? q.set('lens', lens.join(',')) : q.delete('lens');
     const qs = q.toString();
     window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
-  }, [legs, seed]);
+  }, [legs, seed, lens]);
 
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
@@ -149,6 +153,8 @@ export default function App() {
 
       <main className="mx-auto max-w-5xl space-y-8 px-6">
         <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={setLegs} />
+
+        <LensPicker supers={SUPER_GENRES} selected={lens} onChange={setLens} />
 
         <WorldMap
           cities={data.cities}

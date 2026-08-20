@@ -36,7 +36,13 @@ export function buildTripMix(
   });
 
   const chapters: CityGenre[][] = legs.map((city, i) => {
-    const candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
+    let candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
+    // Taste Lens: keep in-lens genres, but never let a leg go (near-)silent —
+    // fewer than 2 matches falls back to the leg's full pool.
+    if (opts.lens?.length && opts.supers) {
+      const inLens = candidates.filter(g => opts.lens!.includes(opts.supers![g.slug]));
+      if (inLens.length >= 2) candidates = inLens;
+    }
     // (2) Normalize within the leg so selection weights are comparable city-to-city.
     const max = candidates[0]?.score ?? 1;
     // (5) Weighted sample without replacement from the top 2×perLeg candidates.

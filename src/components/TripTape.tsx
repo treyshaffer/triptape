@@ -8,6 +8,8 @@ import GenrePanel from './GenrePanel';
 import WorldMap from './WorldMap';
 import Drawer from './Drawer';
 import NowPlayingBar from './NowPlayingBar';
+import LensPicker, { type Lens } from './LensPicker';
+import { toggleLens } from './lens';
 import { player } from '../lib/audio';
 import { ink, spectrum } from './tint';
 
@@ -26,6 +28,13 @@ export interface TripTapeProps {
   /** Lifted so the map can add cities without leaving the map. */
   legs: string[];
   onLegsChange(legs: string[]): void;
+  /** Taste Lens options, normally SUPER_GENRES. */
+  lenses: Lens[];
+  /** Active super-genre ids. Empty means no lens. */
+  lens: string[];
+  onLensChange(next: string[]): void;
+  /** True for genres outside a non-empty lens — dims the city tags. */
+  isDimmed?(genre: CityGenre): boolean;
 }
 
 type View = 'list' | 'map';
@@ -63,6 +72,10 @@ export default function TripTape({
   onPlay,
   legs,
   onLegsChange,
+  lenses,
+  lens,
+  onLensChange,
+  isDimmed,
 }: TripTapeProps) {
   const [started, setStarted] = useState(false);
   const [view, setView] = useState<View>('list');
@@ -146,6 +159,7 @@ export default function TripTape({
         onPlay={onPlay}
         onOpenGenre={genre => openGenre(city, genre)}
         openGenreSlug={drawer?.citySlug === city.slug ? drawer.genreSlug : null}
+        isDimmed={isDimmed}
       />
     );
   }
@@ -224,6 +238,17 @@ export default function TripTape({
           drawerGenre ? 'md:pr-[27rem]' : ''
         }`}
       >
+        {/* Trip-wide, so it sits above the mixes rather than inside any one
+            city — every city's playlist is rebuilt through the same lens. */}
+        <div className="mx-auto mb-8 max-w-3xl">
+          <LensPicker
+            lenses={lenses}
+            selected={lens}
+            onToggle={id => onLensChange(toggleLens(lens, id))}
+            onClear={() => onLensChange([])}
+          />
+        </div>
+
         {view === 'list' ? (
           <div className="mx-auto max-w-3xl">
             <TripCarousel legLabels={stops.map(c => ({ city: c.name, country: c.country }))}>

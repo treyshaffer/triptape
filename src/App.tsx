@@ -5,6 +5,7 @@ import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
 import type { City, CityGenre, TripStop } from './lib/types';
 import TripTape from './components/TripTape';
+import { SUPER_GENRES } from './lib/superGenres';
 
 /**
  * Wiring only: load the data, hand the engine's seams to the UI.
@@ -17,6 +18,8 @@ import TripTape from './components/TripTape';
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [legs, setLegs] = useState<string[]>([]);
+  /** Taste Lens: super-genre ids. Empty means no lens, i.e. unfiltered. */
+  const [lens, setLens] = useState<string[]>([]);
   const playingUrl = useNowPlaying();
 
   useEffect(() => {
@@ -37,24 +40,42 @@ export default function App() {
    * the array identity and restart the playlist rows).
    */
   const cacheRef = useRef(new Map<string, TripStop[]>());
+  const lensKey = lens.join(',');
   const cityMixFor = useCallback(
     (city: City): TripStop[] => {
       if (!data) return [];
       const cache = cacheRef.current;
-      let mix = cache.get(city.slug);
+      // Keyed by lens too: the same city under a different lens is a different
+      // mix, and reusing the cached one is how a lens silently does nothing.
+      const key = `${city.slug}|${lensKey}`;
+      let mix = cache.get(key);
       if (!mix) {
-        mix = buildTripMix([city], data.genres, data.playlists, { seed: 1, perLegLimit: 8 });
-        cache.set(city.slug, mix);
+        mix = buildTripMix([city], data.genres, data.playlists, {
+          seed: 1,
+          perLegLimit: 8,
+          lens,
+          supers: data.supers,
+        });
+        cache.set(key, mix);
       }
       return mix;
     },
-    [data],
+    [data, lens, lensKey],
   );
 
   // A new dataset invalidates every cached sampler.
   useEffect(() => {
     cacheRef.current = new Map();
   }, [data]);
+
+  /**
+   * A genre is dimmed when a lens is active and it falls outside it. Computed
+   * here because App is what holds `supers`; the components take a predicate.
+   */
+  const isDimmed = useCallback(
+    (genre: CityGenre) => lens.length > 0 && !lens.includes(data?.supers[genre.slug] ?? ''),
+    [lens, data],
+  );
 
   if (!data) {
     return (
@@ -78,6 +99,10 @@ export default function App() {
       playingUrl={playingUrl}
       onPlay={url => player.toggle(url)}
       genrePlaylist={genrePlaylist}
+      lenses={SUPER_GENRES}
+      lens={lens}
+      onLensChange={setLens}
+      isDimmed={isDimmed}
       cityMixFor={cityMixFor}
       onPlayCityMix={(city: City) =>
         player.playAll(cityMixFor(city).map(s => s.genre.previewUrl))

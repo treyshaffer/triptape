@@ -23,6 +23,7 @@ export type TripAction =
   | { type: 'set-legs'; legs: string[] }
   | { type: 'add-city'; slug: string }
   | { type: 'remove-city'; slug: string }
+  | { type: 'sanitize-legs'; known: ReadonlySet<string> }
   | { type: 'remix' }
   | { type: 'set-view'; view: TripState['view'] }
   | { type: 'set-lens'; lens: string[] }
@@ -38,6 +39,13 @@ export function tripReducer(s: TripState, a: TripAction): TripState {
       return s.legs.includes(a.slug) ? s : { ...s, legs: [...s.legs, a.slug] };
     case 'remove-city':
       return { ...s, legs: s.legs.filter(l => l !== a.slug) };
+    case 'sanitize-legs': {
+      // Slugs arrive from the URL before the dataset loads; once cities are
+      // known, drop anything unknown (mistyped/crafted links) so no ghost
+      // itinerary chip renders. No-op when everything is valid.
+      const legs = s.legs.filter(l => a.known.has(l));
+      return legs.length === s.legs.length ? s : { ...s, legs };
+    }
     case 'remix':
       return { ...s, seed: s.seed + 1 };
     case 'set-view':

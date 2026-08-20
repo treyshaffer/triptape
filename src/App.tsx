@@ -35,6 +35,11 @@ export default function App() {
     loadLandOutline().then(setLand).catch(err => console.error('land outline failed to load', err));
   }, []);
 
+  // Drop URL-supplied legs that don't exist in the dataset (ghost chips otherwise).
+  useEffect(() => {
+    if (data) dispatch({ type: 'sanitize-legs', known: new Set(data.cityBySlug.keys()) });
+  }, [data, dispatch]);
+
   useEffect(() => {
     let alive = true;
     Promise.all(legs.map(async slug => [slug, await loadCityTape(slug)] as const)).then(entries => {

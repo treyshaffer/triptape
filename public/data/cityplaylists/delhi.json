@@ -1,0 +1,186 @@
+{
+ "citySlug": "delhi",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Chaku Chidiya",
+   "artist": "Lifafa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/3/0/8436c8cefc0013c4628e4bc83aa0f5b9.mp3?hdnea=exp=1787252814~acl=/api/1/1/8/4/3/0/8436c8cefc0013c4628e4bc83aa0f5b9.mp3*~data=user_id=0,application_id=42~hmac=9f7a65a08bc1b273617d1fad671b24b9fc570a848ab45aadf3989475c438bfe3",
+   "deezerUrl": "https://www.deezer.com/track/616347302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae556c7c97e867c53c1192fb250ced23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Laash",
+   "artist": "Lifafa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/5/0/ca568aec2e61cef3c42a22dbe8cfb355.mp3?hdnea=exp=1787252814~acl=/api/1/1/c/a/5/0/ca568aec2e61cef3c42a22dbe8cfb355.mp3*~data=user_id=0,application_id=42~hmac=5f725ecc035adae3b4f3b57a32b7049661c2f94b445b4e69ee9e1040defa2841",
+   "deezerUrl": "https://www.deezer.com/track/1425853932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/477b0878164dd2264a577c6e3ad952d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Empire Waste",
+   "artist": "BLOT!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/d/0/d8df0696f3bc5f7b52ba81773f0378ed.mp3?hdnea=exp=1787252814~acl=/api/1/1/d/8/d/0/d8df0696f3bc5f7b52ba81773f0378ed.mp3*~data=user_id=0,application_id=42~hmac=2628a518127cc524e70f690218c370d2aaecab7d59c244a01a89588f6b595948",
+   "deezerUrl": "https://www.deezer.com/track/2653448172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f64fa6b8ca5b06678e1cf5d4dfa24106/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Akhnaten: Act II, Scene 4: Hymn",
+   "artist": "Dennis Russell Davies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/d/0/25d0717d178e833a901684dd14a7f462.mp3?hdnea=exp=1787252815~acl=/api/1/1/2/5/d/0/25d0717d178e833a901684dd14a7f462.mp3*~data=user_id=0,application_id=42~hmac=e4b72fd936a60387928222330047e18c5af5fa9bd46e28d3803e72c0fe637a6b",
+   "deezerUrl": "https://www.deezer.com/track/140865075",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7ffe267f18218bcfc26fd5439408682/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "related"
+  },
+  {
+   "title": "Masotto: Sol Levante",
+   "artist": "Mari Samuelsen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/c/0/6fc73b948c404080915c4532ca055e4b.mp3?hdnea=exp=1787252815~acl=/api/1/1/6/f/c/0/6fc73b948c404080915c4532ca055e4b.mp3*~data=user_id=0,application_id=42~hmac=257dc4127bc5a853e541bb124b1931ce2ccea35c360fdcee01eb6702eb343681",
+   "deezerUrl": "https://www.deezer.com/track/1750219757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbbff0b7df5011df5e82c13e372cb31c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "related"
+  },
+  {
+   "title": "Petricor",
+   "artist": "Ludovico Einaudi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/7/0/8d7614081a19ade9aca5d891bc02ab4a.mp3?hdnea=exp=1787252814~acl=/api/1/1/8/d/7/0/8d7614081a19ade9aca5d891bc02ab4a.mp3*~data=user_id=0,application_id=42~hmac=4d881f4a72ff69791aa47be1da3acab6106fff46aa97c9a5a6e5ac5dcc15427b",
+   "deezerUrl": "https://www.deezer.com/track/1386411732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a87ba5a470682fc0add7dfae644122b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "related"
+  },
+  {
+   "title": "Meredi: White Flowers Take Their Bath",
+   "artist": "Mari Samuelsen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/3/0/093759254f09dd55af4a6fcb2f2f5dbb.mp3?hdnea=exp=1787252815~acl=/api/1/1/0/9/3/0/093759254f09dd55af4a6fcb2f2f5dbb.mp3*~data=user_id=0,application_id=42~hmac=a5ce96615b418a981dddacc5439e7f6dca907c0ac86999d49d46234d798a9603",
+   "deezerUrl": "https://www.deezer.com/track/1689960987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbbff0b7df5011df5e82c13e372cb31c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "related"
+  },
+  {
+   "title": "Richter: Summer 3 (2012)",
+   "artist": "Max Richter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/8/0/028d7f6c5c16ab8b2a9dffa5bb929c32.mp3?hdnea=exp=1787252814~acl=/api/1/1/0/2/8/0/028d7f6c5c16ab8b2a9dffa5bb929c32.mp3*~data=user_id=0,application_id=42~hmac=246d3818d24b753b9eac24492070a0dc8b2efde186756c729a28cfe47b4f510b",
+   "deezerUrl": "https://www.deezer.com/track/436412362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45496c62a3d82e0c9a26422e78b2ce13/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newdelhiindie",
+   "why": "related"
+  },
+  {
+   "title": "Dhan Dhan Ramdas Gur / Bhai Dharam Singh Zakhmi",
+   "artist": "Vintage Shabad Kirtan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/f/0/24f795a24bbe89257fa2f7fdc78afe9c.mp3?hdnea=exp=1787252816~acl=/api/1/1/2/4/f/0/24f795a24bbe89257fa2f7fdc78afe9c.mp3*~data=user_id=0,application_id=42~hmac=f097a27d8d8ca19092ac4fe9438fe17eee460214a4925bd2943e9aafa92e81d9",
+   "deezerUrl": "https://www.deezer.com/track/2726014591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73c612685bd372ce5fe9de210c6469fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shabad",
+   "why": "search"
+  },
+  {
+   "title": "Jokerman II",
+   "artist": "Contraband Countryband",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36f66c75df5be61ded06e1a09155b169.mp3?hdnea=exp=1787252816~acl=/api/1/1/3/6/f/0/36f66c75df5be61ded06e1a09155b169.mp3*~data=user_id=0,application_id=42~hmac=b1b590a63ef78b3b275500e51991b11aad480fe1153ecd8f5948d8c0c445bdab",
+   "deezerUrl": "https://www.deezer.com/track/1057587442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cd3ec95252d3e01cc1eba73df6961b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shabad",
+   "why": "search"
+  },
+  {
+   "title": "Shabadabada (feat. Magneto, Mercurio, JNS, Calo, The Sacados & Litzy)",
+   "artist": "90's Pop Tour",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/9/0/289cb3407c14128bc29730654ebf1067.mp3?hdnea=exp=1787252816~acl=/api/1/1/2/8/9/0/289cb3407c14128bc29730654ebf1067.mp3*~data=user_id=0,application_id=42~hmac=f8b94503f576a183509ab74a565e2513c56020f3387d83900fc1978d186a6d66",
+   "deezerUrl": "https://www.deezer.com/track/647688172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/890113f602f346171152cbbba5375e62/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shabad",
+   "why": "search"
+  },
+  {
+   "title": "Tivoli (Shabadaba Mix)",
+   "artist": "Magnifico",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/1/0/2817af68b0617e0afd2a00a1ac8d3c6b.mp3?hdnea=exp=1787252816~acl=/api/1/1/2/8/1/0/2817af68b0617e0afd2a00a1ac8d3c6b.mp3*~data=user_id=0,application_id=42~hmac=b3af3c5ef49807a09529a5150f717674f8c900d0e4997d80979aac6b9861f504",
+   "deezerUrl": "https://www.deezer.com/track/3377508981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0629db5ec89793f21114e3fc2299c650/250x250-000000-80-0-0.jpg",
+   "genreSlug": "shabad",
+   "why": "search"
+  },
+  {
+   "title": "Malhar",
+   "artist": "Anand Bhaskar Collective",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/2/0/cc20b396258fcefb2c7e4a8592393cf5.mp3?hdnea=exp=1787252816~acl=/api/1/1/c/c/2/0/cc20b396258fcefb2c7e4a8592393cf5.mp3*~data=user_id=0,application_id=42~hmac=0e64960199f4f3f164117c2190b37d40f1123c97ee4176ec88db32ae5138e0bd",
+   "deezerUrl": "https://www.deezer.com/track/141033389",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e3823426bf11e3a9e643817ef51c3c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fly High",
+   "artist": "Blundetto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/e/0/91e1a6d89e4c144ca7c8578a14980553.mp3?hdnea=exp=1787252817~acl=/api/1/1/9/1/e/0/91e1a6d89e4c144ca7c8578a14980553.mp3*~data=user_id=0,application_id=42~hmac=d8fa45ec80c50b61a4277ef8047ad3d700d0bd44043d5c4fa6a2e49fa83b005d",
+   "deezerUrl": "https://www.deezer.com/track/1572805722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72ca662b8c134279a37aec716276d818/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindiindie",
+   "why": "search"
+  },
+  {
+   "title": "Don't Forget (Remastered Version)",
+   "artist": "Hindi Zahra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/8/0/058563e151b595dc2c2d6095681c8807.mp3?hdnea=exp=1787252816~acl=/api/1/1/0/5/8/0/058563e151b595dc2c2d6095681c8807.mp3*~data=user_id=0,application_id=42~hmac=cf1cd6e591d94b7de6c63451f8adec27ab06242d2395a7f51ea294ed692eca72",
+   "deezerUrl": "https://www.deezer.com/track/1700780667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fb4da20535538869442e518addd2044/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindiindie",
+   "why": "search"
+  },
+  {
+   "title": "Suddenly",
+   "artist": "Peter Cat Recording Co.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/c/0/32c7ad867e3004ff2568eec5a287a0ef.mp3?hdnea=exp=1787252817~acl=/api/1/1/3/2/c/0/32c7ad867e3004ff2568eec5a287a0ef.mp3*~data=user_id=0,application_id=42~hmac=6f66b6034d1f9a020fc48fbf954a5525959e788b9e31fbbd94ccc2120bf35c32",
+   "deezerUrl": "https://www.deezer.com/track/2837093042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9af77da424326af0b39d4db4ec312318/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'm This",
+   "artist": "Peter Cat Recording Co.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/9/0/a194e1eec19ce9882c35554b486a8032.mp3?hdnea=exp=1787252817~acl=/api/1/1/a/1/9/0/a194e1eec19ce9882c35554b486a8032.mp3*~data=user_id=0,application_id=42~hmac=23f5bf20bdf0f14d362706e9a32ebc66476176833a27a99ede52de37caabaa0e",
+   "deezerUrl": "https://www.deezer.com/track/3512895341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaeddd75b5a00b36c0785d804c012894/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rooh",
+   "artist": "Aswekeepsearching",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/e/0/b7eda2c57e2f00d526c5077e970ad8eb.mp3?hdnea=exp=1787252818~acl=/api/1/1/b/7/e/0/b7eda2c57e2f00d526c5077e970ad8eb.mp3*~data=user_id=0,application_id=42~hmac=2fe7dee539092f4d35a7c17c2750989da1ff3062240fa5cd771e11d94009b43c",
+   "deezerUrl": "https://www.deezer.com/track/759325022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e685c62498467fa8fb9dba045ef7942f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Other Side",
+   "artist": "Aswekeepsearching",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dce338ff06ea311db5589b52da3a9bbf.mp3?hdnea=exp=1787252818~acl=/api/1/1/d/c/e/0/dce338ff06ea311db5589b52da3a9bbf.mp3*~data=user_id=0,application_id=42~hmac=61084d0d9f47d4d63e6597aa0975e020f4adc9af17842accc33e5b7864092e24",
+   "deezerUrl": "https://www.deezer.com/track/759328602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/54870673b55865b60d06c940e32a8969/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dust",
+   "artist": "Advaita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b1562e0803a5db9fb6c3b9d1197ab541.mp3?hdnea=exp=1787252819~acl=/api/1/1/b/1/5/0/b1562e0803a5db9fb6c3b9d1197ab541.mp3*~data=user_id=0,application_id=42~hmac=f574d86a12099937daa546597f0b3daf583a1bcade6e997111f613cfdda43ad9",
+   "deezerUrl": "https://www.deezer.com/track/770721222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34963521b7bda6c636c25a4a4dcfe594/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianrock",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "citySlug": "london-ontario",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Chandelier",
+   "artist": "Texas King",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/1/0/791b6cde7314b158025edc045659e036.mp3?hdnea=exp=1787253152~acl=/api/1/1/7/9/1/0/791b6cde7314b158025edc045659e036.mp3*~data=user_id=0,application_id=42~hmac=c9502ad50fab15f205cbb5b955dcc1cb5caf50aca895dfaacde3c29b882c74dc",
+   "deezerUrl": "https://www.deezer.com/track/760037752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14c7bedd287492100ba55b3b6e963e2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Greatest Mistake",
+   "artist": "Texas King",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/2/0/62278a1c16844bb2ef115737b5ee4219.mp3?hdnea=exp=1787253152~acl=/api/1/1/6/2/2/0/62278a1c16844bb2ef115737b5ee4219.mp3*~data=user_id=0,application_id=42~hmac=297de7ac37f07ca7bcffc42481f9e76e21dbb7a912bede04adcdf2767dc056ca",
+   "deezerUrl": "https://www.deezer.com/track/712707072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1efb65c4dcb1ccb8b7934c1d65853d5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "What Happened To Malcolm ? (Live)",
+   "artist": "Gaye Bykers On Acid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/4/0/79412ba6ce6a0641ad227269bc2dcd48.mp3?hdnea=exp=1787253152~acl=/api/1/1/7/9/4/0/79412ba6ce6a0641ad227269bc2dcd48.mp3*~data=user_id=0,application_id=42~hmac=a643b12a2ce3fe53e9a3562d6909233daa1ae7679a4e8fa16eb20d52e47e83e5",
+   "deezerUrl": "https://www.deezer.com/track/811254882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45a471b6e3ab6ca06d3a7ae27d500709/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "search"
+  },
+  {
+   "title": "Candide, Act One: Life Is Happiness Indeed - Parade",
+   "artist": "Marin Alsop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/3/0/983fa1ee697e6b306bdbc9d3448b8f3b.mp3?hdnea=exp=1787253152~acl=/api/1/1/9/8/3/0/983fa1ee697e6b306bdbc9d3448b8f3b.mp3*~data=user_id=0,application_id=42~hmac=bede6f1ea73afa08287dad8ac61f87fdbe6a6d53425afc042ee1434dff4040a3",
+   "deezerUrl": "https://www.deezer.com/track/1460584242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d563c28740d05ab03219446913f198d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "search"
+  },
+  {
+   "title": "Rad Dude (Live)",
+   "artist": "Gaye Bykers On Acid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/4/0/e44c01ec9ec730c0f731c4c2460b232a.mp3?hdnea=exp=1787253152~acl=/api/1/1/e/4/4/0/e44c01ec9ec730c0f731c4c2460b232a.mp3*~data=user_id=0,application_id=42~hmac=d738e2a5f0133d2190573fbddba10d42d606bf999aa6a9a33430bf3a01c43c8d",
+   "deezerUrl": "https://www.deezer.com/track/811254972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45a471b6e3ab6ca06d3a7ae27d500709/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "search"
+  },
+  {
+   "title": "Heaven Is a Place on Earth (Live at Indigo at the O2, London, 13/10/2017)",
+   "artist": "Belinda Carlisle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/d/0/8bd540e5ec54a24a99e97b8d77e549ec.mp3?hdnea=exp=1787253152~acl=/api/1/1/8/b/d/0/8bd540e5ec54a24a99e97b8d77e549ec.mp3*~data=user_id=0,application_id=42~hmac=af5fe5a4e4021caf79daa53bbbd159180d53e4858a7e4a245c5c81019614adb0",
+   "deezerUrl": "https://www.deezer.com/track/3750702062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17cd8a0cfe261481cf19452635f7b659/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "search"
+  },
+  {
+   "title": "Leave A Light On (Live At Indigo At The O2, London / 13th October 2017)",
+   "artist": "Belinda Carlisle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/8/0/bd8062da96a2d3d830e550464c3db126.mp3?hdnea=exp=1787253152~acl=/api/1/1/b/d/8/0/bd8062da96a2d3d830e550464c3db126.mp3*~data=user_id=0,application_id=42~hmac=3254f4ae2e2eb448271fe44e32bc9b9eeb92e7ecee0bb40f31d33b63eb73720c",
+   "deezerUrl": "https://www.deezer.com/track/3750702052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17cd8a0cfe261481cf19452635f7b659/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londononindie",
+   "why": "search"
+  }
+ ]
+}

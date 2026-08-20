@@ -1,0 +1,186 @@
+{
+ "citySlug": "portoalegre",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "The Skull Collectors",
+   "artist": "Hibria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/6/0/756c5d434739a4d8e02627422b600fc7.mp3?hdnea=exp=1787253192~acl=/api/1/1/7/5/6/0/756c5d434739a4d8e02627422b600fc7.mp3*~data=user_id=0,application_id=42~hmac=e6bdc96468895a5f6272db7738bb5ed9c75f99bf3ce6c13b55144e362b3dcc2f",
+   "deezerUrl": "https://www.deezer.com/track/91512672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a5a2f641b51c39bd78156b1ff0f7848/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Anger Inside",
+   "artist": "Hibria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/0/0/e80eadd932b33e9274167fc538ef3f68.mp3?hdnea=exp=1787253192~acl=/api/1/1/e/8/0/0/e80eadd932b33e9274167fc538ef3f68.mp3*~data=user_id=0,application_id=42~hmac=afaa5d9b1293b998659d50fe28d2825478921ebbdcff9341708c64e699615085",
+   "deezerUrl": "https://www.deezer.com/track/91512668",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a5a2f641b51c39bd78156b1ff0f7848/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "exemplar"
+  },
+  {
+   "title": "In Sorrow",
+   "artist": "Edu Falaschi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/c/0/6fcc332268ddf609608d108e97b883fb.mp3?hdnea=exp=1787253193~acl=/api/1/1/6/f/c/0/6fcc332268ddf609608d108e97b883fb.mp3*~data=user_id=0,application_id=42~hmac=4976174287d2885473c08a17b0c6b905d9c57409d5a2bc8b087fb6dd1798bd36",
+   "deezerUrl": "https://www.deezer.com/track/2394018225",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d4aaf5afd21f06245118db73d155504/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Lake of Tears",
+   "artist": "Gamma Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/9/0/d99a8de71b17e3c43104a93a498bd7b2.mp3?hdnea=exp=1787253193~acl=/api/1/1/d/9/9/0/d99a8de71b17e3c43104a93a498bd7b2.mp3*~data=user_id=0,application_id=42~hmac=e7ea21997d56c71707c4fc59bdd3025f88329d732caca2b8f8715291bc733fa9",
+   "deezerUrl": "https://www.deezer.com/track/1895948187",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5492f5e08bf628fa8795ed91a772aeb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "The Ancestry",
+   "artist": "Edu Falaschi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/3/0/7932b2dbc6003329390e85584215784c.mp3?hdnea=exp=1787253193~acl=/api/1/1/7/9/3/0/7932b2dbc6003329390e85584215784c.mp3*~data=user_id=0,application_id=42~hmac=59b5d24eb1846d2e0a66e2d3c647cc8ed7d6b3fedffac3ae1081d9b2bd849561",
+   "deezerUrl": "https://www.deezer.com/track/1354009792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08ce2d7a4957a79170b42c76ca7d5893/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Roses to No One",
+   "artist": "Edguy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/a/0/5da8178b1102bbe5db29cf83caab5b5e.mp3?hdnea=exp=1787253192~acl=/api/1/1/5/d/a/0/5da8178b1102bbe5db29cf83caab5b5e.mp3*~data=user_id=0,application_id=42~hmac=89ed46e3057e7327100cb4be0be12c544be2b022ac6821392dcd1c184cfae5bc",
+   "deezerUrl": "https://www.deezer.com/track/90593675",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d20832295f452bf84b1c9922173336e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Tomorrow",
+   "artist": "Edguy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/c/0/09c0ef416e911353af0ad973809b09d1.mp3?hdnea=exp=1787253192~acl=/api/1/1/0/9/c/0/09c0ef416e911353af0ad973809b09d1.mp3*~data=user_id=0,application_id=42~hmac=260569cfe4ce946b1e49e80ffd8632593a0c9b28ecf50605d8bf22d738fb850e",
+   "deezerUrl": "https://www.deezer.com/track/631775162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4548351392bb7c70df87d115986958f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Welcome to Life",
+   "artist": "Kai Hansen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/5/0/03532895d6436b0bb44a079a8ac7576a.mp3?hdnea=exp=1787253193~acl=/api/1/1/0/3/5/0/03532895d6436b0bb44a079a8ac7576a.mp3*~data=user_id=0,application_id=42~hmac=691202970a1e9a5c8f6b2e7ed8165fae50dfb0b6fc16679ed3b61fd935a4899f",
+   "deezerUrl": "https://www.deezer.com/track/4166048472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ebb5ee44085bd00c959d53ecb7e1f50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Dethrone Tyranny",
+   "artist": "Gamma Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/7/0/597099cdf426dea638450aa927753a36.mp3?hdnea=exp=1787253193~acl=/api/1/1/5/9/7/0/597099cdf426dea638450aa927753a36.mp3*~data=user_id=0,application_id=42~hmac=96afd4ad7114cd2c40484ac53d724f74fdfaff5033907d20c123d7175c263fae",
+   "deezerUrl": "https://www.deezer.com/track/1895948097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5492f5e08bf628fa8795ed91a772aeb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "related"
+  },
+  {
+   "title": "Operation Market Garden",
+   "artist": "Michael Giacchino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/a/0/7bab3cfb2d30229225092a8a70a0eee1.mp3?hdnea=exp=1787253194~acl=/api/1/1/7/b/a/0/7bab3cfb2d30229225092a8a70a0eee1.mp3*~data=user_id=0,application_id=42~hmac=6c83240237399f726e3aef8bba6847aaf9d466cf285aa77b0188f1655c1f021d",
+   "deezerUrl": "https://www.deezer.com/track/769244152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ac810b4b41acaf27275ee81d3fe214c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Mets ta garde",
+   "artist": "Le Maki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/8/0/1b88efa0fd4a6e26c52d6f5ce7ce2c6d.mp3?hdnea=exp=1787253194~acl=/api/1/1/1/b/8/0/1b88efa0fd4a6e26c52d6f5ce7ce2c6d.mp3*~data=user_id=0,application_id=42~hmac=f618ecdd513d4443a8a83274e9179c65a5e1959e5d12bc2d1a8d5af41fc395ec",
+   "deezerUrl": "https://www.deezer.com/track/117993236",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac98c0ef6965a44a77c3909915f30a77/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Metalman's Crushing Mechanisms",
+   "artist": "Apoplexia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/f/0/befffe1a2d0ba0098d8c5db8a91a911b.mp3?hdnea=exp=1787253194~acl=/api/1/1/b/e/f/0/befffe1a2d0ba0098d8c5db8a91a911b.mp3*~data=user_id=0,application_id=42~hmac=0902a6fcf134f3f17258ebb7b3ce613b36120615ebe2bc22c79c8bfdd798fc91",
+   "deezerUrl": "https://www.deezer.com/track/534406832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73ba23ef532993abded47f05df2d215b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "After The Drop",
+   "artist": "Michael Giacchino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/e/0/3de4232809ebd5a7da04be40768c9ac7.mp3?hdnea=exp=1787253194~acl=/api/1/1/3/d/e/0/3de4232809ebd5a7da04be40768c9ac7.mp3*~data=user_id=0,application_id=42~hmac=41ba780fb914194a7ae152297d9b15154da0eaf611959fffd62a1f67d16f0efa",
+   "deezerUrl": "https://www.deezer.com/track/769244192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ac810b4b41acaf27275ee81d3fe214c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Megalovania [From \"Undertale\"] (Future House Mix)",
+   "artist": "Tenkitsune",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/7/0/4577e73cf84bb9bb7c8521e1806b20bb.mp3?hdnea=exp=1787253194~acl=/api/1/1/4/5/7/0/4577e73cf84bb9bb7c8521e1806b20bb.mp3*~data=user_id=0,application_id=42~hmac=838d76fa7423c60d6dd5e48eeb2d9e7fae1f549c1375927c1d3a507dcdfd0dda",
+   "deezerUrl": "https://www.deezer.com/track/138323983",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41d53515bde1e65b60f15c11fe856e97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Gauchão pela Metade",
+   "artist": "André Texeira",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/d/0/c9d13b3705427f3405bc2ce0ce5512a0.mp3?hdnea=exp=1787253194~acl=/api/1/1/c/9/d/0/c9d13b3705427f3405bc2ce0ce5512a0.mp3*~data=user_id=0,application_id=42~hmac=30f096ec9df06eb2d47971218a7b43bd67bf4b38f54408bb1ffe290218ac9b2b",
+   "deezerUrl": "https://www.deezer.com/track/754332812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71cbc7d02c7719bcc9d7cc052e4d3d8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Gauche droite",
+   "artist": "Didier Super",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/7/0/827fc863981c011066b38b045d67a72d.mp3?hdnea=exp=1787253194~acl=/api/1/1/8/2/7/0/827fc863981c011066b38b045d67a72d.mp3*~data=user_id=0,application_id=42~hmac=61c40a869e39638673809c6667514f656211940add53df81e2c760938baabf20",
+   "deezerUrl": "https://www.deezer.com/track/119292554",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c1d6a4dbe367fa5d9df11d2c65b923d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Megalovania (Undertale)",
+   "artist": "Coffee Date",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/3/0/be335b87224881fe5cf393020ee76564.mp3?hdnea=exp=1787253194~acl=/api/1/1/b/e/3/0/be335b87224881fe5cf393020ee76564.mp3*~data=user_id=0,application_id=42~hmac=fd5eef693228d3ff235e577c069c42c5566751cf9b5a66da018d4ba7227a9e73",
+   "deezerUrl": "https://www.deezer.com/track/1022300942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee65e58ec6f9395bec314806cdca62af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Megalovania",
+   "artist": "Helynt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/5/0/d25eb36a57f0e593ea3ec2f5e3265a86.mp3?hdnea=exp=1787253194~acl=/api/1/1/d/2/5/0/d25eb36a57f0e593ea3ec2f5e3265a86.mp3*~data=user_id=0,application_id=42~hmac=67df053b401e4a3897b033a8ca8e6f1698b53b87a6bec5766cceac9a3ba50c34",
+   "deezerUrl": "https://www.deezer.com/track/1828997357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60ed4e02c43d50af1fc06b78baed6c35/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "Gaucho Guerrero (Metal)",
+   "artist": "Fuel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/1/0/a819dc2a80b98139c0b6f88f4a31d636.mp3?hdnea=exp=1787253194~acl=/api/1/1/a/8/1/0/a819dc2a80b98139c0b6f88f4a31d636.mp3*~data=user_id=0,application_id=42~hmac=7882bebb67610920967d7ef706f79d37625749e1763ae7e45d3a7abd9d0cf08d",
+   "deezerUrl": "https://www.deezer.com/track/3617644262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cae7fe99dd27ef65fac34745058b021/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  },
+  {
+   "title": "94 mentale",
+   "artist": "Rohff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/8/0/eb8afaa15c1887216e0cd385a234e54d.mp3?hdnea=exp=1787253194~acl=/api/1/1/e/b/8/0/eb8afaa15c1887216e0cd385a234e54d.mp3*~data=user_id=0,application_id=42~hmac=dbf48d8440af7fe6fb53cf7d4a87a72ced76194fe895e75cf536f127c32925ef",
+   "deezerUrl": "https://www.deezer.com/track/65367599",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c3ce71504e922ef07f8ac35049c51dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalgaucho",
+   "why": "search"
+  }
+ ]
+}

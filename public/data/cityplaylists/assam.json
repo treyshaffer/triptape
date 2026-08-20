@@ -1,0 +1,24 @@
+{
+ "citySlug": "assam",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dawor - Assamese Pop Song",
+   "artist": "Bikash Bharali",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/8/0/d98a2b845b3616f81c9490d2e8a02902.mp3?hdnea=exp=1787253124~acl=/api/1/1/d/9/8/0/d98a2b845b3616f81c9490d2e8a02902.mp3*~data=user_id=0,application_id=42~hmac=b2b4d074bb9497b24b51690436837b3a7c1076a169bf84ea525b1b0165e3f3ae",
+   "deezerUrl": "https://www.deezer.com/track/3592196622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9664654d04bcf2aa37b15f29739c6cff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "assamesepop",
+   "why": "search"
+  },
+  {
+   "title": "Exotic Fusion: Assamese-Urdu Mix | Middle Eastern Pop Beats",
+   "artist": "Heatwave Jam by GV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/c/0/dcc2b92624e2f4a1cd49796860f88521.mp3?hdnea=exp=1787253124~acl=/api/1/1/d/c/c/0/dcc2b92624e2f4a1cd49796860f88521.mp3*~data=user_id=0,application_id=42~hmac=1d3a72472d8eb8fa025ab8b57daad132cf3e6a1d0fea900738056c9925591b2f",
+   "deezerUrl": "https://www.deezer.com/track/3093210131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e96e8f5084b17725c93da71f2aaa504/250x250-000000-80-0-0.jpg",
+   "genreSlug": "assamesepop",
+   "why": "search"
+  }
+ ]
+}

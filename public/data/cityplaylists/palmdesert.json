@@ -1,0 +1,78 @@
+{
+ "citySlug": "palmdesert",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Jet Black Boogie",
+   "artist": "Fatso Jetson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/a/0/1fa0d59a3794e849d11e8d460127c5fc.mp3?hdnea=exp=1787253230~acl=/api/1/1/1/f/a/0/1fa0d59a3794e849d11e8d460127c5fc.mp3*~data=user_id=0,application_id=42~hmac=6b880ecf35ccbaef78360a7b33890973d974c14749374f0018ec0f77afe35754",
+   "deezerUrl": "https://www.deezer.com/track/1875352347",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c5457a6f4db22397113dfa6800ff6df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "exemplar"
+  },
+  {
+   "title": "48 Hours",
+   "artist": "Fatso Jetson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/e/0/d6e8489717cc1dee0abc434d99ab9a11.mp3?hdnea=exp=1787253230~acl=/api/1/1/d/6/e/0/d6e8489717cc1dee0abc434d99ab9a11.mp3*~data=user_id=0,application_id=42~hmac=958e63632ff59ba0259e7ddf578968164eec406a5f4c21f5b06afa6a3b807243",
+   "deezerUrl": "https://www.deezer.com/track/134801268",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/676238a893a4f4af4d77196fe77f32b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gasoline",
+   "artist": "Shovel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/e/0/ffe1a3ff1466793cfcb118c3a19c9cee.mp3?hdnea=exp=1787253231~acl=/api/1/1/f/f/e/0/ffe1a3ff1466793cfcb118c3a19c9cee.mp3*~data=user_id=0,application_id=42~hmac=65908f5426de4a136a82f394c1a7993aa740953c49da098f04c0024be11ddeb9",
+   "deezerUrl": "https://www.deezer.com/track/2125669617",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3320e658eebca7ae1d742e8c89af4c03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  },
+  {
+   "title": "In Bad Dreams",
+   "artist": "The God Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/d/0/60d290dc53a72d934cbdfb12259729e9.mp3?hdnea=exp=1787253231~acl=/api/1/1/6/0/d/0/60d290dc53a72d934cbdfb12259729e9.mp3*~data=user_id=0,application_id=42~hmac=01b70ed3ae9d54d22ea8fc5de7553e469703f7050bc426725ad1caa65d1dc151",
+   "deezerUrl": "https://www.deezer.com/track/568142832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41b39aa8c10b538149ff903e07fc32d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  },
+  {
+   "title": "The Desert Song",
+   "artist": "The God Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/c/0/09cfabab8c71c20fafb6faff02503bdf.mp3?hdnea=exp=1787253231~acl=/api/1/1/0/9/c/0/09cfabab8c71c20fafb6faff02503bdf.mp3*~data=user_id=0,application_id=42~hmac=d937ee85907c97fab2f589d1e5214153764cb425ed9958113b13e32a32987ffe",
+   "deezerUrl": "https://www.deezer.com/track/5624886",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eaa7514729b2d2926fb59a2ea9693d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  },
+  {
+   "title": "Scythe",
+   "artist": "Shovel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/3/0/a43ecbf470f1153b5428a07bba195fea.mp3?hdnea=exp=1787253231~acl=/api/1/1/a/4/3/0/a43ecbf470f1153b5428a07bba195fea.mp3*~data=user_id=0,application_id=42~hmac=7cd23ba843283a2b9b78b360a4f135fa32ee3c3b5785daee355832732732b8b0",
+   "deezerUrl": "https://www.deezer.com/track/2125669577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3320e658eebca7ae1d742e8c89af4c03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  },
+  {
+   "title": "Times of Pain",
+   "artist": "TODAY IS THE DAY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/5/0/435ca92216f5e593fe4603e8d55db6d1.mp3?hdnea=exp=1787252548~acl=/api/1/1/4/3/5/0/435ca92216f5e593fe4603e8d55db6d1.mp3*~data=user_id=0,application_id=42~hmac=9425b3626acc117b6f572cf0aec26147863c7204aabb23051a7e285e37b2a872",
+   "deezerUrl": "https://www.deezer.com/track/1427409612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dbfa187d3ecbbad81d2cc83d5245ffe1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  },
+  {
+   "title": "No Good to Anyone",
+   "artist": "TODAY IS THE DAY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/5/0/d555cf3150f77961fd7082c45e126bfe.mp3?hdnea=exp=1787252548~acl=/api/1/1/d/5/5/0/d555cf3150f77961fd7082c45e126bfe.mp3*~data=user_id=0,application_id=42~hmac=e5bb31b05a15e3116757f87ebd646601ec55ff05a2161ef9b33fc9d11a6a5771",
+   "deezerUrl": "https://www.deezer.com/track/1427114812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f2fa597293692bc6c3fb1a62b5bbba2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "palmdesertscene",
+   "why": "related"
+  }
+ ]
+}

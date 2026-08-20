@@ -1,0 +1,96 @@
+{
+ "citySlug": "leicester",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Positive Tension",
+   "artist": "Bloc Party",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/5/0/185337fb5d107ca170d1be124f5c7dee.mp3?hdnea=exp=1787253156~acl=/api/1/1/1/8/5/0/185337fb5d107ca170d1be124f5c7dee.mp3*~data=user_id=0,application_id=42~hmac=a3fb23eb34ff9fd74d5c8d5cc31d0d3298d9d042b6518e0dbe9d939614fc9913",
+   "deezerUrl": "https://www.deezer.com/track/14615566",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1ef71fae03d93899ac0c928a082f73c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "Helicopter",
+   "artist": "Bloc Party",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/e/0/9cebe910c74301e5e3efbf3f9b3f8c22.mp3?hdnea=exp=1787253156~acl=/api/1/1/9/c/e/0/9cebe910c74301e5e3efbf3f9b3f8c22.mp3*~data=user_id=0,application_id=42~hmac=f999cfbbff5627e14f8462cc8e1cccd6e920166a5cdfcb5e3d9745c787f460e4",
+   "deezerUrl": "https://www.deezer.com/track/14615565",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1ef71fae03d93899ac0c928a082f73c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "I Predict A Riot",
+   "artist": "Kaiser Chiefs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/8/0/858390f8684b5e24404dc050eef62123.mp3?hdnea=exp=1787253155~acl=/api/1/1/8/5/8/0/858390f8684b5e24404dc050eef62123.mp3*~data=user_id=0,application_id=42~hmac=37172fb16b450a396bfe17e8e0101380c8e77e7aa2ca3469f21e407a357b143e",
+   "deezerUrl": "https://www.deezer.com/track/2281571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e858cde7d2f5ed7381186addd816a19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "Ruby",
+   "artist": "Kaiser Chiefs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/d/0/5bd3170e02914cba6e0927e234883047.mp3?hdnea=exp=1787253155~acl=/api/1/1/5/b/d/0/5bd3170e02914cba6e0927e234883047.mp3*~data=user_id=0,application_id=42~hmac=7d7c3a3b17ff0733dc0d4abe223d8b708a3197d17912dbe6cf865efa64a7ecab",
+   "deezerUrl": "https://www.deezer.com/track/93915710",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/627058076669a0d5e95acf591e400acd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "Horror Show",
+   "artist": "The Libertines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/c/0/fbc45b2d4d136e1ec004a68a2d3692a6.mp3?hdnea=exp=1787253082~acl=/api/1/1/f/b/c/0/fbc45b2d4d136e1ec004a68a2d3692a6.mp3*~data=user_id=0,application_id=42~hmac=30b7dafeeecff9b49f770d7f4a7cb912913b77d1b7e9d6d728baba4c5dfad0d2",
+   "deezerUrl": "https://www.deezer.com/track/951289",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb62e9359af7fe0698d66793f4c86f3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "Time for Heroes",
+   "artist": "The Libertines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/d/0/ded16109ea8e24cd013f62e8bed79bb9.mp3?hdnea=exp=1787253082~acl=/api/1/1/d/e/d/0/ded16109ea8e24cd013f62e8bed79bb9.mp3*~data=user_id=0,application_id=42~hmac=563d32f6e7cb5501e6c2640b93cd8c2bf1e20c1a31dca0c7e5a66b56bff3b590",
+   "deezerUrl": "https://www.deezer.com/track/951290",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb62e9359af7fe0698d66793f4c86f3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "related"
+  },
+  {
+   "title": "Isaiah 9:6 (Leicester Indie)",
+   "artist": "HOST in the machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/a/0/1aaf7c5dedae40b22aa1dd885169da0f.mp3?hdnea=exp=1787253156~acl=/api/1/1/1/a/a/0/1aaf7c5dedae40b22aa1dd885169da0f.mp3*~data=user_id=0,application_id=42~hmac=fb7f51872f67edbeef33f72d32432d1259fa008ed289db3521b548d9b6987aa9",
+   "deezerUrl": "https://www.deezer.com/track/3158943681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/beda7e6f33d0d4bdc1e76374c951a7eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "search"
+  },
+  {
+   "title": "Days Are Forgotten",
+   "artist": "Kasabian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/0/0/d10a1e1d2d0b74906c44880ac8afe91e.mp3?hdnea=exp=1787253155~acl=/api/1/1/d/1/0/0/d10a1e1d2d0b74906c44880ac8afe91e.mp3*~data=user_id=0,application_id=42~hmac=9990f4fb5bc23434429d4c7d618fc8fd2ea427a0ac700b30546931b81f0b3f55",
+   "deezerUrl": "https://www.deezer.com/track/401942992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb8a44a88abc0e1a2f356b205bf98bf6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fire",
+   "artist": "Kasabian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/d/0/78d8645d0bf796e6cd9f65f518beb5e9.mp3?hdnea=exp=1787253155~acl=/api/1/1/7/8/d/0/78d8645d0bf796e6cd9f65f518beb5e9.mp3*~data=user_id=0,application_id=42~hmac=933fc1e537a1bde59e4041cbf5e6e209df958fe5678bb62e8acc1081afc19549",
+   "deezerUrl": "https://www.deezer.com/track/3437883",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/70523554654c4831a55d42128e4448d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Release The Pressure",
+   "artist": "Calvin Harris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/4/0/6144135bb0166c6183b880b27b0b0f05.mp3?hdnea=exp=1787253155~acl=/api/1/1/6/1/4/0/6144135bb0166c6183b880b27b0b0f05.mp3*~data=user_id=0,application_id=42~hmac=920ae526e10bd7faaea2068bb88473f0e8b2fd16b0fd3f846daae944b9d53088",
+   "deezerUrl": "https://www.deezer.com/track/3774262442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b98e90c9a9f19f2658192f40b71e39fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leicesterindie",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "barcelona",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Poemes i cançons",
+   "artist": "Pirat's Sound Sistema",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/4/0/a5458fec287bdb3fa65e0ef056bd4cfd.mp3?hdnea=exp=1787252311~acl=/api/1/1/a/5/4/0/a5458fec287bdb3fa65e0ef056bd4cfd.mp3*~data=user_id=0,application_id=42~hmac=acd104af2ac7af95f1b471141387350379cc08f1c33459fa134ecec62cd9941f",
+   "deezerUrl": "https://www.deezer.com/track/451197372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93ca7e20afefb3291503a0fb1f054d81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaecatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Digues què faràs",
+   "artist": "Pirat's Sound Sistema",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/9/0/9794889f45d11ce9e58a8832a7b2dae6.mp3?hdnea=exp=1787252311~acl=/api/1/1/9/7/9/0/9794889f45d11ce9e58a8832a7b2dae6.mp3*~data=user_id=0,application_id=42~hmac=f6c405ba1c34dec865417314e487f462dd95c3fa986fcfb89ade904e370fb9d0",
+   "deezerUrl": "https://www.deezer.com/track/1995872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65032a1a9abe1eef6d92c28b29b92d80/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaecatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Que Todo Arda",
+   "artist": "ALADEMOSKA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/7/0/817e88fad6dd9f749712c9ad204d5518.mp3?hdnea=exp=1787252312~acl=/api/1/1/8/1/7/0/817e88fad6dd9f749712c9ad204d5518.mp3*~data=user_id=0,application_id=42~hmac=0f0e37df4ba4e9bb6dcd25ac87a7e212026bab15d77800a71512f773a07acda6",
+   "deezerUrl": "https://www.deezer.com/track/832340052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/211230f7634ed2d676e9b28a48a74250/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaecatala",
+   "why": "related"
+  },
+  {
+   "title": "No Pressure (feat. FBP FewButPlenty)",
+   "artist": "FBP MOE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/5/0/605038949c4bf962181e7eefd4f604ef.mp3?hdnea=exp=1787252313~acl=/api/1/1/6/0/5/0/605038949c4bf962181e7eefd4f604ef.mp3*~data=user_id=0,application_id=42~hmac=f0b06dc989ec2428140a077bdeaef27875c4101548157a541ed4801bcfb02b2f",
+   "deezerUrl": "https://www.deezer.com/track/822063532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed7e2f74c015d829fda6965eddf0b6e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapcatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Cançó del Lladre (Cançons Tradicionals Catalanes)",
+   "artist": "Josep Maria Espinàs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/0/0/1c098beddae4498792b71facb2584a60.mp3?hdnea=exp=1787252313~acl=/api/1/1/1/c/0/0/1c098beddae4498792b71facb2584a60.mp3*~data=user_id=0,application_id=42~hmac=ca821ab6691903bc07b0f931ccc73e5c0cfa91352c5f64a5cc7bd98c9d33df8a",
+   "deezerUrl": "https://www.deezer.com/track/3220248991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65fba6a46f745f367f2271b00438c3a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapcatala",
+   "why": "search"
+  },
+  {
+   "title": "The Catalyst, Pt. 1, Track 1",
+   "artist": "Doctor Who",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/2/0/33282c3783429eb6def17d8a179253fa.mp3?hdnea=exp=1787252313~acl=/api/1/1/3/3/2/0/33282c3783429eb6def17d8a179253fa.mp3*~data=user_id=0,application_id=42~hmac=b84ba3d8fb887d527af7bea0d5da7038937b08ed876f70963fb0547d9cd71765",
+   "deezerUrl": "https://www.deezer.com/track/132197170",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5f3dc50612979f111b81b393f6258ee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapcatala",
+   "why": "search"
+  },
+  {
+   "title": "Tens un amic (La Marató)",
+   "artist": "Gossos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/6/0/bd66279b7dd354ca43b411733a00be6e.mp3?hdnea=exp=1787252313~acl=/api/1/1/b/d/6/0/bd66279b7dd354ca43b411733a00be6e.mp3*~data=user_id=0,application_id=42~hmac=96d9a095894e8f5ff243ab433e4a48f6ea514d55ab729027ed2f797c3929909e",
+   "deezerUrl": "https://www.deezer.com/track/3041908831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64bce6ff2b76acdf7741b77badf9da34/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Corren",
+   "artist": "Gossos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/a/0/1ea04b2a2d4cdaef56ed93215190f5b3.mp3?hdnea=exp=1787252313~acl=/api/1/1/1/e/a/0/1ea04b2a2d4cdaef56ed93215190f5b3.mp3*~data=user_id=0,application_id=42~hmac=76f45e823f73f4de6b3353be27e45e3d4c07ba601b847a6cb22c49bdab787fdd",
+   "deezerUrl": "https://www.deezer.com/track/2957452851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffeb51475a8c6049299fc202b279dd96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Temporal",
+   "artist": "Buhos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/5/0/0557ced54d3d339d797eb6dc0e9fb0ce.mp3?hdnea=exp=1787252314~acl=/api/1/1/0/5/5/0/0557ced54d3d339d797eb6dc0e9fb0ce.mp3*~data=user_id=0,application_id=42~hmac=8ced74f81c0664ea6e11ca91470a20fd710e1fbe62f9b6c6e5a984966abd72d0",
+   "deezerUrl": "https://www.deezer.com/track/2950965631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0cfe65a28c4536a2467397c93c37a6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcatala",
+   "why": "related"
+  },
+  {
+   "title": "Les Criades",
+   "artist": "Roba Estesa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/2/0/5126cf717cd7efa5559a16c053fda58a.mp3?hdnea=exp=1787252315~acl=/api/1/1/5/1/2/0/5126cf717cd7efa5559a16c053fda58a.mp3*~data=user_id=0,application_id=42~hmac=45b187e7daab47fa2ecd82f097b5fe86c5d66626e261432d034fe5e30a996e18",
+   "deezerUrl": "https://www.deezer.com/track/371584831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/11354a86e5be2ab08202de35a4fc2fae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicacatalana",
+   "why": "exemplar"
+  },
+  {
+   "title": "EL <3 A 1K",
+   "artist": "Roba Estesa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/a/0/b0a53d19d6c34cd6d52a1fb51fb7cef0.mp3?hdnea=exp=1787252315~acl=/api/1/1/b/0/a/0/b0a53d19d6c34cd6d52a1fb51fb7cef0.mp3*~data=user_id=0,application_id=42~hmac=7e418c82d7c3cd5e534b6c671b7f8174dad0fcf3376fb1b9704fca1ab1cf0218",
+   "deezerUrl": "https://www.deezer.com/track/3262094191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c580ae1d3674e2b63b676f4bed2631fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicacatalana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Benvingut Al Paradís",
+   "artist": "Obrint Pas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/b/0/f2b0f8677fac435ed62529cac7955373.mp3?hdnea=exp=1787252315~acl=/api/1/1/f/2/b/0/f2b0f8677fac435ed62529cac7955373.mp3*~data=user_id=0,application_id=42~hmac=5cf66f8eb99445613b01afa5fb12cb4eca74bc87565c7ce64a5fccfbe4265266",
+   "deezerUrl": "https://www.deezer.com/track/1867503",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ec3029b168113d1e2d661da2fba9d87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicacatalana",
+   "why": "related"
+  },
+  {
+   "title": "My Lady Carey'S Dompe",
+   "artist": "Eduardo Paniagua",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/6/0/6a6a638294c76f2f0e6acda3b0e27789.mp3?hdnea=exp=1787252316~acl=/api/1/1/6/a/6/0/6a6a638294c76f2f0e6acda3b0e27789.mp3*~data=user_id=0,application_id=42~hmac=d483ff01356db382163074c1a3579887e005f0527047011feb59038ab68a2874",
+   "deezerUrl": "https://www.deezer.com/track/16936771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7856f3f6a1dcad3bb7456eae60cc6da5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantautorcatala",
+   "why": "related"
+  },
+  {
+   "title": "Istampita instrumentale \"Cosa non è\"",
+   "artist": "Amandine Beyer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/e/0/eaea0d212b46b756df8804c5c90fdfb6.mp3?hdnea=exp=1787252316~acl=/api/1/1/e/a/e/0/eaea0d212b46b756df8804c5c90fdfb6.mp3*~data=user_id=0,application_id=42~hmac=fa2744d6b14fd5b6f512d169fcb692338322e6abb9edfaf0a2f879e3924ba97a",
+   "deezerUrl": "https://www.deezer.com/track/1647935732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93f413cc3dd62c768c059214d03bf43c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantautorcatala",
+   "why": "related"
+  },
+  {
+   "title": "Hopeless",
+   "artist": "Mishima",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/6/0/0e6fb08c7336523efebaa1832cdd4531.mp3?hdnea=exp=1787252317~acl=/api/1/1/0/e/6/0/0e6fb08c7336523efebaa1832cdd4531.mp3*~data=user_id=0,application_id=42~hmac=1a7b91ca7b9d071355897cb137372f7ad2a7a2eecdc379f4c634db414388f5fc",
+   "deezerUrl": "https://www.deezer.com/track/3746171432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4743aded54aee125db43d31960f3682e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiecatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Plaguescape",
+   "artist": "Mishima",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/9/0/889cb34f3fd1acbba7fd7ff221939e48.mp3?hdnea=exp=1787252317~acl=/api/1/1/8/8/9/0/889cb34f3fd1acbba7fd7ff221939e48.mp3*~data=user_id=0,application_id=42~hmac=697f46af5af2f11598edc8e02313e2e968c563650ab3bfb4416de767cceee416",
+   "deezerUrl": "https://www.deezer.com/track/3746171452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4743aded54aee125db43d31960f3682e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indiecatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Regulariza!",
+   "artist": "Tribalian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/2/0/c328977fc554df3c1ec6efdca1112fef.mp3?hdnea=exp=1787252318~acl=/api/1/1/c/3/2/0/c328977fc554df3c1ec6efdca1112fef.mp3*~data=user_id=0,application_id=42~hmac=565f0ae89da54bca5214e50de8b85c9ce8f24a176648b561441cab95d64dd53c",
+   "deezerUrl": "https://www.deezer.com/track/1785215567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4992eb873c95929e88dd899d58409380/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapcatala",
+   "why": "exemplar"
+  },
+  {
+   "title": "Catalina (Raggahitech Mix)",
+   "artist": "Taiwan Mc",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/4/0/2d4ef113a73d730ca0e52730edb0dfed.mp3?hdnea=exp=1787252318~acl=/api/1/1/2/d/4/0/2d4ef113a73d730ca0e52730edb0dfed.mp3*~data=user_id=0,application_id=42~hmac=1d245fb5303795251c254f2f08acb565acbaf2fd8bb6849feeea3ca58bbee86c",
+   "deezerUrl": "https://www.deezer.com/track/2555850292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e32e69d766a9717637487c6b51ca7d2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapcatala",
+   "why": "search"
+  },
+  {
+   "title": "Canções New Age",
+   "artist": "Mente Nova",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/2/0/53202177e7bfadc2f465f6af63703176.mp3?hdnea=exp=1787252319~acl=/api/1/1/5/3/2/0/53202177e7bfadc2f465f6af63703176.mp3*~data=user_id=0,application_id=42~hmac=abe7a53d470b9fe069942cc8af734303d9ca095fff4aad265962839449907938",
+   "deezerUrl": "https://www.deezer.com/track/1396260652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61781da269638876281ca4cef99a57d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novacanco",
+   "why": "search"
+  },
+  {
+   "title": "Rádio Canções (Rainbow)",
+   "artist": "Roupa Nova",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/4/0/914848ecc5537554660c6a980062bbf4.mp3?hdnea=exp=1787252319~acl=/api/1/1/9/1/4/0/914848ecc5537554660c6a980062bbf4.mp3*~data=user_id=0,application_id=42~hmac=42d909de16f0430c570e1c8f58c3a6acab8c4335a6d1f1cf5ff99fc16f0380da",
+   "deezerUrl": "https://www.deezer.com/track/878865242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a86593069288bfb33e1d5e361bee8749/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novacanco",
+   "why": "search"
+  }
+ ]
+}

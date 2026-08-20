@@ -1,0 +1,186 @@
+{
+ "citySlug": "prague",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Blízko",
+   "artist": "Poetika",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/b/0/d5b5129e7f645b765ba8462fd814f1f3.mp3?hdnea=exp=1787252426~acl=/api/1/1/d/5/b/0/d5b5129e7f645b765ba8462fd814f1f3.mp3*~data=user_id=0,application_id=42~hmac=36bdb5030e27a3e700bdd14da8b17443e5632631b85199a23ec601fc7480fb32",
+   "deezerUrl": "https://www.deezer.com/track/3972825791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eeb2c5f7795009872a529574d2c5b6ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "PŮLNOC",
+   "artist": "Poetika",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/e/0/f8e6b869cb958e3381ba005ea56fc1ce.mp3?hdnea=exp=1787252426~acl=/api/1/1/f/8/e/0/f8e6b869cb958e3381ba005ea56fc1ce.mp3*~data=user_id=0,application_id=42~hmac=76bf05d87fe3b438e48a93d8fa7b85ce6895bed45840964e4208d32b128607fe",
+   "deezerUrl": "https://www.deezer.com/track/2010817977",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/941939883447c6809b43a845e8f776f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Co Mi Za To Dáš",
+   "artist": "Anna K.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/2/0/0e216af392b5931c2ee98e077778b962.mp3?hdnea=exp=1787252426~acl=/api/1/1/0/e/2/0/0e216af392b5931c2ee98e077778b962.mp3*~data=user_id=0,application_id=42~hmac=cd8e4a584a9fdfe6f5d94b7f30d8a110d14ff727a27f8061cecd15cbe00a6dd2",
+   "deezerUrl": "https://www.deezer.com/track/143468538",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90baa29d5684380bbd339bc5e4c0d0c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpop",
+   "why": "related"
+  },
+  {
+   "title": "[Carmen] Suite No.1 Prelude[Short Vertion](Bizet)",
+   "artist": "Marcello Rota,Conductor/Czech National Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/f/0/41fa5ccb8ae4c79be752bbc3a8ba412c.mp3?hdnea=exp=1787252427~acl=/api/1/1/4/1/f/0/41fa5ccb8ae4c79be752bbc3a8ba412c.mp3*~data=user_id=0,application_id=42~hmac=cea552bb5eaea0939a9f66644a1885bbb7e11f695acb98a665b8fb92dbc87a67",
+   "deezerUrl": "https://www.deezer.com/track/2126579377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/918610bb61b99b27f554ba23549ac232/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicczechpop",
+   "why": "search"
+  },
+  {
+   "title": "[William Tell] Overture(Rossini)",
+   "artist": "Marcello Rota,Conductor/Czech National Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/5/0/4e5dce6f4808f0865cd0ef64143a6a7b.mp3?hdnea=exp=1787252427~acl=/api/1/1/4/e/5/0/4e5dce6f4808f0865cd0ef64143a6a7b.mp3*~data=user_id=0,application_id=42~hmac=3470debefefc94cf8e26ff626a70239147f3f937f064ab95fb0706cffcbed6ee",
+   "deezerUrl": "https://www.deezer.com/track/2126579367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/918610bb61b99b27f554ba23549ac232/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicczechpop",
+   "why": "search"
+  },
+  {
+   "title": "Vejdi po špičkách",
+   "artist": "Robert Krestan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/3/0/e630ce03c79ff0de0b08c145e7be7232.mp3?hdnea=exp=1787252428~acl=/api/1/1/e/6/3/0/e630ce03c79ff0de0b08c145e7be7232.mp3*~data=user_id=0,application_id=42~hmac=9f52a90f8599d482c75b617f5c5c2159dfb6b29ebe38181dfdbd7c1028523845",
+   "deezerUrl": "https://www.deezer.com/track/1998946557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd165ee952b6521d9f2ac32d055b84b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "intermezzo C",
+   "artist": "Robert Krestan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/8/0/6085daa18c08d986be0f111c90be8063.mp3?hdnea=exp=1787252428~acl=/api/1/1/6/0/8/0/6085daa18c08d986be0f111c90be8063.mp3*~data=user_id=0,application_id=42~hmac=8b57b58efcafbc10d8a4f7100011fbb3ecd22e761d1eea1057d0a49e34df0bef",
+   "deezerUrl": "https://www.deezer.com/track/1998946567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd165ee952b6521d9f2ac32d055b84b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Folk Songs: No. 2, I wonder as I wander",
+   "artist": "Magdalena Kožená",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/2/0/4625cf713afc01c79ed1d7818ad6a5c0.mp3?hdnea=exp=1787252429~acl=/api/1/1/4/6/2/0/4625cf713afc01c79ed1d7818ad6a5c0.mp3*~data=user_id=0,application_id=42~hmac=4dd9d730b024c46456589a91874c41d62a43932b2b9f328824b04e4931ac2405",
+   "deezerUrl": "https://www.deezer.com/track/2434909675",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c675a88eaa87e100c9b9ba5768eeca57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolk",
+   "why": "search"
+  },
+  {
+   "title": "Trofeje",
+   "artist": "Traband",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/a/0/fcab48121d68b70901e3f96a8a7364bb.mp3?hdnea=exp=1787252429~acl=/api/1/1/f/c/a/0/fcab48121d68b70901e3f96a8a7364bb.mp3*~data=user_id=0,application_id=42~hmac=46326eafe5f727ac9b45d7857ab42cfbadcf3648ea1adcc32634a787b6d85bcd",
+   "deezerUrl": "https://www.deezer.com/track/90497691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecf1c950d0df972621270253995e61ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolkrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lano, Co K Nebi Nás Poutá",
+   "artist": "Traband",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/1/0/b8144a6ce102e5f529539b4ec6896544.mp3?hdnea=exp=1787252429~acl=/api/1/1/b/8/1/0/b8144a6ce102e5f529539b4ec6896544.mp3*~data=user_id=0,application_id=42~hmac=53258f8cc155a903e40820fdcdec2a164dfb8011576435c9686bec341f85cf48",
+   "deezerUrl": "https://www.deezer.com/track/1538912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac73ce353b781c9939c03478b7cc303b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolkrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Frantisek",
+   "artist": "Buty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/9/0/5196d1edd5ba9840c0b5fa3c4de867e9.mp3?hdnea=exp=1787252429~acl=/api/1/1/5/1/9/0/5196d1edd5ba9840c0b5fa3c4de867e9.mp3*~data=user_id=0,application_id=42~hmac=6caaf0b2cc6e738e6ac9364fc7fd276da2bd13688bef21a216a6162d4488b1d9",
+   "deezerUrl": "https://www.deezer.com/track/15823664",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94fe874831b8156954621b643439abec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechfolkrock",
+   "why": "related"
+  },
+  {
+   "title": "Návštěvníci",
+   "artist": "Karel Svoboda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/2/0/7328eef9db0bc84cb2a2f68930ddada0.mp3?hdnea=exp=1787252430~acl=/api/1/1/7/3/2/0/7328eef9db0bc84cb2a2f68930ddada0.mp3*~data=user_id=0,application_id=42~hmac=658a0261f4731dba5c1cdf72af0b8fe8e1fc8f0bdc9ae24e0ebfd35314d1dc56",
+   "deezerUrl": "https://www.deezer.com/track/522636472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b487ed5e80909f7d3c6037e9567c587a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "symfonickyorchestr",
+   "why": "search"
+  },
+  {
+   "title": "Hon Na Popelku I",
+   "artist": "Stepan Konicek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/9/0/709bccf6a963b0e6bd492f685266feab.mp3?hdnea=exp=1787252430~acl=/api/1/1/7/0/9/0/709bccf6a963b0e6bd492f685266feab.mp3*~data=user_id=0,application_id=42~hmac=1211d5e0d0647d94cdb7178dc433ce5c09839c493253049f0d0ffbf3c82c86f7",
+   "deezerUrl": "https://www.deezer.com/track/507264722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4313e4ea217e76cffc1e1b10b0ff2c85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "symfonickyorchestr",
+   "why": "search"
+  },
+  {
+   "title": "Ay cheche (Ryco Jazz)",
+   "artist": "Simon Jurad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/1/0/351350da7119465d5cd86b90ec99ed63.mp3?hdnea=exp=1787252431~acl=/api/1/1/3/5/1/0/351350da7119465d5cd86b90ec99ed63.mp3*~data=user_id=0,application_id=42~hmac=3124e3fa35a431048228043c742a7daf20714e8feb397424f29c5802534668c5",
+   "deezerUrl": "https://www.deezer.com/track/118459866",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60133ebe423e13f6a51e86c9efc7542c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechjazz",
+   "why": "search"
+  },
+  {
+   "title": "Shostakovich: Jazz Suite No. 2: VI. Waltz II",
+   "artist": "Czech Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/6/0/d2682cab46bac1d00b04e5c813b3a7b3.mp3?hdnea=exp=1787252431~acl=/api/1/1/d/2/6/0/d2682cab46bac1d00b04e5c813b3a7b3.mp3*~data=user_id=0,application_id=42~hmac=0ebad6b7820a46784c5d08ea5b1406f7fd9c28b03fef5cfe5856e2cabb6fe87f",
+   "deezerUrl": "https://www.deezer.com/track/4062988201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49e90d1b7afdb14017e7c06a71bc4480/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechjazz",
+   "why": "search"
+  },
+  {
+   "title": "La Cama (Remix)",
+   "artist": "Lunay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/f/0/a2f39e3df781e694527695693883a5da.mp3?hdnea=exp=1787252432~acl=/api/1/1/a/2/f/0/a2f39e3df781e694527695693883a5da.mp3*~data=user_id=0,application_id=42~hmac=adcc0d23bbec89e518de47533c3181917cdfe22369a28dbd1b83ba12f2f3bb06",
+   "deezerUrl": "https://www.deezer.com/track/909576642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d77050d71795820294fec79ea83f1177/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpunk",
+   "why": "search"
+  },
+  {
+   "title": "Lady Luck",
+   "artist": "Cheers!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/5/0/8b5c07cce50a10565e277dd8638b9d75.mp3?hdnea=exp=1787252432~acl=/api/1/1/8/b/5/0/8b5c07cce50a10565e277dd8638b9d75.mp3*~data=user_id=0,application_id=42~hmac=de0c212f0550a45e427157f78fd6a862b2e28a125549af281761aaf01fc4c7b5",
+   "deezerUrl": "https://www.deezer.com/track/3941050031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/419b4aecf0088abff8e1e6cd7ca9a548/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpunk",
+   "why": "search"
+  },
+  {
+   "title": "Hounds of Tindalos",
+   "artist": "Eternity's End",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/b/0/6bbc8ed4bff3361e6ae4a33bf25cde17.mp3?hdnea=exp=1787252433~acl=/api/1/1/6/b/b/0/6bbc8ed4bff3361e6ae4a33bf25cde17.mp3*~data=user_id=0,application_id=42~hmac=f39c267ccdaa57670f3fc1aec4f47df937bb5f17d7e27f1fd4b63e693c79510a",
+   "deezerUrl": "https://www.deezer.com/track/1425820822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf4214ad9a2432301602a8b1b34bd3be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechrock",
+   "why": "related"
+  },
+  {
+   "title": "The Fire Within",
+   "artist": "Eternity's End",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/a/0/c3a079f97625c2cd05c7cb1a0eb5b62b.mp3?hdnea=exp=1787252433~acl=/api/1/1/c/3/a/0/c3a079f97625c2cd05c7cb1a0eb5b62b.mp3*~data=user_id=0,application_id=42~hmac=09907acb5bf9951f852cd6b6d9aafe538dc2ae3c141a73c2cfc8a67c894b272c",
+   "deezerUrl": "https://www.deezer.com/track/120413474",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc5e23d39d6b35770ad2a4b6b31917d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechrock",
+   "why": "related"
+  },
+  {
+   "title": "Mám doma kočku",
+   "artist": "Pokáč",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/3/0/8e3407009b45ee559eaece8c7e107edb.mp3?hdnea=exp=1787252426~acl=/api/1/1/8/e/3/0/8e3407009b45ee559eaece8c7e107edb.mp3*~data=user_id=0,application_id=42~hmac=55fa026158754ba9833f387121f76776108bf7953dd7705c4d942353a655a3e0",
+   "deezerUrl": "https://www.deezer.com/track/355832941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f56975a047de7d6941b08354759072bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechpop",
+   "why": "related"
+  }
+ ]
+}

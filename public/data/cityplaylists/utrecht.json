@@ -1,0 +1,186 @@
+{
+ "citySlug": "utrecht",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Over Now",
+   "artist": "Judy Blank",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/a/0/d8a9ff1f3fe8587534936aee36460343.mp3?hdnea=exp=1787251915~acl=/api/1/1/d/8/a/0/d8a9ff1f3fe8587534936aee36460343.mp3*~data=user_id=0,application_id=42~hmac=60c2d2f02d4388fa00a55a22e67ee33059eb4bb18c380273cde8d962f3099fc8",
+   "deezerUrl": "https://www.deezer.com/track/3509470371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3dbba71eb7b67711a0a3195b8ddeb1fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Thank You",
+   "artist": "Judy Blank",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/c/0/adc294ce5bb14c87534cbc400f051cb2.mp3?hdnea=exp=1787251915~acl=/api/1/1/a/d/c/0/adc294ce5bb14c87534cbc400f051cb2.mp3*~data=user_id=0,application_id=42~hmac=c0773305f9dbd09b5caca878f6ea2f6bfb58e442a002b1411ceff17b12a6772b",
+   "deezerUrl": "https://www.deezer.com/track/3509470331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3dbba71eb7b67711a0a3195b8ddeb1fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mockingbird Diet",
+   "artist": "Karl Blau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/6/0/7267f557bf1968eab0413b45ff7a1c3a.mp3?hdnea=exp=1787251915~acl=/api/1/1/7/2/6/0/7267f557bf1968eab0413b45ff7a1c3a.mp3*~data=user_id=0,application_id=42~hmac=68fff6753d58c037f7068cb85a9f3849f2f592c7dc89a9c20ddc28000b35dd9c",
+   "deezerUrl": "https://www.deezer.com/track/3410494401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e6bda1f249cae9cb4628fea1615b56e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Nothing Arrived (Deezer Session)",
+   "artist": "Villagers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/6/0/e1699ef310fd6295b0904a4aaa09010d.mp3?hdnea=exp=1787251915~acl=/api/1/1/e/1/6/0/e1699ef310fd6295b0904a4aaa09010d.mp3*~data=user_id=0,application_id=42~hmac=9ade36f0df731ca299ed014f0b14b86476e1ccae2aa323acc0e6cf5d78accd05",
+   "deezerUrl": "https://www.deezer.com/track/74106030",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2e03d2a9c58cacbf96f2355048611b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Homecoming",
+   "artist": "Karl Blau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/9/0/fa9aae2ab8468314a2cad62f41f1e05f.mp3?hdnea=exp=1787251915~acl=/api/1/1/f/a/9/0/fa9aae2ab8468314a2cad62f41f1e05f.mp3*~data=user_id=0,application_id=42~hmac=1308a3d2361ea1b9bb5839d1118aacfc72b1e52ebdab894fb4eae5c472b2f82d",
+   "deezerUrl": "https://www.deezer.com/track/119526104",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3e2eeb0bb6067ba395399b7b031fb7a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Every Goliath Has Its David",
+   "artist": "The Boy Least Likely To",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/a/0/30a8b97a92f9f9359d3fbb36e8368e8c.mp3?hdnea=exp=1787251915~acl=/api/1/1/3/0/a/0/30a8b97a92f9f9359d3fbb36e8368e8c.mp3*~data=user_id=0,application_id=42~hmac=6df6e0c2eeb3cad893eb520f338cea12c52ad69585aa6394a2ff1e3a5d7b6ada",
+   "deezerUrl": "https://www.deezer.com/track/3875046981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/388c10430fd48ec2db54fe68f9d69231/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Be Gentle With Me",
+   "artist": "The Boy Least Likely To",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/9/0/a691fd0f5c034f34026924072eab27f3.mp3?hdnea=exp=1787251915~acl=/api/1/1/a/6/9/0/a691fd0f5c034f34026924072eab27f3.mp3*~data=user_id=0,application_id=42~hmac=5836a54b9e7f9343a1f3da0ac944665d78f3bf084088c776d8bab9ac63000229",
+   "deezerUrl": "https://www.deezer.com/track/93765868",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6d3f10e045ee9072c94e81692408588/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Truly Alone",
+   "artist": "Villagers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/2/0/e6208763241c8d2fb1ec6cf4d76ad7c0.mp3?hdnea=exp=1787251915~acl=/api/1/1/e/6/2/0/e6208763241c8d2fb1ec6cf4d76ad7c0.mp3*~data=user_id=0,application_id=42~hmac=68f9e0ae07b7a940b469a7ee1cf6e9643793e0a5c5d0a908d6ddb013ace2663a",
+   "deezerUrl": "https://www.deezer.com/track/2527275531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92cecffa66c904e7dabf91514825b5e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "I Want Your Love",
+   "artist": "PRUNK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/3/0/29394ab51a4836745f31acfecd4033a7.mp3?hdnea=exp=1787251919~acl=/api/1/1/2/9/3/0/29394ab51a4836745f31acfecd4033a7.mp3*~data=user_id=0,application_id=42~hmac=346ac1969bb29ed2a96fbc85921313a633bf9d522dbe5d32bc8fa1d85edf9890",
+   "deezerUrl": "https://www.deezer.com/track/4039411571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3197dbea7a58e70b5ad819f03b3bf53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Express",
+   "artist": "PRUNK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/b/0/edbc74f3599d786da562c770b77c90ea.mp3?hdnea=exp=1787251919~acl=/api/1/1/e/d/b/0/edbc74f3599d786da562c770b77c90ea.mp3*~data=user_id=0,application_id=42~hmac=2d6c5b02387be96df8062d7388503b55e09bff919d92fd4659ba0068112e1435",
+   "deezerUrl": "https://www.deezer.com/track/3346318131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee44f42473112152a1f548a9503672ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "U & ME (Prunk Remix)",
+   "artist": "Dale Howard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/e/0/97e178cbcb9ae843d2a8668053a0ab84.mp3?hdnea=exp=1787251919~acl=/api/1/1/9/7/e/0/97e178cbcb9ae843d2a8668053a0ab84.mp3*~data=user_id=0,application_id=42~hmac=ae90521b0b1c031be719d3cc694df4d79042f4904cca79a82d76cf4041f4f545",
+   "deezerUrl": "https://www.deezer.com/track/1238159462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df39ad4149bc2e3f2d705048ab9d6455/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trapped (Radio-Edit)",
+   "artist": "Kolter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/8/0/0c8d13f0da672bffc94a9a778c666b9f.mp3?hdnea=exp=1787251919~acl=/api/1/1/0/c/8/0/0c8d13f0da672bffc94a9a778c666b9f.mp3*~data=user_id=0,application_id=42~hmac=194f12bbea48e412ed132966bbf0f60cb62dcec8f0313e1e679d7ec1ace7e8a0",
+   "deezerUrl": "https://www.deezer.com/track/4058063061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4ddb5b2a3123343e4398d5e86d3f99e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "related"
+  },
+  {
+   "title": "Good 4 U",
+   "artist": "Luuk Van Dijk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/0/0/1a0c658b4c55c9f5d92f65e29f2a33e9.mp3?hdnea=exp=1787251919~acl=/api/1/1/1/a/0/0/1a0c658b4c55c9f5d92f65e29f2a33e9.mp3*~data=user_id=0,application_id=42~hmac=006213475668b8e7784a205ed4f4f75f42bba31f94b00fcf956c2720af44c2c8",
+   "deezerUrl": "https://www.deezer.com/track/2915897791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f149a0596642a5cfe143a7c6304e972/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "related"
+  },
+  {
+   "title": "Smalfilm",
+   "artist": "Spinvis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/9/0/8f98d77b7d92a7489c900667f3201eec.mp3?hdnea=exp=1787251917~acl=/api/1/1/8/f/9/0/8f98d77b7d92a7489c900667f3201eec.mp3*~data=user_id=0,application_id=42~hmac=0bc1a1e7e55e54da1ba1a4d310c196b7e6355d860b8883b704a74f03e1d51372",
+   "deezerUrl": "https://www.deezer.com/track/999200382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a232d9f2eae795f6f1f78ba995b09f14/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stefan en Lisette",
+   "artist": "Spinvis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/e/0/6ae5074963de88803a75610044ff2e6e.mp3?hdnea=exp=1787251917~acl=/api/1/1/6/a/e/0/6ae5074963de88803a75610044ff2e6e.mp3*~data=user_id=0,application_id=42~hmac=234c32aa45cde228c9330646165670c8ceaeb6411e8307108f4bf5fbb135cb66",
+   "deezerUrl": "https://www.deezer.com/track/1005443682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/56bcd8b7d7b72e65da9989df22c20188/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Discozwemmen",
+   "artist": "Joost",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/3/0/c4314e18543d8d131d11e6e4a8190dfa.mp3?hdnea=exp=1787251917~acl=/api/1/1/c/4/3/0/c4314e18543d8d131d11e6e4a8190dfa.mp3*~data=user_id=0,application_id=42~hmac=7191730503d85d75bec90074e206171bb4f3ece381e060bc7d85c7b752ff187d",
+   "deezerUrl": "https://www.deezer.com/track/3237520681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe4181f9524a019afc5f9077bfc61e99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Whats tha Dutch? (Remastered 2024)",
+   "artist": "Greenrippe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/e/0/85e0988bf6b2d232967419f38d980d89.mp3?hdnea=exp=1787251918~acl=/api/1/1/8/5/e/0/85e0988bf6b2d232967419f38d980d89.mp3*~data=user_id=0,application_id=42~hmac=7ec2c21c1ebc51f984bb00711a0ca08f2c437b5879db76d86a691f07504a4094",
+   "deezerUrl": "https://www.deezer.com/track/2980935911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/390273da341971d206d94eeeeec258d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchindie",
+   "why": "search"
+  },
+  {
+   "title": "Baile De Fantome",
+   "artist": "Franky Rizardo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/7/0/e97f930c22b4ad615b683305ed8ae387.mp3?hdnea=exp=1787251920~acl=/api/1/1/e/9/7/0/e97f930c22b4ad615b683305ed8ae387.mp3*~data=user_id=0,application_id=42~hmac=ceeb77d5e3c24e01dc14649ec49f0aaf0359f559aa7132fbd7ea8813799e6adf",
+   "deezerUrl": "https://www.deezer.com/track/3344590521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28d2d541261aad4343d5e6967ba396f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "related"
+  },
+  {
+   "title": "Feel",
+   "artist": "Franky Rizardo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/4/0/1643caa7fc3c2e37ea2e5db9702d4111.mp3?hdnea=exp=1787251920~acl=/api/1/1/1/6/4/0/1643caa7fc3c2e37ea2e5db9702d4111.mp3*~data=user_id=0,application_id=42~hmac=7a5dd9eba226abb60a03a5c92fceca930bad99256c8cce0b3e639522a2280e55",
+   "deezerUrl": "https://www.deezer.com/track/4071680031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33fe9553e70f748f4f8c3bcb711b063a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "related"
+  },
+  {
+   "title": "Need U, Want U",
+   "artist": "Kolter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/a/0/0fa70841280aee07ed961a55e57bf020.mp3?hdnea=exp=1787251919~acl=/api/1/1/0/f/a/0/0fa70841280aee07ed961a55e57bf020.mp3*~data=user_id=0,application_id=42~hmac=683a16a23027e3c476da9db5b26d2c0c0d2b6a8d6d28694c1eb6849d504a0e43",
+   "deezerUrl": "https://www.deezer.com/track/3947261491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fc26c033a00a409e0b45eaf88601b8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchtechhouse",
+   "why": "related"
+  }
+ ]
+}

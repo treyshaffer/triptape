@@ -1,0 +1,186 @@
+{
+ "citySlug": "montevideo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Una Piedra",
+   "artist": "Congo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/7/0/3e75b464c3e37d67e6a462cb1180342d.mp3?hdnea=exp=1787252659~acl=/api/1/1/3/e/7/0/3e75b464c3e37d67e6a462cb1180342d.mp3*~data=user_id=0,application_id=42~hmac=11d6ed8e2ad3b9fb3e16c562070d7705314d3bcecb55ef6f9ea5178fffc2276c",
+   "deezerUrl": "https://www.deezer.com/track/2037069",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/05a4c5a50b099e7aa3d812a7e55d1ccd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaeuruguayo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rocanrol",
+   "artist": "Edú Lombardo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/a/0/7baed3ee872e5145861d752d6e7dbb65.mp3?hdnea=exp=1787252660~acl=/api/1/1/7/b/a/0/7baed3ee872e5145861d752d6e7dbb65.mp3*~data=user_id=0,application_id=42~hmac=edb234042840bc473a1e42270853adcdd0b24edd7f1e6b62ae4b75d35d48eee2",
+   "deezerUrl": "https://www.deezer.com/track/119744488",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2dd81e9bbb929ce6b74fe670bccbc084/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapopularuruguaya",
+   "why": "exemplar"
+  },
+  {
+   "title": "Para Hacer Música, Para Hacer...",
+   "artist": "Miguel y el Comité",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/9/0/93947b1129cdbfc3dc9aa491d1ca5fe7.mp3?hdnea=exp=1787252660~acl=/api/1/1/9/3/9/0/93947b1129cdbfc3dc9aa491d1ca5fe7.mp3*~data=user_id=0,application_id=42~hmac=ad099e6ae9d165b7898f4f836cfe65d9337eb4f1994d11dc117440fd3c5e9e6b",
+   "deezerUrl": "https://www.deezer.com/track/136769426",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa0b26c84a2212c6d0928161ff186bf2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapopularuruguaya",
+   "why": "search"
+  },
+  {
+   "title": "Doña Soledad",
+   "artist": "Dúo la Mondiola",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/9/0/4f9c4a7692c4b8d39967bde1eefc1e28.mp3?hdnea=exp=1787252660~acl=/api/1/1/4/f/9/0/4f9c4a7692c4b8d39967bde1eefc1e28.mp3*~data=user_id=0,application_id=42~hmac=33edac34f58c32d16a4611c6db42fb718c416902c63fb68e83f878ae6f14a507",
+   "deezerUrl": "https://www.deezer.com/track/2301330525",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d758dd98be5e7caa65cf27e0f828f24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapopularuruguaya",
+   "why": "search"
+  },
+  {
+   "title": "Plena para Novios",
+   "artist": "Chikano Uruguay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/3/0/e239892a3e88342e681b3e9d4ca0214d.mp3?hdnea=exp=1787252661~acl=/api/1/1/e/2/3/0/e239892a3e88342e681b3e9d4ca0214d.mp3*~data=user_id=0,application_id=42~hmac=caa4a5385bbcfd80616f4115c98e43d0340f752188e8b01b1a3875bb2ecd9e7b",
+   "deezerUrl": "https://www.deezer.com/track/92880150",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/862a08d4981c54fdca2dbd8464e35c30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "plenauruguaya",
+   "why": "search"
+  },
+  {
+   "title": "La Plena del Uruguay",
+   "artist": "Chocolate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/a/0/71a657ab05b7d9e843f09ec0159ce4fe.mp3?hdnea=exp=1787252661~acl=/api/1/1/7/1/a/0/71a657ab05b7d9e843f09ec0159ce4fe.mp3*~data=user_id=0,application_id=42~hmac=86994fee4ce20f0304f7e92e214674b991fdd7405b0dfa94c31839ae20fd2d88",
+   "deezerUrl": "https://www.deezer.com/track/120973694",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60dd6019dcfcf4829226e4d3adedb4cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "plenauruguaya",
+   "why": "search"
+  },
+  {
+   "title": "El Uruguayo",
+   "artist": "Gerardo Nieto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/5/0/c55a55dbb3db3f0fe2755b4e5eb327c4.mp3?hdnea=exp=1787252661~acl=/api/1/1/c/5/5/0/c55a55dbb3db3f0fe2755b4e5eb327c4.mp3*~data=user_id=0,application_id=42~hmac=a46eca7211846d7252a34ba26f48f037228ad4a09715892114cee5fe4deaec4e",
+   "deezerUrl": "https://www.deezer.com/track/728522782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9acbe69f2a2d443fb3cfc460aae4bfab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "plenauruguaya",
+   "why": "search"
+  },
+  {
+   "title": "Orgullosa",
+   "artist": "Sonora Palacio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/4/0/a7412e1557d226edf0e86e4d3f3ae460.mp3?hdnea=exp=1787252661~acl=/api/1/1/a/7/4/0/a7412e1557d226edf0e86e4d3f3ae460.mp3*~data=user_id=0,application_id=42~hmac=d222bea4d56632ca6a483a027854423a42a4b950dbb292818d9e6b07338a35c4",
+   "deezerUrl": "https://www.deezer.com/track/438901392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1c86582ca5ec1300c351d885e98558f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiauruguaya",
+   "why": "exemplar"
+  },
+  {
+   "title": "Uka Shaka",
+   "artist": "Nietos del Futuro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/5/0/2056b089b427575e55a03ce0ea8c6000.mp3?hdnea=exp=1787252662~acl=/api/1/1/2/0/5/0/2056b089b427575e55a03ce0ea8c6000.mp3*~data=user_id=0,application_id=42~hmac=904ffb06fc58071a50731ccc31ef3f46f0996ff3eb6856781e052c57f821e61f",
+   "deezerUrl": "https://www.deezer.com/track/121405738",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c49710b66a1dcd1497d5276f2fa0a7a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiauruguaya",
+   "why": "related"
+  },
+  {
+   "title": "Colegiala",
+   "artist": "Los Fatales",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/2/0/9a2551c5a95e9583a1e48b4abd4275c1.mp3?hdnea=exp=1787252662~acl=/api/1/1/9/a/2/0/9a2551c5a95e9583a1e48b4abd4275c1.mp3*~data=user_id=0,application_id=42~hmac=59c64d0e79596698a2193e84a6a86f7efb3dd023f326cd5cf18a345e115d753e",
+   "deezerUrl": "https://www.deezer.com/track/95450408",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4422c8a1364559182addcc45f509ba7a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiauruguaya",
+   "why": "related"
+  },
+  {
+   "title": "Ruido",
+   "artist": "Hereford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/2/0/ec2f160c52973af2efbdfcb23d6b1f4a.mp3?hdnea=exp=1787252663~acl=/api/1/1/e/c/2/0/ec2f160c52973af2efbdfcb23d6b1f4a.mp3*~data=user_id=0,application_id=42~hmac=d0ced8176d95f02e5a4825f746232f61675681d73aa71b9b489d5f8601e0193f",
+   "deezerUrl": "https://www.deezer.com/track/794948612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6831bdff687ad40148819303723272ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockuruguayo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lo Más Simple de las Cosas",
+   "artist": "Hereford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/d/0/2ad7cc3923fc47c8a2c9f7203d0c74d0.mp3?hdnea=exp=1787252663~acl=/api/1/1/2/a/d/0/2ad7cc3923fc47c8a2c9f7203d0c74d0.mp3*~data=user_id=0,application_id=42~hmac=410a31743e57276480ced6d934cf08b25d4c9ac6616c6dc4a6eacaee64d61bbe",
+   "deezerUrl": "https://www.deezer.com/track/763718512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2f5f591517af4ff65adb618f577a43f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockuruguayo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Milonga Del Alma III",
+   "artist": "Alfredo Zitarrosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/6/0/976f16edbfa3704caef210635dde8bf2.mp3?hdnea=exp=1787252663~acl=/api/1/1/9/7/6/0/976f16edbfa3704caef210635dde8bf2.mp3*~data=user_id=0,application_id=42~hmac=5ae6467f6213ae485d308a66d0331b548ad2af4aea8ecc6de6a85cf2e29abbf8",
+   "deezerUrl": "https://www.deezer.com/track/2394166705",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a1a26e1d1e2c3bc030a45dedd601d0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantopopularuruguayo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jordan",
+   "artist": "Eté & Los Problems",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/c/0/ccc860683f30cfe918a4426f570ad9dd.mp3?hdnea=exp=1787252664~acl=/api/1/1/c/c/c/0/ccc860683f30cfe918a4426f570ad9dd.mp3*~data=user_id=0,application_id=42~hmac=952b013588ef71f38990c83de3ee54899642b3f417a586418a3b9a29d89588ae",
+   "deezerUrl": "https://www.deezer.com/track/1398354012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d27389ffabc0482c14ad3e61b9786c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uruguayanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Índio do Uruguay",
+   "artist": "Arnaud Rodrigues",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/1/0/9712d7d5f2f6cbbfed4103bf63ed1c7c.mp3?hdnea=exp=1787252664~acl=/api/1/1/9/7/1/0/9712d7d5f2f6cbbfed4103bf63ed1c7c.mp3*~data=user_id=0,application_id=42~hmac=55b2317ae4f5aacc7b2b0b4b9b0e6d9a1f0ed0e23d1dadde171c132e8b73b8c3",
+   "deezerUrl": "https://www.deezer.com/track/3408693111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/01366b4798521bd5d7cc40853caea19d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uruguayanindie",
+   "why": "search"
+  },
+  {
+   "title": "Por Vos",
+   "artist": "Zalo Solo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/7/0/3476c2d7b8a7c529dfecda33dfebae20.mp3?hdnea=exp=1787252665~acl=/api/1/1/3/4/7/0/3476c2d7b8a7c529dfecda33dfebae20.mp3*~data=user_id=0,application_id=42~hmac=6c8859953a5575ef2cd1541cf664d636793ad63ed7ce2550d1160ceeb7189423",
+   "deezerUrl": "https://www.deezer.com/track/1351654182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cc3798f17e62b96c12e9544e8df1e11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapuruguayo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Como Hago (Ocb Music Session Uruguay) (En Vivo)",
+   "artist": "Flø Ramé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/9/0/3f9eb7aa5977dae919e1d918739e5840.mp3?hdnea=exp=1787252665~acl=/api/1/1/3/f/9/0/3f9eb7aa5977dae919e1d918739e5840.mp3*~data=user_id=0,application_id=42~hmac=48941aeac66e08a359021c8c5b0328d19353a5b6660d7ca7323c5f8d459eb246",
+   "deezerUrl": "https://www.deezer.com/track/3534377231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81c0ca2d408d8209980375de2a1c3757/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapuruguayo",
+   "why": "search"
+  },
+  {
+   "title": "El Hombre de la Calle",
+   "artist": "Dúo la Mondiola",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/9/0/f19173a4c60f76fea18e68f12cf58844.mp3?hdnea=exp=1787252660~acl=/api/1/1/f/1/9/0/f19173a4c60f76fea18e68f12cf58844.mp3*~data=user_id=0,application_id=42~hmac=ce8aeac3ba6ea615b6cb17dac2154fdee6ff62f1d998e20d371af9462f93311e",
+   "deezerUrl": "https://www.deezer.com/track/2301330555",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d758dd98be5e7caa65cf27e0f828f24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicapopularuruguaya",
+   "why": "search"
+  },
+  {
+   "title": "Plena de Novios (Nueva Versión)",
+   "artist": "Chikano Uruguay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/9/0/8c95f5681f2558485d621fa14aac2f2d.mp3?hdnea=exp=1787252661~acl=/api/1/1/8/c/9/0/8c95f5681f2558485d621fa14aac2f2d.mp3*~data=user_id=0,application_id=42~hmac=a5c3f36d37e7da059577b8c7c9437704e43f2195a897748c144c27a34842105d",
+   "deezerUrl": "https://www.deezer.com/track/93063372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1561e36d13fddcc1cd1138e20a02712/250x250-000000-80-0-0.jpg",
+   "genreSlug": "plenauruguaya",
+   "why": "search"
+  },
+  {
+   "title": "Soy de titanium (plena uruguaya 2026 versión)",
+   "artist": "Caitotheboss",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/d/0/3bdc979b539b0326ec05e8f68ccb155f.mp3?hdnea=exp=1787252661~acl=/api/1/1/3/b/d/0/3bdc979b539b0326ec05e8f68ccb155f.mp3*~data=user_id=0,application_id=42~hmac=45b90b80aeb793f0007e7bd8ce14fd99315f5261aa42171f96d4a396e83b03e4",
+   "deezerUrl": "https://www.deezer.com/track/4047542421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab93257967fdd9ee317fba650f2b540c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "plenauruguaya",
+   "why": "search"
+  }
+ ]
+}

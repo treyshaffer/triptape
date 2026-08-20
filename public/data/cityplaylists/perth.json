@@ -1,0 +1,186 @@
+{
+ "citySlug": "perth",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Vision (Extended)",
+   "artist": "Sever",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/7/0/61761948baae2e2a6fa6ee536d56cbce.mp3?hdnea=exp=1787252963~acl=/api/1/1/6/1/7/0/61761948baae2e2a6fa6ee536d56cbce.mp3*~data=user_id=0,application_id=42~hmac=bf3461b086f063dbbfd8c79b1d82979c0806ae775e32c0d5ecb0aafabecefe89",
+   "deezerUrl": "https://www.deezer.com/track/3978934361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/137e76b013043b0b27333635b18adbe8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westaustralianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Legacy",
+   "artist": "Sever",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/5/0/c15c042be6da2e732ab49bde0ae5bf0a.mp3?hdnea=exp=1787252963~acl=/api/1/1/c/1/5/0/c15c042be6da2e732ab49bde0ae5bf0a.mp3*~data=user_id=0,application_id=42~hmac=093dcaf1edd2a683e50e45032eed51646021493edc59d2cb167ab51cbd02fa6e",
+   "deezerUrl": "https://www.deezer.com/track/3185922261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98c4dfd081389263b8d7b31c3064238a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westaustralianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dog Eared",
+   "artist": "Carla Geneve",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36fee01ed4503074eabe8dc3e0bb90c4.mp3?hdnea=exp=1787252964~acl=/api/1/1/3/6/f/0/36fee01ed4503074eabe8dc3e0bb90c4.mp3*~data=user_id=0,application_id=42~hmac=cccfad1b0e56e672b62ca202902637cbb44c1ee24c07a8a2a40a930c0205db1b",
+   "deezerUrl": "https://www.deezer.com/track/1208073642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e730991916c4e78ca1fbbec878cda13/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drive Carefully",
+   "artist": "Carla Geneve",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/c/0/15cf5c0beeedf6b5c755bf15a9e3eed6.mp3?hdnea=exp=1787252964~acl=/api/1/1/1/5/c/0/15cf5c0beeedf6b5c755bf15a9e3eed6.mp3*~data=user_id=0,application_id=42~hmac=4fd8b9ab1661e3819b881f94413f2c081ba71f58a9634baefd35fe5e22311367",
+   "deezerUrl": "https://www.deezer.com/track/2370381405",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/389045e384fbf7c56ed543bb9e5cb826/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "My History",
+   "artist": "Liz Stringer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/c/0/37c535b31979b42ffc6a1fbb0c5911e4.mp3?hdnea=exp=1787252964~acl=/api/1/1/3/7/c/0/37c535b31979b42ffc6a1fbb0c5911e4.mp3*~data=user_id=0,application_id=42~hmac=d75bb6d4aedc4110c79f91f054957a8614c2cf42f92e4bd9e76e18b0c0b0887c",
+   "deezerUrl": "https://www.deezer.com/track/1245066602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a343cc35c414101c91aa3086d87388e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "related"
+  },
+  {
+   "title": "Dangerous",
+   "artist": "Liz Stringer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/8/0/7c8b7256ad93e4390e60aab27a57e1bd.mp3?hdnea=exp=1787252964~acl=/api/1/1/7/c/8/0/7c8b7256ad93e4390e60aab27a57e1bd.mp3*~data=user_id=0,application_id=42~hmac=c09df2c90c147bd1cf3ef3739572f2c0ba967cc2592b608d789b0eed85953560",
+   "deezerUrl": "https://www.deezer.com/track/1245066522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a343cc35c414101c91aa3086d87388e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "related"
+  },
+  {
+   "title": "Flight Of The Bumblebee",
+   "artist": "Jean Jacques Perrey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/b/0/8bb34f541be2c943f06679a4c99d8413.mp3?hdnea=exp=1787252965~acl=/api/1/1/8/b/b/0/8bb34f541be2c943f06679a4c99d8413.mp3*~data=user_id=0,application_id=42~hmac=d9e948959c9fca9ffbd66bb554bec694c8c93972c8a82ba99e85124578c091b6",
+   "deezerUrl": "https://www.deezer.com/track/3502621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53a6356fd5346fd58fc67719f7af3012/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Nos Pertenecemos (Grupo Indio)",
+   "artist": "Te Acuerdas?",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/a/0/f1a1eba326557562587e55f6e64a0ad0.mp3?hdnea=exp=1787252965~acl=/api/1/1/f/1/a/0/f1a1eba326557562587e55f6e64a0ad0.mp3*~data=user_id=0,application_id=42~hmac=9633ed7daa07953dded80972da902c89ea1dea860a521ed447c11fbed03d5358",
+   "deezerUrl": "https://www.deezer.com/track/73896525",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f70b630ea68b366d2e503fe0219178b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Soul City",
+   "artist": "Jean Jacques Perrey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/1/0/ea18271558eda72e480b02d760afa135.mp3?hdnea=exp=1787252965~acl=/api/1/1/e/a/1/0/ea18271558eda72e480b02d760afa135.mp3*~data=user_id=0,application_id=42~hmac=f5a10bc690cac0e6d8820018db937ef6063afca6c77f0dbff0bfef339674cd85",
+   "deezerUrl": "https://www.deezer.com/track/3502617",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53a6356fd5346fd58fc67719f7af3012/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Perth",
+   "artist": "Shower Cap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/5/0/f4504c68aedc519d17b4b0e470877b98.mp3?hdnea=exp=1787252965~acl=/api/1/1/f/4/5/0/f4504c68aedc519d17b4b0e470877b98.mp3*~data=user_id=0,application_id=42~hmac=2ca6f26ae4a9794b7d0c396fd7706050f02edbf102db2e4fa5bf87af4df34a42",
+   "deezerUrl": "https://www.deezer.com/track/1906787117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1a0dca3475c2a8badb38fd1c7f8e14e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "V.I.P. (Vagos Indigentes Perturbados)",
+   "artist": "Tino El Pingüino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/0/0/db0cdb48cb609379ea7513bf2a215a97.mp3?hdnea=exp=1787252965~acl=/api/1/1/d/b/0/0/db0cdb48cb609379ea7513bf2a215a97.mp3*~data=user_id=0,application_id=42~hmac=7c66d42b0335076ccbfe687808233940ae7200746dadff50d697bd365c98f060",
+   "deezerUrl": "https://www.deezer.com/track/107875576",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/12c1d20197a9ffb0ecf0fdc5af63c96f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Undying Dysphoria",
+   "artist": "Disentomb",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/4/0/13469827ef86ac9118ad71a396d54a9d.mp3?hdnea=exp=1787252966~acl=/api/1/1/1/3/4/0/13469827ef86ac9118ad71a396d54a9d.mp3*~data=user_id=0,application_id=42~hmac=90a7ce45dc264d991076547d9399abf8c4217229f936df2d1e264fe2e2c4653b",
+   "deezerUrl": "https://www.deezer.com/track/651819742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/597bef0f98c11cf9b580ac1dc64bd809/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiandeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Your Prayers Echo Into Nothingness",
+   "artist": "Disentomb",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/7/0/9e76e38030ff7cd33fc6226a46446482.mp3?hdnea=exp=1787252966~acl=/api/1/1/9/e/7/0/9e76e38030ff7cd33fc6226a46446482.mp3*~data=user_id=0,application_id=42~hmac=1f89218eadeff0cddf267115140c808b457d7c99ed06b89ac80e4da0744eff17",
+   "deezerUrl": "https://www.deezer.com/track/654791992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/597bef0f98c11cf9b580ac1dc64bd809/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiandeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pra Perto de Mim",
+   "artist": "Indio Mesquita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/f/0/46f2e3bd8c74358290adc52124508cad.mp3?hdnea=exp=1787252965~acl=/api/1/1/4/6/f/0/46f2e3bd8c74358290adc52124508cad.mp3*~data=user_id=0,application_id=42~hmac=bbcc28d8a8a60945f048ce97aca391e04bd5172b15dce08be6969d08cc122328",
+   "deezerUrl": "https://www.deezer.com/track/91498292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ed34434b702e9237a887ca9b5a112f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Perto De Mim",
+   "artist": "J a u m",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/1/0/c812cdd0cc1e420212acd2f898ed44c5.mp3?hdnea=exp=1787252965~acl=/api/1/1/c/8/1/0/c812cdd0cc1e420212acd2f898ed44c5.mp3*~data=user_id=0,application_id=42~hmac=648a2d8334a7ac4428db3f35f0ff78d16b310013e8ae3cc5586d65fa06f7d4a1",
+   "deezerUrl": "https://www.deezer.com/track/2208328717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c593bb15029436ddc402f746f031831/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Il barbiere di Siviglia / Act 1 : Rossini: Il barbiere di Siviglia / Act 1: Recitativo: \"Gente indiscreta\"",
+   "artist": "William Matteuzzi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/3/0/4f3e50a08a8404cb9347166bfd0bd0fe.mp3?hdnea=exp=1787252965~acl=/api/1/1/4/f/3/0/4f3e50a08a8404cb9347166bfd0bd0fe.mp3*~data=user_id=0,application_id=42~hmac=e0cbf14b24eb84fab1da1ed57588a5a4eb8ca7323c3534cba7e9f88739452ed6",
+   "deezerUrl": "https://www.deezer.com/track/65725314",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/376c0e292b319125d1866e591ab0bd26/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Records",
+   "artist": "Lilly Hiatt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/1/0/59102848648053c977e7b88d9fe752ca.mp3?hdnea=exp=1787252965~acl=/api/1/1/5/9/1/0/59102848648053c977e7b88d9fe752ca.mp3*~data=user_id=0,application_id=42~hmac=870313c0f3338ef218a90c94452d3643cb1a432738ae6d916b68091e62707757",
+   "deezerUrl": "https://www.deezer.com/track/561680922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40b242d67df9dc80137cac00af98b7f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "related"
+  },
+  {
+   "title": "Brightest Star",
+   "artist": "Lilly Hiatt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/e/0/79e903846f7acac7f013726af331100e.mp3?hdnea=exp=1787252965~acl=/api/1/1/7/9/e/0/79e903846f7acac7f013726af331100e.mp3*~data=user_id=0,application_id=42~hmac=dec23780048d304391b4220b2814aaa963de140f768ff0bc20c4089c9ba49247",
+   "deezerUrl": "https://www.deezer.com/track/848473032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/419b9995593d8ea8792e3c7febcae0c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "related"
+  },
+  {
+   "title": "Lethal Industry (Rose Ringed Remix)",
+   "artist": "Tiësto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/7/0/7f7efeb99050f8a9be13ad1f199f9f4b.mp3?hdnea=exp=1787252965~acl=/api/1/1/7/f/7/0/7f7efeb99050f8a9be13ad1f199f9f4b.mp3*~data=user_id=0,application_id=42~hmac=b88b40eb30a11d5a77e8026afc54eeb606a28ae8dcfe26ae997638d66e2b2b89",
+   "deezerUrl": "https://www.deezer.com/track/3125016911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67cded96c89aec5867c33b09d995e16e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  },
+  {
+   "title": "Reels \"The Perthshire Hunt - Mrs James Erskine of Kirkwall's Reel - Mrs Gillespies Reel\"",
+   "artist": "The Curious Bards",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/9/0/ba966eb20978615984cefa874737be24.mp3?hdnea=exp=1787252965~acl=/api/1/1/b/a/9/0/ba966eb20978615984cefa874737be24.mp3*~data=user_id=0,application_id=42~hmac=47614070d00c1bc75a2a7a51beddec2d00f71772a199f132638954f4f2fa42cd",
+   "deezerUrl": "https://www.deezer.com/track/2221118297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4da6e34d94f2fb2bddf0d5a55ba049a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perthindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "london-england",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Switch Routines",
+   "artist": "Yung Fume",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/8/0/1188c353fdc8243a30f905d52cd1c4ad.mp3?hdnea=exp=1787252117~acl=/api/1/1/1/1/8/0/1188c353fdc8243a30f905d52cd1c4ad.mp3*~data=user_id=0,application_id=42~hmac=dc6e19be40b7a8b80521a665fd16593df1f42d1895d5567a31a483603a21dfc8",
+   "deezerUrl": "https://www.deezer.com/track/3520616891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e556723f9e9d6e2719bbd0f785e8de9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gainz",
+   "artist": "Yung Fume",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/6/0/3a6eb3168d16010252f45ba6fd1a5c96.mp3?hdnea=exp=1787252117~acl=/api/1/1/3/a/6/0/3a6eb3168d16010252f45ba6fd1a5c96.mp3*~data=user_id=0,application_id=42~hmac=ce0e9994234afa564518e263be4c5a2205e18c59648205528785453b8a948c69",
+   "deezerUrl": "https://www.deezer.com/track/3520616911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e556723f9e9d6e2719bbd0f785e8de9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oh My",
+   "artist": "Nines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/e/0/d2e20476c6eb38b8e81163cd524a0242.mp3?hdnea=exp=1787252117~acl=/api/1/1/d/2/e/0/d2e20476c6eb38b8e81163cd524a0242.mp3*~data=user_id=0,application_id=42~hmac=da83f10abf228eb5777d9adb664cdc951705097603ff9b5a25cd68a9c8077cef",
+   "deezerUrl": "https://www.deezer.com/track/488993892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f042352ba43aeba3496faa6bdbe4773/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Walk Out Music",
+   "artist": "James Blake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79cc6228c6454de70e3ad1f581337471.mp3?hdnea=exp=1787252119~acl=/api/1/1/7/9/c/0/79cc6228c6454de70e3ad1f581337471.mp3*~data=user_id=0,application_id=42~hmac=31652feb32dff2d2455ab6873293874f7f349803c28c31775b28a332b5c96bd0",
+   "deezerUrl": "https://www.deezer.com/track/3842356251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ff79b3810a5036120dab4e546868bb0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukalternativepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Make Something Up",
+   "artist": "James Blake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/5/0/6654b77be21926038751661083824496.mp3?hdnea=exp=1787252119~acl=/api/1/1/6/6/5/0/6654b77be21926038751661083824496.mp3*~data=user_id=0,application_id=42~hmac=9c738ed0ae05b10edc3304c6088724e1d5c10d967815e6f016d128caec9f26f0",
+   "deezerUrl": "https://www.deezer.com/track/3842356291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ff79b3810a5036120dab4e546868bb0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukalternativepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "King's Dead",
+   "artist": "Jay Rock",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/8/0/e1890df37ae0847a79b1fd4783ac559e.mp3?hdnea=exp=1787252119~acl=/api/1/1/e/1/8/0/e1890df37ae0847a79b1fd4783ac559e.mp3*~data=user_id=0,application_id=42~hmac=e7276ad5e4f5cc79e40819ec3b37dc27b77a93fe1ae38074ee8241de66635d47",
+   "deezerUrl": "https://www.deezer.com/track/456965102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85a8f14b8f104b4d617cff2efd0e2e35/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukalternativepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Summer Still Comes",
+   "artist": "The Big Moon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/8/0/8681e3f9cd9f5b3c022a0020b742e636.mp3?hdnea=exp=1787252121~acl=/api/1/1/8/6/8/0/8681e3f9cd9f5b3c022a0020b742e636.mp3*~data=user_id=0,application_id=42~hmac=6bc2950e320f55081713ffdddd8be20e51530172c0faf66b254b6d8ca9ceb3b2",
+   "deezerUrl": "https://www.deezer.com/track/2430329385",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bed7e330f6bbf0a488000247c3c4221f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gravity",
+   "artist": "The Big Moon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/5/0/d15eedaae93179da66cbd6d46ec334a8.mp3?hdnea=exp=1787252121~acl=/api/1/1/d/1/5/0/d15eedaae93179da66cbd6d46ec334a8.mp3*~data=user_id=0,application_id=42~hmac=81b31a37344098f111bb83aee06305eb907a38d48ee569df19bbab90d3daadf1",
+   "deezerUrl": "https://www.deezer.com/track/4021575461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39ac8305be2719b561af855ec0d13c33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Restless",
+   "artist": "Kakkmaddafakka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/7/0/a971bdf1bb6df94767226160d80ea17c.mp3?hdnea=exp=1787252122~acl=/api/1/1/a/9/7/0/a971bdf1bb6df94767226160d80ea17c.mp3*~data=user_id=0,application_id=42~hmac=7dee8cc0cba394d2fde79250589ec7b82d93de9eb5e504fdf38eff8960a8c00d",
+   "deezerUrl": "https://www.deezer.com/track/8177332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/533df6c18486d7dc50d808446d3b5e2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "londonindie",
+   "why": "related"
+  },
+  {
+   "title": "Heaven",
+   "artist": "Still Shadey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/8/0/c08b64dbb9e70c063d2169536dc0c55d.mp3?hdnea=exp=1787252123~acl=/api/1/1/c/0/8/0/c08b64dbb9e70c063d2169536dc0c55d.mp3*~data=user_id=0,application_id=42~hmac=97af9bbcb25cbfe36067ff2136ae8a1d1b32021ae94d1465a99694641c5f4a1b",
+   "deezerUrl": "https://www.deezer.com/track/1046538572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0c2dc1267899f7399348ca713431303/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukchristianrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blessings",
+   "artist": "Still Shadey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/6/0/246f86ffb657c3770b3fabf1dc060e8f.mp3?hdnea=exp=1787252123~acl=/api/1/1/2/4/6/0/246f86ffb657c3770b3fabf1dc060e8f.mp3*~data=user_id=0,application_id=42~hmac=4147a0548c8bc702d035a0be4b3e5b8f0226891214dec3257a0784b9b7804aee",
+   "deezerUrl": "https://www.deezer.com/track/1398038582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a9ea414ba6f7bafe3ef97ff3d6fe232/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukchristianrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "God on My Side",
+   "artist": "Y Shadey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/d/0/35d5c43160323627abe38981a1b49cf0.mp3?hdnea=exp=1787252123~acl=/api/1/1/3/5/d/0/35d5c43160323627abe38981a1b49cf0.mp3*~data=user_id=0,application_id=42~hmac=3feb6984267f1b84db11ad998877c52e1c991e5206727622d3170e418b89fdd6",
+   "deezerUrl": "https://www.deezer.com/track/3251603011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6994f935f5860010db4cfeac80c3593/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukchristianrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crew",
+   "artist": "RAYE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/9/0/889357d742f8078fa1ca9b214928c72c.mp3?hdnea=exp=1787252124~acl=/api/1/1/8/8/9/0/889357d742f8078fa1ca9b214928c72c.mp3*~data=user_id=0,application_id=42~hmac=6078bdd12ce82ef0bb8f4458f8535a0802b536d5372f4d8d9137bf7a397a02cb",
+   "deezerUrl": "https://www.deezer.com/track/498942142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17a9b9c4b32d16dfa1f748ece9752923/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukdancehall",
+   "why": "exemplar"
+  },
+  {
+   "title": "Traffic Jam",
+   "artist": "Banx & Ranx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/f/0/aafb6bca1c09e1d29d2f33a6eb44bb2e.mp3?hdnea=exp=1787252124~acl=/api/1/1/a/a/f/0/aafb6bca1c09e1d29d2f33a6eb44bb2e.mp3*~data=user_id=0,application_id=42~hmac=a8996943c9044e6ef157aa47e1dbcd098ab4996f11931da2573f0dfcca62714c",
+   "deezerUrl": "https://www.deezer.com/track/796639652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4b71c20c87576ec21f64aaef729f2c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukdancehall",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Waiting Line",
+   "artist": "Jaz Karis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/2/0/2225681924b74bbd522683982686f413.mp3?hdnea=exp=1787252126~acl=/api/1/1/2/2/2/0/2225681924b74bbd522683982686f413.mp3*~data=user_id=0,application_id=42~hmac=b5742e2c505cb2a50f3744c321a5419a44fb19df701fc59b8f09a6871111a675",
+   "deezerUrl": "https://www.deezer.com/track/1783749967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3587c110052588bfdeeba27f680e2dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukcontemporaryrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "SIDE OF YOU",
+   "artist": "Jaz Karis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/8/0/608d8e06c693837b703fbe4011a4901f.mp3?hdnea=exp=1787252126~acl=/api/1/1/6/0/8/0/608d8e06c693837b703fbe4011a4901f.mp3*~data=user_id=0,application_id=42~hmac=ea42ffd396f49c2bdd5dce4128bfdbb3da94782a0d6000cb950f5b67bf5f9ff4",
+   "deezerUrl": "https://www.deezer.com/track/1880712077",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c242e8732345e52972ba2520e9af99bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukcontemporaryrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Notes / Prima Donna",
+   "artist": "Janet Devenish",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/4/0/c343ae5c0f32be387efa99e13493ce36.mp3?hdnea=exp=1787252127~acl=/api/1/1/c/3/4/0/c343ae5c0f32be387efa99e13493ce36.mp3*~data=user_id=0,application_id=42~hmac=69ec76c87f35fa62062dc90ef3cd8b1d0f8b3fa311038bafc871410f63d39f0b",
+   "deezerUrl": "https://www.deezer.com/track/3582507941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00c4d216ed13fd40516c2ad3c11f9dbb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westend",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Phantom of the Opera",
+   "artist": "Emmy Rossum",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/2/0/072f63144fe2b1aee0c381b6372ae1e4.mp3?hdnea=exp=1787252127~acl=/api/1/1/0/7/2/0/072f63144fe2b1aee0c381b6372ae1e4.mp3*~data=user_id=0,application_id=42~hmac=a5b9fd4c367d05a44d124971fc773122ec1e60d65f7c158913ba6acab64c5ae6",
+   "deezerUrl": "https://www.deezer.com/track/3582495171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36386152f65d71ae9b7c5949e8b0855a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westend",
+   "why": "exemplar"
+  },
+  {
+   "title": "Selecta (Extended)",
+   "artist": "Danny Byrd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/7/0/1072e15ef98a1debb38df81e376f7d0d.mp3?hdnea=exp=1787252129~acl=/api/1/1/1/0/7/0/1072e15ef98a1debb38df81e376f7d0d.mp3*~data=user_id=0,application_id=42~hmac=8e0c2135468b0af64af038f9d4f7a4c26efd259dd34fd7bd0ba021b732bb4cda",
+   "deezerUrl": "https://www.deezer.com/track/1533340212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f943dfd168b532b342fff14fe48465f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grime",
+   "why": "exemplar"
+  },
+  {
+   "title": "RAW!",
+   "artist": "Watch The Ride",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/a/0/eca87ee4b65d9ce137c85ed14226d7b9.mp3?hdnea=exp=1787252129~acl=/api/1/1/e/c/a/0/eca87ee4b65d9ce137c85ed14226d7b9.mp3*~data=user_id=0,application_id=42~hmac=e90eae46d11afb300751b050eec0b8079eb4cb979fa7f459dcbd6b5a47cfc5b2",
+   "deezerUrl": "https://www.deezer.com/track/2811177022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f80ce0ef4dbd30d9c0d59a5597928953/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grime",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "johannesburg",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "HEAVY IS THE CROWN",
+   "artist": "The Big Hash",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/0/0/270c083c6278d5240e64b234415d86ef.mp3?hdnea=exp=1787252348~acl=/api/1/1/2/7/0/0/270c083c6278d5240e64b234415d86ef.mp3*~data=user_id=0,application_id=42~hmac=4001a63dc76da088c36bb23bd270a9472ab6333f8792d8ed3cfb0c78ee366110",
+   "deezerUrl": "https://www.deezer.com/track/1548019562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1f4f414cf2b057bd7aa724f89904648/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Upside Down",
+   "artist": "Batundi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/7/0/7f7beaa891b80455532d9801e3a01a2d.mp3?hdnea=exp=1787252348~acl=/api/1/1/7/f/7/0/7f7beaa891b80455532d9801e3a01a2d.mp3*~data=user_id=0,application_id=42~hmac=a48d7ce2d3b0f6de1ddd39bd7c9469f6970108d876fa381fb1d82f9bf7be80c0",
+   "deezerUrl": "https://www.deezer.com/track/3920717951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/692fdb7a45fbfe37072011966d85e597/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Amnesia",
+   "artist": "The Big Hash",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/2/0/8526037a0ce3d95c990306fff3cdedcc.mp3?hdnea=exp=1787252348~acl=/api/1/1/8/5/2/0/8526037a0ce3d95c990306fff3cdedcc.mp3*~data=user_id=0,application_id=42~hmac=66c68ef1a0948609726a5d028ca9dd210a59581f268920cc2a90693cd9335fc9",
+   "deezerUrl": "https://www.deezer.com/track/1482318682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78def47de7473201230407c03fed640b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hleka nabo",
+   "artist": "Ntokzin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/b/0/62ba200710c25ab5d1d579903c60aabc.mp3?hdnea=exp=1787252349~acl=/api/1/1/6/2/b/0/62ba200710c25ab5d1d579903c60aabc.mp3*~data=user_id=0,application_id=42~hmac=cc96a241171f74a5ed90dd31affe8c8f089281c00803751876447ad7dda3be33",
+   "deezerUrl": "https://www.deezer.com/track/2688403852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c4b046b9490660abe65ddf0f54c811e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "amapiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Steven Seagal",
+   "artist": "Ntokzin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/0/0/d30cb98faa09d8275c34ee9f994dcbea.mp3?hdnea=exp=1787252349~acl=/api/1/1/d/3/0/0/d30cb98faa09d8275c34ee9f994dcbea.mp3*~data=user_id=0,application_id=42~hmac=97b0e7084ad56e94e0cffaf93a688da638e9283682833f7c7be2828703deb36d",
+   "deezerUrl": "https://www.deezer.com/track/1337008622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1204faf624e14c89c22e094091d9393/250x250-000000-80-0-0.jpg",
+   "genreSlug": "amapiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Izolo",
+   "artist": "JAZZWRLD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/6/0/4161c7505e5df820d843d5be2c65dacb.mp3?hdnea=exp=1787252349~acl=/api/1/1/4/1/6/0/4161c7505e5df820d843d5be2c65dacb.mp3*~data=user_id=0,application_id=42~hmac=54bbaabc31bd8ed6862a77c727631128f58d03f456ff384464ba752ae3176977",
+   "deezerUrl": "https://www.deezer.com/track/3038328661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9df41cb22927ff253d828e799ff3087/250x250-000000-80-0-0.jpg",
+   "genreSlug": "amapiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Truth Is",
+   "artist": "Joda Kgosi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/a/0/37a8649e6dde013370d19bd59f51c8ab.mp3?hdnea=exp=1787252350~acl=/api/1/1/3/7/a/0/37a8649e6dde013370d19bd59f51c8ab.mp3*~data=user_id=0,application_id=42~hmac=b1f8d867d4d15ca6adaf41995b493bfc548cb35df66d08f1aa16c4beea3b4eb0",
+   "deezerUrl": "https://www.deezer.com/track/3118407901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0e0f064564cd59726d2119be1144716/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lunatic",
+   "artist": "Joda Kgosi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/a/0/0aa7f3f1445a8da1d6ecf10985fb8463.mp3?hdnea=exp=1787252350~acl=/api/1/1/0/a/a/0/0aa7f3f1445a8da1d6ecf10985fb8463.mp3*~data=user_id=0,application_id=42~hmac=e71b7a38072d951a50cc1d72283d7a3c4fa275bc62dd8412f01255a2ca3c89e1",
+   "deezerUrl": "https://www.deezer.com/track/3118407661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb6c977caafc821a804f5fb707c271f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yeeba",
+   "artist": "Shy Ink",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa0055db99393673a3bec80efba3b8e2.mp3?hdnea=exp=1787252351~acl=/api/1/1/f/a/0/0/fa0055db99393673a3bec80efba3b8e2.mp3*~data=user_id=0,application_id=42~hmac=2467d8471a28fc74753ff6bc507646154964c17a329f1594616a8e23babe6d1b",
+   "deezerUrl": "https://www.deezer.com/track/2354367795",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58d15003cfbedd17b0a8840d718e250d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanrb",
+   "why": "related"
+  },
+  {
+   "title": "Spacious Choir",
+   "artist": "Tea White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/a/0/01a3f3e3e674d8a202c331134e668f7e.mp3?hdnea=exp=1787252352~acl=/api/1/1/0/1/a/0/01a3f3e3e674d8a202c331134e668f7e.mp3*~data=user_id=0,application_id=42~hmac=0ce82bbf55cbe01b5501dab810b4ed3990a83916d435fb13c3070c0f60c3d76a",
+   "deezerUrl": "https://www.deezer.com/track/3474648511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b89da3f5e4e67de21bc988f6702438a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricandeephouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Amiri Orchids",
+   "artist": "Tea White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/b/0/aab90fa74e4e484d74e4907bc95f5f3e.mp3?hdnea=exp=1787252352~acl=/api/1/1/a/a/b/0/aab90fa74e4e484d74e4907bc95f5f3e.mp3*~data=user_id=0,application_id=42~hmac=3fb992bbf8f7da40cd865fef95fe9410b7215982e6911722bd0eff3e575cdabd",
+   "deezerUrl": "https://www.deezer.com/track/3896796851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d64582568871aaa795b44fd967af3f81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricandeephouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Umuhle",
+   "artist": "Mthunzi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/c/0/30c8423b45c7cdbe62c234edd9b0b880.mp3?hdnea=exp=1787252352~acl=/api/1/1/3/0/c/0/30c8423b45c7cdbe62c234edd9b0b880.mp3*~data=user_id=0,application_id=42~hmac=837ca0d538eb9366c09eb3c016a44c2ae9aeb65f9530398497de17a18b688ec1",
+   "deezerUrl": "https://www.deezer.com/track/4045442841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e16cbe77e4788f8f40cae0dd7500a570/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricandeephouse",
+   "why": "related"
+  },
+  {
+   "title": "Uthando",
+   "artist": "House Victimz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/e/0/f2e938e364deeac6200f2ef1e5a0fea8.mp3?hdnea=exp=1787252353~acl=/api/1/1/f/2/e/0/f2e938e364deeac6200f2ef1e5a0fea8.mp3*~data=user_id=0,application_id=42~hmac=bc21021d03681a4b4e6ef2c18b4fc3ef25cc39a6afcf6538a34f6f575df444f9",
+   "deezerUrl": "https://www.deezer.com/track/79896884",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2644f6814e5f672668cf7faa0cf28b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "STOMP",
+   "artist": "King Deetoy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/f/0/a4fcfb6924e00d2fe7d4b2793525e1a1.mp3?hdnea=exp=1787252353~acl=/api/1/1/a/4/f/0/a4fcfb6924e00d2fe7d4b2793525e1a1.mp3*~data=user_id=0,application_id=42~hmac=0d84253b5e7893efb726e65008b1abccb3d27bc9acf28f5261ed0988ffb443f6",
+   "deezerUrl": "https://www.deezer.com/track/2019181217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcd8a91a69962f2557f1a285b4c1f0ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "New South Africa Entsha",
+   "artist": "Okmalumkoolkat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/2/0/302ecbb611f172b578905ed065c864b7.mp3?hdnea=exp=1787252354~acl=/api/1/1/3/0/2/0/302ecbb611f172b578905ed065c864b7.mp3*~data=user_id=0,application_id=42~hmac=f76614838e5a6231d2ac0b0a3a1ea6ff76dbe600521e78ce941a9ef32a0470a3",
+   "deezerUrl": "https://www.deezer.com/track/1573936502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97db83d6eb6b16b4c748527e12829895/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lokshin Gqom Wave",
+   "artist": "Okmalumkoolkat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/a/0/c8a45aa4bc7e41c6821075557de52fe0.mp3?hdnea=exp=1787252354~acl=/api/1/1/c/8/a/0/c8a45aa4bc7e41c6821075557de52fe0.mp3*~data=user_id=0,application_id=42~hmac=02379d48c664a0261ee83c766c8d4381aeec55dc95d0f2b0da6b770f04c53b3e",
+   "deezerUrl": "https://www.deezer.com/track/1573936522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97db83d6eb6b16b4c748527e12829895/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Busa",
+   "artist": "Euphonik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/b/0/00b8b055a0d9ecb83f4a83bfb02e0df4.mp3?hdnea=exp=1787252355~acl=/api/1/1/0/0/b/0/00b8b055a0d9ecb83f4a83bfb02e0df4.mp3*~data=user_id=0,application_id=42~hmac=fc4ba25a1558cfb8e7a1a17a34a3cd8375cc30810b7beffa22cfd661b1d8aeea",
+   "deezerUrl": "https://www.deezer.com/track/113988422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5986b076089fe7f31f026ee66fa41762/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpopdance",
+   "why": "exemplar"
+  },
+  {
+   "title": "It's a Fine Day",
+   "artist": "Euphonik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/5/0/e358b23d5602bc7e011e77a2f47d012e.mp3?hdnea=exp=1787252355~acl=/api/1/1/e/3/5/0/e358b23d5602bc7e011e77a2f47d012e.mp3*~data=user_id=0,application_id=42~hmac=dfe687d62cba413874dbfae0e0a22f04270d634dddf52184f7da807f8bd580a8",
+   "deezerUrl": "https://www.deezer.com/track/131111062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7edbea18c793c8a549c893a6e5b3ebb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpopdance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bare Minimum",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/8/0/cc8cf33fd830acf92fbf53ab36939d7e.mp3?hdnea=exp=1787252357~acl=/api/1/1/c/c/8/0/cc8cf33fd830acf92fbf53ab36939d7e.mp3*~data=user_id=0,application_id=42~hmac=71276d09a39d3eef7c9d06d686516619b9a004cfc9f859daa332080d1700f4de",
+   "deezerUrl": "https://www.deezer.com/track/3480259521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Too Good to Fail",
+   "artist": "Shekhinah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/e/0/7def32789b4119279b4b311467856913.mp3?hdnea=exp=1787252357~acl=/api/1/1/7/d/e/0/7def32789b4119279b4b311467856913.mp3*~data=user_id=0,application_id=42~hmac=4ebdf59fc4a26c6d88e929e316512afb211e1530e474571363bd8c5cb911bba8",
+   "deezerUrl": "https://www.deezer.com/track/3480259601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c01152b1835fbe819bb1f1dfc3bfab1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  }
+ ]
+}

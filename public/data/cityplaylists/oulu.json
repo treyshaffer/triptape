@@ -1,0 +1,186 @@
+{
+ "citySlug": "oulu",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Palkkasoturi",
+   "artist": "Hector",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/e/0/47e7ef8f59088d3eb960dce36183bee8.mp3?hdnea=exp=1787253063~acl=/api/1/1/4/7/e/0/47e7ef8f59088d3eb960dce36183bee8.mp3*~data=user_id=0,application_id=42~hmac=9376e56e826e5418c1197d7ea8418ae50a5b5d64853b70d9d458b4a6b1a5c30e",
+   "deezerUrl": "https://www.deezer.com/track/4115787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c95a3af7fa035abb965f1901cfd03b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "related"
+  },
+  {
+   "title": "Alligator",
+   "artist": "Hector",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/f/0/b8fa6f2fbb82db7b09b9ab7c227e6489.mp3?hdnea=exp=1787253063~acl=/api/1/1/b/8/f/0/b8fa6f2fbb82db7b09b9ab7c227e6489.mp3*~data=user_id=0,application_id=42~hmac=863e8e8fc941b92d7ba485de5e3e0392514769c90c9d3ea5e23d88090352415d",
+   "deezerUrl": "https://www.deezer.com/track/73203120",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5486d7c3a1077542d67d43987309aba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "related"
+  },
+  {
+   "title": "Moottoritie on kuuma",
+   "artist": "Pelle Miljoona Oy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/b/0/56b11882119257b5afbac134a49f6c3b.mp3?hdnea=exp=1787253063~acl=/api/1/1/5/6/b/0/56b11882119257b5afbac134a49f6c3b.mp3*~data=user_id=0,application_id=42~hmac=d510a658f8d3e3a30766d52a220d33e441c6d2ff66532616713cc7bb895f248b",
+   "deezerUrl": "https://www.deezer.com/track/104958360",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87ee3ea2fbd07bdccfa5a214162c745a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "related"
+  },
+  {
+   "title": "Midwest Indigo (Live in Mexico City)",
+   "artist": "Twenty One Pilots",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/b/0/0cbed96c270f206c37dbaf8965b63639.mp3?hdnea=exp=1787253064~acl=/api/1/1/0/c/b/0/0cbed96c270f206c37dbaf8965b63639.mp3*~data=user_id=0,application_id=42~hmac=5e4da99c76ee27f283b1a491a2f21ddec38f0f997ef37b040e57c3f160317829",
+   "deezerUrl": "https://www.deezer.com/track/4209881462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c2ef82faa2e3c96b22dafc9cf83b477/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Les cowboys et les indiens",
+   "artist": "Ludwig Von 88",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/b/0/1ebd1664422ac3e60db56e5dc2719a67.mp3?hdnea=exp=1787253064~acl=/api/1/1/1/e/b/0/1ebd1664422ac3e60db56e5dc2719a67.mp3*~data=user_id=0,application_id=42~hmac=590059b2c9a5937a142ff1fec44f2a59f0efe59ec1dacf935bbf3a0cbc5755c3",
+   "deezerUrl": "https://www.deezer.com/track/2105821237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4926fd346b91b20db1623b70794aa7d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Fam oula dé (Bébé indiana)",
+   "artist": "Bourbon Cuivre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/c/0/f7cbb0565aae827d6910ccd15e054d8e.mp3?hdnea=exp=1787253064~acl=/api/1/1/f/7/c/0/f7cbb0565aae827d6910ccd15e054d8e.mp3*~data=user_id=0,application_id=42~hmac=42f2be6dbb97982db6ed74b291bc0a120f72cd9d8b86cbf882afeb3eb75d92a3",
+   "deezerUrl": "https://www.deezer.com/track/731565652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/822b197271bd4c109de6eb2a68a1ad54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "PULSO INDIGO (Slowed)",
+   "artist": "DJ DYLANFK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/8/0/4984d527629dd9d51455e497916b107a.mp3?hdnea=exp=1787253064~acl=/api/1/1/4/9/8/0/4984d527629dd9d51455e497916b107a.mp3*~data=user_id=0,application_id=42~hmac=c6bf4505060f347f0a6cc5cbf3b6a5f96716fdabe1a2a4cdb9ed888ac926e60f",
+   "deezerUrl": "https://www.deezer.com/track/3546288511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77cd8228fdf4dfef381d53095cc15a7c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "lull",
+   "artist": "Holy Wave",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/9/0/ff99d265c3686ff4c8882de80f6e40a3.mp3?hdnea=exp=1787253064~acl=/api/1/1/f/f/9/0/ff99d265c3686ff4c8882de80f6e40a3.mp3*~data=user_id=0,application_id=42~hmac=a81a85407644877596ea365ef74fb4550ebcff67576c2bef02d16c5ea3fe32bc",
+   "deezerUrl": "https://www.deezer.com/track/3926221971",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39f24cf2cb0e57b6e01789f83df43059/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigenous Inquisition",
+   "artist": "Soulfly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/c/0/18c536dd633cda144ec83cb13b1a7e12.mp3?hdnea=exp=1787253064~acl=/api/1/1/1/8/c/0/18c536dd633cda144ec83cb13b1a7e12.mp3*~data=user_id=0,application_id=42~hmac=4b41709f0f91f5bd07e31d34ffe2f1f898db1492b41fca04cbdbeb10ae7856f2",
+   "deezerUrl": "https://www.deezer.com/track/3475826011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5b8ea7976c3402a8c78bd7969abfc42/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Wings (With Sample, Individual)",
+   "artist": "Soulfly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/e/0/ade07bca9c47e9846936439d3dbbd426.mp3?hdnea=exp=1787253064~acl=/api/1/1/a/d/e/0/ade07bca9c47e9846936439d3dbbd426.mp3*~data=user_id=0,application_id=42~hmac=45a6a61596d87d0e5c46d23ef008f03a6606c6eed3ac322cadbc25be603337cd",
+   "deezerUrl": "https://www.deezer.com/track/2711554",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50a92eb92862725f1a6b3f0ec329753c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo",
+   "artist": "Outliers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/5/0/565b0ad53eac845864f5f20691641017.mp3?hdnea=exp=1787253064~acl=/api/1/1/5/6/5/0/565b0ad53eac845864f5f20691641017.mp3*~data=user_id=0,application_id=42~hmac=6d9983d61e3668b9e3a014bce345d347a2e77d8d0720a544317680f917c07901",
+   "deezerUrl": "https://www.deezer.com/track/2505844161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5346669e8661c4b391744012ddf40d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Ooh La La",
+   "artist": "Goldfrapp",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/5/0/2554d4af4c3907927dfe46c01979d60a.mp3?hdnea=exp=1787253064~acl=/api/1/1/2/5/5/0/2554d4af4c3907927dfe46c01979d60a.mp3*~data=user_id=0,application_id=42~hmac=e0e3e5750d043748b2366dc2862c593944c4908f8f1d56da29ef6cef3b9284b3",
+   "deezerUrl": "https://www.deezer.com/track/1014440232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5ec4da52f3ccd27093f609c2341b937/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ouluindie",
+   "why": "search"
+  },
+  {
+   "title": "Medalje",
+   "artist": "Kuku$",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/3/0/b33aaf7904a6635bf829ff09fc199227.mp3?hdnea=exp=1787253064~acl=/api/1/1/b/3/3/0/b33aaf7904a6635bf829ff09fc199227.mp3*~data=user_id=0,application_id=42~hmac=6764fb98af4be3b08d9c33e1f6b55622445d32b5b8a8134130fafca4fc40947e",
+   "deezerUrl": "https://www.deezer.com/track/583793592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a3a726a6577158ddb520d1f1296dc3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Nocive",
+   "artist": "Booska-P",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/c/0/7ac6d4a41a9c5f364272ec2d10cbd71c.mp3?hdnea=exp=1787253064~acl=/api/1/1/7/a/c/0/7ac6d4a41a9c5f364272ec2d10cbd71c.mp3*~data=user_id=0,application_id=42~hmac=0c0e9955e1b44af5bd9e4b5d9f737f752daeefecb1c8a618f94af8cfac475ce4",
+   "deezerUrl": "https://www.deezer.com/track/3758851342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/463049172ebc6d563127feb8eff760ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Menak Wla Meni",
+   "artist": "Inéz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/8/0/218ede4c7d72faa16707f0678d11598d.mp3?hdnea=exp=1787253064~acl=/api/1/1/2/1/8/0/218ede4c7d72faa16707f0678d11598d.mp3*~data=user_id=0,application_id=42~hmac=2a9190b9b197b9378913db43660d4c9fe072709947541f464508ee7b8e854a19",
+   "deezerUrl": "https://www.deezer.com/track/715174442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1ab02669069dfd2ecf5a8cb3ffd16dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Lule bore",
+   "artist": "Noizy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/0/0/5e0f209f771004bbd30d3530104b05b7.mp3?hdnea=exp=1787253064~acl=/api/1/1/5/e/0/0/5e0f209f771004bbd30d3530104b05b7.mp3*~data=user_id=0,application_id=42~hmac=64cc5dee7c5cb7f8d6694e427b802b29798cd589529681db2c2c4bc020739e77",
+   "deezerUrl": "https://www.deezer.com/track/3354911411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eab4fddf509a24eb35d705c8afee74c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "metal hero",
+   "artist": "Lulu Van Trapp",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/5/0/2a59ec392c82964f81c2e962164539e7.mp3?hdnea=exp=1787253064~acl=/api/1/1/2/a/5/0/2a59ec392c82964f81c2e962164539e7.mp3*~data=user_id=0,application_id=42~hmac=5e01c3a32abbca36dfa8a65378a990ff2b1c0b6aa888abe649fdb264a187d002",
+   "deezerUrl": "https://www.deezer.com/track/2678773432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39c861d23d1afc5cacc7a6a51b4505d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Seu mal / Moon da lua / Metal leve",
+   "artist": "Lulu Santos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/6/0/8f61b8e1b7dc8de7b042edaa03a65d35.mp3?hdnea=exp=1787253064~acl=/api/1/1/8/f/6/0/8f61b8e1b7dc8de7b042edaa03a65d35.mp3*~data=user_id=0,application_id=42~hmac=3b5fef6657e2eeeb668ab1728b615dff780cf356cabbcaa967c09fbf40a3cdff",
+   "deezerUrl": "https://www.deezer.com/track/4084885",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a38f95da748c4a921acdf9a99a264e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Lullaby (Death All Over)",
+   "artist": "Avatar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/7/0/a571d04c95ac0573526b0077f5012e65.mp3?hdnea=exp=1787253064~acl=/api/1/1/a/5/7/0/a571d04c95ac0573526b0077f5012e65.mp3*~data=user_id=0,application_id=42~hmac=c6fe9dddeb781824dbf486e15e2d32b9829c605f81cf72d96de7197838e06579",
+   "deezerUrl": "https://www.deezer.com/track/355121141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c7a07da34f2198b0e4e9fdcd4085f7d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  },
+  {
+   "title": "Oculus Mundi",
+   "artist": "MINDS METAL BAND",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/e/0/67edb3a43ab0740efa64e1460809f681.mp3?hdnea=exp=1787253064~acl=/api/1/1/6/7/e/0/67edb3a43ab0740efa64e1460809f681.mp3*~data=user_id=0,application_id=42~hmac=075d7bcc65a4f0eeaf7d7569eef0900a333a0de4dd931346f9e34bb8937cac0f",
+   "deezerUrl": "https://www.deezer.com/track/3592783422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/513a88870eebebafd241a9ba9d3985ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oulumetal",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "odisha",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Odio",
+   "artist": "Piperrak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/0/0/4205208a739301ba7e2f10b244ff4150.mp3?hdnea=exp=1787253048~acl=/api/1/1/4/2/0/0/4205208a739301ba7e2f10b244ff4150.mp3*~data=user_id=0,application_id=42~hmac=79b19df84e9f4d14492000ba488bc66ab436bd3f8f7094f0c9c60564e9761fec",
+   "deezerUrl": "https://www.deezer.com/track/3287387691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9ea17b74ed7ae7c2ece47eb3c6e95d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Estate (From the Netflix Original Series \"Summertime\")",
+   "artist": "Giorgio Poi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/1/0/7615f53f4c06d33b2185dff88564fa85.mp3?hdnea=exp=1787253048~acl=/api/1/1/7/6/1/0/7615f53f4c06d33b2185dff88564fa85.mp3*~data=user_id=0,application_id=42~hmac=05afd7c98330526b12261d0c90d5e58c854e5c7529c0f638ba80093b1fa255d5",
+   "deezerUrl": "https://www.deezer.com/track/1013511502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42410079e870db16a8b1b94e8c2203c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Nois Tira Onda",
+   "artist": "POCAH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/4/0/fb4502f70b2fe018c5f1cd6cd7e9c60a.mp3?hdnea=exp=1787253048~acl=/api/1/1/f/b/4/0/fb4502f70b2fe018c5f1cd6cd7e9c60a.mp3*~data=user_id=0,application_id=42~hmac=10d36963b912b1da379a764b388cedb93bb825ca4d31671438f9c7d48f517e58",
+   "deezerUrl": "https://www.deezer.com/track/517534822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d1c0437ca1788fd01a41af8eb1537c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Reflections Of A Poem",
+   "artist": "Karuan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/e/0/36ecee4b79f035e1a9cacad0b258e734.mp3?hdnea=exp=1787253048~acl=/api/1/1/3/6/e/0/36ecee4b79f035e1a9cacad0b258e734.mp3*~data=user_id=0,application_id=42~hmac=b3558fcc91a92558977190c615ef68e828943a06c9472ae8eef1df7c40a5ca8a",
+   "deezerUrl": "https://www.deezer.com/track/1754160487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a27694e26ade2222907f207c23c3b1e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Muito Ódio, Pouco Papo",
+   "artist": "Pivete",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/9/0/7b9c690789e95bd600eb4cba101e05d3.mp3?hdnea=exp=1787253048~acl=/api/1/1/7/b/9/0/7b9c690789e95bd600eb4cba101e05d3.mp3*~data=user_id=0,application_id=42~hmac=ea1ab1f5ebe4e3cb8096474263e2688511d2bdfba04c3583af4f5e268bf57462",
+   "deezerUrl": "https://www.deezer.com/track/3445485931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d93a7f7a48932632b357263a48337998/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Poesia Acústica #4 - Todo Mundo Odeia Acústico",
+   "artist": "Bob do Contra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/4/0/5248d76171cfdb9c23826926c9229010.mp3?hdnea=exp=1787253048~acl=/api/1/1/5/2/4/0/5248d76171cfdb9c23826926c9229010.mp3*~data=user_id=0,application_id=42~hmac=6a149b701d5720bfe34fe1e1677ef8c6c3e8c13aa679b04f880b2744a9a8caea",
+   "deezerUrl": "https://www.deezer.com/track/2794684592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36b50912f390eba6c335358b4387745a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Odin & Holzköpfe",
+   "artist": "Pöbel MC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/3/0/b6321070295da243def57c4de1c9b071.mp3?hdnea=exp=1787253048~acl=/api/1/1/b/6/3/0/b6321070295da243def57c4de1c9b071.mp3*~data=user_id=0,application_id=42~hmac=7e4fe2e427e9506584d262b126775a04bdad5a1aa12c0452b0809d21075fb11a",
+   "deezerUrl": "https://www.deezer.com/track/478167872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8f40eef0746cf92d2416b92642faae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Pode Me Machucar",
+   "artist": "Mano Dembele",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/c/0/16cbad7774aa8af7fd3ebae1e9a076ed.mp3?hdnea=exp=1787253048~acl=/api/1/1/1/6/c/0/16cbad7774aa8af7fd3ebae1e9a076ed.mp3*~data=user_id=0,application_id=42~hmac=bcc9da077e5778e60e18526560705256afa7e849a217f3bac16b48a8096efa1e",
+   "deezerUrl": "https://www.deezer.com/track/1957501967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cc4880cd2f1bbb1541f8393919d104d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "ELETROFUNK ÓDIO D POBREZA EP FAIXA 001",
+   "artist": "ERICK7XI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/3/0/0933c04c8a45ed33c097c141937e6e76.mp3?hdnea=exp=1787253048~acl=/api/1/1/0/9/3/0/0933c04c8a45ed33c097c141937e6e76.mp3*~data=user_id=0,application_id=42~hmac=64baf1c819eca7bf0759e2030775d578dac061293ad2f7dd7a40ebf26294425f",
+   "deezerUrl": "https://www.deezer.com/track/4185486762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/939f7a408a8e021bd6fc6fe2d45d62ee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Poemas de Ódio 3",
+   "artist": "Esparro Sonoro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/4/0/ed4bb334a87b3685daaf4555c76d7fa2.mp3?hdnea=exp=1787253048~acl=/api/1/1/e/d/4/0/ed4bb334a87b3685daaf4555c76d7fa2.mp3*~data=user_id=0,application_id=42~hmac=e8932d345ead6ab2148300f69238a3bbcdf1e2c7c3304436fcbf9c4a795c0276",
+   "deezerUrl": "https://www.deezer.com/track/3954483041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60e94bf3d61e5bc300207a589b53370f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiapop",
+   "why": "search"
+  },
+  {
+   "title": "Durgati Nasini (Odia Bhajan)",
+   "artist": "Pramod Acharya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/e/0/7fef68154b63c76184c644c8658505d5.mp3?hdnea=exp=1787253049~acl=/api/1/1/7/f/e/0/7fef68154b63c76184c644c8658505d5.mp3*~data=user_id=0,application_id=42~hmac=7a39683a988e08e2e42626b6caa54d64dddf75cb04929b26fbd1937811817f78",
+   "deezerUrl": "https://www.deezer.com/track/2678036682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe1b1811752764f3960a1386a0421660/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Araji (Odia Bhajan)",
+   "artist": "Pankaj Jal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/3/0/d530037e1f1c310b13fca9d66e920cd5.mp3?hdnea=exp=1787253049~acl=/api/1/1/d/5/3/0/d530037e1f1c310b13fca9d66e920cd5.mp3*~data=user_id=0,application_id=42~hmac=892729b03da05311368a8a402cddacfd7168635d3065c0c0a7e3d71690301f1a",
+   "deezerUrl": "https://www.deezer.com/track/2748685601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8922933f97e05bd8d94b9e63622fadce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Odia Bhajan He Jagannath",
+   "artist": "Laxman Kumar Patra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/9/0/569d82a80399fddd68450d889a170640.mp3?hdnea=exp=1787253049~acl=/api/1/1/5/6/9/0/569d82a80399fddd68450d889a170640.mp3*~data=user_id=0,application_id=42~hmac=8cde10401b377fa8414400bdfe26f57bd8a7f55268ef95aba23b814a31309fea",
+   "deezerUrl": "https://www.deezer.com/track/4201266932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3eba207a72562df96abfeae0d622197d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Nata Mandapare (Odia Bhajan)",
+   "artist": "Swarnalata",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/7/0/3777ca631128521e51064b92073e2bfe.mp3?hdnea=exp=1787253049~acl=/api/1/1/3/7/7/0/3777ca631128521e51064b92073e2bfe.mp3*~data=user_id=0,application_id=42~hmac=46b57170f211b540c8aad40ed86cb94199c1e55adf882185e75a609e72206b57",
+   "deezerUrl": "https://www.deezer.com/track/2413622735",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9c0303a8fb2cd0a9abe3501d2d06033/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Jhumuru Jhain (Odia Bhajan)",
+   "artist": "Banaja Mishra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/f/0/34f2b2db5d780208c60fd755c7834c07.mp3?hdnea=exp=1787253049~acl=/api/1/1/3/4/f/0/34f2b2db5d780208c60fd755c7834c07.mp3*~data=user_id=0,application_id=42~hmac=946a5806e065d7a2c95bfd46290e93d46aee89dfc614b312ceea6fd62b245c72",
+   "deezerUrl": "https://www.deezer.com/track/2440410235",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69d0cc953887ae268fef2e4362689ec8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Madhurastakam (Odia Bhajan)",
+   "artist": "Gunanidhi Mishra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/f/0/81f67f1a1896f6c44cba1dc34ed54750.mp3?hdnea=exp=1787253049~acl=/api/1/1/8/1/f/0/81f67f1a1896f6c44cba1dc34ed54750.mp3*~data=user_id=0,application_id=42~hmac=07b132f9c282723901f522a7e15ca83a2c7fb80cfd9ac998f201d4666d0028c0",
+   "deezerUrl": "https://www.deezer.com/track/2425468845",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d55013a6f2969045a54a4e7ad5906674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Sri Baladebastakam (Odia Bhajan)",
+   "artist": "Bibekananda Dwibedi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/2/0/1429470532c08bdc7e7a311f73076d42.mp3?hdnea=exp=1787253049~acl=/api/1/1/1/4/2/0/1429470532c08bdc7e7a311f73076d42.mp3*~data=user_id=0,application_id=42~hmac=4908b9e162244782ebcd6184e152627173e4703413351c97243e90b6e0b76f16",
+   "deezerUrl": "https://www.deezer.com/track/2425493435",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e718bdde7a11d1cc71c8e114c661ea3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Reggae Addict's Connection (30 ans)",
+   "artist": "Sinsemilia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/2/0/602e279fff738808d8a15d24f71b5636.mp3?hdnea=exp=1787253049~acl=/api/1/1/6/0/2/0/602e279fff738808d8a15d24f71b5636.mp3*~data=user_id=0,application_id=42~hmac=1592f9277884ff0242948edbd9abfa131c9bf5566352d2876ca8028446745263",
+   "deezerUrl": "https://www.deezer.com/track/1659594722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a256d07db18ea79cf623ddc76892fd5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "ଚୌ–ବା–ହା… Odia Jagannath Bhajan",
+   "artist": "Manmohan Panda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/1/0/5011f9fe378b68f81b22180a6da5264f.mp3?hdnea=exp=1787253049~acl=/api/1/1/5/0/1/0/5011f9fe378b68f81b22180a6da5264f.mp3*~data=user_id=0,application_id=42~hmac=4ceabf007e4c54d2c50c7f09a33d3e47f7b1dadad980f0ac7d45b81f1cf9d675",
+   "deezerUrl": "https://www.deezer.com/track/3861800801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b28e1d9679094a286b6258c94e5e47a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  },
+  {
+   "title": "Kahnure Pheriaa Odia Bhajan",
+   "artist": "Ramakant Dash",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/2/0/b52e3e20df2d2d722b664af6a8dad453.mp3?hdnea=exp=1787253049~acl=/api/1/1/b/5/2/0/b52e3e20df2d2d722b664af6a8dad453.mp3*~data=user_id=0,application_id=42~hmac=3c1e2e53eba1df02734f8389d9e50dafa93b03c45d35e2474c9ffc682cc41c62",
+   "deezerUrl": "https://www.deezer.com/track/543630972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4629b10796de14bd63d30d16a8b850c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "odiabhajan",
+   "why": "search"
+  }
+ ]
+}

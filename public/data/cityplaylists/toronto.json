@@ -1,0 +1,186 @@
+{
+ "citySlug": "toronto",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "LEZ GO!",
+   "artist": "G Flip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/1/0/9a125e83f1ef86a2fd65956b68139ba9.mp3?hdnea=exp=1787252200~acl=/api/1/1/9/a/1/0/9a125e83f1ef86a2fd65956b68139ba9.mp3*~data=user_id=0,application_id=42~hmac=9741ae17023b8dab3d538d9fc5f8c79d26b38c81737135594029eff10af2a3c8",
+   "deezerUrl": "https://www.deezer.com/track/3835733211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4370a15353a8d5c9bd2d0118c7b1b3a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sorry For Your Loss",
+   "artist": "The Beaches",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/2/0/b02772ba2ee1a432c84d008085650c22.mp3?hdnea=exp=1787252200~acl=/api/1/1/b/0/2/0/b02772ba2ee1a432c84d008085650c22.mp3*~data=user_id=0,application_id=42~hmac=3bf3d2402bb6a44765d3352edd123e457d218b0eb08b1e1b4c6c68328b2df635",
+   "deezerUrl": "https://www.deezer.com/track/3321755191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/434c9e7d91db4f696468ab8ca5d7517a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jocelyn",
+   "artist": "The Beaches",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/6/0/7168d7a34ddb4090cf819a48f9ed4faa.mp3?hdnea=exp=1787252200~acl=/api/1/1/7/1/6/0/7168d7a34ddb4090cf819a48f9ed4faa.mp3*~data=user_id=0,application_id=42~hmac=55a07d585d6f36d38f1b7d49726983331047fa682f858280657bf07f0a135a41",
+   "deezerUrl": "https://www.deezer.com/track/2955146881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cdccfeca30003e3321ca516d5b19d43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Good Ol' Days",
+   "artist": "Hayley Williams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/e/0/2cea1aa01474be5f4ef107fa4fb606a7.mp3?hdnea=exp=1787252200~acl=/api/1/1/2/c/e/0/2cea1aa01474be5f4ef107fa4fb606a7.mp3*~data=user_id=0,application_id=42~hmac=aa76cad3201fcfdff4627e5dc05fc2cd42123d149c8acd81d692fa842bae7e44",
+   "deezerUrl": "https://www.deezer.com/track/3631956102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e947717dede73960b99908b7d5a1eb9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontoindie",
+   "why": "related"
+  },
+  {
+   "title": "Love How You Love Me (Original Radio Version)",
+   "artist": "Melanie Thornton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/b/0/c0bc0937bda2eb76b005db69141c31cb.mp3?hdnea=exp=1787252201~acl=/api/1/1/c/0/b/0/c0bc0937bda2eb76b005db69141c31cb.mp3*~data=user_id=0,application_id=42~hmac=8206913caec7448b5578aba884a351882a9ad3523d14416ab114da0026741a58",
+   "deezerUrl": "https://www.deezer.com/track/1163086",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/184a578e588fc7482d32aca75615f571/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontorap",
+   "why": "search"
+  },
+  {
+   "title": "Wonderful Dream (Holidays Are Coming) (Radio Version)",
+   "artist": "Melanie Thornton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/7/0/ed775749fb48e2af152b2718560f27a7.mp3?hdnea=exp=1787252201~acl=/api/1/1/e/d/7/0/ed775749fb48e2af152b2718560f27a7.mp3*~data=user_id=0,application_id=42~hmac=57b8cacc45363a851af51cbe8f9cc1a25bf757ba1430660622b6b97b0d7dcece",
+   "deezerUrl": "https://www.deezer.com/track/1163087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/184a578e588fc7482d32aca75615f571/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontorap",
+   "why": "search"
+  },
+  {
+   "title": "Rap City (2016 Toronto Raptors Playoff Anthem) [feat. Michael Mazze]",
+   "artist": "Peter Jackson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/4/0/45466a3ee79756e2383055493fe6f871.mp3?hdnea=exp=1787252201~acl=/api/1/1/4/5/4/0/45466a3ee79756e2383055493fe6f871.mp3*~data=user_id=0,application_id=42~hmac=d81be352c64ed0c4a279c42b9a3de750aef1d91f4fa0ce83f0ac8d9a81435d48",
+   "deezerUrl": "https://www.deezer.com/track/123669680",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e356552617ac6cd37a508bec12e2a48f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "torontorap",
+   "why": "search"
+  },
+  {
+   "title": "Company",
+   "artist": "APBabyyy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/b/0/f8b8143d26c93bf419737f372085382f.mp3?hdnea=exp=1787252202~acl=/api/1/1/f/8/b/0/f8b8143d26c93bf419737f372085382f.mp3*~data=user_id=0,application_id=42~hmac=12543f754a18c77d76fed52f4007b8225c28f2261704952c22bff9497f3c3668",
+   "deezerUrl": "https://www.deezer.com/track/1168199512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/686b55b749158e8365fe38cb07bccf1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadiantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Storm",
+   "artist": "APBabyyy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/0/0/020b1c9f520a363d688f61c08db38ff3.mp3?hdnea=exp=1787252202~acl=/api/1/1/0/2/0/0/020b1c9f520a363d688f61c08db38ff3.mp3*~data=user_id=0,application_id=42~hmac=696033124b4eaff212ef7c2f5e06a8c0b479d671d285316f9a7695a80959b728",
+   "deezerUrl": "https://www.deezer.com/track/1313408562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17b750ba4f304268290b688d6d3bba0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadiantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Take the \"A\" Train",
+   "artist": "The Canadian Brass",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/6/0/516ad59cdd11a1130fbadcd03509e40f.mp3?hdnea=exp=1787252202~acl=/api/1/1/5/1/6/0/516ad59cdd11a1130fbadcd03509e40f.mp3*~data=user_id=0,application_id=42~hmac=60787e570365e8a2f9266fed0682dd3d2092597699b5ff321de25b48892f3cf5",
+   "deezerUrl": "https://www.deezer.com/track/71879916",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9878cffdff1a669c84c50b31e8d93d4e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadiantrap",
+   "why": "search"
+  },
+  {
+   "title": "About U",
+   "artist": "Savannah Ré",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/9/0/749f14258474cd5eb8fb73be251dbbb8.mp3?hdnea=exp=1787252202~acl=/api/1/1/7/4/9/0/749f14258474cd5eb8fb73be251dbbb8.mp3*~data=user_id=0,application_id=42~hmac=da9240a777a981eea27b0691e85fd12ff91e2ed4b6a22643ba3d5990f16db9cb",
+   "deezerUrl": "https://www.deezer.com/track/1825946557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a78726ca7224c9e18bf567a8090bf25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadiancontemporaryrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "24hrs",
+   "artist": "Savannah Ré",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/e/0/a8e8137f8fc7e9d2a9a326e8cdd53215.mp3?hdnea=exp=1787252202~acl=/api/1/1/a/8/e/0/a8e8137f8fc7e9d2a9a326e8cdd53215.mp3*~data=user_id=0,application_id=42~hmac=482860ecb682cb93a51abbb79e8d60fd0d4d8c8bf48d4551dd7d4fd94703b609",
+   "deezerUrl": "https://www.deezer.com/track/1391390492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1b960c6929b74c595d079c2a2bd94cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadiancontemporaryrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Spread My Wings (Remix)",
+   "artist": "Shawn Desman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/c/0/08c0212152bbe946fcc91ad728c7f4e7.mp3?hdnea=exp=1787252204~acl=/api/1/1/0/8/c/0/08c0212152bbe946fcc91ad728c7f4e7.mp3*~data=user_id=0,application_id=42~hmac=b242be117f615457af0d390815afcedc89857ed3e6223e07bffd7616b7b3222e",
+   "deezerUrl": "https://www.deezer.com/track/383735361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b44db30c797e5fbfd048577127e34fdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shook (Uomo Remix)",
+   "artist": "Shawn Desman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/c/0/25c2ba5ca532e05a01bdb0da597cf615.mp3?hdnea=exp=1787252204~acl=/api/1/1/2/5/c/0/25c2ba5ca532e05a01bdb0da597cf615.mp3*~data=user_id=0,application_id=42~hmac=ff36b1957d9e18c79bae1659011409280a97e671c338bf812d7edd3b2515d9d6",
+   "deezerUrl": "https://www.deezer.com/track/383735351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b44db30c797e5fbfd048577127e34fdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Managed & Free (hip-hop)",
+   "artist": "The Weird Canadian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/a/0/edadf8f6db5c94e10facd046e4df4c19.mp3?hdnea=exp=1787252206~acl=/api/1/1/e/d/a/0/edadf8f6db5c94e10facd046e4df4c19.mp3*~data=user_id=0,application_id=42~hmac=403a29f34d19333812fc85bd85bc0b7bb21becf512dfe261b08da74a0291a92b",
+   "deezerUrl": "https://www.deezer.com/track/3605849772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc33f0f7853b20c6cfc6b8370fb2fcaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Canadian Mysterious Liquid Jazzy Hip Hop Break Beat",
+   "artist": "Ghetto Vader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/e/0/abe096559f9ea1a8e163d1a6cb536522.mp3?hdnea=exp=1787252206~acl=/api/1/1/a/b/e/0/abe096559f9ea1a8e163d1a6cb536522.mp3*~data=user_id=0,application_id=42~hmac=6796bcf2ef2dd27ba53a5eb7af80055959f605eae9fc0afdb074a984d750c374",
+   "deezerUrl": "https://www.deezer.com/track/3605058902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/853c60b2cb5a3a12da8292b0538b1ba2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianhiphop",
+   "why": "search"
+  },
+  {
+   "title": "belispeak",
+   "artist": "Purity Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/7/0/d37d289f1cd6e08c98dd0173a87f4af3.mp3?hdnea=exp=1787252206~acl=/api/1/1/d/3/7/0/d37d289f1cd6e08c98dd0173a87f4af3.mp3*~data=user_id=0,application_id=42~hmac=d783b4fb42cb8bcfbafc0719a7f4ab1467b500bc57b66f72ba52352af9b9c662",
+   "deezerUrl": "https://www.deezer.com/track/45544521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bda3c5fe7bde6c209d792c60c89f1a18/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianelectropop",
+   "why": "exemplar"
+  },
+  {
+   "title": "repetition",
+   "artist": "Purity Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/6/0/0566431d9c32c1b0f4f6c8f42c30fbea.mp3?hdnea=exp=1787252206~acl=/api/1/1/0/5/6/0/0566431d9c32c1b0f4f6c8f42c30fbea.mp3*~data=user_id=0,application_id=42~hmac=2618fc80d7031383323d76f8957485108b065641f7e607c36b8e968a59c2c69d",
+   "deezerUrl": "https://www.deezer.com/track/95967006",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea174d5a19b995a6700aec0126aeebf1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianelectropop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Everything Stops",
+   "artist": "Hot Garbage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/1/0/241c1fdb92187cc7c18031f527fabd63.mp3?hdnea=exp=1787252208~acl=/api/1/1/2/4/1/0/241c1fdb92187cc7c18031f527fabd63.mp3*~data=user_id=0,application_id=42~hmac=d516ad5e28707e2f8037e9e213f8ce4fc26db1d8e08a54385fe1ed2f67a52d51",
+   "deezerUrl": "https://www.deezer.com/track/3027329811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b8ea7527f3ed74ba31d324d1d63704e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpsychedelicrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shadowmaster",
+   "artist": "Hot Garbage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/f/0/5ff7d9921b1c1d3b20b87128b6670bcd.mp3?hdnea=exp=1787252208~acl=/api/1/1/5/f/f/0/5ff7d9921b1c1d3b20b87128b6670bcd.mp3*~data=user_id=0,application_id=42~hmac=a5bcf7f6ddca3ddfce63afc5b6d6d150051bf7d71054f519fb489d9819525312",
+   "deezerUrl": "https://www.deezer.com/track/3027329781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b8ea7527f3ed74ba31d324d1d63704e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpsychedelicrock",
+   "why": "exemplar"
+  }
+ ]
+}

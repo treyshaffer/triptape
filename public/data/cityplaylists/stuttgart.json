@@ -1,0 +1,186 @@
+{
+ "citySlug": "stuttgart",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Picasso",
+   "artist": "Rikas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/2/0/a8252fb1cc3d45848d79715857a7f9b2.mp3?hdnea=exp=1787253101~acl=/api/1/1/a/8/2/0/a8252fb1cc3d45848d79715857a7f9b2.mp3*~data=user_id=0,application_id=42~hmac=bcaab597877662abfe60832ed3fae1ed3a7f35a07732c93c63a6173192910761",
+   "deezerUrl": "https://www.deezer.com/track/4167185702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c640feca8df950e21121801c3d9102ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Strangers",
+   "artist": "Rikas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/b/0/40b7027a257316a6cd527337f6f14ddd.mp3?hdnea=exp=1787253101~acl=/api/1/1/4/0/b/0/40b7027a257316a6cd527337f6f14ddd.mp3*~data=user_id=0,application_id=42~hmac=294fb8e6d73ecd8260ad9950599b786d282e9c707293a93ec7774be88c4061f3",
+   "deezerUrl": "https://www.deezer.com/track/2946771861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf9cc8ec8666ee9b82fe199a622dd50d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Move Like You Do",
+   "artist": "Jungle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/3/0/0339c8e161366d9a6c0521a7fdbac2a8.mp3?hdnea=exp=1787253102~acl=/api/1/1/0/3/3/0/0339c8e161366d9a6c0521a7fdbac2a8.mp3*~data=user_id=0,application_id=42~hmac=38f42402820fa0fb37ef0cfc735a8c035aeb8e5ad2b9b0b0fb39f07633c16e65",
+   "deezerUrl": "https://www.deezer.com/track/4214786132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/befbe09e90a16bab9defe8bbd8f4e967/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Take You Higher",
+   "artist": "LEISURE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/c/0/e1c12dd39def346f5f229870d7c535ad.mp3?hdnea=exp=1787253103~acl=/api/1/1/e/1/c/0/e1c12dd39def346f5f229870d7c535ad.mp3*~data=user_id=0,application_id=42~hmac=8965e5ca977af08610e0acc5080f70cf55f69a46a9c1e6287a2f6560ca7ba992",
+   "deezerUrl": "https://www.deezer.com/track/1540592732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79d1d05ff34256512802d9146224e5f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Come Back to Me",
+   "artist": "Jungle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/e/0/2aef51c160c44ff25f4f7b4ce1042b86.mp3?hdnea=exp=1787253102~acl=/api/1/1/2/a/e/0/2aef51c160c44ff25f4f7b4ce1042b86.mp3*~data=user_id=0,application_id=42~hmac=5d556169b1be782d7e5d045becc366367cfbbfa11f29e664a03dea4eda27b3eb",
+   "deezerUrl": "https://www.deezer.com/track/4214786102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/befbe09e90a16bab9defe8bbd8f4e967/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Overnight",
+   "artist": "Parcels",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/9/0/22935c1b5a72f4cc6cfc5fd296ed435c.mp3?hdnea=exp=1787253102~acl=/api/1/1/2/2/9/0/22935c1b5a72f4cc6cfc5fd296ed435c.mp3*~data=user_id=0,application_id=42~hmac=f2088d526164bd36e46a511f5485021a63e49c9826cec142fc20db41673429c2",
+   "deezerUrl": "https://www.deezer.com/track/779977442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68abb6d7d406f026d1a9a080b2bb87d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Lightenup",
+   "artist": "Parcels",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/d/0/25d96ba8e0735a35d48e633e000127c5.mp3?hdnea=exp=1787253102~acl=/api/1/1/2/5/d/0/25d96ba8e0735a35d48e633e000127c5.mp3*~data=user_id=0,application_id=42~hmac=ba49f2945cd5edbeb22a040acd5c11d2a96f618c7011a62d924f673831ee162f",
+   "deezerUrl": "https://www.deezer.com/track/565766392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2be96ef3b482eb651ee20580a840645d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Still Rolling",
+   "artist": "LEISURE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/9/0/7c938d329423fa82a476ed32bd68cb1b.mp3?hdnea=exp=1787253103~acl=/api/1/1/7/c/9/0/7c938d329423fa82a476ed32bd68cb1b.mp3*~data=user_id=0,application_id=42~hmac=77d1578deb703e1ccd37f12f86014a345aace92f8a7af1260abe47aefdc1e53a",
+   "deezerUrl": "https://www.deezer.com/track/2440979845",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f063b7aef97b5ba1f86b1082f057f8f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "related"
+  },
+  {
+   "title": "Concerto in D Major for Two Oboes and Strings, Op. 7 No. 8: I. No Tempo Indication",
+   "artist": "Stefan Schilli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/8/0/c584d94a76567fcf97832177ca0dd7bf.mp3?hdnea=exp=1787253103~acl=/api/1/1/c/5/8/0/c584d94a76567fcf97832177ca0dd7bf.mp3*~data=user_id=0,application_id=42~hmac=b721388353ea41fe13fd89bf8f5bb25c5ce5936411116e52e62c14047f45fbc5",
+   "deezerUrl": "https://www.deezer.com/track/67807516",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f8568a27012febc54d208b95b768957/250x250-000000-80-0-0.jpg",
+   "genreSlug": "stuttgartindie",
+   "why": "search"
+  },
+  {
+   "title": "Hardcore Vibez",
+   "artist": "Winston",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c908f329abd73e1cdeeb0bc550c984a3.mp3?hdnea=exp=1787252785~acl=/api/1/1/c/9/0/0/c908f329abd73e1cdeeb0bc550c984a3.mp3*~data=user_id=0,application_id=42~hmac=135d84b5c3c3e9d81fba304b910e66dd274070098d3102347576a161ca7094f9",
+   "deezerUrl": "https://www.deezer.com/track/608504462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/201511a18c3702eb5f195e7f552e698f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "ÜZME KENDINI",
+   "artist": "Chefket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/c/0/c1c6aa171058464ed3b8e33e6f000f1b.mp3?hdnea=exp=1787252785~acl=/api/1/1/c/1/c/0/c1c6aa171058464ed3b8e33e6f000f1b.mp3*~data=user_id=0,application_id=42~hmac=e57d8331d269934275075c06322cbf21336544322c3b4439331786f242e62948",
+   "deezerUrl": "https://www.deezer.com/track/3309197691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a22883c2fb6e310ee0bfb7ef83a2b3e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Was solls",
+   "artist": "Trettmann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/e/0/fae29b4b78f068b26069b1b39ef85edc.mp3?hdnea=exp=1787252785~acl=/api/1/1/f/a/e/0/fae29b4b78f068b26069b1b39ef85edc.mp3*~data=user_id=0,application_id=42~hmac=3de31956e49a76c930f7d43a4ffd4a80e1a9c30d06e55bddd4ab2f79987ad24c",
+   "deezerUrl": "https://www.deezer.com/track/3690005282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2af6890e768497f05d7ee5b9f6fa6b0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Mcee",
+   "artist": "Chefket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/4/0/804a9e0297aaae3e3da428998b4105bf.mp3?hdnea=exp=1787252785~acl=/api/1/1/8/0/4/0/804a9e0297aaae3e3da428998b4105bf.mp3*~data=user_id=0,application_id=42~hmac=047e04a40bc94ae8ce607805f257d5320c822543e953100ddf01f8e755a08801",
+   "deezerUrl": "https://www.deezer.com/track/443448172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d9dc34835560e9a9493d50aeb7e74c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Monoton",
+   "artist": "MAJAN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/f/0/e6f9a175b32ebcd0240efb7c7576cde9.mp3?hdnea=exp=1787252785~acl=/api/1/1/e/6/f/0/e6f9a175b32ebcd0240efb7c7576cde9.mp3*~data=user_id=0,application_id=42~hmac=2c97ec557ed23a199d3e28bfa6a51cca59350aaaa85d8d0de6d6e33d8d78ebf8",
+   "deezerUrl": "https://www.deezer.com/track/908203632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fa3399d9c30058fa3111b9ab5ede193/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Kölsch, Kippe, Lederjacke (oldschool deutschrap)",
+   "artist": "Wolfsrudel_music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/8/0/798796a8ecb28d04eb1c6ca18f24f863.mp3?hdnea=exp=1787252785~acl=/api/1/1/7/9/8/0/798796a8ecb28d04eb1c6ca18f24f863.mp3*~data=user_id=0,application_id=42~hmac=7fda1e3a46d87810b7579fbc2ce42b97c61f660b67f82a958ea1f9d7f88f0d51",
+   "deezerUrl": "https://www.deezer.com/track/3590821832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/274bb867eff7d43df21a871acb6da1df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "search"
+  },
+  {
+   "title": "Gönn Dir Digga (Oldschool Deutschrap)",
+   "artist": "Ocean.Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/3/0/1a3a23fb861a880c35d9c38c22cc640f.mp3?hdnea=exp=1787252785~acl=/api/1/1/1/a/3/0/1a3a23fb861a880c35d9c38c22cc640f.mp3*~data=user_id=0,application_id=42~hmac=dddc4165efaabe17483f801c7f3939f5518c21c03b2ae42bb868b6ba1bc559c2",
+   "deezerUrl": "https://www.deezer.com/track/3537018511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66f24389b34d5c44013f2084b1dfa724/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "search"
+  },
+  {
+   "title": "Mach So",
+   "artist": "Megaloh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/0/0/0605f524999811e1de14d3a88c12527f.mp3?hdnea=exp=1787252785~acl=/api/1/1/0/6/0/0/0605f524999811e1de14d3a88c12527f.mp3*~data=user_id=0,application_id=42~hmac=a7242a027253cee393fdbf86c198304c8d4ae2557a33b14c7ed22afe4df9bfdd",
+   "deezerUrl": "https://www.deezer.com/track/1457005032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/766750c2470353d67faa8db833db8f6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "The Greatest Ever",
+   "artist": "Megaloh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/2/0/692d853b44d5e8ed2cdc0062c04a88a9.mp3?hdnea=exp=1787252785~acl=/api/1/1/6/9/2/0/692d853b44d5e8ed2cdc0062c04a88a9.mp3*~data=user_id=0,application_id=42~hmac=a7a5c9f9e92a0d5c50c1b405a43f1b442db8768e7c96410aa0917c7e3121ef22",
+   "deezerUrl": "https://www.deezer.com/track/4191451782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6adfdb22a3f37ccce7f58177383bcd8d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Sensimilla",
+   "artist": "Iriepathie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/c/0/5ec092633c07a68ec7033a168c881e75.mp3?hdnea=exp=1787252538~acl=/api/1/1/5/e/c/0/5ec092633c07a68ec7033a168c881e75.mp3*~data=user_id=0,application_id=42~hmac=dcca8527e85df698b4f64d509d51ed7349af3a921f67247178c04c4104b894d9",
+   "deezerUrl": "https://www.deezer.com/track/3660547102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b0700abaaec1410541930a6e30bd8d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  },
+  {
+   "title": "Reimemonster",
+   "artist": "Dj Thomilla",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/e/0/28eaae2f7a42ee217bc2b47bbe19883a.mp3?hdnea=exp=1787252538~acl=/api/1/1/2/8/e/0/28eaae2f7a42ee217bc2b47bbe19883a.mp3*~data=user_id=0,application_id=42~hmac=bde228d5caca869a2b86df754ce855f4ca1cf6376d363a144275ec14259ac62c",
+   "deezerUrl": "https://www.deezer.com/track/61526580",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e219a0671f450d1cc5a32d5cb1865946/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "related"
+  }
+ ]
+}

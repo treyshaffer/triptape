@@ -1,0 +1,186 @@
+{
+ "citySlug": "annarbor",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "LAX",
+   "artist": "Vulfpeck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/9/0/389bc4698517f6d1d29949ad01351bb9.mp3?hdnea=exp=1787253084~acl=/api/1/1/3/8/9/0/389bc4698517f6d1d29949ad01351bb9.mp3*~data=user_id=0,application_id=42~hmac=2936f72736a28be75058af842899c74b5a8614cec7fdda1580558c9362be8c46",
+   "deezerUrl": "https://www.deezer.com/track/3844005931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/016b6aabd6d82171918a4c14e72677d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Animal Spirits",
+   "artist": "Vulfpeck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/f/0/95f8eac9af73d821b40ad155a56d1d3f.mp3?hdnea=exp=1787253084~acl=/api/1/1/9/5/f/0/95f8eac9af73d821b40ad155a56d1d3f.mp3*~data=user_id=0,application_id=42~hmac=b8e622a480b42077ad9730dc2230d5b57b96a25156c20046be4957f09ab3f855",
+   "deezerUrl": "https://www.deezer.com/track/3844005471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a345856062237792e4b5703a326c4a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Letting Things Go",
+   "artist": "Vulfmon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/b/0/59b7d51c0f7eb3ff776a263c31dc920e.mp3?hdnea=exp=1787253085~acl=/api/1/1/5/9/b/0/59b7d51c0f7eb3ff776a263c31dc920e.mp3*~data=user_id=0,application_id=42~hmac=ebbf58e70cd5668e73012e10bdf68973980d5a652a7ac9a190448fb1eba64859",
+   "deezerUrl": "https://www.deezer.com/track/3949928061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffd7af5faa28e358623643233364763e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Snowbirds",
+   "artist": "The Fearless Flyers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/7/0/217a6c42e46e94dfb3d715651da5418d.mp3?hdnea=exp=1787253085~acl=/api/1/1/2/1/7/0/217a6c42e46e94dfb3d715651da5418d.mp3*~data=user_id=0,application_id=42~hmac=1acd1e3fbf87092d26b4f2748f66a4f1153f663bcb2579b697709f13303bd093",
+   "deezerUrl": "https://www.deezer.com/track/3949926831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/942b17e82cda823cda1e5a5b07806ee8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Got To Be Mine",
+   "artist": "Vulfmon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/7/0/c2731672767ec9bae5c0fc751e117682.mp3?hdnea=exp=1787253085~acl=/api/1/1/c/2/7/0/c2731672767ec9bae5c0fc751e117682.mp3*~data=user_id=0,application_id=42~hmac=4ab449175555dda702704a4e549ca25419007cc1bcea4d15ada81b08dc521442",
+   "deezerUrl": "https://www.deezer.com/track/3949928051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffd7af5faa28e358623643233364763e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Sell By Date",
+   "artist": "Cory Wong",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/3/0/953fc72c67abc365c3c62e7f719f62fe.mp3?hdnea=exp=1787253085~acl=/api/1/1/9/5/3/0/953fc72c67abc365c3c62e7f719f62fe.mp3*~data=user_id=0,application_id=42~hmac=5dd523f9dc69fb183b90cfeb5108a0dde5e98b3d6d9f7dada60c9b5e92688aa3",
+   "deezerUrl": "https://www.deezer.com/track/2873774152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/084205fec865d248d24b87e143ffb122/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Blame It On The Moon",
+   "artist": "Cory Wong",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/9/0/d395f97787f3a77d3b51d3efdfba1652.mp3?hdnea=exp=1787253085~acl=/api/1/1/d/3/9/0/d395f97787f3a77d3b51d3efdfba1652.mp3*~data=user_id=0,application_id=42~hmac=e738463fff3e2558d74c94908b5134296a0cc3a2fb41c92a21ce44cb2c5961e3",
+   "deezerUrl": "https://www.deezer.com/track/3679926142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2f7ca7bc8ee02954e4506e207460c0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Blue Angels",
+   "artist": "The Fearless Flyers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/8/0/ff86c532d229a6e57e315e95e3888c74.mp3?hdnea=exp=1787253085~acl=/api/1/1/f/f/8/0/ff86c532d229a6e57e315e95e3888c74.mp3*~data=user_id=0,application_id=42~hmac=928050e215e12103a2a1bac1aa2c0ca21397395f2ebff864ff1b0282ed7dfb74",
+   "deezerUrl": "https://www.deezer.com/track/3949926791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/942b17e82cda823cda1e5a5b07806ee8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "related"
+  },
+  {
+   "title": "Ultimate Bollywood Dance Celebration Mix",
+   "artist": "Yo Yo Honey Singh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/a/0/fba541162df3217a638febab14cbeb6b.mp3?hdnea=exp=1787253085~acl=/api/1/1/f/b/a/0/fba541162df3217a638febab14cbeb6b.mp3*~data=user_id=0,application_id=42~hmac=bebc4be107f4d08cd0ec56acca7526c6a3c6a8900e0005edd91eeb4996de34f8",
+   "deezerUrl": "https://www.deezer.com/track/3700659362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aeabd034f3c9d75b8fe2eb5565b5d1ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "Shaman's Call",
+   "artist": "Indigenous Melodies And Rhythms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/2/0/4e2912aec66a502c87151ce0cce34d24.mp3?hdnea=exp=1787253085~acl=/api/1/1/4/e/2/0/4e2912aec66a502c87151ce0cce34d24.mp3*~data=user_id=0,application_id=42~hmac=3a9c0b93f913836f56b1387495f3c0b9aa2b6766971da21b4f33d22c5d0a83ba",
+   "deezerUrl": "https://www.deezer.com/track/2309373285",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2a8c95daf26da6fd2122f081536877a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "Aborigenes (Native American Music)",
+   "artist": "Indian Calling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/6/0/5666b90ac443f3549e9ce69a10baae22.mp3?hdnea=exp=1787253085~acl=/api/1/1/5/6/6/0/5666b90ac443f3549e9ce69a10baae22.mp3*~data=user_id=0,application_id=42~hmac=fefdbe9b3cfc349a7402209c16baa3d3ba31ebb9223fb9d9c355770ea06b22f3",
+   "deezerUrl": "https://www.deezer.com/track/97725490",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ed1ffce50ba02fec02ceef09e5a80d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "Vámonos de aquí",
+   "artist": "Pablo Alborán",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/0/0/b00705ede51a6a2acbf670550f64c69c.mp3?hdnea=exp=1787253085~acl=/api/1/1/b/0/0/0/b00705ede51a6a2acbf670550f64c69c.mp3*~data=user_id=0,application_id=42~hmac=32cbca39f30e0c8e4b4d06f6810f4a672295e52071ae2adb5de661a68f3a2185",
+   "deezerUrl": "https://www.deezer.com/track/3494425141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2d0e58b43f2b4a351c113162b65716b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "Y, ¿Si Fuera Ella? (+ Es +)",
+   "artist": "Pablo Alborán",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/8/0/1f87199ec52c481d5b586b19931a402f.mp3?hdnea=exp=1787253085~acl=/api/1/1/1/f/8/0/1f87199ec52c481d5b586b19931a402f.mp3*~data=user_id=0,application_id=42~hmac=dff9ba3ae0484bcbcb685ab29e2cd5ff8343a40fa14419500f10445ec7ccea03",
+   "deezerUrl": "https://www.deezer.com/track/361103291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa62cab83f75384146280779fc4502d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "Himno A La Alegría",
+   "artist": "Aitana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3?hdnea=exp=1787253085~acl=/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3*~data=user_id=0,application_id=42~hmac=5a2fee49e550249d66236a306ae3349b4b9d1958a36cbc25b59ccc83462e61d3",
+   "deezerUrl": "https://www.deezer.com/track/1340888672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/522228204f8a58857fb53618c7285d5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "annarborindie",
+   "why": "search"
+  },
+  {
+   "title": "INDIANA",
+   "artist": "May Erlewine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/5/0/075f43f87da35a12d7f62beeb4746445.mp3?hdnea=exp=1787253086~acl=/api/1/1/0/7/5/0/075f43f87da35a12d7f62beeb4746445.mp3*~data=user_id=0,application_id=42~hmac=17fdf9ab3db08b622be8dab2ee758391147d4890b3f0dcf27dc9bf57db687f6a",
+   "deezerUrl": "https://www.deezer.com/track/4113884291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a7eaf062c7bc4733bdaa485ac1eecba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Days Go By",
+   "artist": "May Erlewine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/a/0/02aa8cf345fe543d35cfc44d6c6c400d.mp3?hdnea=exp=1787253086~acl=/api/1/1/0/2/a/0/02aa8cf345fe543d35cfc44d6c6c400d.mp3*~data=user_id=0,application_id=42~hmac=0745a0f99889f6f6642e6956ac0b85c3f7f7158191fcb193f5dfd434223e0f11",
+   "deezerUrl": "https://www.deezer.com/track/996831412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cf4b5bb01d52badd79bf6ef3403c806/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dream Life",
+   "artist": "Lusaint",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/3/0/813c2fb08961c73689beddfee0e88715.mp3?hdnea=exp=1787253086~acl=/api/1/1/8/1/3/0/813c2fb08961c73689beddfee0e88715.mp3*~data=user_id=0,application_id=42~hmac=ed47f2e9609af89dd3622c445e16a7f215fb357394553ec7dcd4bd6acd702288",
+   "deezerUrl": "https://www.deezer.com/track/2503033151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd68257e696b7e308b6a54c842c56f85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "related"
+  },
+  {
+   "title": "Weakness",
+   "artist": "Poppy Ajudha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/7/0/6e7db71afa06a23296759c67717da5ad.mp3?hdnea=exp=1787253086~acl=/api/1/1/6/e/7/0/6e7db71afa06a23296759c67717da5ad.mp3*~data=user_id=0,application_id=42~hmac=837cea698489acd00d72c7cc37672b722f7cb6f85922f45702dc6862244f2fd3",
+   "deezerUrl": "https://www.deezer.com/track/1211309632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e29a37a9d0c0e89fb422306a9676065/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "related"
+  },
+  {
+   "title": "♡",
+   "artist": "Coldplay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/4/0/9d4c3949efad7793858f4a21f994b7ab.mp3?hdnea=exp=1787253086~acl=/api/1/1/9/d/4/0/9d4c3949efad7793858f4a21f994b7ab.mp3*~data=user_id=0,application_id=42~hmac=1a89bfe9c706131c1a63c9adcd0512299ec204e246fe013e4a8f4568de59ee61",
+   "deezerUrl": "https://www.deezer.com/track/1518077872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1abb9a47ab25986493537b08f00c57d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "related"
+  },
+  {
+   "title": "Wicked Game",
+   "artist": "Lusaint",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/0/0/8800d8e986b748d9840da30a59bfda61.mp3?hdnea=exp=1787253086~acl=/api/1/1/8/8/0/0/8800d8e986b748d9840da30a59bfda61.mp3*~data=user_id=0,application_id=42~hmac=541a2fa86d590f39a8b657bb9de409c28d379137305f930ea150996f8db13829",
+   "deezerUrl": "https://www.deezer.com/track/1395563432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40bcf1ada249b7ffdbc62c6c9e8d5901/250x250-000000-80-0-0.jpg",
+   "genreSlug": "michiganindie",
+   "why": "related"
+  }
+ ]
+}

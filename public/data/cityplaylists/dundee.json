@@ -1,0 +1,150 @@
+{
+ "citySlug": "dundee",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Comin' Down",
+   "artist": "The View",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/b/0/20bf7287eca9559f79502c0bac37ef75.mp3?hdnea=exp=1787253132~acl=/api/1/1/2/0/b/0/20bf7287eca9559f79502c0bac37ef75.mp3*~data=user_id=0,application_id=42~hmac=c76493d7cb1afce8c56bb9f6befda5ecbd48db1fc7695ebb863e7dfcf50fc348",
+   "deezerUrl": "https://www.deezer.com/track/550530",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d222e1a41a6ea6caff3de4bbd7d9625/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Superstar Tradesman (Radio Edit)",
+   "artist": "The View",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/2/0/132cb4902c62c75497c3ef024ead47e2.mp3?hdnea=exp=1787253132~acl=/api/1/1/1/3/2/0/132cb4902c62c75497c3ef024ead47e2.mp3*~data=user_id=0,application_id=42~hmac=a884bf7ec9f7c3f730b81fce24a5bd749bb35f1c41bfbffc232d0e9760ed891f",
+   "deezerUrl": "https://www.deezer.com/track/550531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d222e1a41a6ea6caff3de4bbd7d9625/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Devil In Your Shoes",
+   "artist": "Shed Seven",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/5/0/6d5447a16060d3bb0169ecc89ddd00ce.mp3?hdnea=exp=1787253132~acl=/api/1/1/6/d/5/0/6d5447a16060d3bb0169ecc89ddd00ce.mp3*~data=user_id=0,application_id=42~hmac=b74348b88cd68125fab2803d1d7a9107bfc269cb4a95d73b1c69452c370703d3",
+   "deezerUrl": "https://www.deezer.com/track/1151178",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31941112911201d721f8e024aaddc5f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "I Run",
+   "artist": "Embrace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/f/0/91f405c5f2c258d48a8869e00821be4c.mp3?hdnea=exp=1787253133~acl=/api/1/1/9/1/f/0/91f405c5f2c258d48a8869e00821be4c.mp3*~data=user_id=0,application_id=42~hmac=89c4fcf7d304a2026c3957ab8fe54ce9df56cc7c89397b832c6778b43d39f8c6",
+   "deezerUrl": "https://www.deezer.com/track/3656680672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f65304196189127ae3b780f97fd37bdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "Waiting for the Catch (Ft. Issy Ferris - Liquid Gold Version)",
+   "artist": "Shed Seven",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/a/0/59a3715fb22f1c9af66c15aee1cd5102.mp3?hdnea=exp=1787253132~acl=/api/1/1/5/9/a/0/59a3715fb22f1c9af66c15aee1cd5102.mp3*~data=user_id=0,application_id=42~hmac=e14ea170c49f566469964fb30dca600cda8f4450651ec1b9b8ceb2214d263a24",
+   "deezerUrl": "https://www.deezer.com/track/3656295802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/daa5e2a50dbb192c95c31152963658cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "Everytime",
+   "artist": "The Twang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/8/0/728016325e7c3a3e32ba72f13fa8a50e.mp3?hdnea=exp=1787253132~acl=/api/1/1/7/2/8/0/728016325e7c3a3e32ba72f13fa8a50e.mp3*~data=user_id=0,application_id=42~hmac=9a483931fd591e045adf8376b7fe4e83c59f5b7a5eb0924067c2059c20bd6371",
+   "deezerUrl": "https://www.deezer.com/track/673226202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0388935c08edee13e691d71287d58895/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "Either Way",
+   "artist": "The Twang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/4/0/7c496f70343f46fc50e77eaf71821326.mp3?hdnea=exp=1787253132~acl=/api/1/1/7/c/4/0/7c496f70343f46fc50e77eaf71821326.mp3*~data=user_id=0,application_id=42~hmac=003c692e5222ca079fce9de527ecfaeb05d3fd93cc762b9cf7d37777cb483a7b",
+   "deezerUrl": "https://www.deezer.com/track/397147052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93f907b23af35e04e2774ae480a43e70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "Building",
+   "artist": "Embrace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/3/0/2830466a2f936dce02a23a9480aa2465.mp3?hdnea=exp=1787253133~acl=/api/1/1/2/8/3/0/2830466a2f936dce02a23a9480aa2465.mp3*~data=user_id=0,application_id=42~hmac=a98f9fbd3ab8e7a1bac4fdcdff977f0892f96b6c2ad719cd5b60729d6f952270",
+   "deezerUrl": "https://www.deezer.com/track/1717972117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/018f0a8b5468700fd8811544730d4538/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "related"
+  },
+  {
+   "title": "YO TE ESPERARÉ (Live)",
+   "artist": "Cali Y El Dandee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/c/0/eccc768d4003511d78f0896ba43cc3f6.mp3?hdnea=exp=1787253133~acl=/api/1/1/e/c/c/0/eccc768d4003511d78f0896ba43cc3f6.mp3*~data=user_id=0,application_id=42~hmac=21900733f766ced6b6005fddb8c4c7af957702216b266b5b1c22bb6eb13bd01d",
+   "deezerUrl": "https://www.deezer.com/track/3741173832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77f6bd4ff35dcd4bf075819767a66d85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "You Are My Soniya",
+   "artist": "Sandesh Shandilya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/2/0/c021fa2689f53addaef63d553d76a198.mp3?hdnea=exp=1787253133~acl=/api/1/1/c/0/2/0/c021fa2689f53addaef63d553d76a198.mp3*~data=user_id=0,application_id=42~hmac=15c95c9ed6e4a9a31641fbb9c4a3d5cd61988101c7d7bf63c012ae253cf4a4b8",
+   "deezerUrl": "https://www.deezer.com/track/69318891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8600c7264de55956e15ccbd3b82e7ea9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Indidance (Original Mix)",
+   "artist": "Andre Rizo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/0/0/d80677a79ed569a75731a00d2caf2c13.mp3?hdnea=exp=1787253133~acl=/api/1/1/d/8/0/0/d80677a79ed569a75731a00d2caf2c13.mp3*~data=user_id=0,application_id=42~hmac=67014a2a7b23461eae3d4be0f5e5c0b0cb795ca66ea76d378dc5dd0a91bb8583",
+   "deezerUrl": "https://www.deezer.com/track/1432712762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aebcc3e8c3d9c8078e66f346819665a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Suraj Hua Maddham",
+   "artist": "Sandesh Shandilya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/8/0/dc8cdda1d1cea2e8b3e6a0dd66761577.mp3?hdnea=exp=1787253133~acl=/api/1/1/d/c/8/0/dc8cdda1d1cea2e8b3e6a0dd66761577.mp3*~data=user_id=0,application_id=42~hmac=556587593c0d4d52e447ab1831a289a158cdb3822a63bb4d89d5ea4fe6ff4910",
+   "deezerUrl": "https://www.deezer.com/track/69318892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8600c7264de55956e15ccbd3b82e7ea9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Big Indian",
+   "artist": "The Dandy Warhols",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/4/0/724f1d5575f78c65a43b2ddeb0ed23d0.mp3?hdnea=exp=1787253133~acl=/api/1/1/7/2/4/0/724f1d5575f78c65a43b2ddeb0ed23d0.mp3*~data=user_id=0,application_id=42~hmac=da26c710583e43ece08de5edbcce2b432c69cbf84d9df7f9c13a24f5a607b31d",
+   "deezerUrl": "https://www.deezer.com/track/2126030477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2f1f2caf987151c528b96bd5e7359d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Indignez/Vous",
+   "artist": "HK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/b/0/74b16bb8c2fcf5900aa543f607b959f2.mp3?hdnea=exp=1787253133~acl=/api/1/1/7/4/b/0/74b16bb8c2fcf5900aa543f607b959f2.mp3*~data=user_id=0,application_id=42~hmac=107a1e1a8ece6ef73cf823c35eb60de3dc01afb060afba8f8c360dba5824cecb",
+   "deezerUrl": "https://www.deezer.com/track/2457248945",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1859ef9637c0c2150bb72e093d46e0cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Indignez-vous (Live)",
+   "artist": "HK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/c/0/aac28beba11192e881acf73941aa1ae4.mp3?hdnea=exp=1787253133~acl=/api/1/1/a/a/c/0/aac28beba11192e881acf73941aa1ae4.mp3*~data=user_id=0,application_id=42~hmac=1f0df0a581eaa00dcf8f610ac64bb36f3718ebc84a00b454cbe19693bdcdee82",
+   "deezerUrl": "https://www.deezer.com/track/3081432801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2d031c83f0c651e9ff7d1d496cf8c31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Dandelions (Indian Version)",
+   "artist": "Vindaloo Singh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/0/0/160d0006e377ae4f4bfba0c18218848f.mp3?hdnea=exp=1787253133~acl=/api/1/1/1/6/0/0/160d0006e377ae4f4bfba0c18218848f.mp3*~data=user_id=0,application_id=42~hmac=e8d48f70b210cf1caa443d2a393da3383cfd30bc6c2c45746da0f6f98b5baac0",
+   "deezerUrl": "https://www.deezer.com/track/1726947017",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4809b4e8038f07aca756aa5b7499d82f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dundeeindie",
+   "why": "search"
+  }
+ ]
+}

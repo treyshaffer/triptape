@@ -1,0 +1,186 @@
+{
+ "citySlug": "leipzig",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Genki Girl",
+   "artist": "Panthera Krause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/f/0/8df4a01a5aacc6e92cd25053714c822a.mp3?hdnea=exp=1787253094~acl=/api/1/1/8/d/f/0/8df4a01a5aacc6e92cd25053714c822a.mp3*~data=user_id=0,application_id=42~hmac=a129cb56caa8c94fdba08fb574ce4aab15931372225822edd90f61b78c36bd08",
+   "deezerUrl": "https://www.deezer.com/track/656683692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2bcf0ebf6f4168031f74264d457302af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Naked Now",
+   "artist": "Panthera Krause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/9/0/609b10c34e2d8dfa5629223be962d9d7.mp3?hdnea=exp=1787253094~acl=/api/1/1/6/0/9/0/609b10c34e2d8dfa5629223be962d9d7.mp3*~data=user_id=0,application_id=42~hmac=281c09147fb82555d2845aea0ed88a4b23f9c46bca35a289a84a8f3a0d0e103a",
+   "deezerUrl": "https://www.deezer.com/track/1004884962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a329db57900543b46c7d9c5dbe4bcee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "What's a Girl to Do",
+   "artist": "Fatima Yamaha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/8/0/958c956ce9e44127a3fd254bfb0edc69.mp3?hdnea=exp=1787253094~acl=/api/1/1/9/5/8/0/958c956ce9e44127a3fd254bfb0edc69.mp3*~data=user_id=0,application_id=42~hmac=21533ce294e25002a5a186d0f7c1784aac9c502d9ce3c434417b8147361da70e",
+   "deezerUrl": "https://www.deezer.com/track/627154872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d20ed8c2af4ecbe1502de8d946b7ecd8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "The Decadance",
+   "artist": "Phunkadelica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/9/0/9c964729bf78e6575d66149f85b7f452.mp3?hdnea=exp=1787253094~acl=/api/1/1/9/c/9/0/9c964729bf78e6575d66149f85b7f452.mp3*~data=user_id=0,application_id=42~hmac=6b0fbbdb7a0bef7a31e4d648ebe2d654a7131b6ba6fd8149b9f648b3923a1048",
+   "deezerUrl": "https://www.deezer.com/track/1419549722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e26c3c4a5f330441ad961d5b89e47d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "By The Power Of Grayskull (Original Mix)",
+   "artist": "Phunkadelica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/b/0/81b6d7ad657c7b45c5eda6bdc5bf5114.mp3?hdnea=exp=1787253094~acl=/api/1/1/8/1/b/0/81b6d7ad657c7b45c5eda6bdc5bf5114.mp3*~data=user_id=0,application_id=42~hmac=529370ed4a064339e81f02411ada11ee51d334a77a538fad2a91e4b6d9c5ffa8",
+   "deezerUrl": "https://www.deezer.com/track/1809199807",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e7a86618588b97cf06d649d3b5350236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Futura (Phunkadelica Più Su Mix)",
+   "artist": "Musumeci",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/5/0/70515e121e54b0f54661c2c8f5788f2f.mp3?hdnea=exp=1787253094~acl=/api/1/1/7/0/5/0/70515e121e54b0f54661c2c8f5788f2f.mp3*~data=user_id=0,application_id=42~hmac=316ea581a4e70b3940637610eb46824d7ca92eb1ebcd97741a248744a3dce037",
+   "deezerUrl": "https://www.deezer.com/track/3213178761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d4b0dfaba5828bf10ee39ad65860547/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Say Nothing",
+   "artist": "Solomun",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/d/0/e8dfef3b33193e36ac115631c1706187.mp3?hdnea=exp=1787253095~acl=/api/1/1/e/8/d/0/e8dfef3b33193e36ac115631c1706187.mp3*~data=user_id=0,application_id=42~hmac=8b03fa78e10a3f05cabe18ccc896860c35df1b8c572f1de5131b3390c78d8203",
+   "deezerUrl": "https://www.deezer.com/track/3670433732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c05c22c124d9f59983914884f0f79a61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Araya",
+   "artist": "Fatima Yamaha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/0/0/8f0a4952813adbcccd4320122eddd293.mp3?hdnea=exp=1787253094~acl=/api/1/1/8/f/0/0/8f0a4952813adbcccd4320122eddd293.mp3*~data=user_id=0,application_id=42~hmac=18eb4bbca2318955b2aaa64128c75fb33cb088f64b89aea7cc1342b60815bc07",
+   "deezerUrl": "https://www.deezer.com/track/140076439",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f66486e08aa08b8672ded124da9f44b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "In~Narito",
+   "artist": "Denis Sulta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/1/0/501b012467e2c486e9321542c734173b.mp3?hdnea=exp=1787253095~acl=/api/1/1/5/0/1/0/501b012467e2c486e9321542c734173b.mp3*~data=user_id=0,application_id=42~hmac=28e762d77a8e14581d6e9bb582da124ec1b31c3c7ed22889bcf06149cb61f81b",
+   "deezerUrl": "https://www.deezer.com/track/763374252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe9406287d769e6e4d908faabf4a824f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Dubelle Oh XX (JVIP)",
+   "artist": "Denis Sulta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/7/0/647cde02644e4035699d351da0970159.mp3?hdnea=exp=1787253095~acl=/api/1/1/6/4/7/0/647cde02644e4035699d351da0970159.mp3*~data=user_id=0,application_id=42~hmac=3683a5be086b5240df4a1e40e2f40003a634d3bcbb7ed7a1dade63dc53c6c618",
+   "deezerUrl": "https://www.deezer.com/track/141790743",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b00ba9230570067f5d83b76551fa1a59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Wann strahlst du?",
+   "artist": "Das Paradies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/9/0/63900ca8a1ce728c57df41f3663978e4.mp3?hdnea=exp=1787253095~acl=/api/1/1/6/3/9/0/63900ca8a1ce728c57df41f3663978e4.mp3*~data=user_id=0,application_id=42~hmac=538dc59c9a78cbd8f5fce9302e2ea512461cc981c67fdbea59d5c033cb550200",
+   "deezerUrl": "https://www.deezer.com/track/1775917687",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96ca0f787ed43750ed7708df7367f7fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Die stroboskopen Jahre",
+   "artist": "Das Paradies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/3/0/ec397695d6c1d93a81fb509f9085a719.mp3?hdnea=exp=1787253095~acl=/api/1/1/e/c/3/0/ec397695d6c1d93a81fb509f9085a719.mp3*~data=user_id=0,application_id=42~hmac=8b0556a1b54e71bfa1447f14f1bde298dc1bd033e15ad160be35e2e762836f35",
+   "deezerUrl": "https://www.deezer.com/track/1650423402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aabac7e7d86d0c7d107a3caaecc568eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kinder Haben",
+   "artist": "Lina Maly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/e/0/b2e63a30788cd21efa1afa67781c9770.mp3?hdnea=exp=1787253096~acl=/api/1/1/b/2/e/0/b2e63a30788cd21efa1afa67781c9770.mp3*~data=user_id=0,application_id=42~hmac=090412e773928e1013a48d8359695305942d3ab1e93bd72c545d0979847e7b32",
+   "deezerUrl": "https://www.deezer.com/track/2268313567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6209d9ce983030eefd4145128469e43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Du Warst Immer Dabei",
+   "artist": "Clueso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/9/0/039ccf355fac2162e6088b615a236638.mp3?hdnea=exp=1787253096~acl=/api/1/1/0/3/9/0/039ccf355fac2162e6088b615a236638.mp3*~data=user_id=0,application_id=42~hmac=8f732e1c55bf1f31e804bda3d9556472bc6d2d5f0e65e5619489c45fc540806b",
+   "deezerUrl": "https://www.deezer.com/track/1159046142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18d64f318da814abfa2864f86651b1ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Farben Leuchten Schwarz",
+   "artist": "Mark Forster",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/9/0/869c7ca171ad392e57caf5c9553b9ad4.mp3?hdnea=exp=1787253096~acl=/api/1/1/8/6/9/0/869c7ca171ad392e57caf5c9553b9ad4.mp3*~data=user_id=0,application_id=42~hmac=b22691040d6e6c95ca76680d0867c963a9f415aa176461f69a87a6e47f7f795e",
+   "deezerUrl": "https://www.deezer.com/track/2482744431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a92199a16ecb5bfefb94f0c395a11a8f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Tanzen",
+   "artist": "Clueso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/2/0/1729de12fbdf2762c5153b943e0b6f14.mp3?hdnea=exp=1787253096~acl=/api/1/1/1/7/2/0/1729de12fbdf2762c5153b943e0b6f14.mp3*~data=user_id=0,application_id=42~hmac=38107cd9b4ffe409513681c5887c49144009b3eb1facc4e16393826d880f2957",
+   "deezerUrl": "https://www.deezer.com/track/930236512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ef24f0eb145624ac8e130c968cb9100/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Weichzeichnungsfilter",
+   "artist": "Enno Bunger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/8/0/3f88d01841f7af42f73c3ab66d4ab5d9.mp3?hdnea=exp=1787253096~acl=/api/1/1/3/f/8/0/3f88d01841f7af42f73c3ab66d4ab5d9.mp3*~data=user_id=0,application_id=42~hmac=640098c76e66ab7fce274dde9d6cd3910e89385cb6e2c319a12f432067c74297",
+   "deezerUrl": "https://www.deezer.com/track/708370762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed419e8b0db7da9ecb2c3cb9c3068f9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Bucketlist",
+   "artist": "Enno Bunger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/9/0/d09a8ff9327ee17caeb7a03b8d313885.mp3?hdnea=exp=1787253096~acl=/api/1/1/d/0/9/0/d09a8ff9327ee17caeb7a03b8d313885.mp3*~data=user_id=0,application_id=42~hmac=d3bd8f62182ea47d9d322c20a313ce415df0565bbe4fce6d291d9cd2c45fe09d",
+   "deezerUrl": "https://www.deezer.com/track/708370672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed419e8b0db7da9ecb2c3cb9c3068f9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  },
+  {
+   "title": "Indigold Blucson (HRider 92)",
+   "artist": "Mézigue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/9/0/279fda9aaee532f1beade598d4f06424.mp3?hdnea=exp=1787253096~acl=/api/1/1/2/7/9/0/279fda9aaee532f1beade598d4f06424.mp3*~data=user_id=0,application_id=42~hmac=3fe012fcd4c4b927d0d0252dc0253ca570191e15417a343953ba1d46665c02a6",
+   "deezerUrl": "https://www.deezer.com/track/2559579832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/472064ef81c5c7d4d027ffe62d3582b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "search"
+  },
+  {
+   "title": "Seltsames Licht",
+   "artist": "Gisbert zu Knyphausen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/d/0/88dcb71beb3e88dd6840136804f39af7.mp3?hdnea=exp=1787253096~acl=/api/1/1/8/8/d/0/88dcb71beb3e88dd6840136804f39af7.mp3*~data=user_id=0,application_id=42~hmac=81e61f3faaf23139a8d4dd8cdb391818b29ffcfa16b5c90ec265dd08645c6cf2",
+   "deezerUrl": "https://www.deezer.com/track/5793737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b8a9bbb2da2dd2b26eb0f7ebe96d8e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "leipzigindie",
+   "why": "related"
+  }
+ ]
+}

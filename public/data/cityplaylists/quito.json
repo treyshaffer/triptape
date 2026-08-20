@@ -1,0 +1,33 @@
+{
+ "citySlug": "quito",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cumbia lamento del indio (rebajada ecuatoriana)",
+   "artist": "CUMBIAS DEL BAJIO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/a/0/5ea10d033408e69f041f0b40b926d9ea.mp3?hdnea=exp=1787253215~acl=/api/1/1/5/e/a/0/5ea10d033408e69f041f0b40b926d9ea.mp3*~data=user_id=0,application_id=42~hmac=3a0e86d8a22aed99917f87d6cf066429e1bb67e774785336604fa0c333898b83",
+   "deezerUrl": "https://www.deezer.com/track/3744348442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fa8cef730772c37ffb9ccaedc760cbb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ecuadorianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indio Ecuatoriano",
+   "artist": "Angel Guaraca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/1/0/2e105154a856ff859cb6451fbab2bd80.mp3?hdnea=exp=1787253215~acl=/api/1/1/2/e/1/0/2e105154a856ff859cb6451fbab2bd80.mp3*~data=user_id=0,application_id=42~hmac=ff1148390bd6da16befdb82ca054a9a2f1fc031bcaa4f4dc79d75c3d2f353566",
+   "deezerUrl": "https://www.deezer.com/track/1804217897",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1ef5dfbb64a136b739e66183e093173/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ecuadorianindie",
+   "why": "search"
+  },
+  {
+   "title": "Baile Ecuatoriano",
+   "artist": "Indios de Siku",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/7/0/c07fe6e38850cb946419887f57f38061.mp3?hdnea=exp=1787253215~acl=/api/1/1/c/0/7/0/c07fe6e38850cb946419887f57f38061.mp3*~data=user_id=0,application_id=42~hmac=686d7747daceb9f41a3200713c52de9ce94c512b908474a423b0f664a01fbfb4",
+   "deezerUrl": "https://www.deezer.com/track/1518746742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f72088a69763ac9ae20a447f824156a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ecuadorianindie",
+   "why": "search"
+  }
+ ]
+}

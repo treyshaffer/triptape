@@ -1,0 +1,186 @@
+{
+ "citySlug": "losangeles",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Shark Attack",
+   "artist": "Grouplove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/6/0/8269c641a975a5f046e3691ef0d0be8c.mp3?hdnea=exp=1787252144~acl=/api/1/1/8/2/6/0/8269c641a975a5f046e3691ef0d0be8c.mp3*~data=user_id=0,application_id=42~hmac=cfcc12bcc3b834d56abc09bda4c74ab0ffdd2faffcec64bcdf525929b87e3e6f",
+   "deezerUrl": "https://www.deezer.com/track/70335217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a2be1210be155d19c7bc0721e760e07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tongue Tied 2026",
+   "artist": "Grouplove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/5/0/e95641a330e46771dc9b0d18b6fe6c9b.mp3?hdnea=exp=1787252144~acl=/api/1/1/e/9/5/0/e95641a330e46771dc9b0d18b6fe6c9b.mp3*~data=user_id=0,application_id=42~hmac=070c81bc6728f02a82ebb2846705d6496faed50e43d86281fb45c37b61a87efc",
+   "deezerUrl": "https://www.deezer.com/track/4170885262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad38bb7b0eba2e2d43b4c39104f25b7c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Acting My Age",
+   "artist": "The Academic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/1/0/98183a05014fed177a2a2749471c0fd5.mp3?hdnea=exp=1787252144~acl=/api/1/1/9/8/1/0/98183a05014fed177a2a2749471c0fd5.mp3*~data=user_id=0,application_id=42~hmac=01c9dfbfc83583137d118a62ab48c3c8e2d577d0b9c34ae3f4f28d8d0da81f85",
+   "deezerUrl": "https://www.deezer.com/track/1012504102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a284f0a4fd5ea0ffa1bda10b811bfb5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laindie",
+   "why": "related"
+  },
+  {
+   "title": "Go From Here",
+   "artist": "1takeocho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/e/0/3ce047ebe88ab1c97f8f3440e1e36372.mp3?hdnea=exp=1787252145~acl=/api/1/1/3/c/e/0/3ce047ebe88ab1c97f8f3440e1e36372.mp3*~data=user_id=0,application_id=42~hmac=843b3420cf5412f99a337ce6840106b05a6846114187225783b4e2284c13bc69",
+   "deezerUrl": "https://www.deezer.com/track/2059574447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aced57d64b6396f601784efbd31c6c70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastflow",
+   "why": "exemplar"
+  },
+  {
+   "title": "WESTCOAST FLOW",
+   "artist": "Derek McCurdy Real ONE Beats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/9/0/de9246ced205d5f8e31f00b071aeda13.mp3?hdnea=exp=1787252146~acl=/api/1/1/d/e/9/0/de9246ced205d5f8e31f00b071aeda13.mp3*~data=user_id=0,application_id=42~hmac=0fb25cbe37a6a9ccec95ef8762982d341a893a93f800312713c825d33aafd681",
+   "deezerUrl": "https://www.deezer.com/track/3086885411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84ce58235919db605c5f45abd45ba83b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastflow",
+   "why": "search"
+  },
+  {
+   "title": "Flow WestCoast",
+   "artist": "Spicy93",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/4/0/d74fe2b2914aff3918f3dfa57e0be696.mp3?hdnea=exp=1787252146~acl=/api/1/1/d/7/4/0/d74fe2b2914aff3918f3dfa57e0be696.mp3*~data=user_id=0,application_id=42~hmac=898ade4b682953a1f0d9a503b5f3a1a2879b5e4431aa4756e65f72f3d90f4834",
+   "deezerUrl": "https://www.deezer.com/track/3063584841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1d70af0da64c162e8d739ca65ecd449/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastflow",
+   "why": "search"
+  },
+  {
+   "title": "La Bestia Pop",
+   "artist": "Patricio Rey y sus Redonditos de Ricota",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/d/0/fad482424709ece0f776097837161e83.mp3?hdnea=exp=1787252146~acl=/api/1/1/f/a/d/0/fad482424709ece0f776097837161e83.mp3*~data=user_id=0,application_id=42~hmac=8f4bfb38e2ceda43bdc499d42f30e2528beff21e36c4c2c6990b73676c38b0dd",
+   "deezerUrl": "https://www.deezer.com/track/2593745652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17b7733209ffe1d3b41b7fb6ddd9cf42/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lapop",
+   "why": "search"
+  },
+  {
+   "title": "Pookie",
+   "artist": "Aya Nakamura",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/0/0/b7014d872d8c915f94ce14a28a85921c.mp3?hdnea=exp=1787252146~acl=/api/1/1/b/7/0/0/b7014d872d8c915f94ce14a28a85921c.mp3*~data=user_id=0,application_id=42~hmac=54d6b8817573b870b2fe7197ad4c112b9a8d90705711aed90389d5486ac9095f",
+   "deezerUrl": "https://www.deezer.com/track/576851252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41fc3e7a3430f3a5e1c1780b57c3147f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lapop",
+   "why": "search"
+  },
+  {
+   "title": "POPOPOP",
+   "artist": "Gambi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/9/0/2e9127f9a7a797dc793dbd63e894d173.mp3?hdnea=exp=1787252146~acl=/api/1/1/2/e/9/0/2e9127f9a7a797dc793dbd63e894d173.mp3*~data=user_id=0,application_id=42~hmac=b34ddc177445a90d66717afb32104f3f336842fdd02700ea952df6cb7f002c28",
+   "deezerUrl": "https://www.deezer.com/track/767332792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6714e3dc9d89901edb21a86f23a7372a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lapop",
+   "why": "search"
+  },
+  {
+   "title": "Weak Moves",
+   "artist": "Dru Down",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/4/0/1f47e83d1a6b72ac270d03436d033751.mp3?hdnea=exp=1787252147~acl=/api/1/1/1/f/4/0/1f47e83d1a6b72ac270d03436d033751.mp3*~data=user_id=0,application_id=42~hmac=e1280e61e29562025304d02c24dd02ffc0ec9fe662bca071f0e407e979546419",
+   "deezerUrl": "https://www.deezer.com/track/6308134",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3da3038074701d57f8a78464cad9d740/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Can You Feel Me",
+   "artist": "Dru Down",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/e/0/75eb9d8dbb28839ce65a2014b1915369.mp3?hdnea=exp=1787252147~acl=/api/1/1/7/5/e/0/75eb9d8dbb28839ce65a2014b1915369.mp3*~data=user_id=0,application_id=42~hmac=aa9869ac057604c44433c2c24a31c0c643f09f1093560d8dc3c96f6ac7f3dda3",
+   "deezerUrl": "https://www.deezer.com/track/6328737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6120ce9fd66a51d52b648cc8bbe906df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Lady",
+   "artist": "D-Tek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/8/0/41868f624eea477d7dc423bd1b4303a3.mp3?hdnea=exp=1787252147~acl=/api/1/1/4/1/8/0/41868f624eea477d7dc423bd1b4303a3.mp3*~data=user_id=0,application_id=42~hmac=08a3d9e87b8b56f1abcebda74a0d0ac527ebb709c3de823f40c79509afba3363",
+   "deezerUrl": "https://www.deezer.com/track/3393119291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d2d93c91274c19b3d728fcfa1658717/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tình nồng say",
+   "artist": "Như Mai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/a/0/14ab4b4a5bdc8a1019dd94509ef1d263.mp3?hdnea=exp=1787252148~acl=/api/1/1/1/4/a/0/14ab4b4a5bdc8a1019dd94509ef1d263.mp3*~data=user_id=0,application_id=42~hmac=2f03f9c70842416bb1e752d2daef53aa28a8ceba316bdc790e54335b9fee5d12",
+   "deezerUrl": "https://www.deezer.com/track/843566852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27440d94d42cbecde943ca61cbcc4260/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vietnamesepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chiều Một Mình Qua Phố",
+   "artist": "Như Mai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/8/0/808ea288be82eeb18f6db3763fdfeb0c.mp3?hdnea=exp=1787252148~acl=/api/1/1/8/0/8/0/808ea288be82eeb18f6db3763fdfeb0c.mp3*~data=user_id=0,application_id=42~hmac=cd1b6cd76872e3f639f5e3fefd0c164e7ff2b3d27cda9325bc6007debd4c8487",
+   "deezerUrl": "https://www.deezer.com/track/2132455667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/545f54796be86aaad330b11550e7eed0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vietnamesepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Making Every Minute Count",
+   "artist": "Spanky & Our Gang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/5/0/6c556ee6673e6f7bc7899211554b6e59.mp3?hdnea=exp=1787252149~acl=/api/1/1/6/c/5/0/6c556ee6673e6f7bc7899211554b6e59.mp3*~data=user_id=0,application_id=42~hmac=8619e23907a5e1e4f9c6b16eb24ce52814856c42ace512a82a5715e8e60d5fd3",
+   "deezerUrl": "https://www.deezer.com/track/136336132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0dd5112bfa8a90007dd32574ab90e12/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sunshinepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like To Get To Know You",
+   "artist": "Spanky & Our Gang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/9/0/969a4c25a8302e7f07e891de6b34d3c3.mp3?hdnea=exp=1787252149~acl=/api/1/1/9/6/9/0/969a4c25a8302e7f07e891de6b34d3c3.mp3*~data=user_id=0,application_id=42~hmac=680eef39884fb1e1927776c9422b1c60bdaf1ace506bdaab1830108d96ce7ad3",
+   "deezerUrl": "https://www.deezer.com/track/136337150",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f888eccef54037e369922643e411a951/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sunshinepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Morning Mood",
+   "artist": "PostHaste Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/3/0/253be4fbb5708b7c7158c862779b6db7.mp3?hdnea=exp=1787252151~acl=/api/1/1/2/5/3/0/253be4fbb5708b7c7158c862779b6db7.mp3*~data=user_id=0,application_id=42~hmac=7e42c40168b3256575f3f2607766d7382a5ad9565346d3a8de2541f5ea33163a",
+   "deezerUrl": "https://www.deezer.com/track/3140812541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e750fa230f14a32fde292cf88257b449/250x250-000000-80-0-0.jpg",
+   "genreSlug": "epicore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cradle Of Life",
+   "artist": "PostHaste Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/5/0/22584036c6f630ee6a85bd5e983aa592.mp3?hdnea=exp=1787252151~acl=/api/1/1/2/2/5/0/22584036c6f630ee6a85bd5e983aa592.mp3*~data=user_id=0,application_id=42~hmac=fb72fc63f2d3dc4807fadbbe7ef177a38b470f07f26ac2899b1429b4ceaf8a4c",
+   "deezerUrl": "https://www.deezer.com/track/1556284312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3919d74339a387ddd72d2e32c378659b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "epicore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Don't Call Me Nigga",
+   "artist": "Jayo Felony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/2/0/5d234d594e620582a08aa05522d29578.mp3?hdnea=exp=1787252151~acl=/api/1/1/5/d/2/0/5d234d594e620582a08aa05522d29578.mp3*~data=user_id=0,application_id=42~hmac=7f956f5b540190164a4923a9b4e924ceda50219be6ff330ff9430df1a5143baa",
+   "deezerUrl": "https://www.deezer.com/track/2507466",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6604913e3aeee72c7a5e007e627c1de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "They Got Me On Medication",
+   "artist": "Jayo Felony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/3/0/773492da22dbfe8217c4f091f54eb6d0.mp3?hdnea=exp=1787252151~acl=/api/1/1/7/7/3/0/773492da22dbfe8217c4f091f54eb6d0.mp3*~data=user_id=0,application_id=42~hmac=68b26b99feace198be883db94144e46a14a3751cba7b03f99cf68f6863381600",
+   "deezerUrl": "https://www.deezer.com/track/2507467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6604913e3aeee72c7a5e007e627c1de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gfunk",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "citySlug": "edmonton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Long Walk Home",
+   "artist": "Scenic Route to Alaska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/e/0/83ecb47c963c6f0018a5ec976180f8e8.mp3?hdnea=exp=1787253172~acl=/api/1/1/8/3/e/0/83ecb47c963c6f0018a5ec976180f8e8.mp3*~data=user_id=0,application_id=42~hmac=d2e03db820060b3eaef67a3aee8cb03a19e7c13dda14f4671c64d90e38fcd23d",
+   "deezerUrl": "https://www.deezer.com/track/132580646",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bc3e360959788588236f790972c2bec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edmontonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Taking Its Toll",
+   "artist": "Scenic Route to Alaska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/e/0/92e31dd82e5740d6fa758c127fb2769c.mp3?hdnea=exp=1787253172~acl=/api/1/1/9/2/e/0/92e31dd82e5740d6fa758c127fb2769c.mp3*~data=user_id=0,application_id=42~hmac=25c068dbc1ded22a3b11cf5dbf5097de2617de05deb70aaf8ca6b295f0469948",
+   "deezerUrl": "https://www.deezer.com/track/132580652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bc3e360959788588236f790972c2bec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "edmontonindie",
+   "why": "exemplar"
+  }
+ ]
+}

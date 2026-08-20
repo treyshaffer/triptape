@@ -1,3 +1,5 @@
+import { mulberry32, weightedPick } from './random.ts';
+import { lensDistance, lensMembers } from './superGenres.ts';
 import type { City, CityGenre, ComboOptions, GenreInfo, TripStop } from './types';
 
 /**
@@ -35,21 +37,32 @@ export function buildTripMix(
     }
   });
 
+  const lensActive = !!(opts.lens?.length && opts.supers);
+  const members = lensActive ? lensMembers(opts.lens!, opts.supers!, genreMap) : [];
+  const translated = new Set<string>();
+
   const chapters: CityGenre[][] = legs.map((city, i) => {
-    let candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
-    // Taste Lens: keep in-lens genres, but never let a leg go (near-)silent —
-    // fewer than 2 matches falls back to the leg's full pool.
-    if (opts.lens?.length && opts.supers) {
-      const inLens = candidates.filter(g => opts.lens!.includes(opts.supers![g.slug]));
-      if (inLens.length >= 2) candidates = inLens;
-    }
+    const candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
+    const native = lensActive ? candidates.filter(g => opts.lens!.includes(opts.supers![g.slug])) : candidates;
     // (2) Normalize within the leg so selection weights are comparable city-to-city.
-    const max = candidates[0]?.score ?? 1;
+    const max = native[0]?.score ?? 1;
     // (5) Weighted sample without replacement from the top 2×perLeg candidates.
-    const pool = candidates.slice(0, perLeg * 2).map(g => ({ item: g, w: (g.score / max) ** SCORE_SHARPEN }));
+    const pool = native.slice(0, perLeg * 2).map(g => ({ item: g, w: (g.score / max) ** SCORE_SHARPEN }));
     const picked: CityGenre[] = [];
     while (picked.length < perLeg && pool.length > 0) picked.push(weightedPick(pool, rng));
     picked.sort((a, b) => b.score - a.score); // chapters read strongest-first
+    // Taste translation: we translate the traveler's taste into the city rather
+    // than filtering the city out of their taste. Gaps fill with the city's own
+    // genres nearest to the chosen supers — closest-first IS the semantics, no RNG.
+    if (lensActive && picked.length < perLeg) {
+      const chosen = new Set(picked.map(g => g.slug));
+      const fills = candidates
+        .filter(g => !chosen.has(g.slug) && !opts.lens!.includes(opts.supers![g.slug]))
+        .map(g => ({ g, d: lensDistance(g.slug, opts.lens!, opts.supers!, genreMap, members) }))
+        .sort((a, b) => a.d - b.d || b.g.score - a.g.score)
+        .slice(0, perLeg - picked.length);
+      for (const f of fills) { picked.push(f.g); translated.add(f.g.slug); }
+    }
     return picked;
   });
 
@@ -79,6 +92,7 @@ export function buildTripMix(
         genre: g,
         playlistId: playlists[g.slug] ?? null,
         isBridge: g.slug === bridgeSlug,
+        ...(translated.has(g.slug) && { via: 'translated' as const }),
       });
     }
   }
@@ -88,21 +102,4 @@ export function buildTripMix(
 /** Squaring favors a leg's strongest genres in the draw while leaving remix variety. */
 const SCORE_SHARPEN = 2;
 
-/** Roulette-wheel draw: pick (and remove) one item with probability ∝ weight. */
-function weightedPick<T>(pool: Array<{ item: T; w: number }>, rng: () => number): T {
-  let r = rng() * pool.reduce((sum, p) => sum + p.w, 0);
-  let idx = pool.findIndex(p => (r -= p.w) <= 0);
-  if (idx === -1) idx = pool.length - 1; // float-rounding edge
-  return pool.splice(idx, 1)[0].item;
-}
 
-/** Tiny deterministic PRNG — good enough for remix variety, trivially seedable. */
-function mulberry32(seed: number): () => number {
-  let a = seed >>> 0;
-  return () => {
-    a |= 0; a = (a + 0x6d2b79f5) | 0;
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}

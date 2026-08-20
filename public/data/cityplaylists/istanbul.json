@@ -1,0 +1,186 @@
+{
+ "citySlug": "istanbul",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Selvi Boylum Al Yazmalım",
+   "artist": "Jehan Barbur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/c/0/42cb9c38c0a39990a8fbb0cc5e0a2227.mp3?hdnea=exp=1787252284~acl=/api/1/1/4/2/c/0/42cb9c38c0a39990a8fbb0cc5e0a2227.mp3*~data=user_id=0,application_id=42~hmac=3f11d357098d4557a3780f26bf8c3835b6406eceeb394b9b109c581c3183c981",
+   "deezerUrl": "https://www.deezer.com/track/365080621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0bf73dd081faccba8d2d35c9e44304b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Öylesine",
+   "artist": "Jehan Barbur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/9/0/f3977d7e9b5a9a060a209897b72d527a.mp3?hdnea=exp=1787252284~acl=/api/1/1/f/3/9/0/f3977d7e9b5a9a060a209897b72d527a.mp3*~data=user_id=0,application_id=42~hmac=01f5b7e0abbb2150c6284a0c0c430e1f147943e94fba5b7904b92066b75c5f52",
+   "deezerUrl": "https://www.deezer.com/track/80690362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0232452e6f0299cb5f21e332cbab0f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sensizlik (Jenerik)",
+   "artist": "Kemal Sahir Gürel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/6/0/c462ac958923583ecee67fdc035c2d1c.mp3?hdnea=exp=1787252284~acl=/api/1/1/c/4/6/0/c462ac958923583ecee67fdc035c2d1c.mp3*~data=user_id=0,application_id=42~hmac=3b98c70c1c592c8d46ae6a3383e6e6a5674e7725b549834df49f56903ed54e3d",
+   "deezerUrl": "https://www.deezer.com/track/2096117717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00d2b5821b6bb111ba7ce67850a0685e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Aşkın Beni Baştan Yazar (A.B.B.Y.)",
+   "artist": "Burcu Güneş",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/b/0/88b4ed1757415383c78e5934a8c065fe.mp3?hdnea=exp=1787252285~acl=/api/1/1/8/8/b/0/88b4ed1757415383c78e5934a8c065fe.mp3*~data=user_id=0,application_id=42~hmac=7c015cf37c22eda9ca1803b8854e40215d97ae5e384b4c9767b9923a416a86d4",
+   "deezerUrl": "https://www.deezer.com/track/78611504",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06ca4df738d241eba7fc101183d816a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Anıları Yak",
+   "artist": "Burcu Güneş",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/b/0/59bec3841ea5ba1abef5207bbc790394.mp3?hdnea=exp=1787252285~acl=/api/1/1/5/9/b/0/59bec3841ea5ba1abef5207bbc790394.mp3*~data=user_id=0,application_id=42~hmac=fc1bb8658ae71cb343d9ddc63e8f159302bf8168068f5a50a9d142663c70bf85",
+   "deezerUrl": "https://www.deezer.com/track/2056891827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4215b68b600b9ed6137d65454d003586/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ben Bir Tek Kadın (Adam) Sevdim",
+   "artist": "Selami Şahin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/8/0/9e82060804a73e67d9ab3c04dedf96c6.mp3?hdnea=exp=1787252285~acl=/api/1/1/9/e/8/0/9e82060804a73e67d9ab3c04dedf96c6.mp3*~data=user_id=0,application_id=42~hmac=45cca58ba9938598e7ced0822cdca078612bba8a99a265b02b56be36c3544796",
+   "deezerUrl": "https://www.deezer.com/track/5546597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b771f74242fffc13a55db14a1d2e057/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dinleyiverin Gayri",
+   "artist": "Mogollar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/3/0/5a3ab7358a3cf227ab0c99f54e315918.mp3?hdnea=exp=1787252286~acl=/api/1/1/5/a/3/0/5a3ab7358a3cf227ab0c99f54e315918.mp3*~data=user_id=0,application_id=42~hmac=a97d764674c1153e25ddb4569c5efece58a9f6dcbeef7dd34ea8456c76894b4e",
+   "deezerUrl": "https://www.deezer.com/track/618335422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1bb8effc712049b2e98811927b9c3ec7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "anadolurock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dersim'in Yaylaları",
+   "artist": "Mogollar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/3/0/0c30bb743144456da6b69451ea319613.mp3?hdnea=exp=1787252286~acl=/api/1/1/0/c/3/0/0c30bb743144456da6b69451ea319613.mp3*~data=user_id=0,application_id=42~hmac=cc7f0363a85a6ac4be37e4e1c216a06c4711ab7e0bb680cd38abb16b2d9a02b8",
+   "deezerUrl": "https://www.deezer.com/track/67122702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22eac8525c37c7d8b1a6ab30ffe12224/250x250-000000-80-0-0.jpg",
+   "genreSlug": "anadolurock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Deniz Üstü Köpürür",
+   "artist": "Cem Karaca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/c/0/20cfcfc8273c9033776a8aab3505e8ff.mp3?hdnea=exp=1787252286~acl=/api/1/1/2/0/c/0/20cfcfc8273c9033776a8aab3505e8ff.mp3*~data=user_id=0,application_id=42~hmac=9c8b93e9b1d0ee5b0d3a42cd863b90ff498411dd78bb90ec7358815c00685b44",
+   "deezerUrl": "https://www.deezer.com/track/2198524467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58e8da46c1948b74a6438cc0cf06c8eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "anadolurock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hastane Önünde İncir Ağacı",
+   "artist": "Yedi Karanfil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/c/0/9aceeb2d99c57f8197a51cad59a1cb49.mp3?hdnea=exp=1787252287~acl=/api/1/1/9/a/c/0/9aceeb2d99c57f8197a51cad59a1cb49.mp3*~data=user_id=0,application_id=42~hmac=34994c337c6d18f184320608576f24ee091090d8a95e7b5c0af5c57823f87a78",
+   "deezerUrl": "https://www.deezer.com/track/145045696",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fd6f1c11d63bd76a867e7acb444017a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tanrıdan Diledim",
+   "artist": "Yavuz Bingöl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/c/0/52cd3bf7516a9dcb6ca45563d363d095.mp3?hdnea=exp=1787252288~acl=/api/1/1/5/2/c/0/52cd3bf7516a9dcb6ca45563d363d095.mp3*~data=user_id=0,application_id=42~hmac=b628675c352a08235c75aaa600f28ee28931530a9dd644db1562f8e0b8d96b5f",
+   "deezerUrl": "https://www.deezer.com/track/3244511501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e2357fd7be6ffbd69e3c7c70810506e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishfolk",
+   "why": "related"
+  },
+  {
+   "title": "Sarı Gelin",
+   "artist": "Yavuz Bingöl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/f/0/75f03d582629c2a6ac978bcb5ec5669a.mp3?hdnea=exp=1787252288~acl=/api/1/1/7/5/f/0/75f03d582629c2a6ac978bcb5ec5669a.mp3*~data=user_id=0,application_id=42~hmac=8b7e06f4fff37c46d64ed9736009a4bf646afd212982b2f3f085a2837f6bbd9e",
+   "deezerUrl": "https://www.deezer.com/track/3282022431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f67db045b23b2a7e067cb1f62d336c99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishfolk",
+   "why": "related"
+  },
+  {
+   "title": "Ben Seni Unutmak İçin Sevmedim",
+   "artist": "Serap Mutlu Akbulut",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/7/0/33755fb781f801f0e7f0f953c7ef3a65.mp3?hdnea=exp=1787252289~acl=/api/1/1/3/3/7/0/33755fb781f801f0e7f0f953c7ef3a65.mp3*~data=user_id=0,application_id=42~hmac=e484c843da276e695fe3c48378e2315bd8c62a0b4c4284eee0bebedc29da251b",
+   "deezerUrl": "https://www.deezer.com/track/66192344",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81409396511b51e0fc78b51c3e30ea01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turksanatmuzigi",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gücüme Gidiyor Böyle Yaşamak",
+   "artist": "Emel Sayın",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/b/0/32bb8048d22298d5ef0c0e3d1a6aa883.mp3?hdnea=exp=1787252289~acl=/api/1/1/3/2/b/0/32bb8048d22298d5ef0c0e3d1a6aa883.mp3*~data=user_id=0,application_id=42~hmac=95100a0969de829bdf266c73141ea9f4ee083d4f7cf20f4195eca618ff4a47dc",
+   "deezerUrl": "https://www.deezer.com/track/73891571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4da2313a6a1fa49b02971373824cad08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turksanatmuzigi",
+   "why": "related"
+  },
+  {
+   "title": "Öldür İstersen",
+   "artist": "Gece",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/b/0/c3b8cb34dd9754d133f67c2771bc09d0.mp3?hdnea=exp=1787252290~acl=/api/1/1/c/3/b/0/c3b8cb34dd9754d133f67c2771bc09d0.mp3*~data=user_id=0,application_id=42~hmac=0011d2808e80c28c4323bd44f4be767c4743f195f3db94e32cdd5948eeabbfc1",
+   "deezerUrl": "https://www.deezer.com/track/66210413",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7ec21d538908bb75dd8867d58ca3444/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bana Bir Şarkı Söyle",
+   "artist": "Gece",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/7/0/707ccd5a27fb802cfabf5ce0c621d6d4.mp3?hdnea=exp=1787252290~acl=/api/1/1/7/0/7/0/707ccd5a27fb802cfabf5ce0c621d6d4.mp3*~data=user_id=0,application_id=42~hmac=066998ce9c1660e1abd23c565eb5d9b1606243a23fc0a40049ad24d1d7dbe145",
+   "deezerUrl": "https://www.deezer.com/track/12000284",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/944c3293ecf5606decd291dae489db2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Denedim",
+   "artist": "Tepki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/c/0/88c48474f7b38345f46dc45c7f31c704.mp3?hdnea=exp=1787252291~acl=/api/1/1/8/8/c/0/88c48474f7b38345f46dc45c7f31c704.mp3*~data=user_id=0,application_id=42~hmac=65e3e4595b8ee0bc77c20484b21e1584d3c46ef4f60c987a1604753d2407d19a",
+   "deezerUrl": "https://www.deezer.com/track/619536212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5c91d85c59e0ad3cd47906497a42d8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishtrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Alfa",
+   "artist": "Massaka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/0/0/d70b96496ef9b2dc8e3ac8e0f9531ff5.mp3?hdnea=exp=1787252292~acl=/api/1/1/d/7/0/0/d70b96496ef9b2dc8e3ac8e0f9531ff5.mp3*~data=user_id=0,application_id=42~hmac=b7a1a85b5cde8f407aca3f3e9b39916cf6d71e81f128aeb805ba213f7dd9aeb5",
+   "deezerUrl": "https://www.deezer.com/track/1381876882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03f940fdafbff0ea2cc77aba602a6b68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turkishtrap",
+   "why": "related"
+  },
+  {
+   "title": "Unutma",
+   "artist": "Rezzan Yücel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/8/0/728bfa6e68ff0b9f12dfffbf408f30d1.mp3?hdnea=exp=1787252293~acl=/api/1/1/7/2/8/0/728bfa6e68ff0b9f12dfffbf408f30d1.mp3*~data=user_id=0,application_id=42~hmac=28a7a4bc7ecf5cd10d8b47c7024af22a75e2fe743ee9ed2c8904959564e0943f",
+   "deezerUrl": "https://www.deezer.com/track/3264889461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e0439e737542740ff1ebcde78fb9c21/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicturkishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bu Gece",
+   "artist": "Rezzan Yücel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/5/0/cb5c907a788aff590df691f3f20e2dcf.mp3?hdnea=exp=1787252293~acl=/api/1/1/c/b/5/0/cb5c907a788aff590df691f3f20e2dcf.mp3*~data=user_id=0,application_id=42~hmac=fc3fec29cff8f93d447062161b439355f4acd9d0c6ec79a7618d67364bc45a0e",
+   "deezerUrl": "https://www.deezer.com/track/1454062582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f12b2067620f37e5e354c0f9198a98d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicturkishpop",
+   "why": "exemplar"
+  }
+ ]
+}

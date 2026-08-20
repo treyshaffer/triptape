@@ -1,0 +1,42 @@
+{
+ "citySlug": "cagliari",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Nubi",
+   "artist": "Quercia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/0/0/6800b063e48128f39f675cde7f99754a.mp3?hdnea=exp=1787253206~acl=/api/1/1/6/8/0/0/6800b063e48128f39f675cde7f99754a.mp3*~data=user_id=0,application_id=42~hmac=fe52909af935352a78cf0223e02f89ac81f14c03f5a18d5a2ec518c6f54f23b4",
+   "deezerUrl": "https://www.deezer.com/track/2870092492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f83a953b79bcb5a6083c7c6f4dcaa99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sardiniaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sardinia Memories (Early Evening)",
+   "artist": "Geoffrey Oryema",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/0/0/880ebd825db1688aa1b82a690d8dc5bf.mp3?hdnea=exp=1787253206~acl=/api/1/1/8/8/0/0/880ebd825db1688aa1b82a690d8dc5bf.mp3*~data=user_id=0,application_id=42~hmac=015b30dad4fcb57830b118bfb5c34baebfbcc1c2298257421ae689a73108c4e9",
+   "deezerUrl": "https://www.deezer.com/track/99268972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8325467d4c43e447e84a107a40c43bf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sardiniaindie",
+   "why": "search"
+  },
+  {
+   "title": "Sardinia Memories (After Hours)",
+   "artist": "Geoffrey Oryema",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/4/0/0d46da484382f513f4a405faafb3c2e5.mp3?hdnea=exp=1787253206~acl=/api/1/1/0/d/4/0/0d46da484382f513f4a405faafb3c2e5.mp3*~data=user_id=0,application_id=42~hmac=e34cfa322932c235bdc537ac84cd9a306b6d04cad25c1341238cb63b356b553a",
+   "deezerUrl": "https://www.deezer.com/track/99268950",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8325467d4c43e447e84a107a40c43bf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sardiniaindie",
+   "why": "search"
+  },
+  {
+   "title": "India / Branca",
+   "artist": "Pagode Jazz Sardinha´s Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/5/0/e252f3bc680e13ab3543b34a6ddce3ef.mp3?hdnea=exp=1787253206~acl=/api/1/1/e/2/5/0/e252f3bc680e13ab3543b34a6ddce3ef.mp3*~data=user_id=0,application_id=42~hmac=f72f32489dbe48958650f73bebf33a308311296cab58201858deb7d5eaa14475",
+   "deezerUrl": "https://www.deezer.com/track/12366840",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/849b4fa27e4b0ece5e706fff54e1b1a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sardiniaindie",
+   "why": "search"
+  }
+ ]
+}

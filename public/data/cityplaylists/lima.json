@@ -1,0 +1,186 @@
+{
+ "citySlug": "lima",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Murdah",
+   "artist": "Dengue Dengue Dengue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/b/0/11b19bb852ab3efb4ae974e847219ed5.mp3?hdnea=exp=1787252682~acl=/api/1/1/1/1/b/0/11b19bb852ab3efb4ae974e847219ed5.mp3*~data=user_id=0,application_id=42~hmac=9b5abf7ed8b55d476f64838249781888998dfd57128adcf4322289a4ba87b008",
+   "deezerUrl": "https://www.deezer.com/track/958217852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4daa79955e26ca7f53767c36e79b7219/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electronicaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Amazonia",
+   "artist": "Dengue Dengue Dengue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/d/0/ded4a85fa257f210bf0c43dc9226850e.mp3?hdnea=exp=1787252682~acl=/api/1/1/d/e/d/0/ded4a85fa257f210bf0c43dc9226850e.mp3*~data=user_id=0,application_id=42~hmac=68272d4297b96dab2d6072aa4dc259ff4ade5f48337c9b4baa447dbbc4f68d0e",
+   "deezerUrl": "https://www.deezer.com/track/958217902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4daa79955e26ca7f53767c36e79b7219/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electronicaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ratra",
+   "artist": "DNGDNGDNG",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/0/0/2d0ebbf40972ad3c4feef4a4a9c55d9f.mp3?hdnea=exp=1787252682~acl=/api/1/1/2/d/0/0/2d0ebbf40972ad3c4feef4a4a9c55d9f.mp3*~data=user_id=0,application_id=42~hmac=de2299753ed482a3b8796e8d6d9e28eccc7ddb84a31204bc63cf287a8cf350c5",
+   "deezerUrl": "https://www.deezer.com/track/3265561101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64bf2ee16387c5abced1f423464a7c68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electronicaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tocando Fondo",
+   "artist": "Wilmer Cartagena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/6/0/5469d7e3d3543aba78d6b52339150eed.mp3?hdnea=exp=1787252683~acl=/api/1/1/5/4/6/0/5469d7e3d3543aba78d6b52339150eed.mp3*~data=user_id=0,application_id=42~hmac=22348a74cbbea795220c24d0e9c99b47960509c9c2aafec2d0d49bbc5d040f56",
+   "deezerUrl": "https://www.deezer.com/track/2387867025",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29d64ea3d7582a6db955d6bd9cbb163d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Te Vas",
+   "artist": "Wilmer Cartagena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/3/0/123d06d413cd160e7390bea5e65825d2.mp3?hdnea=exp=1787252683~acl=/api/1/1/1/2/3/0/123d06d413cd160e7390bea5e65825d2.mp3*~data=user_id=0,application_id=42~hmac=7350d20eb83e5925e8116e80d35d6625a9a471186acbee67c88e98fdfc1f8709",
+   "deezerUrl": "https://www.deezer.com/track/2387866955",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29d64ea3d7582a6db955d6bd9cbb163d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "He Sentido Amor",
+   "artist": "Josimar y su Yambú",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/7/0/9b7da7c6b4cca4cc017f9101c1258612.mp3?hdnea=exp=1787252684~acl=/api/1/1/9/b/7/0/9b7da7c6b4cca4cc017f9101c1258612.mp3*~data=user_id=0,application_id=42~hmac=53dd4bfbad406bdcd733a4d4bfa31266e1d89dc41797fb120a0b83ccf00761fa",
+   "deezerUrl": "https://www.deezer.com/track/640218692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86450b570c57920d21aea6d83739b0ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsaperuana",
+   "why": "related"
+  },
+  {
+   "title": "Alquimia Espiritual",
+   "artist": "Almirante Ackbar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/8/0/c68a81d735fcf2aaa8611be51354b925.mp3?hdnea=exp=1787252685~acl=/api/1/1/c/6/8/0/c68a81d735fcf2aaa8611be51354b925.mp3*~data=user_id=0,application_id=42~hmac=cc132f7bf5415f9f2c0625cf1d65b50dcf4d5e48914701509516b10a8a95ab43",
+   "deezerUrl": "https://www.deezer.com/track/2236039447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28380633873053a70b541468fc3dffcb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cientos truenos",
+   "artist": "Almirante Ackbar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/5/0/bc593ce0da30846600d73a387bddd68b.mp3?hdnea=exp=1787252685~acl=/api/1/1/b/c/5/0/bc593ce0da30846600d73a387bddd68b.mp3*~data=user_id=0,application_id=42~hmac=5927bf39cc4791903718935aed55f41030163d335f8499251e51ab1f0943337f",
+   "deezerUrl": "https://www.deezer.com/track/2557415862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/268ee5daf1ad7e2be8c3dcfa14d13fcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Peruana",
+   "artist": "Los Indios De Nazca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/e/0/08efa207b1c05144853b26c85ab425fd.mp3?hdnea=exp=1787252685~acl=/api/1/1/0/8/e/0/08efa207b1c05144853b26c85ab425fd.mp3*~data=user_id=0,application_id=42~hmac=f3793fab5a48ded328a4ee8f97686507cde89c1ebbb572e544b0d11299d2a308",
+   "deezerUrl": "https://www.deezer.com/track/2410069",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cff873c6c6add67b7a3d02a6e22cc960/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianindie",
+   "why": "search"
+  },
+  {
+   "title": "Nanana",
+   "artist": "MNZR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/f/0/31f7a0989fdc3e4fd928974eb7dd8f10.mp3?hdnea=exp=1787252685~acl=/api/1/1/3/1/f/0/31f7a0989fdc3e4fd928974eb7dd8f10.mp3*~data=user_id=0,application_id=42~hmac=17afa8614ca2d4548a7e9a18d68fe7a96cca4520b7aa3af2ff01147a8fe57633",
+   "deezerUrl": "https://www.deezer.com/track/3258517331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0c71c3e8b64661153606ecee66dca80/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapperuano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Eres Tú",
+   "artist": "Gonzalo Genek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/6/0/f46005b31e4e33ad0692b93cf5d19522.mp3?hdnea=exp=1787252685~acl=/api/1/1/f/4/6/0/f46005b31e4e33ad0692b93cf5d19522.mp3*~data=user_id=0,application_id=42~hmac=e94a2200b6a3d0302c2ccbb4677223d7e1ff1686e3c69566524cae1910a9afcd",
+   "deezerUrl": "https://www.deezer.com/track/891420672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84f87caa1d4045c5437ba1602f7cbf93/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapperuano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chilenita",
+   "artist": "Lito El Blanco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/9/0/b59b8eae99cb755090b09cc0e4adee5c.mp3?hdnea=exp=1787252685~acl=/api/1/1/b/5/9/0/b59b8eae99cb755090b09cc0e4adee5c.mp3*~data=user_id=0,application_id=42~hmac=7ca9b38babcd80336d079408ba4b99596e4e21044c9e598c689b24c4fc62eac7",
+   "deezerUrl": "https://www.deezer.com/track/3266049061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4f1076cc482fe8acbe72bf3cf6d971a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapperuano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mi complemento",
+   "artist": "Daske Gaitán",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/b/0/26be1fbf53463cb18df8f90ea556a2e3.mp3?hdnea=exp=1787252687~acl=/api/1/1/2/6/b/0/26be1fbf53463cb18df8f90ea556a2e3.mp3*~data=user_id=0,application_id=42~hmac=1373a4bd784ed30525dc4a1bf18d8d9b3535290f3037c03268c65f9b07701449",
+   "deezerUrl": "https://www.deezer.com/track/3264948821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21bede3ae6c0c7eec71a6fd4425defa8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "No engañas",
+   "artist": "Daske Gaitán",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/0/0/6b0896208a65cdd10531f2f6b23edad6.mp3?hdnea=exp=1787252687~acl=/api/1/1/6/b/0/0/6b0896208a65cdd10531f2f6b23edad6.mp3*~data=user_id=0,application_id=42~hmac=2d2100321ede1d2006f4a8abc50bc0a9a19d679ac903ec4e7318f3bf446cf6d8",
+   "deezerUrl": "https://www.deezer.com/track/3264948801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21bede3ae6c0c7eec71a6fd4425defa8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Petiso",
+   "artist": "Pintura Roja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/b/0/deb0beeec97bf8cec200b77b37e5b907.mp3?hdnea=exp=1787252688~acl=/api/1/1/d/e/b/0/deb0beeec97bf8cec200b77b37e5b907.mp3*~data=user_id=0,application_id=42~hmac=a1e96df479dd49329def424938599e035ecd8d55ceba7bca5dc8db479ad142e2",
+   "deezerUrl": "https://www.deezer.com/track/3194686131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/990e8a06269c910e88d9bd064e9a3bc4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jamás",
+   "artist": "Pintura Roja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/2/0/6d28b48bb008a46584a1dc32a959028d.mp3?hdnea=exp=1787252688~acl=/api/1/1/6/d/2/0/6d28b48bb008a46584a1dc32a959028d.mp3*~data=user_id=0,application_id=42~hmac=238f7c3df336f9b61b1726ce1f2befb409bfbdc025a8fd286fb100a8ddad89a7",
+   "deezerUrl": "https://www.deezer.com/track/116805826",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e7fe9a9f5791cad981b07bca0a8600e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cumbiaperuana",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Queremos",
+   "artist": "Juan Gris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/8/0/ec87d6d221d86292540144e7d269e44c.mp3?hdnea=exp=1787252689~acl=/api/1/1/e/c/8/0/ec87d6d221d86292540144e7d269e44c.mp3*~data=user_id=0,application_id=42~hmac=82dfb593210d9ae685979a7c84450854ab5cab65b686308527ec6cb0dfabe4bf",
+   "deezerUrl": "https://www.deezer.com/track/3263885821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/911134c795fcd53838e2aef6bfc93ffc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indierockperuano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pequeno Produtor Rural (Ao Vivo)",
+   "artist": "US Agroboy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/0/0/510e166108bdd175282b34190935661f.mp3?hdnea=exp=1787252690~acl=/api/1/1/5/1/0/0/510e166108bdd175282b34190935661f.mp3*~data=user_id=0,application_id=42~hmac=b8cd4d8b6b583104d6775e202999ce2a52e5f011d212c487c7305197bf9e7b4d",
+   "deezerUrl": "https://www.deezer.com/track/2386017745",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f9ee554c30bbaea6cecec16c0d7607d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indierockperuano",
+   "why": "search"
+  },
+  {
+   "title": "Mar Salvaje",
+   "artist": "Cementerio Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/c/0/4fcf5af9e51082bbc6ac8ace7da8e16e.mp3?hdnea=exp=1787252690~acl=/api/1/1/4/f/c/0/4fcf5af9e51082bbc6ac8ace7da8e16e.mp3*~data=user_id=0,application_id=42~hmac=f5c50cf0043204bcd64715c878131a917ad1fe4df27550a91af290bb49e746c0",
+   "deezerUrl": "https://www.deezer.com/track/3255224761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66c23ccddfdf8de0a84e8aee6315fda8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Bruma",
+   "artist": "Cementerio Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/0/0/b90b71f2f7a5d4660edf771fc7efdac1.mp3?hdnea=exp=1787252690~acl=/api/1/1/b/9/0/0/b90b71f2f7a5d4660edf771fc7efdac1.mp3*~data=user_id=0,application_id=42~hmac=048a73e454b2ab185521838cef2e15488790e39779fe60c2751c0b889e4ed9c6",
+   "deezerUrl": "https://www.deezer.com/track/3255415451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/307552c97f605dc76519f6d18731cc3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "peruvianrock",
+   "why": "exemplar"
+  }
+ ]
+}

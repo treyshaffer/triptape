@@ -1,0 +1,186 @@
+{
+ "citySlug": "stavanger",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dieter Meyers Inst.",
+   "artist": "Kaizers Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/6/0/7d6a3db4c546d95869fb36ee35f9d70e.mp3?hdnea=exp=1787253143~acl=/api/1/1/7/d/6/0/7d6a3db4c546d95869fb36ee35f9d70e.mp3*~data=user_id=0,application_id=42~hmac=483c12701c403e99b1e4b09f6f031d5d9836cb21a09b3b79f943160b48efa5e3",
+   "deezerUrl": "https://www.deezer.com/track/1587139682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/831c5995dd464d11cb4a32c2fa7c65dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Maestro",
+   "artist": "Kaizers Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/f/0/80f93183122876f1dd9db0e6282f3171.mp3?hdnea=exp=1787253143~acl=/api/1/1/8/0/f/0/80f93183122876f1dd9db0e6282f3171.mp3*~data=user_id=0,application_id=42~hmac=e91731c885e3cd03ef5053c2661cb5cfd9e3642c1dbeac9a50852529d2215baa",
+   "deezerUrl": "https://www.deezer.com/track/1587139642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/831c5995dd464d11cb4a32c2fa7c65dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Corpse In My Trunk",
+   "artist": "The Urban Voodoo Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/3/0/643f2ac891223ae417e2f4ef8bcabf6b.mp3?hdnea=exp=1787253144~acl=/api/1/1/6/4/3/0/643f2ac891223ae417e2f4ef8bcabf6b.mp3*~data=user_id=0,application_id=42~hmac=f986b82011004bc7ead0e0e2ddf6d9699970382777a1839b7db58c3e83f4d4f4",
+   "deezerUrl": "https://www.deezer.com/track/637992302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/470b8fcb23b42650cced38508d6abf6e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "Orphan's Lament",
+   "artist": "The Urban Voodoo Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/0/0/a207cdffe6a1e6101046294eabcef3c3.mp3?hdnea=exp=1787253144~acl=/api/1/1/a/2/0/0/a207cdffe6a1e6101046294eabcef3c3.mp3*~data=user_id=0,application_id=42~hmac=cb9b7595ce4cef53571088b8fd97d1ea3ac05a151c48619cc5ad9a60c544579d",
+   "deezerUrl": "https://www.deezer.com/track/632363742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a968c82475d71a7d3256f82eca11597/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "I Can’t Behave",
+   "artist": "Caravan Of Thieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/2/0/8523bb767faf5d69ddd9ea07e5b9d8cc.mp3?hdnea=exp=1787253143~acl=/api/1/1/8/5/2/0/8523bb767faf5d69ddd9ea07e5b9d8cc.mp3*~data=user_id=0,application_id=42~hmac=783c2d0634c41e42e18bbe3a8317eedbbec2b368c641b91c42ff1009ecdc22f4",
+   "deezerUrl": "https://www.deezer.com/track/126796263",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97f217b937b580df95391ace2f4a77b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "Eat You",
+   "artist": "Caravan Of Thieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/a/0/50a2a84436ccf094c5db4e3de3f6ac76.mp3?hdnea=exp=1787253143~acl=/api/1/1/5/0/a/0/50a2a84436ccf094c5db4e3de3f6ac76.mp3*~data=user_id=0,application_id=42~hmac=04c29865d035ec87455e2313ecf1787bacbcb35208d2258a2db5fb01dcef6d4e",
+   "deezerUrl": "https://www.deezer.com/track/126796267",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97f217b937b580df95391ace2f4a77b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "Rocky Piano",
+   "artist": "Billy Duke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/5/0/285a21ca16f2de775291e9e93fa311ef.mp3?hdnea=exp=1787253144~acl=/api/1/1/2/8/5/0/285a21ca16f2de775291e9e93fa311ef.mp3*~data=user_id=0,application_id=42~hmac=14d64a674c985b73821751e12ced696ce6900495c89b58bc36dfa5695d5d38f6",
+   "deezerUrl": "https://www.deezer.com/track/854082772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/def218f6e1b71c860df1e7d279a501ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "The Dukes",
+   "artist": "The Dukes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/c/0/b5cbd360f825d67132a88d289272fdbe.mp3?hdnea=exp=1787253144~acl=/api/1/1/b/5/c/0/b5cbd360f825d67132a88d289272fdbe.mp3*~data=user_id=0,application_id=42~hmac=da1471ea20a1260d0845115138826a4e07a5812907fbfdae24c6c67b41898974",
+   "deezerUrl": "https://www.deezer.com/track/14756899",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e8e7060253ff2bfb828a22875bba2cb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "related"
+  },
+  {
+   "title": "Midwest Indigo (Cozy Version)",
+   "artist": "Roland Bingaman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/6/0/946a789aae99f6823f607daacd4a7c57.mp3?hdnea=exp=1787253144~acl=/api/1/1/9/4/6/0/946a789aae99f6823f607daacd4a7c57.mp3*~data=user_id=0,application_id=42~hmac=d25eb3558a30a8779e217e932fbbf461eae5e6d7f08352a28e02d11366d32c5b",
+   "deezerUrl": "https://www.deezer.com/track/3042038841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b79447006fedbbec03763d86f6313e0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Estoy Contigo (feat. Ana Torroja, Andrés Suárez, David Otero, Funambulista, India Martinez, Iván Ferreiro, Maldita Nerea, Melendi,",
+   "artist": "La Oreja de Van Gogh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/2/0/82277be651ba87384cfd646282ffd02c.mp3?hdnea=exp=1787253144~acl=/api/1/1/8/2/2/0/82277be651ba87384cfd646282ffd02c.mp3*~data=user_id=0,application_id=42~hmac=f902c8c224d88e922bbc524ff0adb13ce2dbdb7ac48c9ca9880e477644b83d55",
+   "deezerUrl": "https://www.deezer.com/track/404153562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f58a95f712078b79483f728bb49ba07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Hollow Bones",
+   "artist": "Roland Bingaman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/4/0/984aa6005d782ff60876d69654ee6958.mp3?hdnea=exp=1787253144~acl=/api/1/1/9/8/4/0/984aa6005d782ff60876d69654ee6958.mp3*~data=user_id=0,application_id=42~hmac=7b0d13411bb338a12b55f4cbe04d2ab50907c997868632e1cd27c30475e39b51",
+   "deezerUrl": "https://www.deezer.com/track/1900779447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3aa58d6a94889a2d90cd2cb254361911/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Joe Roland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/0/0/850601cdc2d6653e7cfb9dcbe7d39a31.mp3?hdnea=exp=1787253144~acl=/api/1/1/8/5/0/0/850601cdc2d6653e7cfb9dcbe7d39a31.mp3*~data=user_id=0,application_id=42~hmac=e363c4821c7d26e43ed6e70bdb1fcd97201a6753e90502aadb2a681bc0011ac4",
+   "deezerUrl": "https://www.deezer.com/track/1225303622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06b9428b060bcbfe3348d7af637cc5af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "India",
+   "artist": "Alfredo Rolando Ortiz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/0/0/6109dbd434c12530137f1a1484e3063d.mp3?hdnea=exp=1787253144~acl=/api/1/1/6/1/0/0/6109dbd434c12530137f1a1484e3063d.mp3*~data=user_id=0,application_id=42~hmac=582e340c2855f2e6afac528a7b54d8f849a0fffcd95f0d918cbf45029f0e3530",
+   "deezerUrl": "https://www.deezer.com/track/2497401411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fa9d29c511ac00b12c8272ad27936f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Roland, LWV 6 (Excerpts): Ouverture",
+   "artist": "Indianapolis Baroque Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/9/0/b39810b591c01f1642264d047f4a9757.mp3?hdnea=exp=1787253144~acl=/api/1/1/b/3/9/0/b39810b591c01f1642264d047f4a9757.mp3*~data=user_id=0,application_id=42~hmac=de4fdbe3bd4354e0e651300e60cc362f2e0b74f0b19c89d3d753e1fc6286d77b",
+   "deezerUrl": "https://www.deezer.com/track/2790313102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6edeea89e4da4da7b9e028ee6f0a9a6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Rollin' With Roland",
+   "artist": "Indigo Swing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/d/0/3ed1a80c8b115ce33564ffbcc911ffff.mp3?hdnea=exp=1787253144~acl=/api/1/1/3/e/d/0/3ed1a80c8b115ce33564ffbcc911ffff.mp3*~data=user_id=0,application_id=42~hmac=1602d93bfcfa88bedeece56049499988f6fd679b2c681e03db1acedb6a3a86f7",
+   "deezerUrl": "https://www.deezer.com/track/9407698",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f50f1770835cdeabc491fcd4045f232c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Fina Estampa",
+   "artist": "Ana Belén",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/a/0/65a8ff2c8c01140c4d95155d3ff1bd67.mp3?hdnea=exp=1787253144~acl=/api/1/1/6/5/a/0/65a8ff2c8c01140c4d95155d3ff1bd67.mp3*~data=user_id=0,application_id=42~hmac=1ed8d4c78442fde5a525402605559dd05a4cb8c06d3b54650e3004e20327eeef",
+   "deezerUrl": "https://www.deezer.com/track/665662962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb978a0451a02a435950e03c222c255e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "India",
+   "artist": "Geoffrey Jubault, PHD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/4/0/1749ba9ad0c566d173f8ef70fba4a332.mp3?hdnea=exp=1787253144~acl=/api/1/1/1/7/4/0/1749ba9ad0c566d173f8ef70fba4a332.mp3*~data=user_id=0,application_id=42~hmac=95630a810cd44a7fffa22d161e5d6ec4d747fa96ab4044634d42714916dfc465",
+   "deezerUrl": "https://www.deezer.com/track/3054157921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c10ecd02bb1f59843179e76d6e3e172/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Right Now (Sick Individuals Radio Edit)",
+   "artist": "Rihanna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/9/0/f595907cd1190eea55546a28c7176d06.mp3?hdnea=exp=1787253144~acl=/api/1/1/f/5/9/0/f595907cd1190eea55546a28c7176d06.mp3*~data=user_id=0,application_id=42~hmac=432b83db562199ef8a0f8150270f36166a40093b502f2ebb7e2cb1ec153bf12e",
+   "deezerUrl": "https://www.deezer.com/track/68446599",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/739c6a7333d3e95adc589993cdf56d80/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Apaixonado Nela",
+   "artist": "Paulo Pires",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/c/0/dec3ee5284ac455d11c205ebe277b226.mp3?hdnea=exp=1787253144~acl=/api/1/1/d/e/c/0/dec3ee5284ac455d11c205ebe277b226.mp3*~data=user_id=0,application_id=42~hmac=c38def2d9f9c132e5bb97998eb45db22017e58eb92eb7c7157ef7f75a522040e",
+   "deezerUrl": "https://www.deezer.com/track/3037719111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b986d2bb16392acea6ed7caf559b61d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  },
+  {
+   "title": "Le vaisseau fantôme, Ouverture",
+   "artist": "George London",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/9/0/72931f0e4a774cd9f31fd94e798f0d59.mp3?hdnea=exp=1787253144~acl=/api/1/1/7/2/9/0/72931f0e4a774cd9f31fd94e798f0d59.mp3*~data=user_id=0,application_id=42~hmac=7ec4918bbffaff5c1a24f9148c1739304da5482c9532d37d26ceab6ba80f9d89",
+   "deezerUrl": "https://www.deezer.com/track/68475446",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/565555662771129397ecd01989d5b035/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rogalandindie",
+   "why": "search"
+  }
+ ]
+}

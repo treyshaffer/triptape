@@ -1,0 +1,114 @@
+{
+ "citySlug": "stjohns",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "The Thing About Fish",
+   "artist": "Rum Ragged",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/e/0/93e1ca864ae611d3baa4409f7aa25296.mp3?hdnea=exp=1787253097~acl=/api/1/1/9/3/e/0/93e1ca864ae611d3baa4409f7aa25296.mp3*~data=user_id=0,application_id=42~hmac=af6fe5e8812c0ac507477d003e1bdea39c425f59737439324ac428d398535187",
+   "deezerUrl": "https://www.deezer.com/track/1683617327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dee57c8c1bc6765a3c9631a61459621/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newfoundlandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Salt in His Veins",
+   "artist": "Rum Ragged",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/6/0/6b68b86d87989dd73442bbcd72ac8a59.mp3?hdnea=exp=1787253097~acl=/api/1/1/6/b/6/0/6b68b86d87989dd73442bbcd72ac8a59.mp3*~data=user_id=0,application_id=42~hmac=b7832f69642e538b8defdf48298d5396cb41f7fd7b12cf52318d46ef323a6871",
+   "deezerUrl": "https://www.deezer.com/track/1703363097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b036f0b8d9e0b8c80f5804d853f9f14e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newfoundlandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fisherman's Blues",
+   "artist": "The Punters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/d/0/fadfbc76e365cdf581c784ed140bf7f2.mp3?hdnea=exp=1787253098~acl=/api/1/1/f/a/d/0/fadfbc76e365cdf581c784ed140bf7f2.mp3*~data=user_id=0,application_id=42~hmac=9382b773b53cbd5260cbd001efcfa3447d8c2475e1005b60bf02af59aa137729",
+   "deezerUrl": "https://www.deezer.com/track/77168450",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04d44a7ba985bfb4b512278a1c21a9bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Heave Away",
+   "artist": "The Punters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/f/0/f9f667e0911fab18f538ec2dfca81b45.mp3?hdnea=exp=1787253098~acl=/api/1/1/f/9/f/0/f9f667e0911fab18f538ec2dfca81b45.mp3*~data=user_id=0,application_id=42~hmac=356e2790aac5f27a1bc3574e4a6c7aec653d826ff61723e2e30097242fa80643",
+   "deezerUrl": "https://www.deezer.com/track/70541852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39602eca9ef1f20d97975f0dd57d9e6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cold Rain",
+   "artist": "DJ Blyatman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/c/0/becfbf15a5164d9e11e8fd43ed75dd9a.mp3?hdnea=exp=1787253098~acl=/api/1/1/b/e/c/0/becfbf15a5164d9e11e8fd43ed75dd9a.mp3*~data=user_id=0,application_id=42~hmac=077d13f98fc0ddf2b227fcec5a9cc46d7d95f595471a8338d24028d0b49f11fa",
+   "deezerUrl": "https://www.deezer.com/track/1328953542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/413a517be9623f06eeb698b2d8a98d45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Folie (Live)",
+   "artist": "La Belle Bleue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/2/0/d828e460d15048c5aab0d03f9e86f17d.mp3?hdnea=exp=1787253098~acl=/api/1/1/d/8/2/0/d828e460d15048c5aab0d03f9e86f17d.mp3*~data=user_id=0,application_id=42~hmac=0111c2730c23a9154481ed3a6213730fa775f8cbd323d8a428cd50df18c380d4",
+   "deezerUrl": "https://www.deezer.com/track/814679482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3ef6e974ef61ee74c6395e26c11623d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Folie faïence",
+   "artist": "La Belle Bleue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/6/0/6a645a9132e36a57b1bc8315f373204e.mp3?hdnea=exp=1787253098~acl=/api/1/1/6/a/6/0/6a645a9132e36a57b1bc8315f373204e.mp3*~data=user_id=0,application_id=42~hmac=7176b38ec64b7d61d0b4105d5f8444b38d7939024e91317fe534c7d7bf326e41",
+   "deezerUrl": "https://www.deezer.com/track/140494461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7460ae88e2b3261f7c80594f73fcbf1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Wesh",
+   "artist": "Young N.K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/1/0/4e1c9b573f69b41956919d80214f7528.mp3?hdnea=exp=1787253098~acl=/api/1/1/4/e/1/0/4e1c9b573f69b41956919d80214f7528.mp3*~data=user_id=0,application_id=42~hmac=0c20ff99242f0bd233ac1b259e5146bffa14d35f1245d143b979125fdef0e042",
+   "deezerUrl": "https://www.deezer.com/track/3869941601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c9235b3b52dc29136897ed1c87ee78a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Benjamin Blümchen Titellied",
+   "artist": "Benjamin Blümchen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/8/0/db8b906d3f61a8b11313b00c2fe872e1.mp3?hdnea=exp=1787253098~acl=/api/1/1/d/b/8/0/db8b906d3f61a8b11313b00c2fe872e1.mp3*~data=user_id=0,application_id=42~hmac=a84095aec28f2087d0f7098db65b80318ed04f3f7a820d2b3e083efc861b8972",
+   "deezerUrl": "https://www.deezer.com/track/4024286391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a25a2ea93c246612821eb8d700e1c25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Golden (NL Versie)",
+   "artist": "Kyra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/d/0/40d03e3f593f639e9e8b6cf038fc97ba.mp3?hdnea=exp=1787253098~acl=/api/1/1/4/0/d/0/40d03e3f593f639e9e8b6cf038fc97ba.mp3*~data=user_id=0,application_id=42~hmac=5f1a6c879373fc07a9a6e0293d880839815306ac7de02c070879d7c5c29b3ae2",
+   "deezerUrl": "https://www.deezer.com/track/3742122272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/778fb38deceb342e3c9731cb6a859b8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "The Ballad Of The Fallen (Folk Song From El Salvador)",
+   "artist": "Charlie Haden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/3/0/433dc0955dc0622304b31eba1fb90664.mp3?hdnea=exp=1787253098~acl=/api/1/1/4/3/3/0/433dc0955dc0622304b31eba1fb90664.mp3*~data=user_id=0,application_id=42~hmac=c4fcac20d089c36c06b26204b6b895c9c35fb9039de476c3b4106e5b421a36f5",
+   "deezerUrl": "https://www.deezer.com/track/426733902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1018065b0264f10a210021529408f24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  },
+  {
+   "title": "Tryin' To Get To You (Remastered 2001)",
+   "artist": "Ricky Nelson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/9/0/e2966015e5c00116beaf93c76bc3f80a.mp3?hdnea=exp=1787253098~acl=/api/1/1/e/2/9/0/e2966015e5c00116beaf93c76bc3f80a.mp3*~data=user_id=0,application_id=42~hmac=14b6169bd27fe78267908f7cd7cc0f6a81616f00c6d0afd53f1ded6f5a8d1432",
+   "deezerUrl": "https://www.deezer.com/track/3984326181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0297147442b8a72557d45f4bfa09ed33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nlfolk",
+   "why": "search"
+  }
+ ]
+}

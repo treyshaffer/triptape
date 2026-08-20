@@ -1,0 +1,186 @@
+{
+ "citySlug": "vancouver",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Marlaina Kamikaze",
+   "artist": "The Zolas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/5/0/475991aa01ca2e40b8b77130703bbd6f.mp3?hdnea=exp=1787252450~acl=/api/1/1/4/7/5/0/475991aa01ca2e40b8b77130703bbd6f.mp3*~data=user_id=0,application_id=42~hmac=80bf0a407968e9b2914abd448ea4e4483e19b6bda389e3867919b19dc6b4d2a6",
+   "deezerUrl": "https://www.deezer.com/track/66499299",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/acf4e5e1879c657ce8bdd7873f0558bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "In Heaven",
+   "artist": "The Zolas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/f/0/73f66f78bb261901cdfc31694b6ced55.mp3?hdnea=exp=1787252450~acl=/api/1/1/7/3/f/0/73f66f78bb261901cdfc31694b6ced55.mp3*~data=user_id=0,application_id=42~hmac=9498727124e1e4e22ec4bfe3d641887938565eeddf894bbdb0a92ac219d6d638",
+   "deezerUrl": "https://www.deezer.com/track/66499354",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6a2a71644d44779311a9fa3b1bb4f8e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lady",
+   "artist": "Sofia Mills",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/d/0/0ed3ea5565309000a4322d4b3b425271.mp3?hdnea=exp=1787252450~acl=/api/1/1/0/e/d/0/0ed3ea5565309000a4322d4b3b425271.mp3*~data=user_id=0,application_id=42~hmac=2d574058200c2a9faf90faedcf7c52204b2d027867ff29d4b8b13639f6ac4cd3",
+   "deezerUrl": "https://www.deezer.com/track/2376521485",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/12c5a84bc8a449e75c4032f6b55268e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "related"
+  },
+  {
+   "title": "It's Not Your Thing",
+   "artist": "LAV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/6/0/936be5609dc18b45277df2596fb66390.mp3?hdnea=exp=1787252451~acl=/api/1/1/9/3/6/0/936be5609dc18b45277df2596fb66390.mp3*~data=user_id=0,application_id=42~hmac=d1ffa42ca16f345f0c58a1325ce8a80b5788570d221d33d23d828169d3057ba7",
+   "deezerUrl": "https://www.deezer.com/track/4153355712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/447031fb5045c0a53d8974a5fc025bd5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "related"
+  },
+  {
+   "title": "With Love, Eugene",
+   "artist": "Sofia Mills",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/2/0/a829e5c214b7278028809a45ec3c80f3.mp3?hdnea=exp=1787252450~acl=/api/1/1/a/8/2/0/a829e5c214b7278028809a45ec3c80f3.mp3*~data=user_id=0,application_id=42~hmac=43426469d13868fd6577e3295e0b63a2b4d94df39f6d707df1adcc96a458747e",
+   "deezerUrl": "https://www.deezer.com/track/2376513455",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9bb0d4a35423b263f65a98a80cedb738/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "related"
+  },
+  {
+   "title": "Ring Ring Ring",
+   "artist": "Electrojets",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/7/0/cf7aff74169df1ca3f7abea16298f841.mp3?hdnea=exp=1787252452~acl=/api/1/1/c/f/7/0/cf7aff74169df1ca3f7abea16298f841.mp3*~data=user_id=0,application_id=42~hmac=ff08c5720b73f953c5ce0f7bf1ac4cd008dab782f559826a5261db1801f59622",
+   "deezerUrl": "https://www.deezer.com/track/2255997367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c65e9891c5f23ecce0d6f4fc05c6de6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverpunk",
+   "why": "search"
+  },
+  {
+   "title": "Over The World",
+   "artist": "Electrojets",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/b/0/5cb911f8e6a1b86a0367998415048f80.mp3?hdnea=exp=1787252452~acl=/api/1/1/5/c/b/0/5cb911f8e6a1b86a0367998415048f80.mp3*~data=user_id=0,application_id=42~hmac=e792efcf5627c473d8eb45b1721c281f515875e097b9472951f7220e98eaa08f",
+   "deezerUrl": "https://www.deezer.com/track/2255997277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c65e9891c5f23ecce0d6f4fc05c6de6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverpunk",
+   "why": "search"
+  },
+  {
+   "title": "Lung",
+   "artist": "Vancouver Sleep Clinic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/b/0/54b2d1e5463897d5bff5f865854b37c4.mp3?hdnea=exp=1787252452~acl=/api/1/1/5/4/b/0/54b2d1e5463897d5bff5f865854b37c4.mp3*~data=user_id=0,application_id=42~hmac=db06345aafb44b9747213ce5e83cc0f6b6c1e37ae56f263d9fcde02ca1e11dac",
+   "deezerUrl": "https://www.deezer.com/track/130674378",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04d06d39d94d3ed4c1ae7af2c4e7650d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverpunk",
+   "why": "search"
+  },
+  {
+   "title": "Out for Action",
+   "artist": "Snak The Ripper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/3/0/ed34cf521197c2c05caa502a6c3e3ba7.mp3?hdnea=exp=1787252453~acl=/api/1/1/e/d/3/0/ed34cf521197c2c05caa502a6c3e3ba7.mp3*~data=user_id=0,application_id=42~hmac=47200f446dd051991d00ef1176d503cb1bbfa64bd6ce8475189cd5a74f6ae828",
+   "deezerUrl": "https://www.deezer.com/track/1097827692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93a4610e0a836da8da63f0722771ac4a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bcundergroundhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "These Streets",
+   "artist": "Evil Ebenezer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/b/0/13b9c329273b2320b1b649e69135ea8c.mp3?hdnea=exp=1787252453~acl=/api/1/1/1/3/b/0/13b9c329273b2320b1b649e69135ea8c.mp3*~data=user_id=0,application_id=42~hmac=1009b4fee91d5602e6f5d8f955048b4948661377b1c2aca02b7ca4e3f26870fb",
+   "deezerUrl": "https://www.deezer.com/track/1935710177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db9aaaef2958a4907846994d555de681/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bcundergroundhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Out of Time",
+   "artist": "Zeds Dead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/7/0/1173b4115e7369468b8381ce814e568c.mp3?hdnea=exp=1787252454~acl=/api/1/1/1/1/7/0/1173b4115e7369468b8381ce814e568c.mp3*~data=user_id=0,application_id=42~hmac=749bbcef049cf3c3a81da9fa006d6aadcd13be925b2ed1e7525bba9b936d5c67",
+   "deezerUrl": "https://www.deezer.com/track/4121697601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e46b5bef7723fa9504857f27abff687/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Angel 2",
+   "artist": "Zeds Dead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/5/0/8a553df14e013203a095fa6cbe11aa05.mp3?hdnea=exp=1787252454~acl=/api/1/1/8/a/5/0/8a553df14e013203a095fa6cbe11aa05.mp3*~data=user_id=0,application_id=42~hmac=c9a581f4fd00036f7815b42f8567e057a539dddc79f089990416e6008534f8c6",
+   "deezerUrl": "https://www.deezer.com/track/4121697551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e46b5bef7723fa9504857f27abff687/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Spine",
+   "artist": "Chief State",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/4/0/f246073af67f0d2b5984542db49ea006.mp3?hdnea=exp=1787252456~acl=/api/1/1/f/2/4/0/f246073af67f0d2b5984542db49ea006.mp3*~data=user_id=0,application_id=42~hmac=4dd989810c2d76aaa80715b671c21456e96efa7b3381a357e83c72715be8cf5a",
+   "deezerUrl": "https://www.deezer.com/track/1090042302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16db149a1aa726d214710294cc7b5f75/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpoppunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Brakes",
+   "artist": "Chief State",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/4/0/b247ec830cd86d96d8600406e5d188ec.mp3?hdnea=exp=1787252456~acl=/api/1/1/b/2/4/0/b247ec830cd86d96d8600406e5d188ec.mp3*~data=user_id=0,application_id=42~hmac=46af144f3c810656e3d0dee9f3c84b40a5a4e6f6e812f06748cb66a5638a1877",
+   "deezerUrl": "https://www.deezer.com/track/3554274691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b174cc08f2c6d8cd5c8ca5404466d6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpoppunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Close (feat. POiSON GiRL FRiEND)",
+   "artist": "Jump Source",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/a/0/89a4fc9a909e37634a6b4adca9cff083.mp3?hdnea=exp=1787252457~acl=/api/1/1/8/9/a/0/89a4fc9a909e37634a6b4adca9cff083.mp3*~data=user_id=0,application_id=42~hmac=d006df195fefe52a1561c9f760885c7f2074c7b9a1bbde3cd116bee1136f5fa9",
+   "deezerUrl": "https://www.deezer.com/track/3833679401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/450d8979fe8e522e69b96aa4a365495b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Endlessly (feat. BEA1991) - Radio Edit",
+   "artist": "Jump Source",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/0/0/860d1c985f660cd6b4c79af2f38cab50.mp3?hdnea=exp=1787252457~acl=/api/1/1/8/6/0/0/860d1c985f660cd6b4c79af2f38cab50.mp3*~data=user_id=0,application_id=42~hmac=c47ef75f241c2bcd890cf24e9035b37f5539ee3e90fbd3d618487c94bc6b4bcc",
+   "deezerUrl": "https://www.deezer.com/track/4045975911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c139dd42871c7cc5d85c1b1217e5b37f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drab Measure",
+   "artist": "Crack Cloud",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/d/0/86d393989d1d89eb7ececb9f680488b4.mp3?hdnea=exp=1787252458~acl=/api/1/1/8/6/d/0/86d393989d1d89eb7ececb9f680488b4.mp3*~data=user_id=0,application_id=42~hmac=1426ff6713f56a8a57284923b9711b02001ccf02514f4d892ce47da805b5ac49",
+   "deezerUrl": "https://www.deezer.com/track/567894222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/156e8f175cec9eeb592a4a8bda26c71d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Swish Swash",
+   "artist": "Crack Cloud",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/b/0/cabb4fe8a9ae450d66b15ab770fa955c.mp3?hdnea=exp=1787252458~acl=/api/1/1/c/a/b/0/cabb4fe8a9ae450d66b15ab770fa955c.mp3*~data=user_id=0,application_id=42~hmac=8b394b046714e002f3d140ededa7632f1cb4e33e681ffe819145c69eebcf4a87",
+   "deezerUrl": "https://www.deezer.com/track/567894312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/156e8f175cec9eeb592a4a8bda26c71d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "one of those nights",
+   "artist": "DWLLRS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/2/0/3b2c9a2596a21ab44bf3050e9ed18bda.mp3?hdnea=exp=1787252450~acl=/api/1/1/3/b/2/0/3b2c9a2596a21ab44bf3050e9ed18bda.mp3*~data=user_id=0,application_id=42~hmac=1d854a79dafe59266302f382401fe4533ffd20dd258f53dd1798787942ca7c92",
+   "deezerUrl": "https://www.deezer.com/track/4015286881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07f165f06bebd75a3352eb3293302ef9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "related"
+  },
+  {
+   "title": "Driving",
+   "artist": "DWLLRS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/d/0/42dbfdfdfae479d886811abd1a9ee1ab.mp3?hdnea=exp=1787252450~acl=/api/1/1/4/2/d/0/42dbfdfdfae479d886811abd1a9ee1ab.mp3*~data=user_id=0,application_id=42~hmac=f8a368e7e3f9d58062305b068e0c81e7d685f0ec0417daab8175c6842ef936a1",
+   "deezerUrl": "https://www.deezer.com/track/2195471057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4d035fbb5d598752562a6fa3506de6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vancouverindie",
+   "why": "related"
+  }
+ ]
+}

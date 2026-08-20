@@ -1,0 +1,186 @@
+{
+ "citySlug": "gothenburg",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "En midsommarnattsdröm",
+   "artist": "Håkan Hellström",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/b/0/13b3beff636837d1c19bf7fc58937baa.mp3?hdnea=exp=1787252646~acl=/api/1/1/1/3/b/0/13b3beff636837d1c19bf7fc58937baa.mp3*~data=user_id=0,application_id=42~hmac=5ddb623a096bcb416ae3a708e49fadc7969b2852e7a8636b025763d53a09cfda",
+   "deezerUrl": "https://www.deezer.com/track/3480564",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0dc9b9aaf4e9645b0ddc7a7fded0572/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ramlar",
+   "artist": "Håkan Hellström",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/0/0/ed0b559e9d6261e46b3cf50120e549eb.mp3?hdnea=exp=1787252646~acl=/api/1/1/e/d/0/0/ed0b559e9d6261e46b3cf50120e549eb.mp3*~data=user_id=0,application_id=42~hmac=7f2fde099bf4e812c3cc416a5d88761af6b59c17e9b6aa7b748e0ccf0c4929ba",
+   "deezerUrl": "https://www.deezer.com/track/3480548",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d60bcb1b9ca11b0d43d61b114e22e360/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Some Die Young",
+   "artist": "Laleh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/e/0/64e307f0dd19eb5830198f198de4436f.mp3?hdnea=exp=1787252647~acl=/api/1/1/6/4/e/0/64e307f0dd19eb5830198f198de4436f.mp3*~data=user_id=0,application_id=42~hmac=28271b1b7f267f6662ff3fda0163507f0386a3c12b0c04daa8856566300ced63",
+   "deezerUrl": "https://www.deezer.com/track/82423500",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/068af25e56911034bea7da1032a89f58/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Det är vi som bestämmer (Vem har lurat alla barnen)",
+   "artist": "Laleh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/6/0/066f8c06e9bd75abf08feb312f429325.mp3?hdnea=exp=1787252647~acl=/api/1/1/0/6/6/0/066f8c06e9bd75abf08feb312f429325.mp3*~data=user_id=0,application_id=42~hmac=97f0e6158c15a7fecad8ec1df0cf8e5ba37908c7218cfe34c862d20e68e953c2",
+   "deezerUrl": "https://www.deezer.com/track/3658531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0be4ca5c6d86ade924d13d19185014c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Det kommer aldrig va över för mig",
+   "artist": "Veronica Maggio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/d/0/acd7b0a4485c1569a92342ca9b6db087.mp3?hdnea=exp=1787252647~acl=/api/1/1/a/c/d/0/acd7b0a4485c1569a92342ca9b6db087.mp3*~data=user_id=0,application_id=42~hmac=b2513fde1a90b0a4631bf49313ea4c3b212a1660b9e3eba4f52c83ab5cf4d405",
+   "deezerUrl": "https://www.deezer.com/track/2497002241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d544ec8badd29202c23ed61e252bcd0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Trädgården en fredag",
+   "artist": "Veronica Maggio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/b/0/94b35c5091ff8bb983062c4c8a8b946a.mp3?hdnea=exp=1787252647~acl=/api/1/1/9/4/b/0/94b35c5091ff8bb983062c4c8a8b946a.mp3*~data=user_id=0,application_id=42~hmac=00e04403e80570fe173520177819fa4e0f0994711c59bd2726341f0e7d963f46",
+   "deezerUrl": "https://www.deezer.com/track/1465996542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1afea7a8e6075036288a58605adc5474/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Håller mig vaken (Henok Achido & Robine Version)",
+   "artist": "Parham",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/5/0/4a5c9e05e833ce640aa64e6f3c08264b.mp3?hdnea=exp=1787252647~acl=/api/1/1/4/a/5/0/4a5c9e05e833ce640aa64e6f3c08264b.mp3*~data=user_id=0,application_id=42~hmac=0f4f1ec37920d18365830fbaac70cd06b2e048ed6f7f19a332fefed7751f62cb",
+   "deezerUrl": "https://www.deezer.com/track/134382462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab4ab162ce33e3a49191c7904ea442ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburghiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Alias",
+   "artist": "In Flames",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/4/0/464139be9f564b8f443d1a08bf8d956f.mp3?hdnea=exp=1787252648~acl=/api/1/1/4/6/4/0/464139be9f564b8f443d1a08bf8d956f.mp3*~data=user_id=0,application_id=42~hmac=7944b2cbcea2a4f8b152c217ecd1b1dabd4e43e3479b32d8823c3853efdfd1a8",
+   "deezerUrl": "https://www.deezer.com/track/866876032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6264576773f25af5209b6ed529ecc076/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trigger",
+   "artist": "In Flames",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/3/0/7e373a85c756f06bc79e80e937b66836.mp3?hdnea=exp=1787252648~acl=/api/1/1/7/e/3/0/7e373a85c756f06bc79e80e937b66836.mp3*~data=user_id=0,application_id=42~hmac=e2f58f29b4a2ff882667dd0170729e4081430ac682367064402cee9f94176522",
+   "deezerUrl": "https://www.deezer.com/track/2553415402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/469ecb345301a054ee7ce37ea794d7e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Death Diviner",
+   "artist": "Soilwork",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/e/0/4bec22c80358df7ae3fba3f086a3bd88.mp3?hdnea=exp=1787252649~acl=/api/1/1/4/b/e/0/4bec22c80358df7ae3fba3f086a3bd88.mp3*~data=user_id=0,application_id=42~hmac=26ee1e223049334b51cd867188d85f8a59898821c37febdc74defe0669b19e8f",
+   "deezerUrl": "https://www.deezer.com/track/954345382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/152d378be99b04cc18c7f177fd9f20cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgmetal",
+   "why": "related"
+  },
+  {
+   "title": "Reign of Madness",
+   "artist": "Horisont",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/1/0/6118fab286eb1e175c24ea1c477d8cdb.mp3?hdnea=exp=1787252649~acl=/api/1/1/6/1/1/0/6118fab286eb1e175c24ea1c477d8cdb.mp3*~data=user_id=0,application_id=42~hmac=633062c7c12ff912c808f0b8af88d69a7a76ee931d39dcff99ddc80ba5e5011f",
+   "deezerUrl": "https://www.deezer.com/track/910306002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/339fddb2ae70517a7d8f8fd0e3471607/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishstonerrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Second Assault",
+   "artist": "Horisont",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/f/0/b0ffeef14008694010c1f4cebd0a01fd.mp3?hdnea=exp=1787252649~acl=/api/1/1/b/0/f/0/b0ffeef14008694010c1f4cebd0a01fd.mp3*~data=user_id=0,application_id=42~hmac=53db4adcea6770d6cd43a951919f3cd9e95b6fd38ba34b3652de7faf7fec8b11",
+   "deezerUrl": "https://www.deezer.com/track/1226681952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/975cfe7dd846a388a419a9923b2958e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishstonerrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vi kommer att dö samtidigt",
+   "artist": "Säkert!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/8/0/9e8476ca36937d42a10b9c4360900295.mp3?hdnea=exp=1787252650~acl=/api/1/1/9/e/8/0/9e8476ca36937d42a10b9c4360900295.mp3*~data=user_id=0,application_id=42~hmac=6d0db5a940a5fad1b910c943be28e2638c036301701ad67d9f07575a36f45518",
+   "deezerUrl": "https://www.deezer.com/track/5658875",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b8d23af710a9e55cb38cb901173b8ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sanningsdan",
+   "artist": "Säkert!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/a/0/20a7cd15bce3b6178e9700911270781b.mp3?hdnea=exp=1787252650~acl=/api/1/1/2/0/a/0/20a7cd15bce3b6178e9700911270781b.mp3*~data=user_id=0,application_id=42~hmac=9245bca290fdbe4668497d6b6ec3b18b32fece9d3649c92e28f1b49262d02f1a",
+   "deezerUrl": "https://www.deezer.com/track/5658881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b8d23af710a9e55cb38cb901173b8ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Blood",
+   "artist": "Nightrage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/5/0/be5e6a5207bec2bcf7b76301b09e336d.mp3?hdnea=exp=1787252652~acl=/api/1/1/b/e/5/0/be5e6a5207bec2bcf7b76301b09e336d.mp3*~data=user_id=0,application_id=42~hmac=0e929b71ba7b25e5b5cc61b5749201fb83e3b826f05dcf5eb863b411d82bfeaf",
+   "deezerUrl": "https://www.deezer.com/track/1053783932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23f45865d39bfd13e4b43f9b9881907c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishmelodeath",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Divide",
+   "artist": "Ross From Friends",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/0/0/4305106f9aaa3ce77de0ea5b44f82e0b.mp3?hdnea=exp=1787252178~acl=/api/1/1/4/3/0/0/4305106f9aaa3ce77de0ea5b44f82e0b.mp3*~data=user_id=0,application_id=42~hmac=1e3f7ef19d26a6441b1498e3c1123238af9229d024a27d769d302b9a44810777",
+   "deezerUrl": "https://www.deezer.com/track/1480856872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18bf6a26cc5a246bf7657049bb07aaed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishelectronic",
+   "why": "related"
+  },
+  {
+   "title": "One Lie",
+   "artist": "Takida",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/c/0/8cc890379a96e7e2aa808a351e40da3a.mp3?hdnea=exp=1787252653~acl=/api/1/1/8/c/c/0/8cc890379a96e7e2aa808a351e40da3a.mp3*~data=user_id=0,application_id=42~hmac=88993322a206316d1f36aadbaff97e09a619e7f2106e3ebe16c39b4eca049f91",
+   "deezerUrl": "https://www.deezer.com/track/1543458292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ae1c8710e33665d117794d7d3700042/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swedishalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kevlarsjäl",
+   "artist": "Kent",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/e/0/edeeb86381d9fa42c47499ccc3d513c0.mp3?hdnea=exp=1787252181~acl=/api/1/1/e/d/e/0/edeeb86381d9fa42c47499ccc3d513c0.mp3*~data=user_id=0,application_id=42~hmac=d89125f6f9cc1079190ac1e643c00de1d38dd1a61c9aeb4b6d37db5e64b6172c",
+   "deezerUrl": "https://www.deezer.com/track/1023125",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/371682f281cb296145e501fa64e4df4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "VinterNoll2",
+   "artist": "Kent",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/5/0/1a5e173139039ccec1a15489e1c24731.mp3?hdnea=exp=1787252181~acl=/api/1/1/1/a/5/0/1a5e173139039ccec1a15489e1c24731.mp3*~data=user_id=0,application_id=42~hmac=2390f24465b5094051bc6792d8edb691fac64d12545da182567153c87f52a8d1",
+   "deezerUrl": "https://www.deezer.com/track/71490093",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e7ed1aca81b0897d097ac23081417b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Stabbing the Drama",
+   "artist": "Soilwork",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/8/0/5b8291ad9ad97b738c8e06318291033b.mp3?hdnea=exp=1787252649~acl=/api/1/1/5/b/8/0/5b8291ad9ad97b738c8e06318291033b.mp3*~data=user_id=0,application_id=42~hmac=db965acfbcbf31c71309209c7a34ba70a43d54962a3e53403e887b5c6a4c5e6c",
+   "deezerUrl": "https://www.deezer.com/track/651411202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4e227f851a27c55b20db17b77c8b6e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gothenburgmetal",
+   "why": "related"
+  }
+ ]
+}

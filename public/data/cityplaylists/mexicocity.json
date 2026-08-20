@@ -1,0 +1,186 @@
+{
+ "citySlug": "mexicocity",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "A Hora Chegou",
+   "artist": "Communion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/e/0/2ee1b092a80e0d4cf4c1d40808281fb0.mp3?hdnea=exp=1787252274~acl=/api/1/1/2/e/e/0/2ee1b092a80e0d4cf4c1d40808281fb0.mp3*~data=user_id=0,application_id=42~hmac=aab4bbec38c1b2af4cf6f501a1a8d5eb994746a0ff9049b990cf0e9047097df8",
+   "deezerUrl": "https://www.deezer.com/track/2478221631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b27f7c4acff7ffddfa6c8086b41f1eb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cdmxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lembres de Mim",
+   "artist": "Communion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/e/0/5de3151703c7cb432405a21190442ace.mp3?hdnea=exp=1787252274~acl=/api/1/1/5/d/e/0/5de3151703c7cb432405a21190442ace.mp3*~data=user_id=0,application_id=42~hmac=b68c8b2163ac96979d30ab639e7146f456b159f0f6f4d6fcaca24c5f1d3f4c85",
+   "deezerUrl": "https://www.deezer.com/track/2478221671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b27f7c4acff7ffddfa6c8086b41f1eb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cdmxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Agradecer",
+   "artist": "Expressão Vocal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/d/0/29da1f6938c7eee89884f25c9665786a.mp3?hdnea=exp=1787252275~acl=/api/1/1/2/9/d/0/29da1f6938c7eee89884f25c9665786a.mp3*~data=user_id=0,application_id=42~hmac=61a489cd3a4f15650e3796aee2e2fe4d47497258429ace94a5c0fe687018f5bf",
+   "deezerUrl": "https://www.deezer.com/track/89440319",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e95df11f7522ecc48e9f33524faf8b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cdmxindie",
+   "why": "related"
+  },
+  {
+   "title": "Única Saída (Piano e Voz: Clássicos do Silmar Correia)",
+   "artist": "Novo Tempo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/7/0/ab7ba7b2e7bc0916e9ffc63f7a293b0a.mp3?hdnea=exp=1787252275~acl=/api/1/1/a/b/7/0/ab7ba7b2e7bc0916e9ffc63f7a293b0a.mp3*~data=user_id=0,application_id=42~hmac=bac64fc6677790d2e8cd3b7ed03b2ae5d459d340c2c3c6d46aa5e5304f292c17",
+   "deezerUrl": "https://www.deezer.com/track/3727795802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f18272f73574ab74a0701e3b004e9c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cdmxindie",
+   "why": "related"
+  },
+  {
+   "title": "Me Hiciste Soñar",
+   "artist": "Alma Callejera",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/5/0/255427aac008f143e3fe380f45f1f8b1.mp3?hdnea=exp=1787252275~acl=/api/1/1/2/5/5/0/255427aac008f143e3fe380f45f1f8b1.mp3*~data=user_id=0,application_id=42~hmac=205388d990f7e58b8b216bb6856cd583ac264e64ed9983e907d0d8bbdcbd4d9e",
+   "deezerUrl": "https://www.deezer.com/track/859928282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26a560e61268d1182bc0aca53d655863/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockurbanomexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hoy Que Ya No Estás (Acústico)",
+   "artist": "Alma Callejera",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/9/0/3b9d20d8dd0196be29b7f8a440bc1407.mp3?hdnea=exp=1787252275~acl=/api/1/1/3/b/9/0/3b9d20d8dd0196be29b7f8a440bc1407.mp3*~data=user_id=0,application_id=42~hmac=14e3b54323df1972f38655e08be50d78fb8fa5fba6477fc2dcbdedd15b51ac23",
+   "deezerUrl": "https://www.deezer.com/track/915362362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5dfb82bb4162d2d15a3273a100b7543d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockurbanomexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nave P.V.C.",
+   "artist": "Barrio Pobre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/6/0/096b1ecc6bc3a6173a4bd295a623bdb2.mp3?hdnea=exp=1787252276~acl=/api/1/1/0/9/6/0/096b1ecc6bc3a6173a4bd295a623bdb2.mp3*~data=user_id=0,application_id=42~hmac=5bde2fc236e5ce8c69af382c0697ea490876c4953f372b1d7f2c9c3c15800f10",
+   "deezerUrl": "https://www.deezer.com/track/643991302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8241803f74692f22d3852d7bac786f99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockurbanomexicano",
+   "why": "related"
+  },
+  {
+   "title": "Jala",
+   "artist": "Mad Fuentes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/6/0/6c6bd835a9e73f398042ce136e514fa1.mp3?hdnea=exp=1787252276~acl=/api/1/1/6/c/6/0/6c6bd835a9e73f398042ce136e514fa1.mp3*~data=user_id=0,application_id=42~hmac=eef9c021ca72f627e7bcd82168af9e4de7908ce822de1941645fcb9f8429f5b0",
+   "deezerUrl": "https://www.deezer.com/track/1767817517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88f3c865d503b0ea6aad92cce8b299e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perreo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vergazo",
+   "artist": "Mad Fuentes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/7/0/dd707e29916ef6469014649145aca86e.mp3?hdnea=exp=1787252276~acl=/api/1/1/d/d/7/0/dd707e29916ef6469014649145aca86e.mp3*~data=user_id=0,application_id=42~hmac=b416f9cd312f4c36edfbb10c61c441e123441aaa23696c10bf8afce8f0b4ac56",
+   "deezerUrl": "https://www.deezer.com/track/2720068002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62c34164008c3232756d16db134fc9c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perreo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Date Grasa",
+   "artist": "Malianteo Mx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/e/0/c4ed58cd896a88c25a52e6a294525552.mp3?hdnea=exp=1787252276~acl=/api/1/1/c/4/e/0/c4ed58cd896a88c25a52e6a294525552.mp3*~data=user_id=0,application_id=42~hmac=086292138f1d2e599a57332d26ddab676ad8146b7f032c131c3f6223eff7911f",
+   "deezerUrl": "https://www.deezer.com/track/2545161911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37f1d2aba6ea61922468384364a01d67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "perreo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Soweto",
+   "artist": "Tijuana No!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/3/0/6f3f93377d54e5bcf38e38b6af1e1421.mp3?hdnea=exp=1787252278~acl=/api/1/1/6/f/3/0/6f3f93377d54e5bcf38e38b6af1e1421.mp3*~data=user_id=0,application_id=42~hmac=f664cfe46871edd5c8a7c2672b1b9db14f12df6eecd0090cfc3e566c47cc6184",
+   "deezerUrl": "https://www.deezer.com/track/71303235",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b41ca5ffb113796fb9edb3e7f4a5fa53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cowboys Asesinos",
+   "artist": "Tijuana No!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/2/0/cf2e72ca44106a44445d53a14f593eff.mp3?hdnea=exp=1787252278~acl=/api/1/1/c/f/2/0/cf2e72ca44106a44445d53a14f593eff.mp3*~data=user_id=0,application_id=42~hmac=3390e4237d1ccc48e17150566c34663a77733be483237ae0fba35e4dc2a5762c",
+   "deezerUrl": "https://www.deezer.com/track/71303229",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b41ca5ffb113796fb9edb3e7f4a5fa53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pulso Animal",
+   "artist": "Disco Ruido!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/3/0/f4379f60adb4bb039967d8282e207350.mp3?hdnea=exp=1787252279~acl=/api/1/1/f/4/3/0/f4379f60adb4bb039967d8282e207350.mp3*~data=user_id=0,application_id=42~hmac=528aa13c10e0b7e14bdc7be25d8dd9e45973503cbe9dae70d13303733e0d85ad",
+   "deezerUrl": "https://www.deezer.com/track/96705144",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39c9ae45207d4770bbbb486d401b3fc3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Santa medicina (UJI Remix)",
+   "artist": "Landikhan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/f/0/76f3245463558161395f9d8754472142.mp3?hdnea=exp=1787252279~acl=/api/1/1/7/6/f/0/76f3245463558161395f9d8754472142.mp3*~data=user_id=0,application_id=42~hmac=5711702206310ae6151099db3dc3b32e1558a400d09122de573bbf1edbb6cce0",
+   "deezerUrl": "https://www.deezer.com/track/648433082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1bf80fb96b9f65e519c36dfb7040f849/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanindie",
+   "why": "search"
+  },
+  {
+   "title": "Mamita Rica",
+   "artist": "Kenia Os",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/0/0/07043f949c7f1f8c1a8a8ebd62377f98.mp3?hdnea=exp=1787252280~acl=/api/1/1/0/7/0/0/07043f949c7f1f8c1a8a8ebd62377f98.mp3*~data=user_id=0,application_id=42~hmac=a3af2e269c444260fb32edf4cd9cdd7f4169d54a38eff7c6397b3b281447bba2",
+   "deezerUrl": "https://www.deezer.com/track/2729774731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00f9ee647f9bb7dde25f8fd2d25381c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaetonmexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "UNA GATA",
+   "artist": "Six Sex",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/4/0/de4e0ce03283f39bef6b0eb9314947b3.mp3?hdnea=exp=1787252280~acl=/api/1/1/d/e/4/0/de4e0ce03283f39bef6b0eb9314947b3.mp3*~data=user_id=0,application_id=42~hmac=d9b5a4edc8119a1332f34d947a51ce79f05ac474d34079eb5addc47d95d2597b",
+   "deezerUrl": "https://www.deezer.com/track/2331423025",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57492557e2e40eee3bf184daa17bbb54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaetonmexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "La vida que va",
+   "artist": "Kabah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/c/0/7ecfc6642c90a06449afc95ddb21a69b.mp3?hdnea=exp=1787252281~acl=/api/1/1/7/e/c/0/7ecfc6642c90a06449afc95ddb21a69b.mp3*~data=user_id=0,application_id=42~hmac=efaa865ab21fca8456ef9d8c97d3a3becb16504448940294fcea36e016f79bac",
+   "deezerUrl": "https://www.deezer.com/track/99978438",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/340ee00ffab7c680bcb2752c2edc714d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanpop",
+   "why": "related"
+  },
+  {
+   "title": "Canela",
+   "artist": "Fey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/5/0/0a5efd91ae6cc994c51e87b37642faa5.mp3?hdnea=exp=1787252282~acl=/api/1/1/0/a/5/0/0a5efd91ae6cc994c51e87b37642faa5.mp3*~data=user_id=0,application_id=42~hmac=fa3412a9a5bc045cd9d8dbc82cf74a6f9fee058eacc7710faaddd172e3667b04",
+   "deezerUrl": "https://www.deezer.com/track/71215934",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccc320955176c3638ce4d6f0c89caf91/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanpop",
+   "why": "related"
+  },
+  {
+   "title": "Voces Iluminadas Por Sonrientes",
+   "artist": "Austin tv",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/f/0/38f7702fb5947eec0c22160bb350dc20.mp3?hdnea=exp=1787252282~acl=/api/1/1/3/8/f/0/38f7702fb5947eec0c22160bb350dc20.mp3*~data=user_id=0,application_id=42~hmac=227453226b6a73e8ca5dc8a028ea42564d2ace01857d9e35471f6217cd5255fa",
+   "deezerUrl": "https://www.deezer.com/track/2718384062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b988986aa8c89551e88439c80d88565/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indierockmexicano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kokoro",
+   "artist": "Austin tv",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/a/0/8caf93dc16482c019c647d3b395b0e64.mp3?hdnea=exp=1787252282~acl=/api/1/1/8/c/a/0/8caf93dc16482c019c647d3b395b0e64.mp3*~data=user_id=0,application_id=42~hmac=8282321c1fa7e10723a0a2e34714d43ad4167830779c5376fbfc7a0f42fb2b01",
+   "deezerUrl": "https://www.deezer.com/track/4003210341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c7124e3dba94d78ed3d3c056b863ec0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indierockmexicano",
+   "why": "exemplar"
+  }
+ ]
+}

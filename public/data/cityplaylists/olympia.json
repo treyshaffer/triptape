@@ -1,0 +1,78 @@
+{
+ "citySlug": "olympia",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Anti-Pleasure Dissertation",
+   "artist": "Bikini Kill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/8/0/5f8402e7775ae9d9a1fe65117c9b0725.mp3?hdnea=exp=1787253205~acl=/api/1/1/5/f/8/0/5f8402e7775ae9d9a1fe65117c9b0725.mp3*~data=user_id=0,application_id=42~hmac=e8629979f753af75570d66b077564d46f110011e0444f343c9d9d18f5818ac40",
+   "deezerUrl": "https://www.deezer.com/track/550171342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b1b74c7df823c90bbe99eefe88239b5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Double Dare Ya",
+   "artist": "Bikini Kill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/3/0/e73b365b58dd8d7d26640af90d7eef18.mp3?hdnea=exp=1787253205~acl=/api/1/1/e/7/3/0/e73b365b58dd8d7d26640af90d7eef18.mp3*~data=user_id=0,application_id=42~hmac=028fcd38fbd404f5410bfc954f6624fa1daca6e99d8d4440597661f54a898d58",
+   "deezerUrl": "https://www.deezer.com/track/550171382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6c625ecb1477720e3cc6a387d65d7f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Less Teeth More Tits",
+   "artist": "Lunachicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/7/0/5d7ecfbe1070dbe56b4d4712f578d10f.mp3?hdnea=exp=1787253205~acl=/api/1/1/5/d/7/0/5d7ecfbe1070dbe56b4d4712f578d10f.mp3*~data=user_id=0,application_id=42~hmac=717117cc553156fb294dd04c5b619050e0e8748435cfb7595a94f3a81361fe20",
+   "deezerUrl": "https://www.deezer.com/track/135524548",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0673294b7d77423eb97bb9749a8bf169/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  },
+  {
+   "title": "He's My Thing (2007 Remaster)",
+   "artist": "Babes In Toyland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/2/0/a42d833adb381bee4f0b4bef9db1e137.mp3?hdnea=exp=1787253205~acl=/api/1/1/a/4/2/0/a42d833adb381bee4f0b4bef9db1e137.mp3*~data=user_id=0,application_id=42~hmac=f413bf0794a24669e3473fc5ea0ab5c68d4e35c7ba99b8be2b9673eb3effc35f",
+   "deezerUrl": "https://www.deezer.com/track/772054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02161b6aea20c243f9087fdb25b72fa9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Babysitters on Acid",
+   "artist": "Lunachicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/b/0/dcbd8d9cf5aea0f4518161509524f83e.mp3?hdnea=exp=1787253205~acl=/api/1/1/d/c/b/0/dcbd8d9cf5aea0f4518161509524f83e.mp3*~data=user_id=0,application_id=42~hmac=07175d651ae72af8dc7ab3df5e9c362ac8ae7b2405af6b36942a4f48af7e603e",
+   "deezerUrl": "https://www.deezer.com/track/135760742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/840c38ff93b055e5b8c4859412c48e8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Sweet '69",
+   "artist": "Babes In Toyland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/2/0/a221b545205c897f17f6824047932806.mp3?hdnea=exp=1787253205~acl=/api/1/1/a/2/2/0/a221b545205c897f17f6824047932806.mp3*~data=user_id=0,application_id=42~hmac=caaf33fea96ac423a047c615bbb4d0e0ae4c6b67613c918d7c637437fa03e505",
+   "deezerUrl": "https://www.deezer.com/track/772159",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e44263a31276d37126f2a0f85ff2c95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Brat Girl",
+   "artist": "Bratmobile",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/a/0/4cac61ecd6b8efe4a4f56e94eebebbd1.mp3?hdnea=exp=1787252781~acl=/api/1/1/4/c/a/0/4cac61ecd6b8efe4a4f56e94eebebbd1.mp3*~data=user_id=0,application_id=42~hmac=c37cc2870dbc740cad7e04961d88214aa2e87fcf1925624ba2394ae5dca1a050",
+   "deezerUrl": "https://www.deezer.com/track/3547030471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1764a45d68852b44a4e357421ce57035/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Bitch Theme",
+   "artist": "Bratmobile",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/e/0/03e9de0713a451bc67ef5fd920592c65.mp3?hdnea=exp=1787252781~acl=/api/1/1/0/3/e/0/03e9de0713a451bc67ef5fd920592c65.mp3*~data=user_id=0,application_id=42~hmac=b368d5e234e79273644f8538c2288ddbe37f7e25ba5fa339c41bd0063006aeee",
+   "deezerUrl": "https://www.deezer.com/track/2999044121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44479e280a86cb6b45ac10618bb38f60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "olympiawaindie",
+   "why": "related"
+  }
+ ]
+}

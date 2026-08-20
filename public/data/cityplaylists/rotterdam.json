@@ -1,0 +1,186 @@
+{
+ "citySlug": "rotterdam",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "An Ear To The Chest",
+   "artist": "Lewsberg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/6/0/8e6fcbe47df976dd9a6f360001d4a157.mp3?hdnea=exp=1787252771~acl=/api/1/1/8/e/6/0/8e6fcbe47df976dd9a6f360001d4a157.mp3*~data=user_id=0,application_id=42~hmac=94fcfa2a94b2c57bfb2a4e42f8ff1c48be9592826691fa800837514a771373ff",
+   "deezerUrl": "https://www.deezer.com/track/2401336525",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f6f80c9a7bfc93a39793f4c4c9d63d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cold Light of Day",
+   "artist": "Lewsberg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/6/0/4e6c22ab2c2e4d4813cca9725e9a46f0.mp3?hdnea=exp=1787252771~acl=/api/1/1/4/e/6/0/4e6c22ab2c2e4d4813cca9725e9a46f0.mp3*~data=user_id=0,application_id=42~hmac=8be928e37e4068bb41e174dfa18dcd61b941466070b08d4b2ade74954a52596e",
+   "deezerUrl": "https://www.deezer.com/track/854312482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6f4e23bf170bb6b73318333551200a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jumper",
+   "artist": "Courting",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/1/0/d617f513952cda49853145ce6318117f.mp3?hdnea=exp=1787252771~acl=/api/1/1/d/6/1/0/d617f513952cda49853145ce6318117f.mp3*~data=user_id=0,application_id=42~hmac=10317602f4bc8a3234845aa2800d6eced0a0352baff528edc4dc286a2efc373f",
+   "deezerUrl": "https://www.deezer.com/track/1704912217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/348ea038a4bfabfa5e5f4e0048cbe472/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "related"
+  },
+  {
+   "title": "Monument",
+   "artist": "Bambara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/6/0/7b632c2ca984250e239511e384f3bffa.mp3?hdnea=exp=1787252771~acl=/api/1/1/7/b/6/0/7b632c2ca984250e239511e384f3bffa.mp3*~data=user_id=0,application_id=42~hmac=c37b5a1dd522ff43e2e34b6d4789ac136cde8ea69d20227eb0d11d0a69001dc3",
+   "deezerUrl": "https://www.deezer.com/track/603781542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e61e961df7ac062a3e3f9c2db0f6cc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "related"
+  },
+  {
+   "title": "Namcy",
+   "artist": "Courting",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/2/0/252f7a88acd654eca0a6188c9719de5a.mp3?hdnea=exp=1787252771~acl=/api/1/1/2/5/2/0/252f7a88acd654eca0a6188c9719de5a.mp3*~data=user_id=0,application_id=42~hmac=e92374f3f632892783a3eb20806d56855ccde99ebef1e04b04a7f15112b8d042",
+   "deezerUrl": "https://www.deezer.com/track/3037582541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/156a550c001acca05c2b5ec911f9236d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "related"
+  },
+  {
+   "title": "Stay Cruel",
+   "artist": "Bambara",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/7/0/4b71794fd117845da68541424ae3d87f.mp3?hdnea=exp=1787252771~acl=/api/1/1/4/b/7/0/4b71794fd117845da68541424ae3d87f.mp3*~data=user_id=0,application_id=42~hmac=8a3ce28d0c758d250d42bd214ca47eb22c73ac6c4dba6c46a2f7cf8cea2883d3",
+   "deezerUrl": "https://www.deezer.com/track/828748322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88a1d3149840f3d3853f7dc32859ca8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rotterdamindie",
+   "why": "related"
+  },
+  {
+   "title": "Brandy (Feat. Kyle Dion)",
+   "artist": "Full Crate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/d/0/3cd3c7d83862343f51b886f938fa5a98.mp3?hdnea=exp=1787251916~acl=/api/1/1/3/c/d/0/3cd3c7d83862343f51b886f938fa5a98.mp3*~data=user_id=0,application_id=42~hmac=5327adcebbe67ce5f001c3e69f1e4547cc0b60e7e540410550c73c55ea3e31c6",
+   "deezerUrl": "https://www.deezer.com/track/980383812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c11aff10c0203cc4cb0670436a612731/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Deeper",
+   "artist": "Full Crate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/6/0/a26f17a3ef1de38527486b7c2ce030c5.mp3?hdnea=exp=1787251916~acl=/api/1/1/a/2/6/0/a26f17a3ef1de38527486b7c2ce030c5.mp3*~data=user_id=0,application_id=42~hmac=f538709afe2250b95c01cdda6e9e26e63dbe8bb710a77dc33c2f6f961a65c1e0",
+   "deezerUrl": "https://www.deezer.com/track/826141962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5acd835f4eb971145e1e6e3b2923accd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Storm On A Summers Day (Rework)",
+   "artist": "Marten Lou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/0/0/a4027a6702689477a6a81904171bbf34.mp3?hdnea=exp=1787251916~acl=/api/1/1/a/4/0/0/a4027a6702689477a6a81904171bbf34.mp3*~data=user_id=0,application_id=42~hmac=d337cd8e876849063e6dc6753910c5303ab0f79ba037d8826a4b3e963bbda9a8",
+   "deezerUrl": "https://www.deezer.com/track/4007767241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/747ba5f8e94f6635b2c6bf26ca2a09e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "She's a Lady (Extended Version)",
+   "artist": "LION BABE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/e/0/5bea77cfc8ca3ccb5bd27a41dc888439.mp3?hdnea=exp=1787251917~acl=/api/1/1/5/b/e/0/5bea77cfc8ca3ccb5bd27a41dc888439.mp3*~data=user_id=0,application_id=42~hmac=27120f060e601e82c986ada308aa1a9fdb289d23ff74dbaf4e662ee44bfdd37d",
+   "deezerUrl": "https://www.deezer.com/track/134299640",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57cd3ad0694156b5008a183ae5282b44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrb",
+   "why": "related"
+  },
+  {
+   "title": "Allang Hard",
+   "artist": "Equalz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/c/0/1ec4a026398478963b5674598e57b6de.mp3?hdnea=exp=1787251912~acl=/api/1/1/1/e/c/0/1ec4a026398478963b5674598e57b6de.mp3*~data=user_id=0,application_id=42~hmac=c62357d0eb479fc8de9ac7165cbc6c8586557614ace3a24e8f17be60cb63f82f",
+   "deezerUrl": "https://www.deezer.com/track/1374796222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/357dd3a87f82430477ae20743f106595/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Op De Weg (feat. Adje & CHO)",
+   "artist": "Equalz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/c/0/2fcf86711d63a1a98b6df6346e94c1c2.mp3?hdnea=exp=1787251912~acl=/api/1/1/2/f/c/0/2fcf86711d63a1a98b6df6346e94c1c2.mp3*~data=user_id=0,application_id=42~hmac=18b26bef8098207b85c85983d43a0f714a7d4f59937088e30f4c500518e0b88e",
+   "deezerUrl": "https://www.deezer.com/track/385920561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29de21cf40bfb7a6ff5a3716d3153510/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Je Kent ’t Wel",
+   "artist": "Chivv",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/e/0/9fe32c17a85e7f2ce16c11564cc4ec49.mp3?hdnea=exp=1787251912~acl=/api/1/1/9/f/e/0/9fe32c17a85e7f2ce16c11564cc4ec49.mp3*~data=user_id=0,application_id=42~hmac=8f5f046b1749274012c00f549e9f8d5e638dcea0f167a04cb92b4a16f5823e6f",
+   "deezerUrl": "https://www.deezer.com/track/739909762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffcdd0207e13979e5cbc4d57ace74257/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "related"
+  },
+  {
+   "title": "Golden Hoop (Gamma Intel Remix)",
+   "artist": "Gamma Intel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/2/0/182c5676a6c608065c0662bea04a826b.mp3?hdnea=exp=1787252772~acl=/api/1/1/1/8/2/0/182c5676a6c608065c0662bea04a826b.mp3*~data=user_id=0,application_id=42~hmac=9cc369c4e8a677de8f46c96e843e5514eb21de25f1c6bef9f8c482d2b67f97b0",
+   "deezerUrl": "https://www.deezer.com/track/2161392837",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08d01f56d4aeb69fe45f265693dfc782/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchexperimentalelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Thread",
+   "artist": "Gamma Intel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/7/0/9477cfecf93158b6f384de2b990e9729.mp3?hdnea=exp=1787252772~acl=/api/1/1/9/4/7/0/9477cfecf93158b6f384de2b990e9729.mp3*~data=user_id=0,application_id=42~hmac=0936e1f5032b33ec4e5f705f80ccbb5b0d502256ae02c2c893da638dc56c0018",
+   "deezerUrl": "https://www.deezer.com/track/1371969152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b874bc55bd7cfe940d70657d52ddcd9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchexperimentalelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Andersom (feat. Boef)",
+   "artist": "D-Double",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/6/0/b0645c28cc062497c3fad64510aa83e6.mp3?hdnea=exp=1787251913~acl=/api/1/1/b/0/6/0/b0645c28cc062497c3fad64510aa83e6.mp3*~data=user_id=0,application_id=42~hmac=beb020220ae8b7531d9264aa2f69f3c61a9b3896662c5b73c41746bf9151b43b",
+   "deezerUrl": "https://www.deezer.com/track/4079901481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b72ff0acb44cb777519df6a0ec99e2a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Destiny",
+   "artist": "D-Double",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/5/0/0158920f05846d38b6197ab233e9b4f4.mp3?hdnea=exp=1787251913~acl=/api/1/1/0/1/5/0/0158920f05846d38b6197ab233e9b4f4.mp3*~data=user_id=0,application_id=42~hmac=dddfde94df3211f6c18d831763895ec4f5ea9b0242e0507d2143131f1b4d6458",
+   "deezerUrl": "https://www.deezer.com/track/668772592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b8388867563ca92ce2be7e7bf480e5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Weekend",
+   "artist": "Earth & Fire",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/d/0/97d7fa00d2ae21b22d6a3bca5947bf0f.mp3?hdnea=exp=1787252773~acl=/api/1/1/9/7/d/0/97d7fa00d2ae21b22d6a3bca5947bf0f.mp3*~data=user_id=0,application_id=42~hmac=10534358aedc1dc9ec8d22f288f68dab2333b5cec1cab2753f50bf22544154d0",
+   "deezerUrl": "https://www.deezer.com/track/60703926",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b25e97b47d5fc1a664fdd13198cae501/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nederpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Invitation",
+   "artist": "Earth & Fire",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/6/0/3d61e4fcbab3cf6e6ed69f73d08f9087.mp3?hdnea=exp=1787252773~acl=/api/1/1/3/d/6/0/3d61e4fcbab3cf6e6ed69f73d08f9087.mp3*~data=user_id=0,application_id=42~hmac=420a9197847363dc28f6bc3e36ea0e3174f3f438d55e7256fe2aed592cdf1f8b",
+   "deezerUrl": "https://www.deezer.com/track/613523712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff5e7bc97bab391446448a5d28ecb3be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nederpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "DJ",
+   "artist": "Maan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/4/0/6748743f826b830166590d9bc3f0c5cf.mp3?hdnea=exp=1787252774~acl=/api/1/1/6/7/4/0/6748743f826b830166590d9bc3f0c5cf.mp3*~data=user_id=0,application_id=42~hmac=dcfe62796a367397e62255c7b68bb836df4c49fff60548c02689195689a9ce14",
+   "deezerUrl": "https://www.deezer.com/track/3606665302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c06081009b1728b5e2550c577c530754/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  }
+ ]
+}

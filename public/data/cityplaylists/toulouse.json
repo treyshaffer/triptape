@@ -1,0 +1,186 @@
+{
+ "citySlug": "toulouse",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Occitania qu'es aquò (L'Occitanie qu'est-ce que c'est ?)",
+   "artist": "La Talvera",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/b/0/d6b88394864906b6007d32ecb3f131a3.mp3?hdnea=exp=1787253026~acl=/api/1/1/d/6/b/0/d6b88394864906b6007d32ecb3f131a3.mp3*~data=user_id=0,application_id=42~hmac=24474ee56af19deafa74dbed6118a697f185d348edd1026850688b9af950dbd7",
+   "deezerUrl": "https://www.deezer.com/track/2569842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fae74ca1a8982cb1bc7a633b8f9c04f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Da dou ron ron (le cochon est mort)",
+   "artist": "Sangria Gratuite",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa05b75ba43cf7c6f03e26e670d6b4c7.mp3?hdnea=exp=1787253026~acl=/api/1/1/f/a/0/0/fa05b75ba43cf7c6f03e26e670d6b4c7.mp3*~data=user_id=0,application_id=42~hmac=d4cedf51b9dbc08a138918b45d4bfca86795d5c787aabdc862f595b358d81f71",
+   "deezerUrl": "https://www.deezer.com/track/2750116",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eab3330a71281bae36033fece965d582/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "related"
+  },
+  {
+   "title": "Un Short Et Un Maillot",
+   "artist": "Sangria Gratuite",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/f/0/63f4eaeb49b3d35c3cddda0341c96858.mp3?hdnea=exp=1787253026~acl=/api/1/1/6/3/f/0/63f4eaeb49b3d35c3cddda0341c96858.mp3*~data=user_id=0,application_id=42~hmac=a2090178a5096b33bcc012bde6277f625d442a1c27d7c3971d7d137fd70c637f",
+   "deezerUrl": "https://www.deezer.com/track/1700744487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edec609b6fc5e4fa4ff113b5541ea18d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "related"
+  },
+  {
+   "title": "Simples Desejo (Ao Vivo)",
+   "artist": "Luciana Mello",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/0/0/d00b39fc90ec564401a3bfa21c1aa218.mp3?hdnea=exp=1787253026~acl=/api/1/1/d/0/0/0/d00b39fc90ec564401a3bfa21c1aa218.mp3*~data=user_id=0,application_id=42~hmac=f5f3b43e0ffe0b443dbbb62c1f47bc327c8017983c1bb63a2f84403da926c1f1",
+   "deezerUrl": "https://www.deezer.com/track/2194717077",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b234a9724953c35a741c7c18ab453624/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "search"
+  },
+  {
+   "title": "Payre Sant",
+   "artist": "OC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/5/0/db515cf6bb90b4d5afa34fa45934b66f.mp3?hdnea=exp=1787253026~acl=/api/1/1/d/b/5/0/db515cf6bb90b4d5afa34fa45934b66f.mp3*~data=user_id=0,application_id=42~hmac=e10281a595a090c54c80b8a2d894abd8a455382e978675bcb6bba02f7771db8f",
+   "deezerUrl": "https://www.deezer.com/track/3231763321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/763c5d0048bb63fd1ab2919744757cf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "search"
+  },
+  {
+   "title": "Maria - Nadau (Groupe occitan)",
+   "artist": "Abbaye de Lagrasse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/0/0/7303873653b4428fba5f61f30988cbba.mp3?hdnea=exp=1787253026~acl=/api/1/1/7/3/0/0/7303873653b4428fba5f61f30988cbba.mp3*~data=user_id=0,application_id=42~hmac=bedab859da9ef3390aea7d2f452c45f5dae315c9a72176b2716ea8a1a64b8107",
+   "deezerUrl": "https://www.deezer.com/track/1698369577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c83eace5a4112fe960af05d37a002a63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "search"
+  },
+  {
+   "title": "Se canto",
+   "artist": "Peña musica XV de Bodega-Bodega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/e/0/63ead3299f55aa64ca88049c645c38d9.mp3?hdnea=exp=1787253026~acl=/api/1/1/6/3/e/0/63ead3299f55aa64ca88049c645c38d9.mp3*~data=user_id=0,application_id=42~hmac=a756228649c3b7b3eb774c80b9d6fe469f005a7b8305e85b44d7d4cf425fcf92",
+   "deezerUrl": "https://www.deezer.com/track/2553752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d0824167c404bc8d9e86928ed08c636/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "search"
+  },
+  {
+   "title": "Legend D'OC",
+   "artist": "OC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/d/0/32df4635ca6d4c5addfd87b3742bbb94.mp3?hdnea=exp=1787253026~acl=/api/1/1/3/2/d/0/32df4635ca6d4c5addfd87b3742bbb94.mp3*~data=user_id=0,application_id=42~hmac=da3aa31ed48815573ff4a49760143513a7327ae4ac4c81ddd48abccd03246f3a",
+   "deezerUrl": "https://www.deezer.com/track/3231763351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/763c5d0048bb63fd1ab2919744757cf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaoccitana",
+   "why": "search"
+  },
+  {
+   "title": "Cobalt",
+   "artist": "Skylark",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/5/0/22547ecc90c95b1cfd0da260594c3aa5.mp3?hdnea=exp=1787253027~acl=/api/1/1/2/2/5/0/22547ecc90c95b1cfd0da260594c3aa5.mp3*~data=user_id=0,application_id=42~hmac=f4e9e2aa5b147423ae87680bd86ddb3e454f2231d281b15ff539576a7cb4b88f",
+   "deezerUrl": "https://www.deezer.com/track/2074241057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bf27ec9c91dbb0c4cb0f672f9d58d7d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Run",
+   "artist": "The Caracal Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/6/0/a960117d722aaa61661b567a5bd984e5.mp3?hdnea=exp=1787253027~acl=/api/1/1/a/9/6/0/a960117d722aaa61661b567a5bd984e5.mp3*~data=user_id=0,application_id=42~hmac=d24c8a7c75fc06d9260e0102a787497b714fce4430bbf2dab24949d99c7df8e6",
+   "deezerUrl": "https://www.deezer.com/track/1354910612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cd60a324691686f8c3f2f59b2db6e9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Not Enough",
+   "artist": "Wolf Archives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/e/0/3be4be7b0954ac128da0cbcd14d2a668.mp3?hdnea=exp=1787253027~acl=/api/1/1/3/b/e/0/3be4be7b0954ac128da0cbcd14d2a668.mp3*~data=user_id=0,application_id=42~hmac=603c5a711eb25a876b5033f9aa0351c0852d9d863386837bbd04db3facffaf07",
+   "deezerUrl": "https://www.deezer.com/track/2582501442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2250c406bb78d8813825d88314762301/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "3000 Miles",
+   "artist": "Synergy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/7/0/167c3f2423bd9a757cd7a05d20d54de6.mp3?hdnea=exp=1787253027~acl=/api/1/1/1/6/7/0/167c3f2423bd9a757cd7a05d20d54de6.mp3*~data=user_id=0,application_id=42~hmac=c4077fcca7ea87f07f328214989480c86261cfff658d7ecd251e226045032e21",
+   "deezerUrl": "https://www.deezer.com/track/2022668917",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c454ee28a390d423522a3c51b624059/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "PILLARS OF CREATION",
+   "artist": "Skylark",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/3/0/d03b65a0084d240489d49fbe3ffa7e69.mp3?hdnea=exp=1787253027~acl=/api/1/1/d/0/3/0/d03b65a0084d240489d49fbe3ffa7e69.mp3*~data=user_id=0,application_id=42~hmac=50194d3f6e7f74a9e0721aea419756dc6f8053f1c9c3d63e51cc82ad38846ab2",
+   "deezerUrl": "https://www.deezer.com/track/2434510635",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d99c8f170d53577217627670c1d1ca5b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Made of Glass",
+   "artist": "Synergy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/7/0/717be8738a729d592bd283eae2d3abfe.mp3?hdnea=exp=1787253027~acl=/api/1/1/7/1/7/0/717be8738a729d592bd283eae2d3abfe.mp3*~data=user_id=0,application_id=42~hmac=933f321e939f62f8c4d0b0ab6e482460f9ac694916c1d78a739cf2dd4d836369",
+   "deezerUrl": "https://www.deezer.com/track/1733646247",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4887547dbfd342a9765fbf2f6d55425f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Quick of Breath",
+   "artist": "The Caracal Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/e/0/01ec57fe003dade306b6454a7aebf2f2.mp3?hdnea=exp=1787253027~acl=/api/1/1/0/1/e/0/01ec57fe003dade306b6454a7aebf2f2.mp3*~data=user_id=0,application_id=42~hmac=662ef468acf14ddba6f3a084809e54a96bfc74ec4c9e2727be54c4877760de5f",
+   "deezerUrl": "https://www.deezer.com/track/1352681442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/400b7d4f27d23a5b76cac7e9faab4ae0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Le courage des oiseaux",
+   "artist": "Diabologum",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/e/0/91e79d5e1cd1d02ecf7b8dc0cb7de177.mp3?hdnea=exp=1787253028~acl=/api/1/1/9/1/e/0/91e79d5e1cd1d02ecf7b8dc0cb7de177.mp3*~data=user_id=0,application_id=42~hmac=72182b86cb69c858544416c5fc2f9f199c540cc946d10124a90991df45804298",
+   "deezerUrl": "https://www.deezer.com/track/1137544432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2f9c7e1f776d7622eb4a3ee7f206c2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchexperimentalrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "De la neige en été",
+   "artist": "Diabologum",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/2/0/132d8428bf794b2f28df3d5c6f6f2258.mp3?hdnea=exp=1787253028~acl=/api/1/1/1/3/2/0/132d8428bf794b2f28df3d5c6f6f2258.mp3*~data=user_id=0,application_id=42~hmac=fc8f15a08c3b9139f0e0130816dcd1190cbe53714bc445568d2628a40b27acaa",
+   "deezerUrl": "https://www.deezer.com/track/2731970741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/791fc31746c0e6080700c12a3ce90d4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchexperimentalrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cheval mouvement",
+   "artist": "Kat Onoma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/f/0/a5f6773e74896d53d2e0745782f7f8b8.mp3?hdnea=exp=1787253028~acl=/api/1/1/a/5/f/0/a5f6773e74896d53d2e0745782f7f8b8.mp3*~data=user_id=0,application_id=42~hmac=aa268e3cf0e4c98ee5bd8cb75777cf63b91c92bb69786a09c16e34ae29594c0d",
+   "deezerUrl": "https://www.deezer.com/track/227280",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b6bbb00481026812fbbd838eb470e0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchexperimentalrock",
+   "why": "related"
+  },
+  {
+   "title": "Will you dance ? (2022 Remastered)",
+   "artist": "Kat Onoma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/0/0/ca0173d724b44aba588a4793d2d045dd.mp3?hdnea=exp=1787253028~acl=/api/1/1/c/a/0/0/ca0173d724b44aba588a4793d2d045dd.mp3*~data=user_id=0,application_id=42~hmac=6fb1c0092a54bd443d675f651d261ed507e96a82d7cd3c788092a2073740caef",
+   "deezerUrl": "https://www.deezer.com/track/227093",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67a2ae3d10918e44bf623b23593bc768/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchexperimentalrock",
+   "why": "related"
+  },
+  {
+   "title": "Jouer dehors",
+   "artist": "Mademoiselle K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/f/0/41f2e25af1ed7e1767256c8782b42461.mp3?hdnea=exp=1787253028~acl=/api/1/1/4/1/f/0/41f2e25af1ed7e1767256c8782b42461.mp3*~data=user_id=0,application_id=42~hmac=0fe5cff70502ee5270c02c0c3e8fb7bffce8e85cc4d78f4f2fccd67558be476e",
+   "deezerUrl": "https://www.deezer.com/track/114269472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3c00a813beaaf077e297563f85fa1d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchexperimentalrock",
+   "why": "related"
+  }
+ ]
+}

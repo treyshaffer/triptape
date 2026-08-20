@@ -1,0 +1,186 @@
+{
+ "citySlug": "brno",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "My děti ze stanice Bullerbyn",
+   "artist": "Kvety",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/3/0/683bfa0c73a255ea54c00ca5ad807b76.mp3?hdnea=exp=1787253077~acl=/api/1/1/6/8/3/0/683bfa0c73a255ea54c00ca5ad807b76.mp3*~data=user_id=0,application_id=42~hmac=886b33f2ac688eddb685a06f749fa2e4205da0955bb86760b81bf45b39684bd5",
+   "deezerUrl": "https://www.deezer.com/track/62792895",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0b63e358af14bf2a909860c1fd5aa95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Eyes Without A Face",
+   "artist": "Adam Barrett",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/0/0/cb0e7eca0bd71f7c27419e1ba1c68e74.mp3?hdnea=exp=1787253078~acl=/api/1/1/c/b/0/0/cb0e7eca0bd71f7c27419e1ba1c68e74.mp3*~data=user_id=0,application_id=42~hmac=52047f9eeaf23fc32f3b67cae9e1c0051dab518bd79e577b09c7f81405add49e",
+   "deezerUrl": "https://www.deezer.com/track/2188444967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afcf0bd5fa3b893d4f836be723695f67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "Please, Please, Please, Let Me Get What I Want",
+   "artist": "Adam Barrett",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/4/0/af4e83f985c336abe5dad49f80d6001a.mp3?hdnea=exp=1787253078~acl=/api/1/1/a/f/4/0/af4e83f985c336abe5dad49f80d6001a.mp3*~data=user_id=0,application_id=42~hmac=3546adb09c4f91e04d15faecf60b6ffea6bcc66ace86205efffacd3549416e1c",
+   "deezerUrl": "https://www.deezer.com/track/3109606751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0fcb5b87cbdd87277275653bd3e30ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Bruno from Ibiza",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/e/0/eee6f2307abe363841843929e0dbd096.mp3?hdnea=exp=1787253078~acl=/api/1/1/e/e/e/0/eee6f2307abe363841843929e0dbd096.mp3*~data=user_id=0,application_id=42~hmac=c2e941a18abd6493a2c76c9e8c8e34c9d67a6bc0d422f9d95bbb13ffc63c8937",
+   "deezerUrl": "https://www.deezer.com/track/536953652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1346b68bc5cda3e91c602e90a4f294c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigno",
+   "artist": "Emerson Bruno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4a500fc48691a5c9fed2a434cbac522.mp3?hdnea=exp=1787253078~acl=/api/1/1/d/4/a/0/d4a500fc48691a5c9fed2a434cbac522.mp3*~data=user_id=0,application_id=42~hmac=ad128ed338f6fa331e749bf96181ea7960c70b5dbe52e2bc9b18d42533c167dd",
+   "deezerUrl": "https://www.deezer.com/track/1421162842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/800b97046bed1048587d4a25d086ef85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Bruciatelo vivo! (Gli indiani) (Stereo)",
+   "artist": "Bruno Nicolai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/e/0/08e955ddd1d56fc2828783a62ba38a45.mp3?hdnea=exp=1787253078~acl=/api/1/1/0/8/e/0/08e955ddd1d56fc2828783a62ba38a45.mp3*~data=user_id=0,application_id=42~hmac=73330b3aa9b16163d2c018c136007e509c95598a8979383b46a23f69469e3b02",
+   "deezerUrl": "https://www.deezer.com/track/142155175",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e55dd1e61b3eb3e73424c2605b06d53b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Índia",
+   "artist": "BRUNO EM FAMÍLIA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/b/0/92b1a916c4bdcfbba2c404d8c6dbdf3a.mp3?hdnea=exp=1787253078~acl=/api/1/1/9/2/b/0/92b1a916c4bdcfbba2c404d8c6dbdf3a.mp3*~data=user_id=0,application_id=42~hmac=cc5409eafcb3ddc23dc435449d1b0534a601076be48aacc001e6f7b27b8953f8",
+   "deezerUrl": "https://www.deezer.com/track/3304265821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e16b14c46337de0454bdafed39dd45f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Poro, re delle Indie, HWV 28, Act III Scene 9: Aria. Mio ben, ricordati (Gandarte)",
+   "artist": "Paul-Antoine Bénos-Djian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/9/0/b59696a1390258c9380afdcb7592dd6b.mp3?hdnea=exp=1787253078~acl=/api/1/1/b/5/9/0/b59696a1390258c9380afdcb7592dd6b.mp3*~data=user_id=0,application_id=42~hmac=d7d06c28b9e9438cf5ba196907a75ccbf096564756568478d7ffcab0faf4b451",
+   "deezerUrl": "https://www.deezer.com/track/2635610612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32da602b672cc9ed864d0f8266adc63c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer (with ERNEST)",
+   "artist": "Brooks & Dunn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/3/0/6b35f487b281f78644b222e3d64a5e3f.mp3?hdnea=exp=1787253078~acl=/api/1/1/6/b/3/0/6b35f487b281f78644b222e3d64a5e3f.mp3*~data=user_id=0,application_id=42~hmac=100adf5b187224f50af663e0a11763dce25e5bb74c6be2f75ff454a6037073b2",
+   "deezerUrl": "https://www.deezer.com/track/3081029131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9230ceba4881c25578fb1b6298051ee5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Boy",
+   "artist": "Al Bano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/7/0/8b72a4f5db90dbcbe3f9b25ccaaed037.mp3?hdnea=exp=1787253078~acl=/api/1/1/8/b/7/0/8b72a4f5db90dbcbe3f9b25ccaaed037.mp3*~data=user_id=0,application_id=42~hmac=e86519f0023f95fb56f863deaa65998094457d85d5037b0fe0d7683209da1f48",
+   "deezerUrl": "https://www.deezer.com/track/755427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdce83e570138656604685141417794a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Interlude",
+   "artist": "Bruno Pernadas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/7/0/1373e1643272e3c473d5642814d2ca0c.mp3?hdnea=exp=1787253078~acl=/api/1/1/1/3/7/0/1373e1643272e3c473d5642814d2ca0c.mp3*~data=user_id=0,application_id=42~hmac=338c48c54f29635342f6a7ff3ab79805ed30220bfa9a42dcd69138c919c5f840",
+   "deezerUrl": "https://www.deezer.com/track/3225079951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37dd032c77483f43653f7dca63d3cd84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "Vanou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/4/0/0f46b6fc8dad9f096d0d8e72d0a07f6c.mp3?hdnea=exp=1787253078~acl=/api/1/1/0/f/4/0/0f46b6fc8dad9f096d0d8e72d0a07f6c.mp3*~data=user_id=0,application_id=42~hmac=47fc0bbe223d438f3bedc5f8aa7012d95b5eadec17e456ec459e0d57a34b8091",
+   "deezerUrl": "https://www.deezer.com/track/3203861571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d89ac7762ffdf82b8936df8305cd876/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "INDIGO",
+   "artist": "Brone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/a/0/00a14f859e321efc9a9dd8c45e97345c.mp3?hdnea=exp=1787253078~acl=/api/1/1/0/0/a/0/00a14f859e321efc9a9dd8c45e97345c.mp3*~data=user_id=0,application_id=42~hmac=5b662d6cde26a51834d5bfd3aab5d3a328dd690a6af8539492c7168ac728eb66",
+   "deezerUrl": "https://www.deezer.com/track/3761800402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/774ac4568807d05d42dee0f1ef3864a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Patrick Saussois",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/8/0/d588f0a8ff4fd54c2a41c9f5b9423f23.mp3?hdnea=exp=1787253078~acl=/api/1/1/d/5/8/0/d588f0a8ff4fd54c2a41c9f5b9423f23.mp3*~data=user_id=0,application_id=42~hmac=ba429660f7de27aeac8dbaf563ff567dbdd9d6551a395cf634e40781ea412801",
+   "deezerUrl": "https://www.deezer.com/track/509188",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c06ec312cbba6d415479c4b495529ffd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "search"
+  },
+  {
+   "title": "So Real",
+   "artist": "Jeff Buckley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/4/0/b4465f634c138ae797ccf1e6ea588e4f.mp3?hdnea=exp=1787253078~acl=/api/1/1/b/4/4/0/b4465f634c138ae797ccf1e6ea588e4f.mp3*~data=user_id=0,application_id=42~hmac=fba24dea39e9903d61508ee2d72d66a969a928d48444a1efe7509bf78ffd8716",
+   "deezerUrl": "https://www.deezer.com/track/108733462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "R.I.P.",
+   "artist": "half·alive",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/0/0/6d028058eb3fa57b6801182428e2b78a.mp3?hdnea=exp=1787253078~acl=/api/1/1/6/d/0/0/6d028058eb3fa57b6801182428e2b78a.mp3*~data=user_id=0,application_id=42~hmac=9459b80d3a0edd9757165e492df38f13401d70df57ce387119065235f4b09f07",
+   "deezerUrl": "https://www.deezer.com/track/3268393861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66257189a311214c652aa656050cd3fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "I Wanna Be Good",
+   "artist": "The Walters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/f/0/58f2b2a93c9148ddf1b19c90a334dce6.mp3?hdnea=exp=1787253078~acl=/api/1/1/5/8/f/0/58f2b2a93c9148ddf1b19c90a334dce6.mp3*~data=user_id=0,application_id=42~hmac=48fa33511a97a9b438bd1ca6df0799f40632c67939502b22e9ca8d0d63bdc56d",
+   "deezerUrl": "https://www.deezer.com/track/2998188761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0434997ad0e9406068807cc75070e1e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "Hallelujah",
+   "artist": "Jeff Buckley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/d/0/bbd4250659becc3398824a799f9bd564.mp3?hdnea=exp=1787253078~acl=/api/1/1/b/b/d/0/bbd4250659becc3398824a799f9bd564.mp3*~data=user_id=0,application_id=42~hmac=c45696fdba30dfa5d730172636b324dacbd7050a54461c8586db2d8c6eb4c190",
+   "deezerUrl": "https://www.deezer.com/track/108733464",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brnoindie",
+   "why": "related"
+  },
+  {
+   "title": "The Fire Within",
+   "artist": "Eternity's End",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/a/0/c3a079f97625c2cd05c7cb1a0eb5b62b.mp3?hdnea=exp=1787252433~acl=/api/1/1/c/3/a/0/c3a079f97625c2cd05c7cb1a0eb5b62b.mp3*~data=user_id=0,application_id=42~hmac=09907acb5bf9951f852cd6b6d9aafe538dc2ae3c141a73c2cfc8a67c894b272c",
+   "deezerUrl": "https://www.deezer.com/track/120413474",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc5e23d39d6b35770ad2a4b6b31917d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechrock",
+   "why": "related"
+  },
+  {
+   "title": "Hounds of Tindalos",
+   "artist": "Eternity's End",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/b/0/6bbc8ed4bff3361e6ae4a33bf25cde17.mp3?hdnea=exp=1787252433~acl=/api/1/1/6/b/b/0/6bbc8ed4bff3361e6ae4a33bf25cde17.mp3*~data=user_id=0,application_id=42~hmac=f39c267ccdaa57670f3fc1aec4f47df937bb5f17d7e27f1fd4b63e693c79510a",
+   "deezerUrl": "https://www.deezer.com/track/1425820822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf4214ad9a2432301602a8b1b34bd3be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czechrock",
+   "why": "related"
+  }
+ ]
+}

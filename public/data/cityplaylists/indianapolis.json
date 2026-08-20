@@ -1,0 +1,186 @@
+{
+ "citySlug": "indianapolis",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Swiss Wrist Watch",
+   "artist": "Richard Edwards",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/d/0/b5d224834e28968c6c06865819345c78.mp3?hdnea=exp=1787253057~acl=/api/1/1/b/5/d/0/b5d224834e28968c6c06865819345c78.mp3*~data=user_id=0,application_id=42~hmac=7896ca26efce1aa59f5f6639cc5d8ed775aabee13ed2c94ac0ac878863f45f93",
+   "deezerUrl": "https://www.deezer.com/track/3844121181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a0b204a4cd499d6533f388a34438f3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jolene, We Almost Never Met",
+   "artist": "Margot & the Nuclear So and So's",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/7/0/997a20bd9be322795def7057120d92a8.mp3?hdnea=exp=1787253057~acl=/api/1/1/9/9/7/0/997a20bd9be322795def7057120d92a8.mp3*~data=user_id=0,application_id=42~hmac=fc64419508ee39a4aed14c900440364aca9c575dd86cd62cb3a2b8871de22e2a",
+   "deezerUrl": "https://www.deezer.com/track/2641077502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/09aa2907b8b6c3482ddce08ab219c3f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Broadripple Is Burning",
+   "artist": "Margot & the Nuclear So and So's",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/8/0/f18ad2ef8b4f487eff0c1954d7867a59.mp3?hdnea=exp=1787253057~acl=/api/1/1/f/1/8/0/f18ad2ef8b4f487eff0c1954d7867a59.mp3*~data=user_id=0,application_id=42~hmac=e9358a3bf46bf1db4b145f420acf9fd458f51187fe69c6485e4d64e467af1eab",
+   "deezerUrl": "https://www.deezer.com/track/2623613272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6af77e9fa4ae30cb293712d13b864786/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lil Dead Eye-d",
+   "artist": "Richard Edwards",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/2666913bf732a0e7325cbaf6c2983210.mp3?hdnea=exp=1787253057~acl=/api/1/1/2/6/6/0/2666913bf732a0e7325cbaf6c2983210.mp3*~data=user_id=0,application_id=42~hmac=33461c7783a9de698a4d525bbde43cbe3a88ac4b2fa393188a16bd3b2c9e8a8d",
+   "deezerUrl": "https://www.deezer.com/track/141646163",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fedc8d658778b5e75e6bd021495ac96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Only You",
+   "artist": "Joshua Radin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/0/0/0601f6c9b8109485ab1e5ec75762747a.mp3?hdnea=exp=1787253057~acl=/api/1/1/0/6/0/0/0601f6c9b8109485ab1e5ec75762747a.mp3*~data=user_id=0,application_id=42~hmac=cb6c4a7605c9acf4fd7b61e452788950420587acdcc842a98ad7a05e041e2e7a",
+   "deezerUrl": "https://www.deezer.com/track/1186672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a50fa8ed21eb059bd3ce791f1b35062/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "Beautiful Girl",
+   "artist": "William Fitzsimmons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/b/0/cfb9c79b7af7f5ea30a8e4ee9816d1b0.mp3?hdnea=exp=1787253058~acl=/api/1/1/c/f/b/0/cfb9c79b7af7f5ea30a8e4ee9816d1b0.mp3*~data=user_id=0,application_id=42~hmac=8ba2d51d4f385e9f84f27ac83c02f2a53828534571cf6e79ce08c0641ec534f0",
+   "deezerUrl": "https://www.deezer.com/track/1725260567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a41795550986354b739259972d29719/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "True Colors",
+   "artist": "Joshua Radin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/0/0/0e082e3acee26194961a4d02b44e79b2.mp3?hdnea=exp=1787253057~acl=/api/1/1/0/e/0/0/0e082e3acee26194961a4d02b44e79b2.mp3*~data=user_id=0,application_id=42~hmac=5ddf5c8069d863aac3a441da6ec06b1ca19eb359e9653872e64d821e624f9850",
+   "deezerUrl": "https://www.deezer.com/track/1665539042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3318cf168c5f3c395a5037fb3b6e39c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "Learning to Fly",
+   "artist": "William Fitzsimmons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/b/0/45b3e6b11156459e22d147d7065e9371.mp3?hdnea=exp=1787253058~acl=/api/1/1/4/5/b/0/45b3e6b11156459e22d147d7065e9371.mp3*~data=user_id=0,application_id=42~hmac=a6541b0b33d0bf9e65505b36cda2058eee1e90d8102b32c97b0df28e3acefdc6",
+   "deezerUrl": "https://www.deezer.com/track/1725254267",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc7d96945f6355af7e2fb335bb2431ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "Carrousel (feat. Indila)",
+   "artist": "Amir",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/d/0/bbd46bb92ac13bae19de220a95890286.mp3?hdnea=exp=1787253058~acl=/api/1/1/b/b/d/0/bbd46bb92ac13bae19de220a95890286.mp3*~data=user_id=0,application_id=42~hmac=d98c66e4bdfb88cf9861b670a5f62e8f2dac52e344611f4c84714eabcd3e2f80",
+   "deezerUrl": "https://www.deezer.com/track/1072855592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39e69697cfbbc8d0ec2fc9976e7611f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "search"
+  },
+  {
+   "title": "Infinity",
+   "artist": "Jaymes Young",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/6/0/6c6ba83e15dd7cc65dba0275757cf647.mp3?hdnea=exp=1787253058~acl=/api/1/1/6/c/6/0/6c6ba83e15dd7cc65dba0275757cf647.mp3*~data=user_id=0,application_id=42~hmac=7fba24b9fcfc789f5844ee4b96274e5b0ca5012da2600d5554e9ecf9ba6891a2",
+   "deezerUrl": "https://www.deezer.com/track/373896581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9a8ada3a25342b8333f2b0ae26620a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "search"
+  },
+  {
+   "title": "Song for the Angels",
+   "artist": "Great Lake Swimmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/b/0/90b86e0a0c39f78919ce50db4615df70.mp3?hdnea=exp=1787253057~acl=/api/1/1/9/0/b/0/90b86e0a0c39f78919ce50db4615df70.mp3*~data=user_id=0,application_id=42~hmac=c138dba0457dcd3de007285bd123bafb35e3306d05a7d2eadbdeee4c3721a698",
+   "deezerUrl": "https://www.deezer.com/track/10847270",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4eaa987186cd288c20e11ecd522b2030/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "Moving Pictures Silent Films",
+   "artist": "Great Lake Swimmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/f/0/51fabbda57e871e50e212f890b145343.mp3?hdnea=exp=1787253057~acl=/api/1/1/5/1/f/0/51fabbda57e871e50e212f890b145343.mp3*~data=user_id=0,application_id=42~hmac=47cc8744cef780a9697b30f6f538064217bc103d75ec639a927c3f621bab86ec",
+   "deezerUrl": "https://www.deezer.com/track/10847281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1a2ed16640e69b85da0b848f2d543e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "related"
+  },
+  {
+   "title": "What You Saying",
+   "artist": "Lil Uzi Vert",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/c/0/23c33d09733445a37031a73510559b32.mp3?hdnea=exp=1787253058~acl=/api/1/1/2/3/c/0/23c33d09733445a37031a73510559b32.mp3*~data=user_id=0,application_id=42~hmac=b69813fba486b28a6921fe7330fd4100427677f1af3494049d3475c17caa2d36",
+   "deezerUrl": "https://www.deezer.com/track/3734606262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8f9f42a8ef7f1c7936317440be09d3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indyindie",
+   "why": "search"
+  },
+  {
+   "title": "Freestyle (feat. Jeremiah Stokes)",
+   "artist": "Maxie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/b/0/12b1cf64ca8278f338117515cd66cef7.mp3?hdnea=exp=1787253058~acl=/api/1/1/1/2/b/0/12b1cf64ca8278f338117515cd66cef7.mp3*~data=user_id=0,application_id=42~hmac=dcd86bbb5a0c64015ed5690db97e38648fb873188c21a869b742e75af631137a",
+   "deezerUrl": "https://www.deezer.com/track/2318334075",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92adaaa861ddb8d1a6a97df419147ae4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "On My Momma (feat. GoldE P & G Fresh)",
+   "artist": "Maxie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/f/0/59f56fd393b97e387eaa9c14c22f7462.mp3?hdnea=exp=1787253058~acl=/api/1/1/5/9/f/0/59f56fd393b97e387eaa9c14c22f7462.mp3*~data=user_id=0,application_id=42~hmac=c5be977d16328e476543234682844b6dff884717e7b3cc8d354afbdf07e11eff",
+   "deezerUrl": "https://www.deezer.com/track/1201178402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8acd8444b8f6d33b07118077454483d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Happy Machines",
+   "artist": "From Indian Lakes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/7/0/5b743575944332199dd09c1b899d0ce5.mp3?hdnea=exp=1787253059~acl=/api/1/1/5/b/7/0/5b743575944332199dd09c1b899d0ce5.mp3*~data=user_id=0,application_id=42~hmac=e47d745ebe094ce86c90cc7d0478566ff451ac7c89903ffcc1ca2d8158632803",
+   "deezerUrl": "https://www.deezer.com/track/401993752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80c1dc0586e89624e60b714659aa3ed0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Indiana",
+   "artist": "Magic City Hippies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/f/0/6ff88be49bc774f4a1f65b86d7e28e3e.mp3?hdnea=exp=1787253059~acl=/api/1/1/6/f/f/0/6ff88be49bc774f4a1f65b86d7e28e3e.mp3*~data=user_id=0,application_id=42~hmac=7a76b164c7ab816eb2aab959469115ddd29d60259fee1339ff79fa2188b9a40d",
+   "deezerUrl": "https://www.deezer.com/track/1503744402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad0921d18a26a384f33245f9919f2aa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "search"
+  },
+  {
+   "title": "King Of Indian Hip Hop",
+   "artist": "Emiway Bantai",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/4/0/2f49b11c151b51ebcdc029f5a0494078.mp3?hdnea=exp=1787253059~acl=/api/1/1/2/f/4/0/2f49b11c151b51ebcdc029f5a0494078.mp3*~data=user_id=0,application_id=42~hmac=ec59911194806e1d60941b87770d53104c94537501b4c0fecfeedda8d3ef5007",
+   "deezerUrl": "https://www.deezer.com/track/2311373505",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f8df96eede0f6c6a901a8a8b728b9f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Beat Happening",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/3/0/91359519ed804caa13a3485d42399ffa.mp3?hdnea=exp=1787253059~acl=/api/1/1/9/1/3/0/91359519ed804caa13a3485d42399ffa.mp3*~data=user_id=0,application_id=42~hmac=d5439f5cafbc3b72d21508995bc1a38a66ee5690031c1131ab61c650ebb36c52",
+   "deezerUrl": "https://www.deezer.com/track/1959473867",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f30cd2811c3074580a73c4541bf163f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hit-Medley / Die Hände zum Himmel / Esellied / Guten Morgen / Viva Colonia / Cowboy und Indianer (Hol das Lasso raus) / Ein Stern,",
+   "artist": "Ruud Appelhof",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/a/0/55a610741ab94491c7704550c16b6cc9.mp3?hdnea=exp=1787253059~acl=/api/1/1/5/5/a/0/55a610741ab94491c7704550c16b6cc9.mp3*~data=user_id=0,application_id=42~hmac=79e75291565d35adaa7ce9eac4e88e6b6f0c57ca99fa24fe1d61fe0ad142c700",
+   "deezerUrl": "https://www.deezer.com/track/15504966",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb65cc7ad53a1894412a22dc90a9b8b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianahiphop",
+   "why": "search"
+  }
+ ]
+}

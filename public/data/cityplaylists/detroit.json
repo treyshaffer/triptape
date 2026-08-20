@@ -1,0 +1,186 @@
+{
+ "citySlug": "detroit",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Fly (Unreleased Instrumental Mix)",
+   "artist": "Delano Smith",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/2/0/972fb3196e90e461fb9ac971a2048972.mp3?hdnea=exp=1787252475~acl=/api/1/1/9/7/2/0/972fb3196e90e461fb9ac971a2048972.mp3*~data=user_id=0,application_id=42~hmac=e93839e606ea011ea9b91f1a3acc09394e6a574b47220ba8b083e300765e229c",
+   "deezerUrl": "https://www.deezer.com/track/11787712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4715e918c08d472d5e71efbabe52a403/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroithouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "This Heart (Original Mix)",
+   "artist": "Delano Smith",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/1/0/941aa89e374c892d181f50537e9f7380.mp3?hdnea=exp=1787252475~acl=/api/1/1/9/4/1/0/941aa89e374c892d181f50537e9f7380.mp3*~data=user_id=0,application_id=42~hmac=b550a57e44cfa62c8fb0bb9723a5c0f7c9835ca74d0aec52ffe75186bc46f3cc",
+   "deezerUrl": "https://www.deezer.com/track/69201935",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08e7d05acc7ddc666da2c708cd2b7c09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroithouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Missing Calls",
+   "artist": "Demuja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/7/0/ec7b203bfc723c84827cfd7a3a92df9c.mp3?hdnea=exp=1787252476~acl=/api/1/1/e/c/7/0/ec7b203bfc723c84827cfd7a3a92df9c.mp3*~data=user_id=0,application_id=42~hmac=19a1673c09fa32f5663440258d84c977bb70ec49c260923705fa90be13255d88",
+   "deezerUrl": "https://www.deezer.com/track/2322211595",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57db66311aacf6a6ec71ff1ed2a791ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroithouse",
+   "why": "related"
+  },
+  {
+   "title": "Touchdown",
+   "artist": "BandGang Paid Will",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/8/0/ac8b41f1767a2e9a3b7f532ebe0ad64e.mp3?hdnea=exp=1787252476~acl=/api/1/1/a/c/8/0/ac8b41f1767a2e9a3b7f532ebe0ad64e.mp3*~data=user_id=0,application_id=42~hmac=89ca93de90ab60b25229510bb90ae01394c95516fe782682dabd7813c637bca1",
+   "deezerUrl": "https://www.deezer.com/track/139380913",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae4606749e7bc7727ea4c83249e9c5b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroittrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hard Ball",
+   "artist": "Bandgang Masoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/1/0/371383b44ef4acd6ab9105c19b9d4792.mp3?hdnea=exp=1787252476~acl=/api/1/1/3/7/1/0/371383b44ef4acd6ab9105c19b9d4792.mp3*~data=user_id=0,application_id=42~hmac=267e6a40fa98d51f9d255ac4b0b30cbbcc0bcdc2a5ff29000f2594519838e9b1",
+   "deezerUrl": "https://www.deezer.com/track/1516057272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fab760f9b8c43ed158ce9f7479016417/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroittrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fa the Plug",
+   "artist": "BandGang Paid Will",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/4/0/3b4d480ba82a8ae91fa8c9c8c102bdaf.mp3?hdnea=exp=1787252476~acl=/api/1/1/3/b/4/0/3b4d480ba82a8ae91fa8c9c8c102bdaf.mp3*~data=user_id=0,application_id=42~hmac=872024e9a74a3ea8cd60d17303e49548d24937e497859df1e128d45c57b12b16",
+   "deezerUrl": "https://www.deezer.com/track/139380917",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae4606749e7bc7727ea4c83249e9c5b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroittrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Punch & Swipe (feat. Supparay)",
+   "artist": "Bandgang Javar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/f/0/6af9cf3928409ac5e2cf537414b57ebf.mp3?hdnea=exp=1787252478~acl=/api/1/1/6/a/f/0/6af9cf3928409ac5e2cf537414b57ebf.mp3*~data=user_id=0,application_id=42~hmac=ddf2660d44e1eda4be131ba09b6a0ea2d0f30340d66aecbddffe63140c78bb57",
+   "deezerUrl": "https://www.deezer.com/track/2887384942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6f4120855f3457ee1b1a58a4724348c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scamrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Over Here",
+   "artist": "Bandgang Javar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/3/0/34374bfb413f199781ae5586c08fcd9c.mp3?hdnea=exp=1787252478~acl=/api/1/1/3/4/3/0/34374bfb413f199781ae5586c08fcd9c.mp3*~data=user_id=0,application_id=42~hmac=2a97729db805c394a0671ab61b3383940dfe9b305ef2495b79b4e4696740ef2c",
+   "deezerUrl": "https://www.deezer.com/track/2394412745",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36b55676a0290151443904dbb563528e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scamrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trak 1",
+   "artist": "Bandgang Lonnie Bands",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/9/0/319af7af0ec6be3c45e5ecd1b93d6904.mp3?hdnea=exp=1787252478~acl=/api/1/1/3/1/9/0/319af7af0ec6be3c45e5ecd1b93d6904.mp3*~data=user_id=0,application_id=42~hmac=3ea058589ca90abe989152494c57c8ea8940d0addc7e13f39b76890432a4cea4",
+   "deezerUrl": "https://www.deezer.com/track/982088152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78baf22f23c44f5ed1a4b7672e309b69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scamrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Good Day (feat. MisterWives and Curtis Roach)",
+   "artist": "Jax Anderson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/4/0/ab4af1bf1f24bc49cc1e16e3b0f8bfb2.mp3?hdnea=exp=1787252479~acl=/api/1/1/a/b/4/0/ab4af1bf1f24bc49cc1e16e3b0f8bfb2.mp3*~data=user_id=0,application_id=42~hmac=f25a332a766c4f131e53f9e892bd73acb639c28217b526694b81995044bd7022",
+   "deezerUrl": "https://www.deezer.com/track/1297294662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86f8d32a24c2dd4f700473bba3a10343/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hard Times",
+   "artist": "Jax Anderson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/e/0/c3e6aa85420d6f0b54b866b1a7c4f09b.mp3?hdnea=exp=1787252479~acl=/api/1/1/c/3/e/0/c3e6aa85420d6f0b54b866b1a7c4f09b.mp3*~data=user_id=0,application_id=42~hmac=1590c40850731aa095b62c0110aebfc4ef34b1e96bc93fd8054b79edc01add6d",
+   "deezerUrl": "https://www.deezer.com/track/720173512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7c369a710e2c0727ecc0b0508e94ffd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Changes (feat. Joe P)",
+   "artist": "Joe P",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/7/0/4e763d606f37a1417074d3bdb6b1eeea.mp3?hdnea=exp=1787252479~acl=/api/1/1/4/e/7/0/4e763d606f37a1417074d3bdb6b1eeea.mp3*~data=user_id=0,application_id=42~hmac=2e8d2f98d1bfd2d3e04b3d484f95b42bbf7e1b674d501ccdae97ac890c4279d8",
+   "deezerUrl": "https://www.deezer.com/track/1496316682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa49f12ecaf7a1a032f637aa5f62caf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kung Fu",
+   "artist": "The Dirtbombs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/1/0/b21c38c0ed7fa01183d2a4301a9a7baf.mp3?hdnea=exp=1787252480~acl=/api/1/1/b/2/1/0/b21c38c0ed7fa01183d2a4301a9a7baf.mp3*~data=user_id=0,application_id=42~hmac=3034d562095ac468cbc0e6928d0da57ed5ed4d4406b0cef09471323f698ff1ef",
+   "deezerUrl": "https://www.deezer.com/track/12735768",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67d9932f790398f9825f0c8102950a0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Natural Man",
+   "artist": "The Dirtbombs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/3/0/8f38ce8f38de8d5940ba27f35fa4c441.mp3?hdnea=exp=1787252480~acl=/api/1/1/8/f/3/0/8f38ce8f38de8d5940ba27f35fa4c441.mp3*~data=user_id=0,application_id=42~hmac=7e751fb69df5a84696d4253fe045ec70053ad9eb8d14b63cfaf1dcf2a94f80fe",
+   "deezerUrl": "https://www.deezer.com/track/12721803",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15064fa4f26e7f03b8d0eab6fbe4e914/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scumbag City",
+   "artist": "The Strypes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/6/0/226391977c4f256f28db2abebfb29bff.mp3?hdnea=exp=1787252481~acl=/api/1/1/2/2/6/0/226391977c4f256f28db2abebfb29bff.mp3*~data=user_id=0,application_id=42~hmac=faed5bf725f27779ba3e7e16b2e03b08a9558c25e4f131028f76b3ef0ff97f6e",
+   "deezerUrl": "https://www.deezer.com/track/105351552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ef842c1078f26eac85bf60838120632/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroitrock",
+   "why": "related"
+  },
+  {
+   "title": "Q",
+   "artist": "Kenny Larkin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/0/0/f40ed1653ad398133991049c5e871a90.mp3?hdnea=exp=1787252481~acl=/api/1/1/f/4/0/0/f40ed1653ad398133991049c5e871a90.mp3*~data=user_id=0,application_id=42~hmac=e0b99241cff9353f625890f1989d59de68dce29826f5cc3c1b300e408b18c841",
+   "deezerUrl": "https://www.deezer.com/track/29370131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fd32424d41b207c4241e58fce7fc696/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroittechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tedra",
+   "artist": "Kenny Larkin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/c/0/b4cfb91dac24b5dabab17a5aa4b47749.mp3?hdnea=exp=1787252481~acl=/api/1/1/b/4/c/0/b4cfb91dac24b5dabab17a5aa4b47749.mp3*~data=user_id=0,application_id=42~hmac=be96cffb9a95f13ac457c5d332202b0d17c253f10283619aa22f3bd34aaec5af",
+   "deezerUrl": "https://www.deezer.com/track/29370101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fd32424d41b207c4241e58fce7fc696/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroittechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Doozie",
+   "artist": "NUK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/7/0/ab777f55e0b8c07fcbcb552bf66b09b0.mp3?hdnea=exp=1787252482~acl=/api/1/1/a/b/7/0/ab777f55e0b8c07fcbcb552bf66b09b0.mp3*~data=user_id=0,application_id=42~hmac=878bd2df9306efb94bb5885ea161740fb26962ae99d935223b7df129cb325169",
+   "deezerUrl": "https://www.deezer.com/track/1563622172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d1b6d13a7320d2c847577ef2e1aba84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroithiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "H.W.K",
+   "artist": "NUK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/7/0/ae750864b054eca75239aad54eb3610d.mp3?hdnea=exp=1787252482~acl=/api/1/1/a/e/7/0/ae750864b054eca75239aad54eb3610d.mp3*~data=user_id=0,application_id=42~hmac=2363b417ca4d066111293e4dfc09cefd9a5ce7c719e0c7f0d78af03af9c401b6",
+   "deezerUrl": "https://www.deezer.com/track/1563554652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9c280479d7454fa14d1e537859c7d39/250x250-000000-80-0-0.jpg",
+   "genreSlug": "detroithiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "When She Was My Girl",
+   "artist": "Four Tops",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/f/0/b1fc74667738a282e51e0a0339e47a5d.mp3?hdnea=exp=1787252483~acl=/api/1/1/b/1/f/0/b1fc74667738a282e51e0a0339e47a5d.mp3*~data=user_id=0,application_id=42~hmac=3191741a31d2bba7f0aa5b0a5ff246748a69bd97e695a273339cbe7ff6ad4731",
+   "deezerUrl": "https://www.deezer.com/track/2524658",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be2bd10e10b5b4b7bf9c679d9d3d2375/250x250-000000-80-0-0.jpg",
+   "genreSlug": "motown",
+   "why": "exemplar"
+  }
+ ]
+}

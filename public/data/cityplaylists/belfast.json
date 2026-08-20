@@ -1,0 +1,186 @@
+{
+ "citySlug": "belfast",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Religion",
+   "artist": "Wynona Bleach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/e/0/46e808db603ce7890b4ab4df4e7f4043.mp3?hdnea=exp=1787252849~acl=/api/1/1/4/6/e/0/46e808db603ce7890b4ab4df4e7f4043.mp3*~data=user_id=0,application_id=42~hmac=69da9ac004695021d1f1d0df48d972ca2fded369a1c7438904faa1dc76e283ba",
+   "deezerUrl": "https://www.deezer.com/track/3777305122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c369dee90c169aa67ffa251e7971b01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Eyes Burning",
+   "artist": "Wynona Bleach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/6/0/d7610ebde93e81cd0722b59bb216ac54.mp3?hdnea=exp=1787252849~acl=/api/1/1/d/7/6/0/d7610ebde93e81cd0722b59bb216ac54.mp3*~data=user_id=0,application_id=42~hmac=1982078fbb69a58e0b20346900b18fb4572ea258dceeffd442b97103fc606c13",
+   "deezerUrl": "https://www.deezer.com/track/3745703292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a84f41f4d7fda83c0e443069bf5e616a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Streamers",
+   "artist": "Fm Belfast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/e/0/bce0130b417d71dc1dfd71b522038980.mp3?hdnea=exp=1787252850~acl=/api/1/1/b/c/e/0/bce0130b417d71dc1dfd71b522038980.mp3*~data=user_id=0,application_id=42~hmac=f7c1e1bc3620c879c97634eaf8051f55e153c1b73c92c300f6cbb640a5d9cc21",
+   "deezerUrl": "https://www.deezer.com/track/571497212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1347e27c3560d22471eef60127a0b07c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "search"
+  },
+  {
+   "title": "Holiday",
+   "artist": "Fm Belfast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/f/0/dbf0d2ee117373df3708485f998fdfc1.mp3?hdnea=exp=1787252850~acl=/api/1/1/d/b/f/0/dbf0d2ee117373df3708485f998fdfc1.mp3*~data=user_id=0,application_id=42~hmac=208aa858b9bf3fee795679404241b1cfb7ac2cc6a7d3037fc6700a98ae655248",
+   "deezerUrl": "https://www.deezer.com/track/571474362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4d4ef8c2596eae23f87b2c9d3b50ab8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "search"
+  },
+  {
+   "title": "Belfast (Instrumental Version)",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/7/0/877542f4ef2e46285a45228b8e65acef.mp3?hdnea=exp=1787252850~acl=/api/1/1/8/7/7/0/877542f4ef2e46285a45228b8e65acef.mp3*~data=user_id=0,application_id=42~hmac=e006a89da83a078f9f044655daf22ffb3ae305346f5592584ee1dbed45eba0cd",
+   "deezerUrl": "https://www.deezer.com/track/75135839",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/419eaafdc8fe64ef50893d85bb7b7b68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "search"
+  },
+  {
+   "title": "Belfast",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/6/0/a36c33f5efadd7519432b5a549b665a1.mp3?hdnea=exp=1787252850~acl=/api/1/1/a/3/6/0/a36c33f5efadd7519432b5a549b665a1.mp3*~data=user_id=0,application_id=42~hmac=cccef84b7e959f7b98e87f5dcde7b07445d99161bf8f08e894b65a2a29c1aa54",
+   "deezerUrl": "https://www.deezer.com/track/79543750",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5b05934c8a1ccadd83266df91815d0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastindie",
+   "why": "search"
+  },
+  {
+   "title": "I Know a Girl",
+   "artist": "The Undertones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/b/0/04b8152a51b79b8f02eaaa6df30726f9.mp3?hdnea=exp=1787252850~acl=/api/1/1/0/4/b/0/04b8152a51b79b8f02eaaa6df30726f9.mp3*~data=user_id=0,application_id=42~hmac=7920c556169faed73fc2f66ae808314e19a68a381fc03dcc6e74ac813b6cbb75",
+   "deezerUrl": "https://www.deezer.com/track/3786465792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/244f54eeda526d138dfd2d175e1599ee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Gotta Get It",
+   "artist": "The Undertones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/7/0/6a73ecfb6529449fdb2eb8913d920bdc.mp3?hdnea=exp=1787252850~acl=/api/1/1/6/a/7/0/6a73ecfb6529449fdb2eb8913d920bdc.mp3*~data=user_id=0,application_id=42~hmac=c69f72babf5ce54d7caa443ac2896e0eeb2f32d7ad1f7d9b0d11e630b81edbc9",
+   "deezerUrl": "https://www.deezer.com/track/3802695812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c3472a7dc7e29d1f50b9d791d6e46de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ever Fallen in Love (With Someone You Shouldn't've)?",
+   "artist": "Buzzcocks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/4/0/fb4237380b56db955e1ded431a2f7017.mp3?hdnea=exp=1787252850~acl=/api/1/1/f/b/4/0/fb4237380b56db955e1ded431a2f7017.mp3*~data=user_id=0,application_id=42~hmac=12c36dd030d1db94b2ddf901b4fe8b7771b4b351d38340ade13289899d742a51",
+   "deezerUrl": "https://www.deezer.com/track/376015631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cc3499cc81cf518a02dc5b57e1b6bf5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Why Can't I Touch It? (2001 Remastered Version)",
+   "artist": "Buzzcocks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/b/0/7fb82f804b3d15ecee0d966714147f15.mp3?hdnea=exp=1787252850~acl=/api/1/1/7/f/b/0/7fb82f804b3d15ecee0d966714147f15.mp3*~data=user_id=0,application_id=42~hmac=4592edcd61718a893baee83eae64fd07c0e7eb20b6047ac8efd73ca71e506e75",
+   "deezerUrl": "https://www.deezer.com/track/405629082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/940b7b2a4a07b0e69c0659ece658b98a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Hanging Around",
+   "artist": "The Stranglers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/a/0/baa8e87207242611d31ebec46e62a6bc.mp3?hdnea=exp=1787252851~acl=/api/1/1/b/a/a/0/baa8e87207242611d31ebec46e62a6bc.mp3*~data=user_id=0,application_id=42~hmac=cd632cd184eba05f9466f68d20e151e77e917edc22d1c123ac2dd06a014f4d82",
+   "deezerUrl": "https://www.deezer.com/track/3152613",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/510f299a5e25a267f0dde2dcfd41d0f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Bound to the Negative",
+   "artist": "The Crawling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/e/0/daeb404d0c0016a283a27ad871e13724.mp3?hdnea=exp=1787252851~acl=/api/1/1/d/a/e/0/daeb404d0c0016a283a27ad871e13724.mp3*~data=user_id=0,application_id=42~hmac=5404952814da1199b6ee5ef854c204c1a37e7ce2cdc2c1e006cb3d23cbe968f5",
+   "deezerUrl": "https://www.deezer.com/track/2307994035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/195aac71415d8d6bb54a456fadb8bce3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Thy Nazarene",
+   "artist": "The Crawling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/8/0/4c87f92e8f8f2fe291f6dd91b2e20ea1.mp3?hdnea=exp=1787252851~acl=/api/1/1/4/c/8/0/4c87f92e8f8f2fe291f6dd91b2e20ea1.mp3*~data=user_id=0,application_id=42~hmac=ef4da740e35b91bf822d0a51a4e3d1b7d06e56fe6b5b28bf7b8d3f0b49d730d6",
+   "deezerUrl": "https://www.deezer.com/track/2307994025",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/195aac71415d8d6bb54a456fadb8bce3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sun Express (Emergency Mix)",
+   "artist": "Fantastic Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/e/0/98e3ddecba53a18b31f9da13be7bb61e.mp3?hdnea=exp=1787252852~acl=/api/1/1/9/8/e/0/98e3ddecba53a18b31f9da13be7bb61e.mp3*~data=user_id=0,application_id=42~hmac=3aa6d3a1f483a38f894ae269c536bdd544d22eefcac8e5e738fd023f933c00e6",
+   "deezerUrl": "https://www.deezer.com/track/2206799837",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5f5819133ec3972d363d24a72580cf2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastmetal",
+   "why": "search"
+  },
+  {
+   "title": "Belfast Mentality (Electronic Mix)",
+   "artist": "Wee Goose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/6/0/6b6b2ffac6960745410a8eee25842fc4.mp3?hdnea=exp=1787252852~acl=/api/1/1/6/b/6/0/6b6b2ffac6960745410a8eee25842fc4.mp3*~data=user_id=0,application_id=42~hmac=53533df55d294886c09aed565bbbd570134dd11153e94e2264ce9e22a48ff1fe",
+   "deezerUrl": "https://www.deezer.com/track/1329193772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a051bcada8b4faee0436ce711b5a405a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastmetal",
+   "why": "search"
+  },
+  {
+   "title": "The Boys Of The Town/Metal Bridge",
+   "artist": "Alan McCartney & Paul Bradley & Jason O'Rourke & Brendan O'Hare & Ray Gallen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/2/0/c223ac700722e89179fba56693312e04.mp3?hdnea=exp=1787252852~acl=/api/1/1/c/2/2/0/c223ac700722e89179fba56693312e04.mp3*~data=user_id=0,application_id=42~hmac=f9d1cb7d922089677b8dca3168aa8d909b3af31f0b4ed1bacef6614e6385c7f2",
+   "deezerUrl": "https://www.deezer.com/track/5531568",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf293bb3fe99be34d0761164a71f9aa0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belfastmetal",
+   "why": "search"
+  },
+  {
+   "title": "Rattle My Bones",
+   "artist": "Declan O'Rourke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/2/0/f6260e95801d5d02ddba22d9317e9a97.mp3?hdnea=exp=1787252853~acl=/api/1/1/f/6/2/0/f6260e95801d5d02ddba22d9317e9a97.mp3*~data=user_id=0,application_id=42~hmac=3cd0c2cc1c918f857007eb5c3279149bea8bd1e473bf3702384cb1d25f460be9",
+   "deezerUrl": "https://www.deezer.com/track/417195362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d904cdc7e002c7faf994d858c01a6175/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Olympian",
+   "artist": "Declan O'Rourke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/e/0/99e1a1929b54c303dfc81b34c931a4a0.mp3?hdnea=exp=1787252853~acl=/api/1/1/9/9/e/0/99e1a1929b54c303dfc81b34c931a4a0.mp3*~data=user_id=0,application_id=42~hmac=dbc550541842f127bb5860f885ddf8112ce8870ffc02f62dab121274aac9aed4",
+   "deezerUrl": "https://www.deezer.com/track/1280810142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0536aa1405bd5b959745e15fd7c3b3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Golden Brown",
+   "artist": "The Stranglers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/e/0/c4ef696c84c5f29055785d1aa43ca9d4.mp3?hdnea=exp=1787252851~acl=/api/1/1/c/4/e/0/c4ef696c84c5f29055785d1aa43ca9d4.mp3*~data=user_id=0,application_id=42~hmac=bbefff3ce3c7c8ebf44d1b3dd14fbc1b893db97a997f9161fe7e88ac96905998",
+   "deezerUrl": "https://www.deezer.com/track/3152622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/510f299a5e25a267f0dde2dcfd41d0f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Sharon",
+   "artist": "Pretty Boy Floyd & The Gems",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/e/0/4ce35e870ce94c38f083a14185b06bef.mp3?hdnea=exp=1787252851~acl=/api/1/1/4/c/e/0/4ce35e870ce94c38f083a14185b06bef.mp3*~data=user_id=0,application_id=42~hmac=c30c9bb3f02fdc3c5d04a88a3118247c5b240afec1adad8d811cb205664d53df",
+   "deezerUrl": "https://www.deezer.com/track/1265182282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46ed200e6501662b46848dd4c9e8fed7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northernirishpunk",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "citySlug": "albany",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Rory",
+   "artist": "Foxing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/1/0/3d1293e8c6d4eeb540a7690bd49ae8a4.mp3?hdnea=exp=1787253189~acl=/api/1/1/3/d/1/0/3d1293e8c6d4eeb540a7690bd49ae8a4.mp3*~data=user_id=0,application_id=42~hmac=524719e681420d532e84c59e8b8e60d65f2380bd7c63ab09d7b29864acf1547c",
+   "deezerUrl": "https://www.deezer.com/track/2420736235",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d95576771671cad69a90ac7761a34835/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Adult Summers (PART 2)",
+   "artist": "Prince Daddy & the Hyena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/8/0/f2894376402971a26390da9e3cbdaf4e.mp3?hdnea=exp=1787253189~acl=/api/1/1/f/2/8/0/f2894376402971a26390da9e3cbdaf4e.mp3*~data=user_id=0,application_id=42~hmac=94d2eb65c9138fad863f5bcb1cc6c1760202069d9fdf652764192043d8be7629",
+   "deezerUrl": "https://www.deezer.com/track/354935381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28198453e3d54787aa99fd2ce681ccab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Really?",
+   "artist": "Prince Daddy & the Hyena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/1/0/3c1fb9cf3a8c8ae610f3e6c1d6a0f99e.mp3?hdnea=exp=1787253189~acl=/api/1/1/3/c/1/0/3c1fb9cf3a8c8ae610f3e6c1d6a0f99e.mp3*~data=user_id=0,application_id=42~hmac=7d6455abab792b3964217932b14f8c8e67267a072aeb0bfaefe755881cf1b9fa",
+   "deezerUrl": "https://www.deezer.com/track/3550704101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf2e5dc3db188b7e500cdd9c37d4a56d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "MissingNo.",
+   "artist": "Free Throw",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/f/0/d4f63dbf144c8433b4db505fbac7b74e.mp3?hdnea=exp=1787253190~acl=/api/1/1/d/4/f/0/d4f63dbf144c8433b4db505fbac7b74e.mp3*~data=user_id=0,application_id=42~hmac=1aada8712ae1bd367607b0bee82f4a0f453a7f9e31352ab4236c4be11dbed2f2",
+   "deezerUrl": "https://www.deezer.com/track/3692729092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b09a2eee0e0941028ac108b05065b77/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "No Feeling",
+   "artist": "American Football",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/3/0/ca36e5442924e28591942048c60c6f77.mp3?hdnea=exp=1787253191~acl=/api/1/1/c/a/3/0/ca36e5442924e28591942048c60c6f77.mp3*~data=user_id=0,application_id=42~hmac=914931b98fb87e61a7a2d8260ccf6c244a63cc71e7f86d2a9c47c993f47ed8b6",
+   "deezerUrl": "https://www.deezer.com/track/3884034161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62139d95d1424e051632edd56f013b17/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "A Part Is Better Than Zero",
+   "artist": "Free Throw",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/d/0/57db712d905cb26e46ff3e46b51a3b3c.mp3?hdnea=exp=1787253190~acl=/api/1/1/5/7/d/0/57db712d905cb26e46ff3e46b51a3b3c.mp3*~data=user_id=0,application_id=42~hmac=22917625d2671202388f50a85c8c53f5c035c57edd33fefa5e7241ba54684967",
+   "deezerUrl": "https://www.deezer.com/track/2365196035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32b429799b9d8095088607155d198b0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "Uncomfortably Numb (feat. Hayley Williams)",
+   "artist": "American Football",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/8/0/f08c8fd0ea2f49db5acb36396128402b.mp3?hdnea=exp=1787253191~acl=/api/1/1/f/0/8/0/f08c8fd0ea2f49db5acb36396128402b.mp3*~data=user_id=0,application_id=42~hmac=2178a69b223668dd7c57263164f7f4fbed4210fac471230ffa348fc009f13299",
+   "deezerUrl": "https://www.deezer.com/track/1982240217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f54d600d0ce5c88a6b2fd75659ec796/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "Never Saw It Coming",
+   "artist": "Tigers Jaw",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/b/0/aebc7b2e52188058ba2843afd777b185.mp3?hdnea=exp=1787252531~acl=/api/1/1/a/e/b/0/aebc7b2e52188058ba2843afd777b185.mp3*~data=user_id=0,application_id=42~hmac=9d8ea4e83a2a0703637e8b2d639dae91fdf13b2641b1051bf2cf4cf939bd82e8",
+   "deezerUrl": "https://www.deezer.com/track/780062372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbe2111390f473b40ce97de59d391ead/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "Plane Vs. Tank Vs. Submarine",
+   "artist": "Tigers Jaw",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/a/0/91a0f9c111c0d3c35cedac5cdca4dc27.mp3?hdnea=exp=1787252531~acl=/api/1/1/9/1/a/0/91a0f9c111c0d3c35cedac5cdca4dc27.mp3*~data=user_id=0,application_id=42~hmac=bbaa04be7aeb96b7c07ad841d9dffa9bda3f495d63b9265bfe58aadba9eac4b3",
+   "deezerUrl": "https://www.deezer.com/track/780062292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbe2111390f473b40ce97de59d391ead/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  },
+  {
+   "title": "Island in the Sun (feat. Cory Castro of Free Throw)",
+   "artist": "Hot Mulligan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/f/0/7efb53552284f1a9bce797c4a855d503.mp3?hdnea=exp=1787253190~acl=/api/1/1/7/e/f/0/7efb53552284f1a9bce797c4a855d503.mp3*~data=user_id=0,application_id=42~hmac=93273a97510bd451a0091e3f99bcdbce7f8a77fb5b36989585e9d4800c3ef0b6",
+   "deezerUrl": "https://www.deezer.com/track/3353109061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9833cef380b55ea44d7323d83d3e1198/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albanynyindie",
+   "why": "related"
+  }
+ ]
+}

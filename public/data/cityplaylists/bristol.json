@@ -1,0 +1,186 @@
+{
+ "citySlug": "bristol",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Blood Brother",
+   "artist": "Heavy Lungs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/9/0/5a9a8f0471bae38e69cb693a98a1363d.mp3?hdnea=exp=1787252637~acl=/api/1/1/5/a/9/0/5a9a8f0471bae38e69cb693a98a1363d.mp3*~data=user_id=0,application_id=42~hmac=a089d68ad377adf2df67e68cfe48f6e46d0c868d73457cde32a1afa8a4157138",
+   "deezerUrl": "https://www.deezer.com/track/1885626467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb8dcc26458fdc499a1ff6d721d61e91/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get Out",
+   "artist": "Heavy Lungs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/3/0/6c37daf498268560eb035c7811a61baf.mp3?hdnea=exp=1787252637~acl=/api/1/1/6/c/3/0/6c37daf498268560eb035c7811a61baf.mp3*~data=user_id=0,application_id=42~hmac=00b4cd23a153280b62efdac76bb6ec08879782c689297cf5fef58af8280912d2",
+   "deezerUrl": "https://www.deezer.com/track/2972122701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f87ede10748b4119d2aba9a5f7d2d3bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Space/Smile",
+   "artist": "DITZ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/7/0/217e2cdc797fb18c3deb7a283f2bb168.mp3?hdnea=exp=1787252637~acl=/api/1/1/2/1/7/0/217e2cdc797fb18c3deb7a283f2bb168.mp3*~data=user_id=0,application_id=42~hmac=45cf39be5a6f7a06f526c2b3500dc255183c59d973c4a5ed05aa3b63a99a9977",
+   "deezerUrl": "https://www.deezer.com/track/3019484441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c9e2b2503d185f8fea556a97790405c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolindie",
+   "why": "related"
+  },
+  {
+   "title": "Beef Up",
+   "artist": "It It Anita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/3/0/a434190b50f97a0caf541de44b651394.mp3?hdnea=exp=1787252637~acl=/api/1/1/a/4/3/0/a434190b50f97a0caf541de44b651394.mp3*~data=user_id=0,application_id=42~hmac=cf1e0acbd8725690b86f6bab1d3e1ba2d701f4aac9cae0e7c87e6424512bb8d1",
+   "deezerUrl": "https://www.deezer.com/track/3622907422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82983dc72bf563f2cf35daf8adc4a617/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolindie",
+   "why": "related"
+  },
+  {
+   "title": "Smells Like Something Died in Here",
+   "artist": "DITZ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/d/0/90dd457c77112f8ba279425e4e47ed07.mp3?hdnea=exp=1787252637~acl=/api/1/1/9/0/d/0/90dd457c77112f8ba279425e4e47ed07.mp3*~data=user_id=0,application_id=42~hmac=92f534566d4e4de92484c38abddc3ef422125dafeb0e6716c5a292cad39ade3d",
+   "deezerUrl": "https://www.deezer.com/track/3019484481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c9e2b2503d185f8fea556a97790405c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolindie",
+   "why": "related"
+  },
+  {
+   "title": "Nobody's Coming To Save You",
+   "artist": "Gurriers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/a/0/d0a10679bb318b55502089b03f8e5812.mp3?hdnea=exp=1787252637~acl=/api/1/1/d/0/a/0/d0a10679bb318b55502089b03f8e5812.mp3*~data=user_id=0,application_id=42~hmac=1f30acddfda14a46f1fbc145a34fc59ba50d024c83565f3f0bb898fe78c2dc7c",
+   "deezerUrl": "https://www.deezer.com/track/3965192461",
+   "cover": null,
+   "genreSlug": "bristolindie",
+   "why": "related"
+  },
+  {
+   "title": "End Point",
+   "artist": "Peverelist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/8/0/6b879dcc5f8dc48f59a0d4877d2c5443.mp3?hdnea=exp=1787252638~acl=/api/1/1/6/b/8/0/6b879dcc5f8dc48f59a0d4877d2c5443.mp3*~data=user_id=0,application_id=42~hmac=6935a95fb980f736a5ce413655a3b4c1fcbc065144aba3375a2d458a18beae03",
+   "deezerUrl": "https://www.deezer.com/track/408450112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84d73030ee3d01c7e5abb8e118b27168/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Roll with the Punches",
+   "artist": "Peverelist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/8/0/e28e75470507053259d5dd09e4e129aa.mp3?hdnea=exp=1787252638~acl=/api/1/1/e/2/8/0/e28e75470507053259d5dd09e4e129aa.mp3*~data=user_id=0,application_id=42~hmac=1204271bee2f3929aef396a52479065b7d050070868af8fc62d1c7678a9faccb",
+   "deezerUrl": "https://www.deezer.com/track/472713652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/600545d5644189b3a43940f88513b168/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "LOL OK (Habstrakt Remix)",
+   "artist": "MUST DIE!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/6/0/af68c406f94318d59905a3334e45955d.mp3?hdnea=exp=1787252638~acl=/api/1/1/a/f/6/0/af68c406f94318d59905a3334e45955d.mp3*~data=user_id=0,application_id=42~hmac=ea31b157fa2bc65ed48393010732942cbba10b6feccd7e0bdf5ef5f2dafbadbb",
+   "deezerUrl": "https://www.deezer.com/track/1473130092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffbb8c3f12837489c04693af1aedd1e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Digital Smoke",
+   "artist": "Zomby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/3/0/dd346fba2f35c49e96e74ecb04d9fba4.mp3?hdnea=exp=1787252639~acl=/api/1/1/d/d/3/0/dd346fba2f35c49e96e74ecb04d9fba4.mp3*~data=user_id=0,application_id=42~hmac=1b477ea026757fcca5015f017e1eeb2d1254d69cff700a5821d6200e650a8e3c",
+   "deezerUrl": "https://www.deezer.com/track/67876830",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae2eb4d62ed31e38368ff833d7bdd685/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Discipline",
+   "artist": "UNTOLD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/f/0/b4fa8b2a70617f2695a95b86349e36ec.mp3?hdnea=exp=1787252639~acl=/api/1/1/b/4/f/0/b4fa8b2a70617f2695a95b86349e36ec.mp3*~data=user_id=0,application_id=42~hmac=05cbb5bd221208603a089fcb2654cc734ae63c52b491021eac05ea5c4da7dc75",
+   "deezerUrl": "https://www.deezer.com/track/3397519041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65a80971083e3a4f229b5b28fd8f1d1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Horrid",
+   "artist": "Zomby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/4/0/b34ea7aae6ce72e4914f9cad43cee498.mp3?hdnea=exp=1787252639~acl=/api/1/1/b/3/4/0/b34ea7aae6ce72e4914f9cad43cee498.mp3*~data=user_id=0,application_id=42~hmac=0524d4e8380af67edab9e64c0f09ee417463c91fec60b9647803f21b49ed7875",
+   "deezerUrl": "https://www.deezer.com/track/67876814",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae2eb4d62ed31e38368ff833d7bdd685/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bristolelectronic",
+   "why": "related"
+  },
+  {
+   "title": "i like the way you kiss me - DnB",
+   "artist": "tripperbeats (uk)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/2/0/c324bbfd96b173b7274850e2decfd661.mp3?hdnea=exp=1787252640~acl=/api/1/1/c/3/2/0/c324bbfd96b173b7274850e2decfd661.mp3*~data=user_id=0,application_id=42~hmac=30e9243b264ad99fe703b568f9f0f7ff9100ae659c2aedaa6311805d714db6bb",
+   "deezerUrl": "https://www.deezer.com/track/2723212832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ea70c8be887974380b3a0ac24a73ef0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukdnb",
+   "why": "search"
+  },
+  {
+   "title": "Real",
+   "artist": "Upgrade (UK)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/5/0/8c5371acbe90e61deeb7b6364937e54f.mp3?hdnea=exp=1787252640~acl=/api/1/1/8/c/5/0/8c5371acbe90e61deeb7b6364937e54f.mp3*~data=user_id=0,application_id=42~hmac=d4cf6a9472871b704ba8e51050665cbdc60de055df98e2f5fbd180a2121cd640",
+   "deezerUrl": "https://www.deezer.com/track/720304792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86749e6f5ca9fb4cd645e63f11e6379a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukbass",
+   "why": "search"
+  },
+  {
+   "title": "Guillotine",
+   "artist": "Majistrate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/b/0/7db121b1dc7f2546e658f74c4da41f68.mp3?hdnea=exp=1787252641~acl=/api/1/1/7/d/b/0/7db121b1dc7f2546e658f74c4da41f68.mp3*~data=user_id=0,application_id=42~hmac=fe8380aad55c323c0ef9dbf095f4a44baa8a0a5dab34ea056114350999f3304d",
+   "deezerUrl": "https://www.deezer.com/track/355973281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0d06c94d4e42c1755f1e0c011e3efa0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jumpup",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Gyaldem",
+   "artist": "Albzzy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/d/0/04d1395b8ce0f670bf7ae13bc83c3017.mp3?hdnea=exp=1787252642~acl=/api/1/1/0/4/d/0/04d1395b8ce0f670bf7ae13bc83c3017.mp3*~data=user_id=0,application_id=42~hmac=ec9bb44f3b91d65abec49950fb13d771fbd2e613898f61aaa41387438332b6ad",
+   "deezerUrl": "https://www.deezer.com/track/356355891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64e041465bf821b63c65eef70948a3fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bassline",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drift",
+   "artist": "Villem",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/5/0/e95a3b92bd873677b7ba9e8369d67cfc.mp3?hdnea=exp=1787252644~acl=/api/1/1/e/9/5/0/e95a3b92bd873677b7ba9e8369d67cfc.mp3*~data=user_id=0,application_id=42~hmac=d6a841f6b216a617d12ab3c0e56555d9f9676cfc88eb0128cb2e40210e1cb63b",
+   "deezerUrl": "https://www.deezer.com/track/3198638501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63264a512de1a8a060cb887796c9f57a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liquidfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gifted Lover",
+   "artist": "Villem",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/0/0/f8091c1ab987ac8921881854335b9747.mp3?hdnea=exp=1787252644~acl=/api/1/1/f/8/0/0/f8091c1ab987ac8921881854335b9747.mp3*~data=user_id=0,application_id=42~hmac=5d4d680288a9d07d0c707045f244757117c006af4cc5359976bc6b880672bfc6",
+   "deezerUrl": "https://www.deezer.com/track/874255722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6e594c67c2db4813e3a0efb3d4bda20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "liquidfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "RATTLESNAKE",
+   "artist": "P!NCH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/b/0/07b752b4efbccb7efc06078d023716c5.mp3?hdnea=exp=1787252645~acl=/api/1/1/0/7/b/0/07b752b4efbccb7efc06078d023716c5.mp3*~data=user_id=0,application_id=42~hmac=98138fa703f41915f4e37f153681b79edd4575a48e4f3b987ea34ed90157ee67",
+   "deezerUrl": "https://www.deezer.com/track/2400671725",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b6bd3442eff83cd93d77370f4e9c5cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicdubstep",
+   "why": "exemplar"
+  },
+  {
+   "title": "Big Cat",
+   "artist": "GIRLI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/b/0/a5ba199d347ca4062467265b10e9162f.mp3?hdnea=exp=1787252645~acl=/api/1/1/a/5/b/0/a5ba199d347ca4062467265b10e9162f.mp3*~data=user_id=0,application_id=42~hmac=37a96d2bb021fb1f1233ba0514f1db1a5a3006e8cd4ba6d8d8050373f756f9aa",
+   "deezerUrl": "https://www.deezer.com/track/1081126452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfc849a70a5768b4746e913534c39aa9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicdubstep",
+   "why": "exemplar"
+  }
+ ]
+}

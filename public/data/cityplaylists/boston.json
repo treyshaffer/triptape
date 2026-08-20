@@ -1,0 +1,186 @@
+{
+ "citySlug": "boston",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Wasted Sacrifice",
+   "artist": "Killswitch Engage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/e/0/01e42c1ab5f031fe10aa7e242f67050c.mp3?hdnea=exp=1787252393~acl=/api/1/1/0/1/e/0/01e42c1ab5f031fe10aa7e242f67050c.mp3*~data=user_id=0,application_id=42~hmac=3e69922bf1316053416faf5d87454bd12a66e697d7b391a249367ae345a3a2b8",
+   "deezerUrl": "https://www.deezer.com/track/827690",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55ec70a47fc7fef523cc4d0bd30b5af1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "This Fire",
+   "artist": "Killswitch Engage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/b/0/31b4aedc8bd40c5e2b94e2118822dc03.mp3?hdnea=exp=1787252393~acl=/api/1/1/3/1/b/0/31b4aedc8bd40c5e2b94e2118822dc03.mp3*~data=user_id=0,application_id=42~hmac=47eec732b9474693f2a43c1c653408b26a1b7a57ee6659b7353d514984b9793b",
+   "deezerUrl": "https://www.deezer.com/track/3659103",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3cb34ff2560dd3228d6721dc1649436/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Six",
+   "artist": "All That Remains",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/b/0/81b6f626f43c50fffef4f172e049716a.mp3?hdnea=exp=1787252393~acl=/api/1/1/8/1/b/0/81b6f626f43c50fffef4f172e049716a.mp3*~data=user_id=0,application_id=42~hmac=9243d84f83320c8eedf529e019508f24e1657b06a0ba384873cb4396756f4359",
+   "deezerUrl": "https://www.deezer.com/track/1761540297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06bb5d4c24eda9261dabcb3f5078aa2e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonmetal",
+   "why": "related"
+  },
+  {
+   "title": "Alone Tonight",
+   "artist": "The Ducky Boys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/c/0/07cde93725b1c529488fbb9aa95f14f1.mp3?hdnea=exp=1787252394~acl=/api/1/1/0/7/c/0/07cde93725b1c529488fbb9aa95f14f1.mp3*~data=user_id=0,application_id=42~hmac=8c7a942d278334f502259249b1bb52c82c39b3e9465c9bb4eb2ec97c0b5cdf2c",
+   "deezerUrl": "https://www.deezer.com/track/16470489",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14a6db6eca1909b4ba81b70b2abc9006/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Advantage",
+   "artist": "The Ducky Boys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/4/0/104a91d72dfcaaf31f861a7da2ae1f99.mp3?hdnea=exp=1787252394~acl=/api/1/1/1/0/4/0/104a91d72dfcaaf31f861a7da2ae1f99.mp3*~data=user_id=0,application_id=42~hmac=6554f17c120d7854248869e5cd413949e625a5df913040f0dee4d8ecf55186f6",
+   "deezerUrl": "https://www.deezer.com/track/990426302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71ab60a878cf308234a0718428a0fbd4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hivern Etern",
+   "artist": "Crim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/2/0/942ea998515a2d75f9acdf0aaae803f4.mp3?hdnea=exp=1787252394~acl=/api/1/1/9/4/2/0/942ea998515a2d75f9acdf0aaae803f4.mp3*~data=user_id=0,application_id=42~hmac=b957fbbaa9f94441b7f1be6b9aba02eba1621a4065c5594be7514e28b6d64569",
+   "deezerUrl": "https://www.deezer.com/track/3245528311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae9c1905bf8a4c3f131ceb42b752d14b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonpunk",
+   "why": "related"
+  },
+  {
+   "title": "S.O.S.",
+   "artist": "The Breeders",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/c/0/fec6ce4de9b0d84f004f458726187bb3.mp3?hdnea=exp=1787252395~acl=/api/1/1/f/e/c/0/fec6ce4de9b0d84f004f458726187bb3.mp3*~data=user_id=0,application_id=42~hmac=414b5df0388bfda3d5d8324e114357b038a2239fb17093a708edceb8c8348b23",
+   "deezerUrl": "https://www.deezer.com/track/378817801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50acacb956013c9fb5d26164895d6dff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Just Wanna Get Along",
+   "artist": "The Breeders",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/1/0/111e6c9a6ba172c109e6b3dae44061c6.mp3?hdnea=exp=1787252395~acl=/api/1/1/1/1/1/0/111e6c9a6ba172c109e6b3dae44061c6.mp3*~data=user_id=0,application_id=42~hmac=434bbcba8e54d87abc2ca8134508d8701376211ee68ed039bdafe43cdd875c2c",
+   "deezerUrl": "https://www.deezer.com/track/378817771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50acacb956013c9fb5d26164895d6dff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Thing",
+   "artist": "Pixies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/3/0/ad3a23fdf69cd4883e4626565e47cf1c.mp3?hdnea=exp=1787252396~acl=/api/1/1/a/d/3/0/ad3a23fdf69cd4883e4626565e47cf1c.mp3*~data=user_id=0,application_id=42~hmac=f55e8aca9c00291fb5653d3fb967a857632d25582dc68fb64014d71cf7f5e3f4",
+   "deezerUrl": "https://www.deezer.com/track/105292230",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7421e43fb29843f4746d22470f25af1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonrock",
+   "why": "related"
+  },
+  {
+   "title": "She Just Happened (Album Version Explicit)",
+   "artist": "The Mighty Mighty Bosstones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/5/0/d654459f1b14d9db804ba993dea6909b.mp3?hdnea=exp=1787252397~acl=/api/1/1/d/6/5/0/d654459f1b14d9db804ba993dea6909b.mp3*~data=user_id=0,application_id=42~hmac=1ff53bab826b48e9a72533f784dc0c191a103cc5fe5925deb2daca96c9507dc8",
+   "deezerUrl": "https://www.deezer.com/track/2963878",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3aedb66ff994df96709274e8a264766b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hep hep hep",
+   "artist": "Valery Boston",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/3/0/f43c54590d7f6bf22f81e0821a28e95e.mp3?hdnea=exp=1787252397~acl=/api/1/1/f/4/3/0/f43c54590d7f6bf22f81e0821a28e95e.mp3*~data=user_id=0,application_id=42~hmac=5c395b4db9a9b75292638ee86ba41346c5cf0293bb714266ad316f7b491fe5b3",
+   "deezerUrl": "https://www.deezer.com/track/1238322152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3b8e352ac53c57392f9a87f48654603/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonhiphop",
+   "why": "search"
+  },
+  {
+   "title": "HipHop (feat. SevenOmore, Episodz, Bee Jay, K Banton & Ace Jizzy)",
+   "artist": "Hundred Aims",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/7/0/c97b1692b624d1240d93f15f54be62b0.mp3?hdnea=exp=1787252397~acl=/api/1/1/c/9/7/0/c97b1692b624d1240d93f15f54be62b0.mp3*~data=user_id=0,application_id=42~hmac=f52ccda69badc82407ac1cfc22f9834802ea134f61a6c38d5656722b72475aed",
+   "deezerUrl": "https://www.deezer.com/track/3169890491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8b9c8e7afc30efe5e2745fb8d49632e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Green Eyes",
+   "artist": "Righteous Jams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/3/0/3b36fb6a0f30955f31fdf33469a13657.mp3?hdnea=exp=1787252397~acl=/api/1/1/3/b/3/0/3b36fb6a0f30955f31fdf33469a13657.mp3*~data=user_id=0,application_id=42~hmac=0e0d06cb8f38261750a88029cb00d38eef3fe38d326e32e6460fe8078c21e8e5",
+   "deezerUrl": "https://www.deezer.com/track/2009333",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53434bbce5f0a94b1484f59c2c05c01c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonhardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Plague Me",
+   "artist": "Bracewar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/0/0/d5002ad728f33b938b8cfb2ab3c194e7.mp3?hdnea=exp=1787252398~acl=/api/1/1/d/5/0/0/d5002ad728f33b938b8cfb2ab3c194e7.mp3*~data=user_id=0,application_id=42~hmac=f3a6e80a7748c583783a5cf9f01dd08a8bfc299d743cbd1f5f1506252455635a",
+   "deezerUrl": "https://www.deezer.com/track/124570674",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49a5997c110dd3ff31bc0f69407fa62c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonhardcore",
+   "why": "related"
+  },
+  {
+   "title": "Independence Day",
+   "artist": "Palehound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/0/0/1e0d4d4e2e55b311ff413338c9375b49.mp3?hdnea=exp=1787252398~acl=/api/1/1/1/e/0/0/1e0d4d4e2e55b311ff413338c9375b49.mp3*~data=user_id=0,application_id=42~hmac=7450fec91f0a0e57a7bbb92c969a3682cc347e41bc0c748220fdbcb7beb34eaa",
+   "deezerUrl": "https://www.deezer.com/track/2186441317",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5ccd5a1b2a6038c16c916944247caaa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Clutch",
+   "artist": "Palehound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/b/0/ccb4592651265d3aeb42b1a58f79974f.mp3?hdnea=exp=1787252398~acl=/api/1/1/c/c/b/0/ccb4592651265d3aeb42b1a58f79974f.mp3*~data=user_id=0,application_id=42~hmac=f64590713ca7ddc09b336c8cbe1e44be0f8132e8c4a6c675663c8062a89d4ebb",
+   "deezerUrl": "https://www.deezer.com/track/2186441327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5ccd5a1b2a6038c16c916944247caaa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Gone Wrong",
+   "artist": "Lula Wiles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/c/0/4fcf1ea793266bcfe495bc94510b27e0.mp3?hdnea=exp=1787252400~acl=/api/1/1/4/f/c/0/4fcf1ea793266bcfe495bc94510b27e0.mp3*~data=user_id=0,application_id=42~hmac=033c5b82c40ac8a2d1922fd1746695948813f52a5d6f651509780c11ead3e6b2",
+   "deezerUrl": "https://www.deezer.com/track/576436242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/627936c3bb261e36e66adcb7731656ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Leave Me Now",
+   "artist": "Lula Wiles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/f/0/e9fcd2b29320f38fbba7416480473dc2.mp3?hdnea=exp=1787252400~acl=/api/1/1/e/9/f/0/e9fcd2b29320f38fbba7416480473dc2.mp3*~data=user_id=0,application_id=42~hmac=787312e6102e81e75291514281b36a6fda6038c523f2c295939008bfced8db7f",
+   "deezerUrl": "https://www.deezer.com/track/576436322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/627936c3bb261e36e66adcb7731656ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Toxic Love",
+   "artist": "Nik Thrine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/5/0/f25eeb6bc092da89eed9f38cf095a262.mp3?hdnea=exp=1787252401~acl=/api/1/1/f/2/5/0/f25eeb6bc092da89eed9f38cf095a262.mp3*~data=user_id=0,application_id=42~hmac=ef8fadb23f67890aa5ba6def7f6becf1e6e3c8ed9b345d9b71f62a15e3c8fab2",
+   "deezerUrl": "https://www.deezer.com/track/4059842031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d39234584685a03eeefdd262de21f138/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Small Things",
+   "artist": "Steve Darko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/1/0/921957d0fabe08471d240b3440290761.mp3?hdnea=exp=1787252401~acl=/api/1/1/9/2/1/0/921957d0fabe08471d240b3440290761.mp3*~data=user_id=0,application_id=42~hmac=82232faec6359ca4f90015f6e957482851c069441a4df6a997ee05131b74c45b",
+   "deezerUrl": "https://www.deezer.com/track/2423124065",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c53a8616b38a9ff7aa19d2c7842d19c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bostonelectronic",
+   "why": "exemplar"
+  }
+ ]
+}

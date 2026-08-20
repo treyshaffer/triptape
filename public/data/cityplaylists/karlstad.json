@@ -1,0 +1,159 @@
+{
+ "citySlug": "karlstad",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Torparrock",
+   "artist": "Sven-Ingvars",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/5/0/595dfa31579a73df2f7a0763b42eda50.mp3?hdnea=exp=1787253177~acl=/api/1/1/5/9/5/0/595dfa31579a73df2f7a0763b42eda50.mp3*~data=user_id=0,application_id=42~hmac=49009d0f11880af9a5c6adee1bedefcf0f314edf0af7fe1372b01577a6e59e6e",
+   "deezerUrl": "https://www.deezer.com/track/15666599",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc9cda54282dc484e29f80d656000b0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sommar i Sverige",
+   "artist": "Sven-Ingvars",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/0/0/b70296ca6895b16d614bed81e162b9d7.mp3?hdnea=exp=1787253177~acl=/api/1/1/b/7/0/0/b70296ca6895b16d614bed81e162b9d7.mp3*~data=user_id=0,application_id=42~hmac=d96f113b648c60ddddcb4cb9c89997b11dbfa94d77429f2d34083be8b12db712",
+   "deezerUrl": "https://www.deezer.com/track/12566999",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbbbfc2e00ebc6a8de557224b8c08bd4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inget stoppar oss nu",
+   "artist": "BlackJack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/a/0/71a832e15cd0340e42160d6e39e40a25.mp3?hdnea=exp=1787253178~acl=/api/1/1/7/1/a/0/71a832e15cd0340e42160d6e39e40a25.mp3*~data=user_id=0,application_id=42~hmac=26197a6cbef79e882f98a9468332aa1b25388a2bef8ada7bbd90d23c615b559f",
+   "deezerUrl": "https://www.deezer.com/track/7564103",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33dac3098aff132cae23f65b4551539f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "related"
+  },
+  {
+   "title": "Peppelinos bar (N!NE EPA Remix)",
+   "artist": "Lasse Stefanz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/e/0/dfed0e987c7b26dc78eb00e2031e0618.mp3?hdnea=exp=1787253178~acl=/api/1/1/d/f/e/0/dfed0e987c7b26dc78eb00e2031e0618.mp3*~data=user_id=0,application_id=42~hmac=6514f8e334994f1c33a2e57e0b6d34b207a376a7102ec5e1b6e149a06f7ec85b",
+   "deezerUrl": "https://www.deezer.com/track/1741500477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42fc0fd84930c903673d3a9d18b48087/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "related"
+  },
+  {
+   "title": "Oh Julie",
+   "artist": "Lasse Stefanz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/4/0/9440589128519aa4094e40898b8dfdb4.mp3?hdnea=exp=1787253178~acl=/api/1/1/9/4/4/0/9440589128519aa4094e40898b8dfdb4.mp3*~data=user_id=0,application_id=42~hmac=7bd9a70ca3f247d69a1ad5f899c4eb634b80503275a8414939fadca1e92a3611",
+   "deezerUrl": "https://www.deezer.com/track/3899868",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10fe938efd8637ed033428df7e73eacf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "related"
+  },
+  {
+   "title": "Hail Hail Rock 'N' Roll",
+   "artist": "Garland Jeffreys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/e/0/2ce98ed0c2828a8aa9096f731bdd1c44.mp3?hdnea=exp=1787253178~acl=/api/1/1/2/c/e/0/2ce98ed0c2828a8aa9096f731bdd1c44.mp3*~data=user_id=0,application_id=42~hmac=f3172eb43e2dfd3901193a3cdf6f91a92aee9b7110860c3865445042629b8e5c",
+   "deezerUrl": "https://www.deezer.com/track/15398516",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4afd941904405b18027559adf550dfa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Na Rua, Na Chuva, Na Fazenda (Casinha De Sapê) (Ao Vivo)",
+   "artist": "Kid Abelha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/d/0/5bd6bf0ca84c8edc8f82b0470055cb07.mp3?hdnea=exp=1787253178~acl=/api/1/1/5/b/d/0/5bd6bf0ca84c8edc8f82b0470055cb07.mp3*~data=user_id=0,application_id=42~hmac=4e74e60209529c4638328a37ac91fdbabdbb5e13905f80af428b76814cc9dc55",
+   "deezerUrl": "https://www.deezer.com/track/855970722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2af0e454f48e4f869066827d0dbc87b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Aquela da Varanda (Acústico)",
+   "artist": "Junior Nogueira Rocha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/3/0/c733cb142a42d56dedf0a79dae88284a.mp3?hdnea=exp=1787253178~acl=/api/1/1/c/7/3/0/c733cb142a42d56dedf0a79dae88284a.mp3*~data=user_id=0,application_id=42~hmac=43a821aca21a0215275bcda0ebe14920476ecfe185017d9be6e0a9e50794d209",
+   "deezerUrl": "https://www.deezer.com/track/997154452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9dc24715f573b1013028f07c67bf0782/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Wo dunkle Wälder steh'n (Ack, Värmeland, du sköna)",
+   "artist": "Heino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/5/0/2f55a3cf40d2e42437c289616e1636a3.mp3?hdnea=exp=1787253178~acl=/api/1/1/2/f/5/0/2f55a3cf40d2e42437c289616e1636a3.mp3*~data=user_id=0,application_id=42~hmac=6cfa84de03a80ee0f20ab05003de3b84c67c535a4a90713f13417f5f90e5c81a",
+   "deezerUrl": "https://www.deezer.com/track/1926836537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a59dc8b74cad69776ce8c2ced62eaae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Vazilando (Moon Rocket Remix)",
+   "artist": "Oreja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/5/0/b95fb813354e23e632e06522cd040fee.mp3?hdnea=exp=1787253178~acl=/api/1/1/b/9/5/0/b95fb813354e23e632e06522cd040fee.mp3*~data=user_id=0,application_id=42~hmac=902ef9eb3f3c7e46611d5f96dad155bda096986abfc46f47a9c5abb579b8f0e1",
+   "deezerUrl": "https://www.deezer.com/track/1021351332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8900ae81c41d0223cb164f5efc9f80d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Beijo de Varanda",
+   "artist": "ROCK SALLES",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/e/0/93ec9cb26f403bbbe2c01a910413bfa2.mp3?hdnea=exp=1787253178~acl=/api/1/1/9/3/e/0/93ec9cb26f403bbbe2c01a910413bfa2.mp3*~data=user_id=0,application_id=42~hmac=65eeb5ba677309c52e12d7e571b455790f7bb86096265c3a0b99bcb896189b46",
+   "deezerUrl": "https://www.deezer.com/track/1523679182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0694b1ed00242875fab70f1ccc186d09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Bailando Te Conocí",
+   "artist": "Rusherking",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/f/0/76f88acc2d1e37dcdf67ae98f198ac89.mp3?hdnea=exp=1787253178~acl=/api/1/1/7/6/f/0/76f88acc2d1e37dcdf67ae98f198ac89.mp3*~data=user_id=0,application_id=42~hmac=5e115cbba0d6408fe591c6e8fe13eee5cd36c7f533013d18960af89220fdda7a",
+   "deezerUrl": "https://www.deezer.com/track/3183014491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/177674324487d08d2978e7dcfb0aad90/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Leende guldbruna ögon",
+   "artist": "Vikingarna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/7/0/6e7b960f028afedf71bc58f04a0038e9.mp3?hdnea=exp=1787253066~acl=/api/1/1/6/e/7/0/6e7b960f028afedf71bc58f04a0038e9.mp3*~data=user_id=0,application_id=42~hmac=a7301efd45ae39f16201d765cb498ff3a520927c3a2237b7ebc25948ba522289",
+   "deezerUrl": "https://www.deezer.com/track/130890804",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e3b2395416c664217eb406659ccc6e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "related"
+  },
+  {
+   "title": "Oki doki",
+   "artist": "Vikingarna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/e/0/5eec57fff3cc6853ed451bfada106ade.mp3?hdnea=exp=1787253066~acl=/api/1/1/5/e/e/0/5eec57fff3cc6853ed451bfada106ade.mp3*~data=user_id=0,application_id=42~hmac=e33edfa8f0e41fdb8285e1f79368b391718a777643a1dbf06d9e26af43545b6a",
+   "deezerUrl": "https://www.deezer.com/track/14620521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e3eba4a7cf2059621d3134315ed9bcc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "related"
+  },
+  {
+   "title": "No Me Llames (Vacilando Chawala)",
+   "artist": "Rey De Rocha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/d/0/d3d83718eff12b0b9c68181477601e77.mp3?hdnea=exp=1787253178~acl=/api/1/1/d/3/d/0/d3d83718eff12b0b9c68181477601e77.mp3*~data=user_id=0,application_id=42~hmac=10c039f693dc79b4ee427349ed232ab80f9f0de03d9ce596bdeb821a70ff2655",
+   "deezerUrl": "https://www.deezer.com/track/1960136847",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1bf5aa3252ea9223b5a97d9d92db6e99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Espontâneo Aba Pai (Ao Vivo)",
+   "artist": "Diante Do Trono",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/8/0/9a8bf5c4c0775aad5560ab53ea035ed7.mp3?hdnea=exp=1787253178~acl=/api/1/1/9/a/8/0/9a8bf5c4c0775aad5560ab53ea035ed7.mp3*~data=user_id=0,application_id=42~hmac=60d1690e8022adfbc73d283679647bdf272d47d354c9215a74f4ba9d555a5b8a",
+   "deezerUrl": "https://www.deezer.com/track/897961062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5421dc80dbb7f13e849847685f26c2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  },
+  {
+   "title": "Santo Espírito (Ao Vivo)",
+   "artist": "Diante Do Trono",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/e/0/f0eefd3a0a407618ce642df43c75efa7.mp3?hdnea=exp=1787253178~acl=/api/1/1/f/0/e/0/f0eefd3a0a407618ce642df43c75efa7.mp3*~data=user_id=0,application_id=42~hmac=9e9af94f91b49130a870ddbb318eebf56408a82f66d2d685a385c6796ac87e53",
+   "deezerUrl": "https://www.deezer.com/track/778354702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c97aae4b76f9bc5df6ce841a81b2115/250x250-000000-80-0-0.jpg",
+   "genreSlug": "varmlandrock",
+   "why": "search"
+  }
+ ]
+}

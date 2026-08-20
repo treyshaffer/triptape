@@ -1,0 +1,186 @@
+{
+ "citySlug": "charlotte",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "The End",
+   "artist": "Dollar Signs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/e/0/9eec7d9e5513affc92526604b74e04a6.mp3?hdnea=exp=1787252981~acl=/api/1/1/9/e/e/0/9eec7d9e5513affc92526604b74e04a6.mp3*~data=user_id=0,application_id=42~hmac=7f095889d26436727bd36b7951b4aa81803b65d60f42f3e00aabece158990174",
+   "deezerUrl": "https://www.deezer.com/track/104714622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb4e23adf200bbda66593f8569a44e36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Fucked It Up",
+   "artist": "Dollar Signs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/9/0/4595de2524c688bb3c858b6f96de471d.mp3?hdnea=exp=1787252981~acl=/api/1/1/4/5/9/0/4595de2524c688bb3c858b6f96de471d.mp3*~data=user_id=0,application_id=42~hmac=8774e8da9bc51dbdf89870213da0fab3da83215db77816d8c79f38f43f7ca735",
+   "deezerUrl": "https://www.deezer.com/track/104714640",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb4e23adf200bbda66593f8569a44e36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Negative Blood (Lofi)",
+   "artist": "mik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/8/0/06867a9a67d7adcb47842dbe2fa89e35.mp3?hdnea=exp=1787252981~acl=/api/1/1/0/6/8/0/06867a9a67d7adcb47842dbe2fa89e35.mp3*~data=user_id=0,application_id=42~hmac=403ac15d304b2de747606c39e96456c511772e3ff2f53770ff5cc0743a94c903",
+   "deezerUrl": "https://www.deezer.com/track/3272366881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca54d7b3095ecd4980849894809bdeb7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Bad Things",
+   "artist": "AJJ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/c/0/15cd0b11a869e30e27366c0d8164fd99.mp3?hdnea=exp=1787252982~acl=/api/1/1/1/5/c/0/15cd0b11a869e30e27366c0d8164fd99.mp3*~data=user_id=0,application_id=42~hmac=0af22cebf8c213b3776f3b533c3daab8a2398e851f774e7c02a5b57a5517d11c",
+   "deezerUrl": "https://www.deezer.com/track/2768229091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc20069375e7afb98a3c0e87f2dfb6c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "Kokopelli Face Tattoo",
+   "artist": "AJJ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/d/0/50d65f054b8438e2a613a94c5beef3ff.mp3?hdnea=exp=1787252982~acl=/api/1/1/5/0/d/0/50d65f054b8438e2a613a94c5beef3ff.mp3*~data=user_id=0,application_id=42~hmac=6cb5457dd81278f59f1745ac025f6eb6df1e5c12aef863a2b33d74532c9439b8",
+   "deezerUrl": "https://www.deezer.com/track/3871859351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffada3d9e96debd505e1583a87cf8e1e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "How I Survived Bobby Mackey's Personal Hell",
+   "artist": "Lincoln",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/f/0/0ffe72c9e04c19d6870b0628ba2fed00.mp3?hdnea=exp=1787252982~acl=/api/1/1/0/f/f/0/0ffe72c9e04c19d6870b0628ba2fed00.mp3*~data=user_id=0,application_id=42~hmac=bd4419076394cf82eebdf7ab14513f9d397f5e487942c83069c3934f5e553088",
+   "deezerUrl": "https://www.deezer.com/track/2606024482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bc59c606e45e3922ab8314c3e2a8b4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "Banks",
+   "artist": "Lincoln",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/9/0/379a5658d8828d571223db8ceac53763.mp3?hdnea=exp=1787252982~acl=/api/1/1/3/7/9/0/379a5658d8828d571223db8ceac53763.mp3*~data=user_id=0,application_id=42~hmac=f7a8411a61e1dda94a68c4d87dd3d47c72269250887d06d486bd8f9998db0f73",
+   "deezerUrl": "https://www.deezer.com/track/2606024472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bc59c606e45e3922ab8314c3e2a8b4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "Flashlight",
+   "artist": "The Front Bottoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/f/0/92f387ff3fe796f2b00f5a4c8000c138.mp3?hdnea=exp=1787252982~acl=/api/1/1/9/2/f/0/92f387ff3fe796f2b00f5a4c8000c138.mp3*~data=user_id=0,application_id=42~hmac=4c13cf142bdea81c1ab9dba2fd6626c82496fe2efdb86a8f9c755f1ab0430d42",
+   "deezerUrl": "https://www.deezer.com/track/989017302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f96ad469a75d514cf172f421a657284/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "Father",
+   "artist": "The Front Bottoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/d/0/71def045a2355296cbbc2fa67cf559e6.mp3?hdnea=exp=1787252982~acl=/api/1/1/7/1/d/0/71def045a2355296cbbc2fa67cf559e6.mp3*~data=user_id=0,application_id=42~hmac=6187409d535d049dee9beffcf66f8268072d6ea87eb84d722d34c0c972ae866b",
+   "deezerUrl": "https://www.deezer.com/track/989017362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f96ad469a75d514cf172f421a657284/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottencindie",
+   "why": "related"
+  },
+  {
+   "title": "Get Back Gang",
+   "artist": "2SG Tay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/2/0/522e9f699cc0694aa81bbb1fc478a9b8.mp3?hdnea=exp=1787252983~acl=/api/1/1/5/2/2/0/522e9f699cc0694aa81bbb1fc478a9b8.mp3*~data=user_id=0,application_id=42~hmac=31f81eefeb8d0b7d912f421c193a294a6d6d05966597bb667c368af9dcf14f78",
+   "deezerUrl": "https://www.deezer.com/track/2222345297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1b9553df987b9a89f12db45ebb7c87a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bond Don't Break (2015 Holy Hip Hop NCSH Mix With Bass)",
+   "artist": "Crystal Robin Dupont",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/1/0/eb1dbd41fb0593472d3ccce4ab2514ab.mp3?hdnea=exp=1787252983~acl=/api/1/1/e/b/1/0/eb1dbd41fb0593472d3ccce4ab2514ab.mp3*~data=user_id=0,application_id=42~hmac=74a11321f51c75a6fdade5e8853605c2d6f6e212a2f505f839124c25c0669c8b",
+   "deezerUrl": "https://www.deezer.com/track/94089204",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faf90d43caf40aa6c8502803909573d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Limpiar Palabras (New Orleans Hip Hop Jazz Mix)",
+   "artist": "North Carolina Street Heat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/5/0/125571fea933c5c6f3dcf92cb3227abb.mp3?hdnea=exp=1787252983~acl=/api/1/1/1/2/5/0/125571fea933c5c6f3dcf92cb3227abb.mp3*~data=user_id=0,application_id=42~hmac=47d255e5f17ab083c1bcd4a0d0accd80e3adc3fa899cb416391800416a6aa3b9",
+   "deezerUrl": "https://www.deezer.com/track/419153992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5db39aaeb3d22e6197437ec7c8cdae4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Travis Loves Shopping, North Carolina, and Sportstar",
+   "artist": "Moxley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/a/0/6ba253e1db6bf651abf31c244c3d04fa.mp3?hdnea=exp=1787252983~acl=/api/1/1/6/b/a/0/6ba253e1db6bf651abf31c244c3d04fa.mp3*~data=user_id=0,application_id=42~hmac=123c50b715f6a253e056718e52bed8bc5474998abc5b5aef888fbbda43e40cb9",
+   "deezerUrl": "https://www.deezer.com/track/125531126",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c0ec8c275563f89c82300d5fefe23a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Megan Loves Meditating, T.G.I. Friday's, and North Carolina",
+   "artist": "Various Artists",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/a/0/19afff1f8501cc16db2a0d19c2cce328.mp3?hdnea=exp=1787252983~acl=/api/1/1/1/9/a/0/19afff1f8501cc16db2a0d19c2cce328.mp3*~data=user_id=0,application_id=42~hmac=424e51307e19a04e4d8fb24e11635ab241ecf5072c7b4861c972001ae672dfa0",
+   "deezerUrl": "https://www.deezer.com/track/128292279",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb295cb2e8dd41ef432b07d5fd631a00/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinahiphop",
+   "why": "search"
+  },
+  {
+   "title": "Man or Ash",
+   "artist": "Corrosion Of Conformity",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/5/0/db52eff24c2d5a762e7d4a1323896ddc.mp3?hdnea=exp=1787252984~acl=/api/1/1/d/b/5/0/db52eff24c2d5a762e7d4a1323896ddc.mp3*~data=user_id=0,application_id=42~hmac=0362ae84a0ed991cff9c440cce932199799ec5cd026b820d61d49ed09d7b1fbd",
+   "deezerUrl": "https://www.deezer.com/track/1014750",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19fd8e7df349f2760a2f937c24e79b3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fire and Water (Riffissippi Studio Jam Sessions Vol. 1)",
+   "artist": "Corrosion Of Conformity",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/1/0/c91a27e55a41a91a070843fd66c9537d.mp3?hdnea=exp=1787252984~acl=/api/1/1/c/9/1/0/c91a27e55a41a91a070843fd66c9537d.mp3*~data=user_id=0,application_id=42~hmac=87939ddc2bbb96d88db6ba6e724c03caf059d11c7d0577231550658fc15d28e9",
+   "deezerUrl": "https://www.deezer.com/track/3535231501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27375a4ab25f882fe2209eaa45e42fef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Losing All",
+   "artist": "DOWN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/8/0/fc83564ab001d8cfa863bb84958224e6.mp3?hdnea=exp=1787252984~acl=/api/1/1/f/c/8/0/fc83564ab001d8cfa863bb84958224e6.mp3*~data=user_id=0,application_id=42~hmac=936ba9991ab2d90686384acd36ab03bb3981d607d8d7e7636dc3caa257d131a5",
+   "deezerUrl": "https://www.deezer.com/track/3603400",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e90118319cd2ca4c7cdbae4cfe847d05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "related"
+  },
+  {
+   "title": "Underneath Everything",
+   "artist": "DOWN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/f/0/5df6437ce7d75969f79784f6c456ffb2.mp3?hdnea=exp=1787252984~acl=/api/1/1/5/d/f/0/5df6437ce7d75969f79784f6c456ffb2.mp3*~data=user_id=0,application_id=42~hmac=b321059a3b06cd1b5f6f3fde21bdb6d5175ac722f6d16ce7b32e6185964faa08",
+   "deezerUrl": "https://www.deezer.com/track/3603397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e90118319cd2ca4c7cdbae4cfe847d05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "related"
+  },
+  {
+   "title": "Snakes for Dinner",
+   "artist": "Mastodon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/1/0/7e12eabe443d359fd7f27373f0037af2.mp3?hdnea=exp=1787252984~acl=/api/1/1/7/e/1/0/7e12eabe443d359fd7f27373f0037af2.mp3*~data=user_id=0,application_id=42~hmac=aa3380a1140ae8ccc047acebfdc11b5eb2e6a6b0440ccd9b869e72fcb189fca1",
+   "deezerUrl": "https://www.deezer.com/track/4134857131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b81dbb687c60f614124dd08516d70ad1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "related"
+  },
+  {
+   "title": "Oblivion",
+   "artist": "Mastodon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/4/0/f844ed1d1e52c104ccd8dc1b75edcc31.mp3?hdnea=exp=1787252984~acl=/api/1/1/f/8/4/0/f844ed1d1e52c104ccd8dc1b75edcc31.mp3*~data=user_id=0,application_id=42~hmac=38eb304415ff5510913be4b726cb2091870d5621e90c56d42ad5641a837be476",
+   "deezerUrl": "https://www.deezer.com/track/2913153",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/571841458b28644037602a74578cc8fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinametal",
+   "why": "related"
+  }
+ ]
+}

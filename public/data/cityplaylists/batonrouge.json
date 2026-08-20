@@ -1,0 +1,186 @@
+{
+ "citySlug": "batonrouge",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "90 days run",
+   "artist": "Snug",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/3/0/f73037fce38007ca031ce4a5d2b3d503.mp3?hdnea=exp=1787252996~acl=/api/1/1/f/7/3/0/f73037fce38007ca031ce4a5d2b3d503.mp3*~data=user_id=0,application_id=42~hmac=1a4cb2c78b5e1c65e2c450892d28dedd1052dee790f06a004c1798549bc0ccf3",
+   "deezerUrl": "https://www.deezer.com/track/3401898151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80cd0111d6aa94c5d6f999f40f1d607d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "TRUST",
+   "artist": "Mista Cain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/e/0/fde3f31fb08530e7212cf53475c9d446.mp3?hdnea=exp=1787252996~acl=/api/1/1/f/d/e/0/fde3f31fb08530e7212cf53475c9d446.mp3*~data=user_id=0,application_id=42~hmac=3eb8da136183593113dfd8f3aaa14ccd920585468f866ccf02edb78695dc1eb3",
+   "deezerUrl": "https://www.deezer.com/track/1077755792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0e4e45b1d948aec2f96159941313208/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Expired",
+   "artist": "Mista Cain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/f/0/acfee2af6de2ef270e2b25936c920fd6.mp3?hdnea=exp=1787252996~acl=/api/1/1/a/c/f/0/acfee2af6de2ef270e2b25936c920fd6.mp3*~data=user_id=0,application_id=42~hmac=495598d2b8d44ebb3e9f76f85c7e3e2263ac694738f70274736018361e4dfed6",
+   "deezerUrl": "https://www.deezer.com/track/1077755842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0e4e45b1d948aec2f96159941313208/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "All The Smoke",
+   "artist": "Ray Vicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/b/0/74b81d4048ad8dc14ffee08ba54b44d4.mp3?hdnea=exp=1787252996~acl=/api/1/1/7/4/b/0/74b81d4048ad8dc14ffee08ba54b44d4.mp3*~data=user_id=0,application_id=42~hmac=1c02bf17494a10b4bb88355e5da97a1a58ee0b535f77a1fdb8221b2d109260b3",
+   "deezerUrl": "https://www.deezer.com/track/473702592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47ad4d22671078ca824c4e618c42f374/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Always Looking",
+   "artist": "Ray Vicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/3/0/bd35d74b45f5360df87da705b55c074a.mp3?hdnea=exp=1787252996~acl=/api/1/1/b/d/3/0/bd35d74b45f5360df87da705b55c074a.mp3*~data=user_id=0,application_id=42~hmac=a85da24a5bfbdf59d68108a85eb18cf07e44748228300bc3427a199e79b1c139",
+   "deezerUrl": "https://www.deezer.com/track/473702552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47ad4d22671078ca824c4e618c42f374/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hard",
+   "artist": "Kevin Gates",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/5/0/8f5a56ba776f238fa2efa0e4a646df72.mp3?hdnea=exp=1787252996~acl=/api/1/1/8/f/5/0/8f5a56ba776f238fa2efa0e4a646df72.mp3*~data=user_id=0,application_id=42~hmac=0e51a0a11f7935819f5561c25bce6364a39615d4c4df82ab9c1d461803098f85",
+   "deezerUrl": "https://www.deezer.com/track/3991354301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f8b987b81f12d957000cdce4feab1c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Baton Rouge Flow",
+   "artist": "Rap'n A$$ DeeJay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/0/0/490442fb701d63e02b56e9584519d1e2.mp3?hdnea=exp=1787252996~acl=/api/1/1/4/9/0/0/490442fb701d63e02b56e9584519d1e2.mp3*~data=user_id=0,application_id=42~hmac=1f898da797bc0adcb027e8774dbf4509d5cc29fd1be260743edffb4faaf4f09c",
+   "deezerUrl": "https://www.deezer.com/track/2544822321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3652070e60a7f0661208a9a6d40ea6c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougerap",
+   "why": "search"
+  },
+  {
+   "title": "Better Than Nothing",
+   "artist": "Riarosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/8/0/f3843a3c014ee50c705cb27c48639d1d.mp3?hdnea=exp=1787252996~acl=/api/1/1/f/3/8/0/f3843a3c014ee50c705cb27c48639d1d.mp3*~data=user_id=0,application_id=42~hmac=e2d894d573166fbc3a85f23b3080631e724e5b1a6c4dc43df2cd43c6acd3a353",
+   "deezerUrl": "https://www.deezer.com/track/669347082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e413e45eac176328eee11c4448b20cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cloud",
+   "artist": "Riarosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/1/0/ef1028f7eddb45910efcc74324c6822c.mp3?hdnea=exp=1787252996~acl=/api/1/1/e/f/1/0/ef1028f7eddb45910efcc74324c6822c.mp3*~data=user_id=0,application_id=42~hmac=fdee2839b524f9b7cf52577ee21080647bf339f54f3252d37da2b6a692560d41",
+   "deezerUrl": "https://www.deezer.com/track/1772396227",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f6c1a02d9e7aefea69188630ad3d5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hot Night In Baton Rouge",
+   "artist": "Chantal Chamberland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/a/0/3ea5254f80654966fe8c76b3cf903f20.mp3?hdnea=exp=1787252997~acl=/api/1/1/3/e/a/0/3ea5254f80654966fe8c76b3cf903f20.mp3*~data=user_id=0,application_id=42~hmac=b05d0103e12f46f6c549c18f3f8dc12f7d16c90ae787c2ae2d26b93f7384e668",
+   "deezerUrl": "https://www.deezer.com/track/75234536",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d84387a08941f031f7b91aa75f338c43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougeindie",
+   "why": "search"
+  },
+  {
+   "title": "Rouge baton",
+   "artist": "Imperial Quartet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/3/0/8331d81ec8afadcc6b35722ae6471c34.mp3?hdnea=exp=1787252997~acl=/api/1/1/8/3/3/0/8331d81ec8afadcc6b35722ae6471c34.mp3*~data=user_id=0,application_id=42~hmac=d8e344d641204945ec5b3bf57003d220d143c0f2f9a5854ab08ccac8ef964fd3",
+   "deezerUrl": "https://www.deezer.com/track/1765443747",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1fadbaa87708e4793a1edf378b20004/250x250-000000-80-0-0.jpg",
+   "genreSlug": "batonrougeindie",
+   "why": "search"
+  },
+  {
+   "title": "New Orleans Is the New Vietnam",
+   "artist": "Eyehategod",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/4/0/774b62a9932f8315c631f35258af2e59.mp3?hdnea=exp=1787252997~acl=/api/1/1/7/7/4/0/774b62a9932f8315c631f35258af2e59.mp3*~data=user_id=0,application_id=42~hmac=e6afcbdef9232f0178aaf5ab2f9152b3732597808fef3509377a9ab97920b821",
+   "deezerUrl": "https://www.deezer.com/track/106460556",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d1b8138dfd9a0c10011e95f0ce5eb90/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fake What's Yours",
+   "artist": "Eyehategod",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/7/0/ff77cb8a24c85f4470d3be7d7f1f3c5d.mp3?hdnea=exp=1787252997~acl=/api/1/1/f/f/7/0/ff77cb8a24c85f4470d3be7d7f1f3c5d.mp3*~data=user_id=0,application_id=42~hmac=ee6fecd654a6fdda4168d9612fd72073e1b2817554f9ddd2f46de29a21c8bd3f",
+   "deezerUrl": "https://www.deezer.com/track/1252080222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04c9455b1186c1b02a7b792119a75c01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "9-13",
+   "artist": "Iron Monkey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/f/0/4dfa56a69d424950c9171c0719fa8c52.mp3?hdnea=exp=1787252998~acl=/api/1/1/4/d/f/0/4dfa56a69d424950c9171c0719fa8c52.mp3*~data=user_id=0,application_id=42~hmac=9ebc672b20bd94d85702a2d4a1fa91760574769b60123e509a4fbdf678ebbd54",
+   "deezerUrl": "https://www.deezer.com/track/401011952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc0fc656404257241fd338ef3ebfe8bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "related"
+  },
+  {
+   "title": "Scream of The Butterfly",
+   "artist": "Acid Bath",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/c/0/e8cbccdd4cbddf0671e4795c29f33caa.mp3?hdnea=exp=1787252997~acl=/api/1/1/e/8/c/0/e8cbccdd4cbddf0671e4795c29f33caa.mp3*~data=user_id=0,application_id=42~hmac=93ff6318b1735a70af01c5a326c26c2547555be4c676289af038568d5f630a82",
+   "deezerUrl": "https://www.deezer.com/track/11063232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e075e8edfcd4ce326618ae2e52b7f9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "related"
+  },
+  {
+   "title": "Bleed Me An Ocean",
+   "artist": "Acid Bath",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/3/0/8d3c476b554bbfc403d38535cd49a04b.mp3?hdnea=exp=1787252997~acl=/api/1/1/8/d/3/0/8d3c476b554bbfc403d38535cd49a04b.mp3*~data=user_id=0,application_id=42~hmac=50749631bcd2384ca5c724be8473086385b0ab7f54d9fd74da6f8be45b0825e7",
+   "deezerUrl": "https://www.deezer.com/track/11477418",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e932584438373b7589d8faec88cbc7a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "related"
+  },
+  {
+   "title": "Supergorgonizer",
+   "artist": "Iron Monkey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/7/0/ff7965fde16d6ff2344e9e578c6e9aef.mp3?hdnea=exp=1787252998~acl=/api/1/1/f/f/7/0/ff7965fde16d6ff2344e9e578c6e9aef.mp3*~data=user_id=0,application_id=42~hmac=e36001a4f4d834ca83bb7c8b00b4ea991c0b6c8181e486e7a2495c52198e7ba7",
+   "deezerUrl": "https://www.deezer.com/track/2674254942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8283a7aa668ab22ec44b630fa63f8e3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "related"
+  },
+  {
+   "title": "Louisiana Swamp Monster and the Hare Hunter (Country Rock-Metal Version)",
+   "artist": "BardenBeats Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/d/0/5bd9909c3b93786771362339d8ad838d.mp3?hdnea=exp=1787252998~acl=/api/1/1/5/b/d/0/5bd9909c3b93786771362339d8ad838d.mp3*~data=user_id=0,application_id=42~hmac=8f1948427757df3e45ac081078a3ff1c995b2cd94cbaa31b58fa6692ccbc4b71",
+   "deezerUrl": "https://www.deezer.com/track/2878903642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06fc4f5971d4908dd7c4a5250faa7138/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "search"
+  },
+  {
+   "title": "Louisiana Moon",
+   "artist": "In Metal We Sin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/3/0/cb3cd7bb00e603310637c9ce483404f8.mp3?hdnea=exp=1787252998~acl=/api/1/1/c/b/3/0/cb3cd7bb00e603310637c9ce483404f8.mp3*~data=user_id=0,application_id=42~hmac=b5b56b5ab5c17c34ce9fc7eea643cb9de36f402a302d500ae4042014bd3cb543",
+   "deezerUrl": "https://www.deezer.com/track/4215823462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df404e4d049de80d7c8798f83c1a25b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "search"
+  },
+  {
+   "title": "Total Conquest",
+   "artist": "Conan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/8/0/5782161b02b49a3b9d90eeeac99df02f.mp3?hdnea=exp=1787252987~acl=/api/1/1/5/7/8/0/5782161b02b49a3b9d90eeeac99df02f.mp3*~data=user_id=0,application_id=42~hmac=c07eccdca01d3323ab94692012c8ac73ddc6e5e452c1b0dae4cdbfa6cdd3fa82",
+   "deezerUrl": "https://www.deezer.com/track/137806323",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f411ba2d0a97f56d2e9bf53a619e0a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisianametal",
+   "why": "related"
+  }
+ ]
+}

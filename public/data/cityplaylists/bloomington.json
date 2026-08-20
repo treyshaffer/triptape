@@ -1,0 +1,123 @@
+{
+ "citySlug": "bloomington",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "What We Need We Know",
+   "artist": "Busman's Holiday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/b/0/f6b014253be526c99b442cdf866f0448.mp3?hdnea=exp=1787253130~acl=/api/1/1/f/6/b/0/f6b014253be526c99b442cdf866f0448.mp3*~data=user_id=0,application_id=42~hmac=bb027a8b7b04ad52f42c241b9444d5394f0b10f064c4e8e505d79cb9b4ed1445",
+   "deezerUrl": "https://www.deezer.com/track/131873980",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fae9c470c28da32b932fc060c6c5c48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Lisa",
+   "artist": "Busman's Holiday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/a/0/5ea8a792ed2e3bbf919f89632ab2b5d3.mp3?hdnea=exp=1787253130~acl=/api/1/1/5/e/a/0/5ea8a792ed2e3bbf919f89632ab2b5d3.mp3*~data=user_id=0,application_id=42~hmac=3f8d45f8afa8364f093f169526e62f8c6899b73567216cb3b62d7e17c02421b1",
+   "deezerUrl": "https://www.deezer.com/track/3390576341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9df745fe4d299d4cad6d76eec5463f6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "INDIANA JONES (RED BULL 64 BARS)",
+   "artist": "Mucco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/2/0/8a2e5a230688e8f2d38cdd2409ff7f94.mp3?hdnea=exp=1787253130~acl=/api/1/1/8/a/2/0/8a2e5a230688e8f2d38cdd2409ff7f94.mp3*~data=user_id=0,application_id=42~hmac=459326837b480a4578680fb446811bc470ecc524b6f08b49cd09254613cead0f",
+   "deezerUrl": "https://www.deezer.com/track/4162872942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/507f05c5910b051adeb62a186a89cfd7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiana Jones Theme",
+   "artist": "Hollywood Studio Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d696f59324adee56e73d6b058818483b.mp3?hdnea=exp=1787253130~acl=/api/1/1/d/6/9/0/d696f59324adee56e73d6b058818483b.mp3*~data=user_id=0,application_id=42~hmac=bfe50dec76b0b7717707ca07a55db90a3d4ce26f2c411d7942468a40a60cd94a",
+   "deezerUrl": "https://www.deezer.com/track/1198104702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6dd777348e8519122ef9a55d760fd51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Freed from Desire (feat. Indiiana)",
+   "artist": "Drenchill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/3/0/493d46dd1e348442db4813c2dc0acfd0.mp3?hdnea=exp=1787253130~acl=/api/1/1/4/9/3/0/493d46dd1e348442db4813c2dc0acfd0.mp3*~data=user_id=0,application_id=42~hmac=1c18e2d563a46a557a12d2b59a2525ade7c97717b110dcf29389b910e04dba96",
+   "deezerUrl": "https://www.deezer.com/track/572151602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/105880f7f3cac759752c870df7dcf152/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiana",
+   "artist": "RK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/7/0/ee7a12a67c15eff6cde8a6dd39a13a92.mp3?hdnea=exp=1787253130~acl=/api/1/1/e/e/7/0/ee7a12a67c15eff6cde8a6dd39a13a92.mp3*~data=user_id=0,application_id=42~hmac=f70d10e273ac956432d3f9d27a24ef36e562d1bd647f60c7464028de76413724",
+   "deezerUrl": "https://www.deezer.com/track/1909357087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5f831c0f703c5ebc90c645476579d33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Never Never (feat. Indiiana)",
+   "artist": "Drenchill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/9/0/58955564b33c3208ff34d8d8b8193402.mp3?hdnea=exp=1787253130~acl=/api/1/1/5/8/9/0/58955564b33c3208ff34d8d8b8193402.mp3*~data=user_id=0,application_id=42~hmac=aefdb3bc107f3ceef66cb1c6607d8dcbd773664276d4cfa328ca56b8016fd952",
+   "deezerUrl": "https://www.deezer.com/track/727054692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/09ddda14d92e84c8384c89545d0547ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Luna Indiana (Remastered 2019)",
+   "artist": "Franco Battiato",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/b/0/31b69ccc9f8b46d3f14cd5bcceee4ac7.mp3?hdnea=exp=1787253130~acl=/api/1/1/3/1/b/0/31b69ccc9f8b46d3f14cd5bcceee4ac7.mp3*~data=user_id=0,application_id=42~hmac=3efd647ce40998bd9f66e9f7a35e000426fc849c2fc516b8ab7386dc6e76f686",
+   "deezerUrl": "https://www.deezer.com/track/712050902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/adfcadc130da76bde8240c5d8f561937/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "NUESTRO MUNDO",
+   "artist": "India Martinez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/6/0/b663a7d24bb69f48dd2ae29665346333.mp3?hdnea=exp=1787253130~acl=/api/1/1/b/6/6/0/b663a7d24bb69f48dd2ae29665346333.mp3*~data=user_id=0,application_id=42~hmac=860c8cc2654d6b1a700bb63d7a4c6f6f359ba126ada1ee3c2e1f4a7403cdaa96",
+   "deezerUrl": "https://www.deezer.com/track/2011229007",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45fecdd9f1e5c287247054652d288858/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "5 SENTÍOS",
+   "artist": "India Martinez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/5/0/da5517e34a0de36b18b612fcceecb0e4.mp3?hdnea=exp=1787253130~acl=/api/1/1/d/a/5/0/da5517e34a0de36b18b612fcceecb0e4.mp3*~data=user_id=0,application_id=42~hmac=41836d4787711b7e0eaa53da104f15688e5f9bc23dc2ff3238d482835b6807f8",
+   "deezerUrl": "https://www.deezer.com/track/2291691035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94b2b1825041300878798dec553cbe4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Mundian To Bach Ke",
+   "artist": "Panjabi MC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/c/0/bac58af20a1e237825938476e6a31522.mp3?hdnea=exp=1787253130~acl=/api/1/1/b/a/c/0/bac58af20a1e237825938476e6a31522.mp3*~data=user_id=0,application_id=42~hmac=5718fb6b9a8f3dd32576c2f702ee9546897efbc097e28568142e9a36330228e8",
+   "deezerUrl": "https://www.deezer.com/track/2139840647",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e77c70f00aa685c86ca24e78337dc92d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "While My Guitar Gently Weeps (feat. India.Arie & Yo-Yo Ma)",
+   "artist": "Santana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/4/0/f4403aba7631b86700933cfda9efac07.mp3?hdnea=exp=1787253130~acl=/api/1/1/f/4/4/0/f4403aba7631b86700933cfda9efac07.mp3*~data=user_id=0,application_id=42~hmac=16f37590310dc39665fa3d5588ac04b086758549dac8c0930ccbd8670fa27b2f",
+   "deezerUrl": "https://www.deezer.com/track/7132019",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d989c900f6b193ac335ea29f797a97e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  },
+  {
+   "title": "Raiders March",
+   "artist": "John Williams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/0/0/0405962dfa0302f010bfb9f412cabe12.mp3?hdnea=exp=1787253130~acl=/api/1/1/0/4/0/0/0405962dfa0302f010bfb9f412cabe12.mp3*~data=user_id=0,application_id=42~hmac=45fb4fe91818203a7f9fed75a214a416ff8114e79c764a08b5c77a9fea8fbde2",
+   "deezerUrl": "https://www.deezer.com/track/518473892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f05f822035b2330048ee84a73382975/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianaindie",
+   "why": "search"
+  }
+ ]
+}

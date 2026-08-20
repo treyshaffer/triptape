@@ -1,0 +1,186 @@
+{
+ "citySlug": "beijing",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "太空浪子",
+   "artist": "Joyside",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/5/0/4557a59f7d3a06d2ff79218a7b712d64.mp3?hdnea=exp=1787253016~acl=/api/1/1/4/5/5/0/4557a59f7d3a06d2ff79218a7b712d64.mp3*~data=user_id=0,application_id=42~hmac=228eaafdee48c791dfe0122345470994dce3132131cbcb63acb1a57060c3a292",
+   "deezerUrl": "https://www.deezer.com/track/866911952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0167fce3085350cbcd06f2daf7fc65e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Morgan Loves Gan Chinese, Indie Bands, and Superfreak",
+   "artist": "Kotkov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/6/0/926edd79b42e5a21f0a89ccd40a8e5f7.mp3?hdnea=exp=1787253016~acl=/api/1/1/9/2/6/0/926edd79b42e5a21f0a89ccd40a8e5f7.mp3*~data=user_id=0,application_id=42~hmac=a2fecf42c93cf91c265ac9af392b08c065114aec0a6c52157c51397019deeb9d",
+   "deezerUrl": "https://www.deezer.com/track/127717417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/143c8c3fd69e812de433c84497b409bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseindierock",
+   "why": "search"
+  },
+  {
+   "title": "Chinese Indie Rock",
+   "artist": "WeiHao Gu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/0/0/6005f4c3ac550274736ce86b26aa77b3.mp3?hdnea=exp=1787253016~acl=/api/1/1/6/0/0/0/6005f4c3ac550274736ce86b26aa77b3.mp3*~data=user_id=0,application_id=42~hmac=a342d271dd158cee437dccd9837adecbb1c86bf72c5f3377d0d8881922554a48",
+   "deezerUrl": "https://www.deezer.com/track/4196958752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0d20fba6492e8acf3342d5617339f4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseindierock",
+   "why": "search"
+  },
+  {
+   "title": "Chinese National Anthem (Indie Rock)",
+   "artist": "Bobby Cole",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/4/0/7a4ee2bcc70284bcd41fdba788896e40.mp3?hdnea=exp=1787253016~acl=/api/1/1/7/a/4/0/7a4ee2bcc70284bcd41fdba788896e40.mp3*~data=user_id=0,application_id=42~hmac=7dc06e4c36cd598f4147b4b91cd18b21fceb183faf2c186bf62ed1c493049d94",
+   "deezerUrl": "https://www.deezer.com/track/646449352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a60a82c827121ea382fe85869dd1771/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseindierock",
+   "why": "search"
+  },
+  {
+   "title": "Petrouchka - Three Movements for Piano (1921) / Scene 1 : Stravinsky: Petrouchka - Three Movements for Piano (1921) / Scene 1: IV. Russian Dance",
+   "artist": "Yuja Wang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/f/0/8cf398521f1980b12b5e9af96aeb0fa9.mp3?hdnea=exp=1787252988~acl=/api/1/1/8/c/f/0/8cf398521f1980b12b5e9af96aeb0fa9.mp3*~data=user_id=0,application_id=42~hmac=e3089ad03bb654f2c3a10f4c8de8f698f18114f84f8e32b52b5533c6c0a3d89a",
+   "deezerUrl": "https://www.deezer.com/track/5972428",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/364e0bf4a294c1cec38777e5952dbd9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rachmaninoff: Prelude in G Minor, Op. 23, No. 5 (Live at Philharmonie, Berlin, 2018)",
+   "artist": "Yuja Wang",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/8/0/fe856772d02a5bf94c28b54dc2f4c4f3.mp3?hdnea=exp=1787252988~acl=/api/1/1/f/e/8/0/fe856772d02a5bf94c28b54dc2f4c4f3.mp3*~data=user_id=0,application_id=42~hmac=aae69f3c425726423fe54861b382a01941367af3a3d9ee26a05e7233eee82923",
+   "deezerUrl": "https://www.deezer.com/track/588233152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8563fc7765697569b44657460aa04a4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Violin Sonata No. 5 in F Major, Op. 24 \"Spring\" : Beethoven: Violin Sonata No. 5 in F Major, Op. 24 \"Spring\": IV. Rondo. Allegro ma non troppo",
+   "artist": "Yehudi Menuhin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/4/0/d7418d86a9b129660831924dece66516.mp3?hdnea=exp=1787252988~acl=/api/1/1/d/7/4/0/d7418d86a9b129660831924dece66516.mp3*~data=user_id=0,application_id=42~hmac=c61319d7aee86069801d68eb6045727b81558578deed20aefd9d0a013ecf4cb6",
+   "deezerUrl": "https://www.deezer.com/track/66670087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc16ff2cab40601927a9a7660194895f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Violin Sonata No. 5 in F Major, Op. 24 \"Spring\" : Beethoven: Violin Sonata No. 5 in F Major, Op. 24 \"Spring\": II. Adagio molto espressivo",
+   "artist": "Yehudi Menuhin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/2/0/6425ab5120f7cef0cca12020028747b1.mp3?hdnea=exp=1787252988~acl=/api/1/1/6/4/2/0/6425ab5120f7cef0cca12020028747b1.mp3*~data=user_id=0,application_id=42~hmac=881fe2e7f8a69a1d2d6ee4301efa16975cc58fed872a25ddda358ce6c8be8b74",
+   "deezerUrl": "https://www.deezer.com/track/66670083",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc16ff2cab40601927a9a7660194895f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Chopin: Cello Sonata in G Minor, Op. 65: II. Scherzo",
+   "artist": "Gautier Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/2/0/ba27ff204f576e05763e0441125d76cc.mp3?hdnea=exp=1787252988~acl=/api/1/1/b/a/2/0/ba27ff204f576e05763e0441125d76cc.mp3*~data=user_id=0,application_id=42~hmac=7fb41d0540b8f807ce7ee6a11bde695761d6534df9882843ef6900ce9b251666",
+   "deezerUrl": "https://www.deezer.com/track/823617972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0aad7958c1d2701b4cceed2a490fd254/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chopin: Cello Sonata in G Minor, Op. 65: III. Largo",
+   "artist": "Gautier Capuçon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/a/0/e2ae1466adc7302c027a8aa325516dcd.mp3?hdnea=exp=1787252988~acl=/api/1/1/e/2/a/0/e2ae1466adc7302c027a8aa325516dcd.mp3*~data=user_id=0,application_id=42~hmac=4c1b594adb64ea19505dff90ad437833b2939104e42dd45a7077368cf18b6632",
+   "deezerUrl": "https://www.deezer.com/track/823617982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0aad7958c1d2701b4cceed2a490fd254/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nocturnes, Op. 32 : Chopin: Nocturnes, Op. 32: No. 2 in A Flat Major. Lento",
+   "artist": "Jan Lisiecki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/7/0/fd713d228ab56a71ba37a4c3583ccf00.mp3?hdnea=exp=1787252989~acl=/api/1/1/f/d/7/0/fd713d228ab56a71ba37a4c3583ccf00.mp3*~data=user_id=0,application_id=42~hmac=8fc8bbcdf53e8ea2b69bee24ea582001d0a392bf7f6b30a74d7db4f8cc3c9244",
+   "deezerUrl": "https://www.deezer.com/track/1457007882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7104abc16defd36286dec73ec903acad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "L2255 Mix",
+   "artist": "Ying Fan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/0/0/980d76951a0268a73a5154d2d68f25fc.mp3?hdnea=exp=1787253017~acl=/api/1/1/9/8/0/0/980d76951a0268a73a5154d2d68f25fc.mp3*~data=user_id=0,application_id=42~hmac=3e63db76116fdbe9a52703f0b7d493db53e114ab6d16f16f41d20a8dc1b84924",
+   "deezerUrl": "https://www.deezer.com/track/3934224",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8321fb792beea0f688d0f4bd6b64fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseexperimental",
+   "why": "search"
+  },
+  {
+   "title": "Leaving",
+   "artist": "Wang Jong Kuen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/0/0/ee0444ef9b8d6dc7faba231c060f5af8.mp3?hdnea=exp=1787253017~acl=/api/1/1/e/e/0/0/ee0444ef9b8d6dc7faba231c060f5af8.mp3*~data=user_id=0,application_id=42~hmac=fa0a9b8d9b0686f7a196244fad28f2bb66206b20b05a856e12a44172199835b3",
+   "deezerUrl": "https://www.deezer.com/track/3934187",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8321fb792beea0f688d0f4bd6b64fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseexperimental",
+   "why": "search"
+  },
+  {
+   "title": "Evening Has Arrived",
+   "artist": "Cheewei",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/a/0/6ba547daecf96a090fc17bee51170f97.mp3?hdnea=exp=1787253017~acl=/api/1/1/6/b/a/0/6ba547daecf96a090fc17bee51170f97.mp3*~data=user_id=0,application_id=42~hmac=18471a33e01ccfac377c34f2bc8adb7819af3230a45d3b2588e46e03c24425b4",
+   "deezerUrl": "https://www.deezer.com/track/3934178",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8321fb792beea0f688d0f4bd6b64fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseexperimental",
+   "why": "search"
+  },
+  {
+   "title": "Untitled",
+   "artist": "Chung Han Yao",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/f/0/22f068e190cf0334d6351ecb69a8a32e.mp3?hdnea=exp=1787253017~acl=/api/1/1/2/2/f/0/22f068e190cf0334d6351ecb69a8a32e.mp3*~data=user_id=0,application_id=42~hmac=3cb34f7a11af4de8c2d99e47b810380547690ec31541d8cb909fe945127aa69c",
+   "deezerUrl": "https://www.deezer.com/track/3934183",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8321fb792beea0f688d0f4bd6b64fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseexperimental",
+   "why": "search"
+  },
+  {
+   "title": "Somewhere",
+   "artist": "Li Chin Sung aka Dickson Dee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/c/0/93c71fa1fc3aab59d07dcf5126ab0c4b.mp3?hdnea=exp=1787253017~acl=/api/1/1/9/3/c/0/93c71fa1fc3aab59d07dcf5126ab0c4b.mp3*~data=user_id=0,application_id=42~hmac=89eefff1977f97d2e6eb211e76795be4c1b441c38c562255d930e8ace56dcf8b",
+   "deezerUrl": "https://www.deezer.com/track/3934171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8321fb792beea0f688d0f4bd6b64fec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseexperimental",
+   "why": "search"
+  },
+  {
+   "title": "Chopin: Nocturne in C Minor, KK IVb/8",
+   "artist": "Jan Lisiecki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/6/0/67600133184bcaf5116bc5c4a339324e.mp3?hdnea=exp=1787252989~acl=/api/1/1/6/7/6/0/67600133184bcaf5116bc5c4a339324e.mp3*~data=user_id=0,application_id=42~hmac=0ce48e723f9c3e5c79d68088c7e2a9e14baa5a212715faed69bc881dbaf6f99b",
+   "deezerUrl": "https://www.deezer.com/track/1457007982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7104abc16defd36286dec73ec903acad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Bach, JS: Concerto for Two Violins in D Minor, BWV 1043: II. Largo ma non tanto",
+   "artist": "Itzhak Perlman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/4/0/ee4c280421a876227f7cc1d31df58959.mp3?hdnea=exp=1787252569~acl=/api/1/1/e/e/4/0/ee4c280421a876227f7cc1d31df58959.mp3*~data=user_id=0,application_id=42~hmac=ee964f6ac2fe5abd6250ea0480bdfbc4f853fad24feee31eea554fcef3a57a48",
+   "deezerUrl": "https://www.deezer.com/track/3127439",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1bcd1de9e2a126e9d933ade59a474585/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "English Suite No. 3 in G Minor, BWV 808 : J.S. Bach: English Suite No. 3 in G Minor, BWV 808: I. Prelude",
+   "artist": "Wilhelm Kempff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/a/0/c0a3a6cc7da3563638ec74a68a333127.mp3?hdnea=exp=1787252988~acl=/api/1/1/c/0/a/0/c0a3a6cc7da3563638ec74a68a333127.mp3*~data=user_id=0,application_id=42~hmac=baa0e43965339d469e45d1744ba21d8f2309c31a5b343e496848b63a48a8217f",
+   "deezerUrl": "https://www.deezer.com/track/6989285",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81261de5564bb61d55d69ff00a10c3da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Piano Concerto No. 23 in A Major, K. 488 : Mozart: Piano Concerto No. 23 in A Major, K. 488: II. Adagio",
+   "artist": "Wilhelm Kempff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/a/0/8baab4867a24b1d144e77099409669f5.mp3?hdnea=exp=1787252988~acl=/api/1/1/8/b/a/0/8baab4867a24b1d144e77099409669f5.mp3*~data=user_id=0,application_id=42~hmac=47d7a51121a2a15f4b957d540848661a23c61f9cd15687fe7e26956500a40252",
+   "deezerUrl": "https://www.deezer.com/track/65689139",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd8586c6e31b1f4a5a32114db6bf93a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chineseclassicalperformance",
+   "why": "related"
+  }
+ ]
+}

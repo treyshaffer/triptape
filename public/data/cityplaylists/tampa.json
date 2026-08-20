@@ -1,0 +1,186 @@
+{
+ "citySlug": "tampa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Move!",
+   "artist": "Grand Lotus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/1/0/ba153140fb9b418fed9c4432374fa050.mp3?hdnea=exp=1787253033~acl=/api/1/1/b/a/1/0/ba153140fb9b418fed9c4432374fa050.mp3*~data=user_id=0,application_id=42~hmac=4c1478cbe6ac5c9953c574f5df813f73d67ea34c834665df4f2bb095e024631b",
+   "deezerUrl": "https://www.deezer.com/track/947188702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c9d75fe21582c3e079f23016504ee5b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "better.",
+   "artist": "Grand Lotus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/8/0/828c1adb8e2d58a242a50c95b9645732.mp3?hdnea=exp=1787253033~acl=/api/1/1/8/2/8/0/828c1adb8e2d58a242a50c95b9645732.mp3*~data=user_id=0,application_id=42~hmac=5e5dfb1c92feb554ff67da0055cbfe52b5669b78d97f23ea260a28f5cb3f8a13",
+   "deezerUrl": "https://www.deezer.com/track/2287277997",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69d9d3e59c7221e868a590a71797d7c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Não Me Recomendo",
+   "artist": "Farra dos Brabu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/e/0/9de1c558f44f68b5f12bb4a97b8014c0.mp3?hdnea=exp=1787253033~acl=/api/1/1/9/d/e/0/9de1c558f44f68b5f12bb4a97b8014c0.mp3*~data=user_id=0,application_id=42~hmac=6abe2c91dd69fca15cafd29ba7fd133bd2503b49ea579b264c8da28413fdea34",
+   "deezerUrl": "https://www.deezer.com/track/4065081621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50a15a3783f92198dfd34e2edd73d05c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Tamma Tamma (From \"Dhurandhar The Revenge\")",
+   "artist": "Bappi Lahiri",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/7/0/c27b911f35950d01c2c57f1fef970db7.mp3?hdnea=exp=1787253033~acl=/api/1/1/c/2/7/0/c27b911f35950d01c2c57f1fef970db7.mp3*~data=user_id=0,application_id=42~hmac=da5b8411f869b134695285e65621e03ba41b5155824831fd4de85eedfdbf6874",
+   "deezerUrl": "https://www.deezer.com/track/3916108871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d714691d9603a6b79662c5f0ae63e20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Inland Taipan (feat. Part Time Killer)",
+   "artist": "Vermeer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/9/0/fc9fbd4876aefc24799e76cde06ea168.mp3?hdnea=exp=1787253033~acl=/api/1/1/f/c/9/0/fc9fbd4876aefc24799e76cde06ea168.mp3*~data=user_id=0,application_id=42~hmac=70240ccfa935d81f524290ec4b85ed864b1c0436a602ff6d64301ab718dcba51",
+   "deezerUrl": "https://www.deezer.com/track/3229748781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b94c75b24a87be1272598f86f4e67ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Enfant indigo",
+   "artist": "Taipan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/9/0/d7963a2845ab0d7c5c40a00cc3ec66e4.mp3?hdnea=exp=1787253033~acl=/api/1/1/d/7/9/0/d7963a2845ab0d7c5c40a00cc3ec66e4.mp3*~data=user_id=0,application_id=42~hmac=7acd1699ef4c387510033c31bdcfb0e9c48fcc6375d5013876494542e49b497f",
+   "deezerUrl": "https://www.deezer.com/track/2089016237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ebcd9b076b1734e4ad54407ce702ccc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Namaste",
+   "artist": "Yoga India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/e/0/2fee98a2e1d3e1f839fefef1d7b2ea98.mp3?hdnea=exp=1787253033~acl=/api/1/1/2/f/e/0/2fee98a2e1d3e1f839fefef1d7b2ea98.mp3*~data=user_id=0,application_id=42~hmac=b176f2b6bc10b36af3b6512f70fe13e9584ce786c8aa630f557c36c569a64928",
+   "deezerUrl": "https://www.deezer.com/track/2270139537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53f9e4c67cc5af61c58d503f855b37d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Inditex",
+   "artist": "C. Tangana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/a/0/a8ad39421a00262873d5eea4a183f63d.mp3?hdnea=exp=1787253033~acl=/api/1/1/a/8/a/0/a8ad39421a00262873d5eea4a183f63d.mp3*~data=user_id=0,application_id=42~hmac=3860aea18a12a7e9da7f60d2ec50b24d0b76c48aaf6d9035d8a459c7a8752e9d",
+   "deezerUrl": "https://www.deezer.com/track/408469702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5eb96cff648717111088564876e651a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Instruments (Tampura and Tabla)",
+   "artist": "Spa Piano Music Specialists",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/d/0/d4dee97f3a37cda42edfb119a55fc39e.mp3?hdnea=exp=1787253033~acl=/api/1/1/d/4/d/0/d4dee97f3a37cda42edfb119a55fc39e.mp3*~data=user_id=0,application_id=42~hmac=fa694cbed62854b016d44a3bcc6dc1952316ee56d155c95d544daee0ff8d5da9",
+   "deezerUrl": "https://www.deezer.com/track/766567432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fc505492e6f54bcb337e8a380aacb4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Music for Yoga",
+   "artist": "Yoga India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/3/0/643e9859cd2d328673ed4e67ed9ee03e.mp3?hdnea=exp=1787253033~acl=/api/1/1/6/4/3/0/643e9859cd2d328673ed4e67ed9ee03e.mp3*~data=user_id=0,application_id=42~hmac=b3c9ca822dc8c0ff11fb2473820ce33a8a3fa6331380d7c49c280e7035e54033",
+   "deezerUrl": "https://www.deezer.com/track/2270139447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53f9e4c67cc5af61c58d503f855b37d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Tantão",
+   "artist": "US Agroboy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/f/0/d5f83649118299add88f89cd31a61351.mp3?hdnea=exp=1787253033~acl=/api/1/1/d/5/f/0/d5f83649118299add88f89cd31a61351.mp3*~data=user_id=0,application_id=42~hmac=8cf9305f7e2dd781b16ecda7bdbf9950851478ca62488719c8d2dfb86df0db98",
+   "deezerUrl": "https://www.deezer.com/track/3146077851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/347a5f1477279fa508bdc47ade98a24f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Tammallık",
+   "artist": "Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/2/0/862549be94638a7dbdc0723c135355b5.mp3?hdnea=exp=1787253033~acl=/api/1/1/8/6/2/0/862549be94638a7dbdc0723c135355b5.mp3*~data=user_id=0,application_id=42~hmac=57ca466a41483cc43db24557e8a5112ff3e37d11f1ff9f43038c710e108a5728",
+   "deezerUrl": "https://www.deezer.com/track/693632212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47d4a2f1b2007d1d2fd30c5a09a16b9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Concerto for Flute and Violin in E Minor, TWV 52:e3: I. [No indication]",
+   "artist": "Ottavio Dantone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/f/0/dfff8ed6bbd24a3f880da9ea597ef675.mp3?hdnea=exp=1787253033~acl=/api/1/1/d/f/f/0/dfff8ed6bbd24a3f880da9ea597ef675.mp3*~data=user_id=0,application_id=42~hmac=ab1d08bef910c328c6c55554a578d89c35d94d4c308d86e26e91300adf349a99",
+   "deezerUrl": "https://www.deezer.com/track/3590146421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7b3a6e68b8e803aad1c5e1e46b08898/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "La Trampa",
+   "artist": "Los Hermanos Zuleta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/2/0/4a2a997041aa450013cbf3a07e1f0765.mp3?hdnea=exp=1787253033~acl=/api/1/1/4/a/2/0/4a2a997041aa450013cbf3a07e1f0765.mp3*~data=user_id=0,application_id=42~hmac=8b698b7c46ca3ad97e6ea650ea5e672ccc2f1b0abf0755a35735811d0be91c2b",
+   "deezerUrl": "https://www.deezer.com/track/1366628682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97833308211d7d0ec7de775e931d4b19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tampaindie",
+   "why": "search"
+  },
+  {
+   "title": "Devious Instinct",
+   "artist": "Monstrosity",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/2/0/de2961d3793007fd3eeadfe061dcb7c6.mp3?hdnea=exp=1787252882~acl=/api/1/1/d/e/2/0/de2961d3793007fd3eeadfe061dcb7c6.mp3*~data=user_id=0,application_id=42~hmac=85ff4da61226bc53fadafaf7d8e1ab2773389271d852eea24b2451d4d9918668",
+   "deezerUrl": "https://www.deezer.com/track/11150932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21e35442d43298701d7ddf7db75def2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Angels Venom",
+   "artist": "Monstrosity",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/4/0/31405b6a3805f8152144acef2f1c7792.mp3?hdnea=exp=1787252882~acl=/api/1/1/3/1/4/0/31405b6a3805f8152144acef2f1c7792.mp3*~data=user_id=0,application_id=42~hmac=3096357eff6d4c6dc8d1fa5e84497e75476cc6c9238c9c858c9eba3f7711b454",
+   "deezerUrl": "https://www.deezer.com/track/11399428",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/198a91868331fa4e5ab2b7c2cd7ac70d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Adversary",
+   "artist": "Immolation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/6/0/d56edd610781f474fd0604a8ec6aa5b5.mp3?hdnea=exp=1787252883~acl=/api/1/1/d/5/6/0/d56edd610781f474fd0604a8ec6aa5b5.mp3*~data=user_id=0,application_id=42~hmac=2610faf8ee77f5d7125a05bba87de7c36cfc38a8b674b4d3e017c7f41b071a3d",
+   "deezerUrl": "https://www.deezer.com/track/3719592762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27394942e594c4a8e7f634c76f090c6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "related"
+  },
+  {
+   "title": "Raped by the Light of Christ (2018)",
+   "artist": "At the Gates",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/e/0/03ee2607a391ed6ca4ebb9ce1787fa17.mp3?hdnea=exp=1787252883~acl=/api/1/1/0/3/e/0/03ee2607a391ed6ca4ebb9ce1787fa17.mp3*~data=user_id=0,application_id=42~hmac=46290524fa4d3b95778abdb6911e5b120197c1ad708e31a33f846e5a33aa0eea",
+   "deezerUrl": "https://www.deezer.com/track/600378202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7334df09a36e77200fd7ffd592182bcc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "related"
+  },
+  {
+   "title": "Into Everlasting Fire",
+   "artist": "Immolation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/8/0/e68cb3c409b2b665bb078343a33e206c.mp3?hdnea=exp=1787252883~acl=/api/1/1/e/6/8/0/e68cb3c409b2b665bb078343a33e206c.mp3*~data=user_id=0,application_id=42~hmac=9dc9246808ee6bb0148a594a1dc6531b64c317a16f3ecd6ca9c24517e9149868",
+   "deezerUrl": "https://www.deezer.com/track/74126406",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bdfda0325c71cab0ae5186689a380f7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "related"
+  },
+  {
+   "title": "Midvinterblot",
+   "artist": "Unleashed",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/c/0/ddcccdeb81350e8f5d857ea3b0888412.mp3?hdnea=exp=1787252883~acl=/api/1/1/d/d/c/0/ddcccdeb81350e8f5d857ea3b0888412.mp3*~data=user_id=0,application_id=42~hmac=7369bbfdb32b5bd2bc3281202c19b06b3e9e8d4f1106ea5fd0e4a54706c0a953",
+   "deezerUrl": "https://www.deezer.com/track/586499602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e1806ea3a629bb3445d4445ad35ac1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadeathmetal",
+   "why": "related"
+  }
+ ]
+}

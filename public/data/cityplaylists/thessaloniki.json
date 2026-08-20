@@ -1,0 +1,186 @@
+{
+ "citySlug": "thessaloniki",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Midnight in a Perfect World",
+   "artist": "Christos Fourkis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/4/0/d64d907980f835932c2285a758ec4431.mp3?hdnea=exp=1787253237~acl=/api/1/1/d/6/4/0/d64d907980f835932c2285a758ec4431.mp3*~data=user_id=0,application_id=42~hmac=7d46eca8bbe1e916dec3cd9dcf7e35c89754c021556b928d2270b054ca6248f0",
+   "deezerUrl": "https://www.deezer.com/track/3252614741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/023211913e3864b5c13ea4cbb7f6dd1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Secret Love (Original Mix)",
+   "artist": "Christos Fourkis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/c/0/83c74aa26081dd333f9f64db9186a456.mp3?hdnea=exp=1787253237~acl=/api/1/1/8/3/c/0/83c74aa26081dd333f9f64db9186a456.mp3*~data=user_id=0,application_id=42~hmac=a378175c27fec91e0024ff00e9c149005ad058b53469b06ef957f3095e693872",
+   "deezerUrl": "https://www.deezer.com/track/383766711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2dcfe70abcf7db4644bf049ca4bb6b14/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sera El Sol",
+   "artist": "PAAX (Tulum)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/6/0/df682770c7565efaf36c44f093dde06a.mp3?hdnea=exp=1787253238~acl=/api/1/1/d/f/6/0/df682770c7565efaf36c44f093dde06a.mp3*~data=user_id=0,application_id=42~hmac=d5fa787547b7307c49801fd8715ccbbe953c62e424f3f956321d1ea17552e104",
+   "deezerUrl": "https://www.deezer.com/track/559341282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0aeb34b43d0fa2ad004fe87d4121bd7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Fugitivo",
+   "artist": "PAAX (Tulum)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/8/0/7a8a5de91e60ef9fb99cf1d394ce1472.mp3?hdnea=exp=1787253238~acl=/api/1/1/7/a/8/0/7a8a5de91e60ef9fb99cf1d394ce1472.mp3*~data=user_id=0,application_id=42~hmac=a36c05de3f6e0ce6da8b41dad43e7673bda05e84f74d02e8264f7dc6996a63f5",
+   "deezerUrl": "https://www.deezer.com/track/1616530622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5bdf515ad6770bc9fd949190663c0f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Anlar",
+   "artist": "Valeron",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/e/0/30ef2a4a182bec6db12e47720b57685e.mp3?hdnea=exp=1787253238~acl=/api/1/1/3/0/e/0/30ef2a4a182bec6db12e47720b57685e.mp3*~data=user_id=0,application_id=42~hmac=77afe4b34245aa4a7ea0b1f8d12c86ae56d3e2a571b447e024cc6de190a59472",
+   "deezerUrl": "https://www.deezer.com/track/574257982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff6a0670ce8a8c95c16dc35b187c396f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Morocco Night",
+   "artist": "Valeron",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/0/0/da0bd8b0e132dacb6ceccf8b6b648173.mp3?hdnea=exp=1787253238~acl=/api/1/1/d/a/0/0/da0bd8b0e132dacb6ceccf8b6b648173.mp3*~data=user_id=0,application_id=42~hmac=24ce53e622be2e750b36cb20e0ce0682c138a42a2093227676098ef36bf0de64",
+   "deezerUrl": "https://www.deezer.com/track/1425950772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a239f1b630d8d5f0e1bf1e5dcf5e2170/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Meteora (Radio Edit)",
+   "artist": "RAVENS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/5/0/3353526b9868b9cb68f72dcd93974e86.mp3?hdnea=exp=1787253238~acl=/api/1/1/3/3/5/0/3353526b9868b9cb68f72dcd93974e86.mp3*~data=user_id=0,application_id=42~hmac=143bf0c087e2dbad10a7d0e87f3a141084ce839e2c6a2fac5bc08f8287532c61",
+   "deezerUrl": "https://www.deezer.com/track/3854595701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/868171dd5cd395f83faaed62a9291294/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Alive",
+   "artist": "TYRS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/6/0/b56372f23d3cdeb28fc510ea7a5ed3b0.mp3?hdnea=exp=1787253238~acl=/api/1/1/b/5/6/0/b56372f23d3cdeb28fc510ea7a5ed3b0.mp3*~data=user_id=0,application_id=42~hmac=a7410016de3063377f43eea5b6f34bd29672c4a31047cb907405f5a083f15f17",
+   "deezerUrl": "https://www.deezer.com/track/984333662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16ae62c622948d2cc21b3077e048c904/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "The Four Horsemen (1974 Greek LP Version / Remastered 2022)",
+   "artist": "Aphrodite's Child",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/f/0/2ef00d572eebac6caded864c446757bd.mp3?hdnea=exp=1787253238~acl=/api/1/1/2/e/f/0/2ef00d572eebac6caded864c446757bd.mp3*~data=user_id=0,application_id=42~hmac=bb027be42f56b6318686f338de3dab1c96b8913bef6f076f471862a110b2b121",
+   "deezerUrl": "https://www.deezer.com/track/3069114201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e722641ddccae2112489717c94ccad21/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Horses' Green",
+   "artist": "1000mods",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/c/0/6fcacb3d56ebb81a0428937a2757d969.mp3?hdnea=exp=1787253238~acl=/api/1/1/6/f/c/0/6fcacb3d56ebb81a0428937a2757d969.mp3*~data=user_id=0,application_id=42~hmac=60cfba7b208a4f3a1d46dd755186edb12fa8f81f47e9e58228f8d9c91cd6029a",
+   "deezerUrl": "https://www.deezer.com/track/3141838621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4963f0c955af7ad3b4aa0bdf4f2de23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Evil in this House",
+   "artist": "Green Lung",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/8/0/8c82d230280878b480fa31df1b02b2dc.mp3?hdnea=exp=1787253238~acl=/api/1/1/8/c/8/0/8c82d230280878b480fa31df1b02b2dc.mp3*~data=user_id=0,application_id=42~hmac=289cddb94bb12404103c4aaa1349d9af35ffd89fd8a934c6f7acb5c7df712cec",
+   "deezerUrl": "https://www.deezer.com/track/3952989631",
+   "cover": null,
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Halcyon Clouds",
+   "artist": "Endel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/8/0/2c8ddb47f46f5b404656ad6b5053c4fd.mp3?hdnea=exp=1787253238~acl=/api/1/1/2/c/8/0/2c8ddb47f46f5b404656ad6b5053c4fd.mp3*~data=user_id=0,application_id=42~hmac=b5d7b3717c4e05ec6e7e4c5d8459d10a7a23c258e4b35b2d669e2f635dd7c004",
+   "deezerUrl": "https://www.deezer.com/track/2244491347",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62b8849949ed4f7d63ea7b746a88dc61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "green house",
+   "artist": "Amindi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/d/0/e4d0cb500350e1a268d8489f12cd5319.mp3?hdnea=exp=1787253238~acl=/api/1/1/e/4/d/0/e4d0cb500350e1a268d8489f12cd5319.mp3*~data=user_id=0,application_id=42~hmac=3c01a502ef3b2a5c6e2f8e79a5b8382b766a711b355ee146019630a47763adb2",
+   "deezerUrl": "https://www.deezer.com/track/3179542391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de6331653381e4c76c1ddaddc5f824ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Peace Piece",
+   "artist": "Green-House",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/a/0/e0a8388e692a3e578e2265cccba17fd0.mp3?hdnea=exp=1787253238~acl=/api/1/1/e/0/a/0/e0a8388e692a3e578e2265cccba17fd0.mp3*~data=user_id=0,application_id=42~hmac=608a6fa042922295f1359f0b4ed19cf8ea42528dc299f1b97d41b9d8131152fa",
+   "deezerUrl": "https://www.deezer.com/track/1360765962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e16cf9af0c4cde18847a613733e38148/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Glass House (Live at The Greek Theater, Los Angeles)",
+   "artist": "Peter Tosh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/6/0/676b4b3cdb6df716146d65fa827c02d6.mp3?hdnea=exp=1787253238~acl=/api/1/1/6/7/6/0/676b4b3cdb6df716146d65fa827c02d6.mp3*~data=user_id=0,application_id=42~hmac=86654d890dc24af25e0bff77130ea2f4afc432fd540c990a1c18cfe97851aade",
+   "deezerUrl": "https://www.deezer.com/track/4226268",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b0317ff97631e081d2c2c3dd836152f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Greedy - AFRO HOUSE (Extended Mix)",
+   "artist": "Noir Glacé (FR)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/4/0/a34c3fc7458192bc2c63c279421bb313.mp3?hdnea=exp=1787253238~acl=/api/1/1/a/3/4/0/a34c3fc7458192bc2c63c279421bb313.mp3*~data=user_id=0,application_id=42~hmac=b9b51e41b9f61b5c3c79985757efb7dfbcaf175b8d4cd6fa847cd86d00501ebb",
+   "deezerUrl": "https://www.deezer.com/track/2738924841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f89a089cfc9349046a828f238e3234e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Tabla",
+   "artist": "Greek House Mafia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/5/0/ec5dc5d2ea30fe8a31641aa3f492fe43.mp3?hdnea=exp=1787253238~acl=/api/1/1/e/c/5/0/ec5dc5d2ea30fe8a31641aa3f492fe43.mp3*~data=user_id=0,application_id=42~hmac=5c97a74b1ea294b9c6b01adfbc73367c3846d10280d1578172828ec354aeab5c",
+   "deezerUrl": "https://www.deezer.com/track/123148538",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be4c549a7c15a05398f61358cc2d161c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Soft Meadow",
+   "artist": "Green-House",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/d/0/cfd31b8c6d3f97dc225c666ce1e62d15.mp3?hdnea=exp=1787253238~acl=/api/1/1/c/f/d/0/cfd31b8c6d3f97dc225c666ce1e62d15.mp3*~data=user_id=0,application_id=42~hmac=e0bc13f73377492df498ecce3d3c003fe80dce5ac510236c448202af46c965c0",
+   "deezerUrl": "https://www.deezer.com/track/3792894012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae525f7b1891b95502aae339e024eb05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "search"
+  },
+  {
+   "title": "Portofino (Radio Edit)",
+   "artist": "Andre Rizo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/c/0/3ac4894d51a7353bf3f95ff7936459e4.mp3?hdnea=exp=1787253238~acl=/api/1/1/3/a/c/0/3ac4894d51a7353bf3f95ff7936459e4.mp3*~data=user_id=0,application_id=42~hmac=ecc2659faf419a0d606f9525bd1ea192fe083de581605cc1593845aa03239c46",
+   "deezerUrl": "https://www.deezer.com/track/423746622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/656da4a2d235b725a982702f41c4090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  },
+  {
+   "title": "Kiss me (feat. Lola Jane) (original mix)",
+   "artist": "Andre Rizo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/a/0/b2a0020f8336df0b67609adfd1058c92.mp3?hdnea=exp=1787253238~acl=/api/1/1/b/2/a/0/b2a0020f8336df0b67609adfd1058c92.mp3*~data=user_id=0,application_id=42~hmac=cee8584915ed4fa318c2dc3371301f6f2b47b4b02216979c5529905f21f05fee",
+   "deezerUrl": "https://www.deezer.com/track/488916802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b51ce8c2f7df465f32fbeeb068ab3baa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekhouse",
+   "why": "related"
+  }
+ ]
+}

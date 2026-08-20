@@ -1,0 +1,186 @@
+{
+ "citySlug": "sacramento",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Return of the Floheakin",
+   "artist": "T-Nutty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/d/0/34db85f1e9b0af236fc086c267a6952f.mp3?hdnea=exp=1787253043~acl=/api/1/1/3/4/d/0/34db85f1e9b0af236fc086c267a6952f.mp3*~data=user_id=0,application_id=42~hmac=258da0e81f58c92d7719ff6025fcc84f483c02ddbe659f098efcf23c09e73d48",
+   "deezerUrl": "https://www.deezer.com/track/455600092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83e5a1445d5a5e7f484b2f6b43409b6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Heavy on Me",
+   "artist": "T-Nutty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/5/0/2a5a46302f04119be624699c124a1ae8.mp3?hdnea=exp=1787253043~acl=/api/1/1/2/a/5/0/2a5a46302f04119be624699c124a1ae8.mp3*~data=user_id=0,application_id=42~hmac=809110c456bb97f4e113a5a64b69a849f94768842f46663478ef8e84a72d148d",
+   "deezerUrl": "https://www.deezer.com/track/139807027",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/061a5f3a16095e9591c7fb793e2fc72b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stack Somethin",
+   "artist": "Shad Gee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/3/0/583edd89b8ba622358d625155e08ea44.mp3?hdnea=exp=1787253044~acl=/api/1/1/5/8/3/0/583edd89b8ba622358d625155e08ea44.mp3*~data=user_id=0,application_id=42~hmac=508a2f710060d38d0ee8700ef918d0d952f1b806145e72d572c3a6d6d4535379",
+   "deezerUrl": "https://www.deezer.com/track/4171846122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ce3f68dcdb58ad10b5925979313030b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Back On",
+   "artist": "The Mekanix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/a/0/a2a0562063712a7cc0e999723a31e2e9.mp3?hdnea=exp=1787253044~acl=/api/1/1/a/2/a/0/a2a0562063712a7cc0e999723a31e2e9.mp3*~data=user_id=0,application_id=42~hmac=89c88e159ff31e7f2679fe54e644ef69b5c6b5c098d89ecddb9302eb0201ad78",
+   "deezerUrl": "https://www.deezer.com/track/2335447055",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e6865e943a60cf860fad18fefe029e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Like Me",
+   "artist": "Messy Marv",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/e/0/75e1eed8619fe2d778985cfb872f8812.mp3?hdnea=exp=1787253044~acl=/api/1/1/7/5/e/0/75e1eed8619fe2d778985cfb872f8812.mp3*~data=user_id=0,application_id=42~hmac=aba80bbcc12bfd3a9f00854d200db0cfbefa7cf2b6e4249efbc814e8ca99f151",
+   "deezerUrl": "https://www.deezer.com/track/65981102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/54293694847e01af685b50cdd4156bf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Wassup",
+   "artist": "Messy Marv",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/d/0/85d69bd0b29a09d83fdc9b9813a4d70d.mp3?hdnea=exp=1787253044~acl=/api/1/1/8/5/d/0/85d69bd0b29a09d83fdc9b9813a4d70d.mp3*~data=user_id=0,application_id=42~hmac=267fdd3a75e386ee01abf62d7d60566d6a60b508e88d9994e49a0ff8686fafcd",
+   "deezerUrl": "https://www.deezer.com/track/1462616842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0b59ab1f4eb6b0bc235c0068b118f4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Snakes & Leeches",
+   "artist": "The Mekanix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/0/0/ca0dbdca9d3f113f4b6b962d47f44bfc.mp3?hdnea=exp=1787253044~acl=/api/1/1/c/a/0/0/ca0dbdca9d3f113f4b6b962d47f44bfc.mp3*~data=user_id=0,application_id=42~hmac=6ba595820b709083d76b15a8f4b05ee008ec71df17928e1f7e6c2c29a52bea69",
+   "deezerUrl": "https://www.deezer.com/track/3909213791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e061de4cff7ebfc1384706057197e416/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "Stand On It",
+   "artist": "DaBoii",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/7/0/6274015d73be4aa30c555979a5d4c622.mp3?hdnea=exp=1787253044~acl=/api/1/1/6/2/7/0/6274015d73be4aa30c555979a5d4c622.mp3*~data=user_id=0,application_id=42~hmac=cd6bcf6a67f7669ca04f3e4deeb6ed428f61de35cf1882f83a28aaac0c6bbe0c",
+   "deezerUrl": "https://www.deezer.com/track/2233776557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5eacbe7970885d56397b2dcd9636000/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "related"
+  },
+  {
+   "title": "HIPNOSE",
+   "artist": "Amanda Sarmento",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/0/0/680fcb45bfee96c5d629b93f6852e04f.mp3?hdnea=exp=1787253044~acl=/api/1/1/6/8/0/0/680fcb45bfee96c5d629b93f6852e04f.mp3*~data=user_id=0,application_id=42~hmac=7ec9f78aaad0675232ee9f2905e1394cc624099018bda944d5e16011f2c1601a",
+   "deezerUrl": "https://www.deezer.com/track/2276728967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3dc0d44017990e784d78fc577ff823a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Dogma Hip Hop",
+   "artist": "O.D.A. SACRAMENTO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/1/0/131eba7b46f787994399a306a5d3d446.mp3?hdnea=exp=1787253044~acl=/api/1/1/1/3/1/0/131eba7b46f787994399a306a5d3d446.mp3*~data=user_id=0,application_id=42~hmac=b824f0a1dba8b8735991452115289ee135521c37d4f6ca7de24ea7afd0536d62",
+   "deezerUrl": "https://www.deezer.com/track/2832120202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c1e07ac5066c446d50ddd3667f2708e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Sacramento",
+   "artist": "Lo Fi Hip Hop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/d/0/c4deefc18c6ec65d2817ae8bd669e355.mp3?hdnea=exp=1787253044~acl=/api/1/1/c/4/d/0/c4deefc18c6ec65d2817ae8bd669e355.mp3*~data=user_id=0,application_id=42~hmac=3c0fadb30d23f9f9200d9abf4afb576b649a3cbcfea705ac7017e61b2e9fd25e",
+   "deezerUrl": "https://www.deezer.com/track/2575947112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b00ea572b605f32b0513e34f43992f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Cherry Waves",
+   "artist": "Deftones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b15132dc5e2abd282fc74080438e7f44.mp3?hdnea=exp=1787253045~acl=/api/1/1/b/1/5/0/b15132dc5e2abd282fc74080438e7f44.mp3*~data=user_id=0,application_id=42~hmac=c3c300bfe2aa43cd2b1267876c01388e332e8ede1357ba65fc3afcd54fb8976f",
+   "deezerUrl": "https://www.deezer.com/track/772771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c595091ccb92537145ba46d94f8079e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Be Quiet and Drive (Far Away)",
+   "artist": "Deftones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/1/0/4f1d529565ee857969de07ec3b3c94f7.mp3?hdnea=exp=1787253045~acl=/api/1/1/4/f/1/0/4f1d529565ee857969de07ec3b3c94f7.mp3*~data=user_id=0,application_id=42~hmac=57f7cb75d9cbe1e54185bf51bf4d40b6a5fa82f38d8aa41dcb8aede2897eacba",
+   "deezerUrl": "https://www.deezer.com/track/778493",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0edd62e4e62455aef58a3e60474e2bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Freak On a Leash",
+   "artist": "Korn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/5/0/b25f9b7820bbf473f89520aefbe4d56c.mp3?hdnea=exp=1787253046~acl=/api/1/1/b/2/5/0/b25f9b7820bbf473f89520aefbe4d56c.mp3*~data=user_id=0,application_id=42~hmac=186abd225589a1c400fe1dc30458aa7b8ef16174a4fef95853b6e8fbf9821fe0",
+   "deezerUrl": "https://www.deezer.com/track/134523750",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35111a59f5d5ef0bf5a7ba2f3a203b25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "In On It",
+   "artist": "Superheaven",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/c/0/61ced0af7b20659107d7a91a1e1a3bc5.mp3?hdnea=exp=1787253045~acl=/api/1/1/6/1/c/0/61ced0af7b20659107d7a91a1e1a3bc5.mp3*~data=user_id=0,application_id=42~hmac=ecc549797d9829b7f9199d2f36d765a767a2a00d8aa25c76dbe697d830a9db5b",
+   "deezerUrl": "https://www.deezer.com/track/833187972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0ebb9e7859de4b99f5fb4bbad1bd500/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "Comfortable Liar",
+   "artist": "Chevelle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/c/0/5ec5753018a0a84d073f3e8b62ab97bf.mp3?hdnea=exp=1787253045~acl=/api/1/1/5/e/c/0/5ec5753018a0a84d073f3e8b62ab97bf.mp3*~data=user_id=0,application_id=42~hmac=961ff767444eef87feff65b4449e7e6e484062d235bd14315bad5860b772ade5",
+   "deezerUrl": "https://www.deezer.com/track/541864",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/daa52bc8630b3516ae54646e258ab3b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "Coming Undone",
+   "artist": "Korn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/f/0/d1f3473da6a32fceeeaa4feec97771c2.mp3?hdnea=exp=1787253046~acl=/api/1/1/d/1/f/0/d1f3473da6a32fceeeaa4feec97771c2.mp3*~data=user_id=0,application_id=42~hmac=2477a7cc564b8dca594b575c8d9b546d55273a927cd5913fce0eddb5b32c81fc",
+   "deezerUrl": "https://www.deezer.com/track/1549660202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b66637d361addc24950292f91d1aae87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "Sheltered",
+   "artist": "Superheaven",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/e/0/55e3c67d9dc141ea7497c0c54829ce93.mp3?hdnea=exp=1787253045~acl=/api/1/1/5/5/e/0/55e3c67d9dc141ea7497c0c54829ce93.mp3*~data=user_id=0,application_id=42~hmac=33c0341d88bf297a915f48b7995777a5883eb0959fc1e234d2f89bd51796018a",
+   "deezerUrl": "https://www.deezer.com/track/833187892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0ebb9e7859de4b99f5fb4bbad1bd500/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "Closure",
+   "artist": "Chevelle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/8/0/8885a676df6cc5aa65a19697ef3f0568.mp3?hdnea=exp=1787253045~acl=/api/1/1/8/8/8/0/8885a676df6cc5aa65a19697ef3f0568.mp3*~data=user_id=0,application_id=42~hmac=3fc2edab02af8ebfedc511075fc3e43236276fa6a2c2868409c60cebfb3a843a",
+   "deezerUrl": "https://www.deezer.com/track/541866",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/daa52bc8630b3516ae54646e258ab3b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "related"
+  },
+  {
+   "title": "If You Believe",
+   "artist": "Blues Saraceno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/3/0/b53eacc8ff6001ae2b3250f02190137c.mp3?hdnea=exp=1787253046~acl=/api/1/1/b/5/3/0/b53eacc8ff6001ae2b3250f02190137c.mp3*~data=user_id=0,application_id=42~hmac=661a0292f9c2c854f3404bd3ccbc3f965bf4e040201d2c6248d811ff969bc8fd",
+   "deezerUrl": "https://www.deezer.com/track/2895270271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a9d2f8d4f010164fb954ee880d32ce2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacramentoindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "kansascity",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Do Dat There",
+   "artist": "Rondoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/d/0/3fddb067d01c17141e1cd23428019907.mp3?hdnea=exp=1787252951~acl=/api/1/1/3/f/d/0/3fddb067d01c17141e1cd23428019907.mp3*~data=user_id=0,application_id=42~hmac=97765234ce524b9ef7f0ef554d71f44aa5e171653ac4bdb0846c6a62d9aa19f1",
+   "deezerUrl": "https://www.deezer.com/track/766956362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71af4058cbfd4517eb3ec3880e7eccb9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gang Gang",
+   "artist": "Rondoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/2/0/9e21dce74cc4efbb8a50de8d7027893e.mp3?hdnea=exp=1787252951~acl=/api/1/1/9/e/2/0/9e21dce74cc4efbb8a50de8d7027893e.mp3*~data=user_id=0,application_id=42~hmac=9512ef7c9410caa3788b1ecb312a4e65ab12a27393c49f3e6b5aa2852b971a26",
+   "deezerUrl": "https://www.deezer.com/track/779198432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c03f49057dd38d9a91fc5be7501de0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Never Bought a Lexus",
+   "artist": "Meez Martin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/7/0/b374f95ce2f6883480e8ceda7bc165a4.mp3?hdnea=exp=1787252951~acl=/api/1/1/b/3/7/0/b374f95ce2f6883480e8ceda7bc165a4.mp3*~data=user_id=0,application_id=42~hmac=d02a85d1cd1e5c3c78449c587fc34975d2bde343b9df003d38d908ba4cbadd5b",
+   "deezerUrl": "https://www.deezer.com/track/864176682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9816c8988600dfefc2bb5ea7bef08fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sticcz on Deck",
+   "artist": "Flip Flip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/e/0/9ae6e502ec0107b49f0b61c12365d628.mp3?hdnea=exp=1787252951~acl=/api/1/1/9/a/e/0/9ae6e502ec0107b49f0b61c12365d628.mp3*~data=user_id=0,application_id=42~hmac=9ccad91e3c3c68b673b5ff9bf9d24b204cb7537f108c159f95feb6f692d32c9e",
+   "deezerUrl": "https://www.deezer.com/track/1443865182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5badac595feceffe17bbc5ea75344d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hip Hop America",
+   "artist": "Kansas City Smitty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/b/0/39bcd7c59d4198de30c80d9726a05a3b.mp3?hdnea=exp=1787252951~acl=/api/1/1/3/9/b/0/39bcd7c59d4198de30c80d9726a05a3b.mp3*~data=user_id=0,application_id=42~hmac=6db3935fb1c15b03c7cabc48b8a26a44802f1600d00e454dbbff354eb49bf3f3",
+   "deezerUrl": "https://www.deezer.com/track/9234413",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e06852449493dcdd50a9d13c672f7616/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Day (Live at Max's Kansas City, New York, NY, 10/9/76)",
+   "artist": "Talking Heads",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/3/0/8c3ff4b901ab0fc786ec6d7bbbbc6116.mp3?hdnea=exp=1787252951~acl=/api/1/1/8/c/3/0/8c3ff4b901ab0fc786ec6d7bbbbc6116.mp3*~data=user_id=0,application_id=42~hmac=fab91a9ef7d2124c6d6a1c21c45ba293cfdbb30345af9a71159b7482dcd79f4a",
+   "deezerUrl": "https://www.deezer.com/track/3856274101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abd0100b3e229b7c0b86cbddbfb78722/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Kansas City Blues",
+   "artist": "Songs To Your Eyes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/0/0/5906a8b7ac20b92161e3ea9b9192cc2c.mp3?hdnea=exp=1787252951~acl=/api/1/1/5/9/0/0/5906a8b7ac20b92161e3ea9b9192cc2c.mp3*~data=user_id=0,application_id=42~hmac=c518f529a314d80488234e5b563c76fb4de436a9f4be73be0564a268478b069c",
+   "deezerUrl": "https://www.deezer.com/track/798768712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72639106eebb325c67e0c0a4af0af5dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Jephte Loves Kansas, Elephants, and Salt Lake City",
+   "artist": "Nunn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/c/0/0cc3b9930e43188938a888984d632d85.mp3?hdnea=exp=1787252951~acl=/api/1/1/0/c/c/0/0cc3b9930e43188938a888984d632d85.mp3*~data=user_id=0,application_id=42~hmac=d50ca3dc22359594be3f0988f08757ae28ee5e6531e62c61082673bc58094f36",
+   "deezerUrl": "https://www.deezer.com/track/125540558",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c0c2dbeae2b94e1b07811dd02b3f03e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansascityhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Mano Zafe, Mano Índio",
+   "artist": "Mc Rose Dá Treta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/5/0/285b9d76d3e98c8fc0bf081581a17c3e.mp3?hdnea=exp=1787252952~acl=/api/1/1/2/8/5/0/285b9d76d3e98c8fc0bf081581a17c3e.mp3*~data=user_id=0,application_id=42~hmac=ddab8e6bd2bc62be3a9fa9da392cb2c23b7da9491a4d2b07eb39a93f16158759",
+   "deezerUrl": "https://www.deezer.com/track/2212075357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df7f18955a6be3965a00e7edff0ddb2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Big Will Introduction",
+   "artist": "Big Will KC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/6/0/b869eb938886b2f77363bdc5f6b4eb46.mp3?hdnea=exp=1787252952~acl=/api/1/1/b/8/6/0/b869eb938886b2f77363bdc5f6b4eb46.mp3*~data=user_id=0,application_id=42~hmac=e69a50f735f6881e0402b29abfdeb3126b8a5ae7b2fbbfe076e78ac5ea7f366f",
+   "deezerUrl": "https://www.deezer.com/track/774773382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3aec5fa6d0d61d29a7ae9b27dab52807/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Fila Indiana Sentou, Próxima Ih Fora",
+   "artist": "Mc Lan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/7/0/22791367b695c125aa4f82fb4eac6a27.mp3?hdnea=exp=1787252952~acl=/api/1/1/2/2/7/0/22791367b695c125aa4f82fb4eac6a27.mp3*~data=user_id=0,application_id=42~hmac=26d7d1b08633e52985938d4dab5109c0e7609718638948d7e93150cbcb4da24e",
+   "deezerUrl": "https://www.deezer.com/track/3452598691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee68bd9502a7387ed677cf8ab3d4c3a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Incendeia",
+   "artist": "MC Kevin o Chris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/d/0/27d9862c6e288eb4fd3ee60226048bcc.mp3?hdnea=exp=1787252952~acl=/api/1/1/2/7/d/0/27d9862c6e288eb4fd3ee60226048bcc.mp3*~data=user_id=0,application_id=42~hmac=baf4c51544475878b79985695cbcd53459b5fb3c7fe977413380aac90070a3d7",
+   "deezerUrl": "https://www.deezer.com/track/1791206007",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7472adde98cf75b726fb27fe1b5fcd52/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Trava Ninfeta",
+   "artist": "Mc Lekão",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/d/0/36df03985344a4777806642f6dd0f1a1.mp3?hdnea=exp=1787252952~acl=/api/1/1/3/6/d/0/36df03985344a4777806642f6dd0f1a1.mp3*~data=user_id=0,application_id=42~hmac=00180b9fb9a65a171aefb3c65f6345f087efa5a4ffa5857198c5b004b7ab5af4",
+   "deezerUrl": "https://www.deezer.com/track/3931335401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8367091d5523af5ea39b5605a7e8dae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Le cœur d'abord",
+   "artist": "MC Solaar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/c/0/a2cc91e2f0f01f8676a12fcf7ee94ca2.mp3?hdnea=exp=1787252952~acl=/api/1/1/a/2/c/0/a2cc91e2f0f01f8676a12fcf7ee94ca2.mp3*~data=user_id=0,application_id=42~hmac=60dfcb17e72a739fd8f12d74e7c8c3a1b619c5a5fac1f2a0e1255379c96f747b",
+   "deezerUrl": "https://www.deezer.com/track/3094004531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/70e1f9a63106998b72f1e3d945a879a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Ontem na Neurose",
+   "artist": "MC Rafa Original",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/6/0/fe68fe311d53aaa4fbcc94407bc7368f.mp3?hdnea=exp=1787252952~acl=/api/1/1/f/e/6/0/fe68fe311d53aaa4fbcc94407bc7368f.mp3*~data=user_id=0,application_id=42~hmac=8ed839be06dd28cb676b19939926916babfd5008f2d7c9aeec1a275568538be7",
+   "deezerUrl": "https://www.deezer.com/track/895496642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4ba4d5e07002723a580598a3942b9ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Kćeri jedina",
+   "artist": "Indira Berisa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/2/0/422980e3196260a4ddda07d102cd7833.mp3?hdnea=exp=1787252952~acl=/api/1/1/4/2/2/0/422980e3196260a4ddda07d102cd7833.mp3*~data=user_id=0,application_id=42~hmac=76460857c6120c9502baaea86c325cc45b246b65ce37136aac71885a70df72b8",
+   "deezerUrl": "https://www.deezer.com/track/3315067731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78150d6903243d0969ca1cee16c20565/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  },
+  {
+   "title": "Things Are Not Okay",
+   "artist": "Jon Thurlow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/5/0/cf51d790d1135b402b60fcd213ad0a4e.mp3?hdnea=exp=1787252952~acl=/api/1/1/c/f/5/0/cf51d790d1135b402b60fcd213ad0a4e.mp3*~data=user_id=0,application_id=42~hmac=d1186d746068dcc6e5c7213705170c31084892dbf03bb59933fc9864752f3952",
+   "deezerUrl": "https://www.deezer.com/track/74824488",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/276d22813080a93ea77236e19b5098e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepccm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Simple Conversation",
+   "artist": "Jon Thurlow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/a/0/e8a7a45919247425a534d9f792af60b6.mp3?hdnea=exp=1787252952~acl=/api/1/1/e/8/a/0/e8a7a45919247425a534d9f792af60b6.mp3*~data=user_id=0,application_id=42~hmac=7101390c2f3839419715a57563aa53e8d287d3ee0711e73d9a20272f716ba9e5",
+   "deezerUrl": "https://www.deezer.com/track/74824483",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/276d22813080a93ea77236e19b5098e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepccm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shout Your Name (Live)",
+   "artist": "Forerunner Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/4/0/c14765bd88760e62d45d3fc3a96ed85a.mp3?hdnea=exp=1787252952~acl=/api/1/1/c/1/4/0/c14765bd88760e62d45d3fc3a96ed85a.mp3*~data=user_id=0,application_id=42~hmac=d647c66be188eb3ecc112f1671b0afe545c8a84b7e6a254cf5e15f362ec853ec",
+   "deezerUrl": "https://www.deezer.com/track/835993972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2810db0d74b68f6aa1f87055e32b9593/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepccm",
+   "why": "exemplar"
+  },
+  {
+   "title": "India Sua Safada Vs Tambor Xrc",
+   "artist": "LC DAS CASINHAS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/1/0/761971d7212d886bd7f34d79a2e6520b.mp3?hdnea=exp=1787252952~acl=/api/1/1/7/6/1/0/761971d7212d886bd7f34d79a2e6520b.mp3*~data=user_id=0,application_id=42~hmac=c1f3d316e07d358ecb730337cdc326b455aa25dfd507cd6985fed7ec35a63049",
+   "deezerUrl": "https://www.deezer.com/track/3046439181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/174e753098e2c6a93fd127a6e84e823d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kcindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "citySlug": "colombo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sanda Renu Galana",
+   "artist": "Theekshana Anuradha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/0/0/fc09c5a22deb2b51fd8bcf17c76ec5b5.mp3?hdnea=exp=1787253104~acl=/api/1/1/f/c/0/0/fc09c5a22deb2b51fd8bcf17c76ec5b5.mp3*~data=user_id=0,application_id=42~hmac=3d192ebb8e50892d6f968a551cfdf4ac6e798da6e92e19472a7b68a3d10a30ee",
+   "deezerUrl": "https://www.deezer.com/track/1369210502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e392724f6fc13be7e9f260526471d08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Poco No Quisieras",
+   "artist": "Banda La Ejecutiva de Mazatlan Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/0/0/230ae242e1ddeaf2ad98129c3c33d880.mp3?hdnea=exp=1787253105~acl=/api/1/1/2/3/0/0/230ae242e1ddeaf2ad98129c3c33d880.mp3*~data=user_id=0,application_id=42~hmac=2eacb7442934d89021844cfc1fb23bef2fd7943ae9f2ae4a2d837868a3e8f969",
+   "deezerUrl": "https://www.deezer.com/track/956259902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/121fb3078e3962370d36d560fe25adaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri Cumbias",
+   "artist": "Perdidos De Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/d/0/94d50d67cf841f69521d2759e4e9a181.mp3?hdnea=exp=1787253105~acl=/api/1/1/9/4/d/0/94d50d67cf841f69521d2759e4e9a181.mp3*~data=user_id=0,application_id=42~hmac=a7bc1443fe254a63e9014d1d3782a654e9735d8b01e60f110e70a982405f504c",
+   "deezerUrl": "https://www.deezer.com/track/717743112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26339fa525b9cb360694910721b701ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurrí Kumbia Kings (En Vivo). Na Na Na (Dulce Niña)/ Chiquilla",
+   "artist": "Perdidos De Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/9/0/049279772140d7d9e12814e700ae6b1b.mp3?hdnea=exp=1787253105~acl=/api/1/1/0/4/9/0/049279772140d7d9e12814e700ae6b1b.mp3*~data=user_id=0,application_id=42~hmac=2563893c0a8982688732224385ab9c6649af05a647c02762af2f481c35dda5a5",
+   "deezerUrl": "https://www.deezer.com/track/2797275202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc59d68aa5c7f8cb524d40cf952e8031/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurrí Temerarios: Ven Porque Te Necesito / Como Te Recuerdo / Tu Infame Engaño",
+   "artist": "Banda La Ejecutiva de Mazatlan Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/a/0/a1aa0039e65c53ee43cceddff4c7f28e.mp3?hdnea=exp=1787253105~acl=/api/1/1/a/1/a/0/a1aa0039e65c53ee43cceddff4c7f28e.mp3*~data=user_id=0,application_id=42~hmac=58548d137e5b3ed9fa1e3079b0038ac0a2d73ca60760ba31ab5b193cdd561ed1",
+   "deezerUrl": "https://www.deezer.com/track/3640272322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8585c5b1557d5272b297dd4f513a3659/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Sä osaat sillälailla peppua vemputtaa",
+   "artist": "Eveliina Kurki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/6/0/08662da4174e8fac627a93e57fecbe98.mp3?hdnea=exp=1787253105~acl=/api/1/1/0/8/6/0/08662da4174e8fac627a93e57fecbe98.mp3*~data=user_id=0,application_id=42~hmac=e262cb4027fa9baece485c9ea6f0a73f10edf87215152abc691090e76da6128a",
+   "deezerUrl": "https://www.deezer.com/track/106032034",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34bee84f5e7552a5778fd21ed67ef3dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Carta a Papá",
+   "artist": "Los Quartz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/7/0/797d4a86741e063a8fb36dbd7fbab49d.mp3?hdnea=exp=1787253105~acl=/api/1/1/7/9/7/0/797d4a86741e063a8fb36dbd7fbab49d.mp3*~data=user_id=0,application_id=42~hmac=d270b1d886b3236391be05d9ba1d341658e2d913a335266cb8de211130bec386",
+   "deezerUrl": "https://www.deezer.com/track/4032287801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8afe0b4907b46e8ef0519ed5a4b6286/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri Rancheras - Con Cartitas y Palabras - Tu Nuevo Cariñito",
+   "artist": "Banda Los Plebes De Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/4/0/6d40504f10aaac7972819b19bc1f7c7a.mp3?hdnea=exp=1787253105~acl=/api/1/1/6/d/4/0/6d40504f10aaac7972819b19bc1f7c7a.mp3*~data=user_id=0,application_id=42~hmac=d97ae7a41aa4e24e922eb45f051086a0f1e217436496a62150794542621700fe",
+   "deezerUrl": "https://www.deezer.com/track/1162927012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/186b11552b6205e10592af8fc5e19ca8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Un Rey Pobre",
+   "artist": "Los Ayudantes de Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/2/0/192f7f0c23f4ae1f718188dd2ca771f9.mp3?hdnea=exp=1787253105~acl=/api/1/1/1/9/2/0/192f7f0c23f4ae1f718188dd2ca771f9.mp3*~data=user_id=0,application_id=42~hmac=670395c95a6f58588fe0e85373c80ea5a18819383508e0dc6899ddd71965b499",
+   "deezerUrl": "https://www.deezer.com/track/438902462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f984c4fd9675b9e9c090ab539d066f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Senzala",
+   "artist": "Giovani Papini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/f/0/f2ffccab7395afc7b71ad5e732c7fc82.mp3?hdnea=exp=1787253105~acl=/api/1/1/f/2/f/0/f2ffccab7395afc7b71ad5e732c7fc82.mp3*~data=user_id=0,application_id=42~hmac=fcd3ccc1c569e3f31b704a8925fd2ab0576f4468a058cf8b5e2f6dff6edcdc1d",
+   "deezerUrl": "https://www.deezer.com/track/699069712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a167f515f22052631015f54324556fbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri De Cumbias (En Vivo)",
+   "artist": "Los Caimanes De Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/b/0/48bc3725ada78a9b4f9d2257996dea1e.mp3?hdnea=exp=1787253105~acl=/api/1/1/4/8/b/0/48bc3725ada78a9b4f9d2257996dea1e.mp3*~data=user_id=0,application_id=42~hmac=e3ed9fab58a8616b9fd67a9cb6445c4193629939815b06d7067248ca5089d4bd",
+   "deezerUrl": "https://www.deezer.com/track/3963882391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea4796b21efa2a37b9038164ef1b37e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri de Huapangos",
+   "artist": "Los Buitres De Culiacan Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/7/0/b77eb42418d76a00b4c13a3f97c39b95.mp3?hdnea=exp=1787253105~acl=/api/1/1/b/7/7/0/b77eb42418d76a00b4c13a3f97c39b95.mp3*~data=user_id=0,application_id=42~hmac=8a006c69aa0b4af47479af00982b3cd76e8b08aadc0078c1ce68ebb569627854",
+   "deezerUrl": "https://www.deezer.com/track/576327812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a50b851729c7ca0b6adcec67479b812/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "Prenda del Alma",
+   "artist": "Los Buitres De Culiacan Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/2/0/112d502907166ae164f55e7dcc8d6eb0.mp3?hdnea=exp=1787253105~acl=/api/1/1/1/1/2/0/112d502907166ae164f55e7dcc8d6eb0.mp3*~data=user_id=0,application_id=42~hmac=4d79f9540fed54db414fae499ab36459ca88a1004972a1d5d2363bb8c9b9b70d",
+   "deezerUrl": "https://www.deezer.com/track/2360665025",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfb16661dbc0a880a8ded22b0df38e11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  },
+  {
+   "title": "El Amor De Un Pobre",
+   "artist": "Banda La Indicada La Mejor De Mazatlán Sinaloa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/e/0/ebecec7a0109fdbd40f0d2e30cd255ac.mp3?hdnea=exp=1787253105~acl=/api/1/1/e/b/e/0/ebecec7a0109fdbd40f0d2e30cd255ac.mp3*~data=user_id=0,application_id=42~hmac=f272544376cc8e96061ae2eaaf106f4ccb2981c0d99c70c3c8530e0db5333863",
+   "deezerUrl": "https://www.deezer.com/track/3720725362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3ef747a6b57680e6a97014b24ff2cd1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sinhalapop",
+   "why": "search"
+  }
+ ]
+}

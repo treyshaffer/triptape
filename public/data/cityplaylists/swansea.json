@@ -1,0 +1,186 @@
+{
+ "citySlug": "swansea",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Gotta Do More Gotta Be More",
+   "artist": "Trampolene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/a/0/d0a7290b3be55cf75c9a26c39a485291.mp3?hdnea=exp=1787253081~acl=/api/1/1/d/0/a/0/d0a7290b3be55cf75c9a26c39a485291.mp3*~data=user_id=0,application_id=42~hmac=7bb4e2b01101cc03e7ec910dc297830356804ed188193e0cd0df16b494d365ca",
+   "deezerUrl": "https://www.deezer.com/track/3627462132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/caa419af1ab22e91cbc2caaedd264b65/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Thinking Again",
+   "artist": "Trampolene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/e/0/4beb4b0c30434f5dbfcb5b90e34ff4cf.mp3?hdnea=exp=1787253081~acl=/api/1/1/4/b/e/0/4beb4b0c30434f5dbfcb5b90e34ff4cf.mp3*~data=user_id=0,application_id=42~hmac=2311faeafd74b561f0dcafd91dc7df5cc882ec7f80e02a6ccb1e38dab8762c85",
+   "deezerUrl": "https://www.deezer.com/track/3602043072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b64e52db78cb385363f25ccb78414040/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "CORPORATE INDIE BAND.",
+   "artist": "Swansea Sound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/a/0/e7aee1e9b9da15f1d223739207f4c5c9.mp3?hdnea=exp=1787253082~acl=/api/1/1/e/7/a/0/e7aee1e9b9da15f1d223739207f4c5c9.mp3*~data=user_id=0,application_id=42~hmac=cdbd6f3ab48f6fa25b795a7ffc2b5bf8c7dbe7a912758fe138434a47b68439be",
+   "deezerUrl": "https://www.deezer.com/track/1488543662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b70fd6da8c027cd87a54882926440713/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "search"
+  },
+  {
+   "title": "Way To India",
+   "artist": "Sandra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/f/0/16f37cd831df32a1815c4cd1aa4b5f7d.mp3?hdnea=exp=1787253082~acl=/api/1/1/1/6/f/0/16f37cd831df32a1815c4cd1aa4b5f7d.mp3*~data=user_id=0,application_id=42~hmac=ed3267c3d12a039fddaa4fd67d7a9c36f2c877c70e963010b0e6affc2e8dc9bc",
+   "deezerUrl": "https://www.deezer.com/track/3169587",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/758dfd4e7a1786032778d450c392fe57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "search"
+  },
+  {
+   "title": "Sweet Love",
+   "artist": "Indigo Kxd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79c3834fe1aa0c9eecb7401ea296b4f.mp3?hdnea=exp=1787253082~acl=/api/1/1/b/7/9/0/b79c3834fe1aa0c9eecb7401ea296b4f.mp3*~data=user_id=0,application_id=42~hmac=8561f22276c8059eb98f8a9ce7b772841cca651484840d94f9ad015701219527",
+   "deezerUrl": "https://www.deezer.com/track/1896250557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d2004b49dd596a3c1f42e5141231b70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "search"
+  },
+  {
+   "title": "Your Way To India",
+   "artist": "Sandra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/2/0/88284ff5d7f88c96fd249722df5e3b45.mp3?hdnea=exp=1787253082~acl=/api/1/1/8/8/2/0/88284ff5d7f88c96fd249722df5e3b45.mp3*~data=user_id=0,application_id=42~hmac=6b41f3a0003f90b075c83ff537b9526b5eff564d25c5efb4a81021728c39f204",
+   "deezerUrl": "https://www.deezer.com/track/3283076",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57435719f6da67def50324526751cabd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "search"
+  },
+  {
+   "title": "Lost Art of Murder",
+   "artist": "Babyshambles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/4/0/e54f8950634a37369a178246f1fbab56.mp3?hdnea=exp=1787252513~acl=/api/1/1/e/5/4/0/e54f8950634a37369a178246f1fbab56.mp3*~data=user_id=0,application_id=42~hmac=bfcaac49219539014d4db4a167a35b95ba09b146403cdb3cdf3101b47efee5e1",
+   "deezerUrl": "https://www.deezer.com/track/3152326",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/431cb8c4e565155b4345281c27983b1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Side of the Road",
+   "artist": "Babyshambles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/c/0/fdc7bc349c6feaf129a40c83a1463286.mp3?hdnea=exp=1787252513~acl=/api/1/1/f/d/c/0/fdc7bc349c6feaf129a40c83a1463286.mp3*~data=user_id=0,application_id=42~hmac=b609aaf3f120e03f01d678bae789e9e1f4e7b8c5ba848ec9bf95d2747f921e53",
+   "deezerUrl": "https://www.deezer.com/track/3152319",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/431cb8c4e565155b4345281c27983b1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Can't Stand Me Now",
+   "artist": "The Libertines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/8/0/fa8596a35dd51844261905ae2121179e.mp3?hdnea=exp=1787253082~acl=/api/1/1/f/a/8/0/fa8596a35dd51844261905ae2121179e.mp3*~data=user_id=0,application_id=42~hmac=7654c6bfd3e1861bee905c30550142bd4afad2fc54a1b3510c627216c1e9b116",
+   "deezerUrl": "https://www.deezer.com/track/946297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ed7851d76cf42d7cdbc2b2d23acf162/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Bohemian Like You",
+   "artist": "The Dandy Warhols",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/9/0/3c95716d1cc1f139e8aad6211114a4a6.mp3?hdnea=exp=1787253082~acl=/api/1/1/3/c/9/0/3c95716d1cc1f139e8aad6211114a4a6.mp3*~data=user_id=0,application_id=42~hmac=9a3dd9e71b5839d77b294118d174ee85821539e9a96220afe347c798c9ec99e1",
+   "deezerUrl": "https://www.deezer.com/track/2126030457",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2f1f2caf987151c528b96bd5e7359d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Music When The Lights Go Out",
+   "artist": "The Libertines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/3/0/7432cdf88e8980b2d89f6ca48ee50442.mp3?hdnea=exp=1787253082~acl=/api/1/1/7/4/3/0/7432cdf88e8980b2d89f6ca48ee50442.mp3*~data=user_id=0,application_id=42~hmac=d100850f9a4b8e0a891b2ec827d66f911a3a93ba2af91311214d9f9bfdd51b32",
+   "deezerUrl": "https://www.deezer.com/track/946306",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ed7851d76cf42d7cdbc2b2d23acf162/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Not If You Were The Last Junkie On Earth",
+   "artist": "The Dandy Warhols",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/b/0/54b080974ed7bcf771bba7c7fa3083a0.mp3?hdnea=exp=1787253082~acl=/api/1/1/5/4/b/0/54b080974ed7bcf771bba7c7fa3083a0.mp3*~data=user_id=0,application_id=42~hmac=06e70da89104e1400b9fc91c8da033e908bd898115f5b1834f9f594ef7071b2d",
+   "deezerUrl": "https://www.deezer.com/track/2126030237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89c88f47362cbc3c4e58f71e7d54f7d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "related"
+  },
+  {
+   "title": "Vou Festejar",
+   "artist": "Sambabook",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/4/0/0b4c0091a82eb82e1fb43e774393a176.mp3?hdnea=exp=1787253082~acl=/api/1/1/0/b/4/0/0b4c0091a82eb82e1fb43e774393a176.mp3*~data=user_id=0,application_id=42~hmac=7b31ca6b8687ffb32523414fbb8a2c874efce798532e75771bd62f2e1fa562a3",
+   "deezerUrl": "https://www.deezer.com/track/128702397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/690b48b1af262b50d1f88c810a494920/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swanseaindie",
+   "why": "search"
+  },
+  {
+   "title": "Ceridwen",
+   "artist": "Yr Ods",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/6/0/046b27339c7fb90d2021be5fb05fe1e5.mp3?hdnea=exp=1787252973~acl=/api/1/1/0/4/6/0/046b27339c7fb90d2021be5fb05fe1e5.mp3*~data=user_id=0,application_id=42~hmac=2a02460d3f39abe41ff9660b95dd53eba9d13d067b67080e58ac9b9ed1256efe",
+   "deezerUrl": "https://www.deezer.com/track/759270622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68cb8e36f878d3fd6ec3683fbb4bc111/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fel Hyn am Byth",
+   "artist": "Yr Ods",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/e/0/8aefaedd10ce5b054e3960acce555610.mp3?hdnea=exp=1787252973~acl=/api/1/1/8/a/e/0/8aefaedd10ce5b054e3960acce555610.mp3*~data=user_id=0,application_id=42~hmac=90879d1337534d72d09d6b164fe99f928f2e7bebfa7ab119ca00e044e28fa8bd",
+   "deezerUrl": "https://www.deezer.com/track/9891531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e2a59d2ba9a588ae14ebf36157dbe79/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rocky Mountain Way",
+   "artist": "Joe Walsh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/3/0/2f38615e7dbf522c9de507c0c8480dbb.mp3?hdnea=exp=1787252974~acl=/api/1/1/2/f/3/0/2f38615e7dbf522c9de507c0c8480dbb.mp3*~data=user_id=0,application_id=42~hmac=a604bf1a789922b454dfb8a10ad71a4cdb25efb993c12ff924543df1329219a0",
+   "deezerUrl": "https://www.deezer.com/track/788636362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/70d07f359706d567440c4e6bb3cd277f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  },
+  {
+   "title": "TEAM ROCKET (feat. Akes)",
+   "artist": "Dr. Wesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/4/0/8f40a67e19851b791b534ebaa45ea32c.mp3?hdnea=exp=1787252974~acl=/api/1/1/8/f/4/0/8f40a67e19851b791b534ebaa45ea32c.mp3*~data=user_id=0,application_id=42~hmac=79a9daf7a66ba59771f4b3c738b3b03cd4c488a620047650c5097538fe4715a0",
+   "deezerUrl": "https://www.deezer.com/track/909999232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/628009feb57a0499002746eaa826cd67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock of Ages",
+   "artist": "Gillian Welch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/5/0/6f56d6292fb9e2e8c698b19f255d932f.mp3?hdnea=exp=1787252974~acl=/api/1/1/6/f/5/0/6f56d6292fb9e2e8c698b19f255d932f.mp3*~data=user_id=0,application_id=42~hmac=f9742f884ea0dbae8c09b5c7a9aa6d59cccf42d71411acba7a0d9ffaed12c765",
+   "deezerUrl": "https://www.deezer.com/track/485644202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89edba3be06998fb2d96dcf9cf0dc84d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  },
+  {
+   "title": "I Want to Sing That Rock and Roll",
+   "artist": "Gillian Welch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/e/0/42eaabfd5d2c0a33d445f47db678c913.mp3?hdnea=exp=1787252974~acl=/api/1/1/4/2/e/0/42eaabfd5d2c0a33d445f47db678c913.mp3*~data=user_id=0,application_id=42~hmac=7e8d0a9963ea546f3d5ce926c180f20aabacfba51a015bc964b1ca4d11e522ba",
+   "deezerUrl": "https://www.deezer.com/track/485920742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc7934569cb9df80d9e6e70a1dd88b55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  },
+  {
+   "title": "Rocket Man",
+   "artist": "Steve Welsh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/d/0/65dea29a2b1a424578f13abd95096c12.mp3?hdnea=exp=1787252974~acl=/api/1/1/6/5/d/0/65dea29a2b1a424578f13abd95096c12.mp3*~data=user_id=0,application_id=42~hmac=f8ad481c2b30d61823d19644ca4fa9675d64b5a8e655c0035c86a98b1803054e",
+   "deezerUrl": "https://www.deezer.com/track/3198903541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/398be41cb358fce927ef4184eaa1003e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  }
+ ]
+}

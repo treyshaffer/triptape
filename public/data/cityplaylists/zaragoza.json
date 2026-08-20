@@ -1,0 +1,69 @@
+{
+ "citySlug": "zaragoza",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Tocata de Gaita",
+   "artist": "Alberto Gambino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/8/0/7b86cd28ca500537b4a9298e02136f61.mp3?hdnea=exp=1787253167~acl=/api/1/1/7/b/8/0/7b86cd28ca500537b4a9298e02136f61.mp3*~data=user_id=0,application_id=42~hmac=7d7e82f98c067c1b833ae46e9a3fb19c67cb8f150aab0ef0db93bdff41a380eb",
+   "deezerUrl": "https://www.deezer.com/track/6369081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25611d82f5f2e05dbfd8e525aa1e5617/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Jota Aragonesa",
+   "artist": "Musica Galega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/3/0/b5353d1ecfd1ea9654aaff7a35aed889.mp3?hdnea=exp=1787253167~acl=/api/1/1/b/5/3/0/b5353d1ecfd1ea9654aaff7a35aed889.mp3*~data=user_id=0,application_id=42~hmac=01115b11c5dd6382935bfac7ba02f91f565f05a0ef9b5070b4e527f85ffb26f9",
+   "deezerUrl": "https://www.deezer.com/track/3764205082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/547048b1ce6a5e73904da9cc49cfcada/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Aragonesa",
+   "artist": "Banda de Música de Getafe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/a/0/d0a1d748b04d31210145d3d91229c5d6.mp3?hdnea=exp=1787253167~acl=/api/1/1/d/0/a/0/d0a1d748b04d31210145d3d91229c5d6.mp3*~data=user_id=0,application_id=42~hmac=153113f12b9e30515566d4edc7bf3696dd776616fb18d7ee9ab709a67690becc",
+   "deezerUrl": "https://www.deezer.com/track/379718791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2962ea8d8b960e2a5016a2df656b5e0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Es Maria y El Arrastrat",
+   "artist": "Alberto Gambino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/6/0/93659e7cf926dad6bf98b38dcf5473f8.mp3?hdnea=exp=1787253167~acl=/api/1/1/9/3/6/0/93659e7cf926dad6bf98b38dcf5473f8.mp3*~data=user_id=0,application_id=42~hmac=132dc5cb4cc853dd8d69f42bc45050790e4877f7e33cbe174af1e5aa91978ffb",
+   "deezerUrl": "https://www.deezer.com/track/6369084",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25611d82f5f2e05dbfd8e525aa1e5617/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Apariciones, Valses Romanticos: Sensitive",
+   "artist": "Douglas Riva",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/a/0/45add09eb73a963346f2d858bc2a06c2.mp3?hdnea=exp=1787253167~acl=/api/1/1/4/5/a/0/45add09eb73a963346f2d858bc2a06c2.mp3*~data=user_id=0,application_id=42~hmac=4543fb79faabe2e88e3ac16fa9a8f81f378e3467f8a2822e902d7ee4746837ed",
+   "deezerUrl": "https://www.deezer.com/track/2804936972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb460b58acd6665ff7631ed6a6e96b77/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Xota Aragonesa",
+   "artist": "Musica Galega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/7/0/607e21feb7d12a05f1d57d62400d582b.mp3?hdnea=exp=1787253167~acl=/api/1/1/6/0/7/0/607e21feb7d12a05f1d57d62400d582b.mp3*~data=user_id=0,application_id=42~hmac=98477daea5d5b43dd9354bb65b440aa11cb664b431a8059f76ba2155eafe0764",
+   "deezerUrl": "https://www.deezer.com/track/3764138312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/acbac6d77e8c485a7233c5806bc552f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  },
+  {
+   "title": "Habanera del Tio Tieso",
+   "artist": "Habanera del Tio Tieso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/d/0/34d55b44b6772d28e3115a2710d1c49a.mp3?hdnea=exp=1787253167~acl=/api/1/1/3/4/d/0/34d55b44b6772d28e3115a2710d1c49a.mp3*~data=user_id=0,application_id=42~hmac=0b11172dd4a784dc1e50d745de4629f69b042fd393519c325fbbe18303fcb35d",
+   "deezerUrl": "https://www.deezer.com/track/6369080",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25611d82f5f2e05dbfd8e525aa1e5617/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicaaragonesa",
+   "why": "search"
+  }
+ ]
+}

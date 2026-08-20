@@ -1,0 +1,186 @@
+{
+ "citySlug": "oklahomacity",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Let Me Down - Don’t",
+   "artist": "Husbands",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/7/0/647bae1c2cda4e9cd17898d3aa591926.mp3?hdnea=exp=1787253073~acl=/api/1/1/6/4/7/0/647bae1c2cda4e9cd17898d3aa591926.mp3*~data=user_id=0,application_id=42~hmac=e00ba13783381459d7fef86df263e1100f3434096b5f64ea3c3b1183aae36f21",
+   "deezerUrl": "https://www.deezer.com/track/1692707997",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6665963e191e24378bc1b593e33ebf98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Overseas",
+   "artist": "Husbands",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/1/0/ce191cb4ae0d6fb3c6dcee0da31e7f7e.mp3?hdnea=exp=1787253073~acl=/api/1/1/c/e/1/0/ce191cb4ae0d6fb3c6dcee0da31e7f7e.mp3*~data=user_id=0,application_id=42~hmac=15a94357da63fe3a01f3004052fda8df39de3fc1ee97e88627561002911f0af1",
+   "deezerUrl": "https://www.deezer.com/track/1692706837",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cec83306f0c04512560bed6e33b97f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nopalitos",
+   "artist": "Kid Francescoli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/7/0/5b76cafd84049e1f2d746a0cfbe7d0a1.mp3?hdnea=exp=1787253073~acl=/api/1/1/5/b/7/0/5b76cafd84049e1f2d746a0cfbe7d0a1.mp3*~data=user_id=0,application_id=42~hmac=d0c71a042161ccef5ef8801b83199706f6694ab47631b8f8329322ac726768da",
+   "deezerUrl": "https://www.deezer.com/track/3526270631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fdd239cfb99d9908fad6e59db45dd2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Without Reasons",
+   "artist": "Pegase",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/b/0/85b06dec1f716cb9b93a0d86bc7fbc18.mp3?hdnea=exp=1787253073~acl=/api/1/1/8/5/b/0/85b06dec1f716cb9b93a0d86bc7fbc18.mp3*~data=user_id=0,application_id=42~hmac=2642675736414ea4c4c755b4f8715835714235e37e5bdf64723a43f8eae159a9",
+   "deezerUrl": "https://www.deezer.com/track/21049741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/639ae3b943b6df0d6e931b4faf3ebb5b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Moon (And It Went Like)",
+   "artist": "Kid Francescoli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/0/0/2c0a8dad29a6be2a997dae21fe29664f.mp3?hdnea=exp=1787253073~acl=/api/1/1/2/c/0/0/2c0a8dad29a6be2a997dae21fe29664f.mp3*~data=user_id=0,application_id=42~hmac=663ee17d09c0101110e0bfd548385e1a54eaa44686773f00f5f299cf47cf0139",
+   "deezerUrl": "https://www.deezer.com/track/2028099557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fc54bf6be60e8a819ddb47ae703e923/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "You & I",
+   "artist": "Saint Michel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/3/0/8038acd31b21c6e174cd6167d2a143a1.mp3?hdnea=exp=1787253073~acl=/api/1/1/8/0/3/0/8038acd31b21c6e174cd6167d2a143a1.mp3*~data=user_id=0,application_id=42~hmac=3f811c28b8567d28b7e11803ffd7bec14f0a0fe944f48490e1a6adb158ad087c",
+   "deezerUrl": "https://www.deezer.com/track/648001292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fb062d69a4b0911fc04de4991c91231/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Bob",
+   "artist": "Saint Michel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/3/0/f034c5c15381cabcdd347e108cf98371.mp3?hdnea=exp=1787253073~acl=/api/1/1/f/0/3/0/f034c5c15381cabcdd347e108cf98371.mp3*~data=user_id=0,application_id=42~hmac=315f27b37bdb7856a338f68fc4e4fcc30e627e8871b9052c22b06371be004162",
+   "deezerUrl": "https://www.deezer.com/track/648003522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fd75c4b05966c2e462e8d4cccfcc5a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Les sablons",
+   "artist": "Raphae",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/8/0/588fff4d10d86e12b6273af86f245064.mp3?hdnea=exp=1787253073~acl=/api/1/1/5/8/8/0/588fff4d10d86e12b6273af86f245064.mp3*~data=user_id=0,application_id=42~hmac=8852337c87d7cac704e4e069f5ae5cade9f96b5840465dd3540e42d9b3cd01ca",
+   "deezerUrl": "https://www.deezer.com/track/3381635311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e6f454e8988de3db6e1da171dc6549d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Well Bell",
+   "artist": "Pegase",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/8/0/d084730540ca4b17c3cdebdd45cdf8bd.mp3?hdnea=exp=1787253073~acl=/api/1/1/d/0/8/0/d084730540ca4b17c3cdebdd45cdf8bd.mp3*~data=user_id=0,application_id=42~hmac=da60fdf1d84ac15eea955f0fe050200ee4405fa38e510616dbb51fbbe45405a0",
+   "deezerUrl": "https://www.deezer.com/track/1366520592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29c3f6f7324dc9d9c1eea03e695b1539/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Magic Bike",
+   "artist": "Raphae",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/f/0/03f0c6ac91c2b23c98d9d04b257fb87b.mp3?hdnea=exp=1787253073~acl=/api/1/1/0/3/f/0/03f0c6ac91c2b23c98d9d04b257fb87b.mp3*~data=user_id=0,application_id=42~hmac=64170996d1384bfb2afdba8cd6474310b29d5c69580ff561a9cccdfe1274e486",
+   "deezerUrl": "https://www.deezer.com/track/3331718551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d3392895f39e70051dc17d991e58ca1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "related"
+  },
+  {
+   "title": "Sve oko mene je grijeh",
+   "artist": "Colonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/c/0/9acbc06b9ccfbb8b211baaf0de6ee02a.mp3?hdnea=exp=1787253074~acl=/api/1/1/9/a/c/0/9acbc06b9ccfbb8b211baaf0de6ee02a.mp3*~data=user_id=0,application_id=42~hmac=aca7dc80ee8e286b1b820a1dba23a7d109ac8ec78462853280797a06e356715b",
+   "deezerUrl": "https://www.deezer.com/track/3817189542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48b6cba3d85ca12a4a93f71565ed7579/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "search"
+  },
+  {
+   "title": "Sem Pecado E Sem Juízo",
+   "artist": "Baby Do Brasil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/f/0/fcf08b75f5c4a10c5a7be7ba2056b10a.mp3?hdnea=exp=1787253074~acl=/api/1/1/f/c/f/0/fcf08b75f5c4a10c5a7be7ba2056b10a.mp3*~data=user_id=0,application_id=42~hmac=9cc77560aa34aa2ae871e934081a3cb4b0f85a69596f0e85f1cbfe44b2791160",
+   "deezerUrl": "https://www.deezer.com/track/14833898",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/878f9a852c54bf2187a132d5c015bfdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okcindie",
+   "why": "search"
+  },
+  {
+   "title": "Land of the Red Man",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3?hdnea=exp=1787253074~acl=/api/1/1/0/9/5/0/0956170412a4062d71a07a255f9f4964.mp3*~data=user_id=0,application_id=42~hmac=78e4dbb718b8c1c85d4d4e72e1d9d51664be9f103d70c1055ac2c9a77cea3daf",
+   "deezerUrl": "https://www.deezer.com/track/74606337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/686d16cd55e6308805dccb2857e796bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Your Water",
+   "artist": "Parker Millsap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/6/0/0c60c94f2234dea7f3b30a16c80ed079.mp3?hdnea=exp=1787253074~acl=/api/1/1/0/c/6/0/0c60c94f2234dea7f3b30a16c80ed079.mp3*~data=user_id=0,application_id=42~hmac=310bbd2c23c59cbfd54d90d8fafd7b7e3b3ab6c0d88bc9966992835455327bfc",
+   "deezerUrl": "https://www.deezer.com/track/3834223691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2ae568194a12f2e435fd254a0b63b4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Paixon Okultu",
+   "artist": "Djy Indiferente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3?hdnea=exp=1787253075~acl=/api/1/1/a/3/2/0/a32a65ab2a58f2bbfde993f2b54f74b9.mp3*~data=user_id=0,application_id=42~hmac=af65f8981fc77986b8ad230ee64408a06bf4e32017d9cecb5e719afc7487a778",
+   "deezerUrl": "https://www.deezer.com/track/1388069222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13da0a40bd5db181f17a64f7ca11221d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Cowboy und Indianer",
+   "artist": "Oktoberfest Musik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/6/f/0/06f77f237feb938f1d058aea8ec3b5d1.mp3*~data=user_id=0,application_id=42~hmac=26d818282f64ddd13d0f7ea46785c47a992109529cbe44ccaf1c4d5ec1aa88c5",
+   "deezerUrl": "https://www.deezer.com/track/493602902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5940acb86ecd3e65f4b0ed684bb250e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Cross (Indies)",
+   "artist": "eChevz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3?hdnea=exp=1787253075~acl=/api/1/1/7/f/8/0/7f800eca0d45e558cb58af1ef52cfabc.mp3*~data=user_id=0,application_id=42~hmac=0ba7ff4efb0452f4595b1fcf05c909758cfee1eaa664f48540ce344c4714b7a6",
+   "deezerUrl": "https://www.deezer.com/track/3944283761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a77353dfee6287adeeeec2db9a7ee50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigest Dinner Music",
+   "artist": "Økapi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3?hdnea=exp=1787253075~acl=/api/1/1/0/1/5/0/015f2d8d9144ede0f5e4d44b17731446.mp3*~data=user_id=0,application_id=42~hmac=da039484b6603d7ce2c3a1a59721be4c1ef7bf30e9d00ca19bb843e4a9de1921",
+   "deezerUrl": "https://www.deezer.com/track/2589177292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/360cd7b54de3978025d9e3c0d1a868fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "summer on the inside",
+   "artist": "Warner Case",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/b/0/50b60ed2756f65363c0d10709925ef64.mp3?hdnea=exp=1787253075~acl=/api/1/1/5/0/b/0/50b60ed2756f65363c0d10709925ef64.mp3*~data=user_id=0,application_id=42~hmac=b5048237a99792962f12ccff0ab7d96c38c0aee83bcd8b5c1b26edf1357c85c3",
+   "deezerUrl": "https://www.deezer.com/track/2327942135",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20c08166e87731c33af7de93685452af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "SAIK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3?hdnea=exp=1787253075~acl=/api/1/1/e/e/c/0/eecd6b2cbaa594009760ae469aff37a9.mp3*~data=user_id=0,application_id=42~hmac=7a21e56e44549387557387eccd191ab69daf43f97064a7eb40ff597ce2631ae2",
+   "deezerUrl": "https://www.deezer.com/track/2338143985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1011a9fadd06e60a07046db6f86b789/250x250-000000-80-0-0.jpg",
+   "genreSlug": "okindie",
+   "why": "search"
+  }
+ ]
+}

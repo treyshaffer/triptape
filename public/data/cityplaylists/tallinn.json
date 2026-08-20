@@ -1,0 +1,186 @@
+{
+ "citySlug": "tallinn",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Concerto No. 2, Op. 56, Scharw. 126: I. Allegro - Un poco meno mosso - Cadenza",
+   "artist": "Neeme Järvi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/a/0/fea99c65bbc3e9dab3462e48499a3eca.mp3?hdnea=exp=1787252958~acl=/api/1/1/f/e/a/0/fea99c65bbc3e9dab3462e48499a3eca.mp3*~data=user_id=0,application_id=42~hmac=600db27dbfac1db2fcc9277502cc89d231742b2ddc76da248eee4d9f05d943f4",
+   "deezerUrl": "https://www.deezer.com/track/2898860181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d7e71548bcd355616e964432a582ce5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Pode Morar Aqui (Espontâneo) (Ao Vivo)",
+   "artist": "Isaque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/8/0/518e67c37eb696a9962fc0d241ffe281.mp3?hdnea=exp=1787252958~acl=/api/1/1/5/1/8/0/518e67c37eb696a9962fc0d241ffe281.mp3*~data=user_id=0,application_id=42~hmac=64b6a111928f6f052c9eb65f331a002ebd6241ebe24a3e3369f580722a286dbf",
+   "deezerUrl": "https://www.deezer.com/track/2831063852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3967a638df78293cd1a7f9385a713987/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Cristo (Ao Vivo)",
+   "artist": "Som Do Reino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/7/0/1c7fd2ea4dc794ea671c1b555ae037b5.mp3?hdnea=exp=1787252958~acl=/api/1/1/1/c/7/0/1c7fd2ea4dc794ea671c1b555ae037b5.mp3*~data=user_id=0,application_id=42~hmac=ee9629f59904af73fb60fdc926396877917b2e997bbbc899e7f7535dd3f939b1",
+   "deezerUrl": "https://www.deezer.com/track/2505162361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b93038749e17bb7bb20c326922690a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Se Eu Tivesse O Poder / Estonteante (Ao Vivo)",
+   "artist": "Mumuzinho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/2/0/3d26573e7072970c0336d62c81884f58.mp3?hdnea=exp=1787252958~acl=/api/1/1/3/d/2/0/3d26573e7072970c0336d62c81884f58.mp3*~data=user_id=0,application_id=42~hmac=b21c54d33ff19b11e753532fee855f44b247ab2b145cd8712553d15e5386efb7",
+   "deezerUrl": "https://www.deezer.com/track/2644209272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cea12dca89389cacf8a46355e03f14f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Pipoca",
+   "artist": "Tina Show",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/e/0/ade1426f9079f67e6d44a5f0b3b01cea.mp3?hdnea=exp=1787252958~acl=/api/1/1/a/d/e/0/ade1426f9079f67e6d44a5f0b3b01cea.mp3*~data=user_id=0,application_id=42~hmac=6af1b72dc0706007b7108d7a97cb8fa1343bcf9a1be5b8310833787ce4a22549",
+   "deezerUrl": "https://www.deezer.com/track/1809877127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed18b544bc5a7821c9826cb8a58bba88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "El Poema de Su Greñero",
+   "artist": "Gato e' Monte",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/d/0/4adef297b7ed00c78b3cb9ccfbbc9ae9.mp3?hdnea=exp=1787252958~acl=/api/1/1/4/a/d/0/4adef297b7ed00c78b3cb9ccfbbc9ae9.mp3*~data=user_id=0,application_id=42~hmac=5d8e3d6b226449eceda1de64c4b00e564e801d804920b138c5be365410492f0a",
+   "deezerUrl": "https://www.deezer.com/track/2959916781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6af0965cdbd444edad136e613cc72f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Amor de Pobre",
+   "artist": "Estudiantina Perú",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/4/0/ea49811a910c1aa3bd536c78aa07602e.mp3?hdnea=exp=1787252958~acl=/api/1/1/e/a/4/0/ea49811a910c1aa3bd536c78aa07602e.mp3*~data=user_id=0,application_id=42~hmac=da9d65df1345d5d3ef0a06b6ea5f6e6a0b46869da437bcd3bc9214b453087eeb",
+   "deezerUrl": "https://www.deezer.com/track/102423164",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b36b13bffc36343c1d833ecd15d2d69e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Mestre Andre / Papagaio Loro / Motorista / Estória de Palhaços",
+   "artist": "Eliana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/0/0/7f045b0ee38489657402da0e28f3675e.mp3?hdnea=exp=1787252958~acl=/api/1/1/7/f/0/0/7f045b0ee38489657402da0e28f3675e.mp3*~data=user_id=0,application_id=42~hmac=0274aaf5c58a539ee17a5f657ba0ae95d1d6dcee3413c742c0f4d60bed9112a9",
+   "deezerUrl": "https://www.deezer.com/track/13309634",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cd1e6f1d7d14aeda72ecebac0f7ede2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Rocío (En Vivo) / Puedo Ver (Espontáneo)",
+   "artist": "Michael Bunster",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/3/0/d73996612a85028bf977eb6f3dd501a2.mp3?hdnea=exp=1787252959~acl=/api/1/1/d/7/3/0/d73996612a85028bf977eb6f3dd501a2.mp3*~data=user_id=0,application_id=42~hmac=9f9fc8abf1d4a3cebd1148ba0cfd29c38e4ccd20cfc790bc5bbc36157ab6df74",
+   "deezerUrl": "https://www.deezer.com/track/1914092637",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0ca37d58eeb23d65d6e9818d9c5ee74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Estudiando el Trap (feat. Duki)",
+   "artist": "Dirty Couk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/0/0/ba0a05ec245c28ba1dd521818e2147c9.mp3?hdnea=exp=1787252959~acl=/api/1/1/b/a/0/0/ba0a05ec245c28ba1dd521818e2147c9.mp3*~data=user_id=0,application_id=42~hmac=156c58606b869a118ec6d8dd4a580fc360e1730d015d9952d8df57fb6b62914b",
+   "deezerUrl": "https://www.deezer.com/track/820164702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c7ab3feca760da392eab148dba38521/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Fenda da Rocha (Ao Vivo)",
+   "artist": "Mari Borges",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/5/0/b95b6e4c4ed6ff66570018197a9f259b.mp3?hdnea=exp=1787252959~acl=/api/1/1/b/9/5/0/b95b6e4c4ed6ff66570018197a9f259b.mp3*~data=user_id=0,application_id=42~hmac=aecdd9e8df8cc3057d03a48ede53a31f75d358cd164c1e52ba692936887b935d",
+   "deezerUrl": "https://www.deezer.com/track/1537120842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/407108ee930605758d5f6312caca9b99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Espontâneo Unidos em Fé",
+   "artist": "Central MSC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/3/0/9339ef965c61c6d7e4f0a59dae6506ae.mp3?hdnea=exp=1787252959~acl=/api/1/1/9/3/3/0/9339ef965c61c6d7e4f0a59dae6506ae.mp3*~data=user_id=0,application_id=42~hmac=e9e6560fc82440e5bf55b157e4d6ba5b0b283425f8ced3f93b3b4944aca1e924",
+   "deezerUrl": "https://www.deezer.com/track/3643653622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5182107509d0aef6be35e088d999d2db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Estonian Stallion (Live)",
+   "artist": "KISSA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/7/0/ee7edbd90634a76b4d5451011c7b6e52.mp3?hdnea=exp=1787252959~acl=/api/1/1/e/e/7/0/ee7edbd90634a76b4d5451011c7b6e52.mp3*~data=user_id=0,application_id=42~hmac=7cb882292d954b6ab0e9fa8ba06503066652ab925b529baaea9b1980a298fa68",
+   "deezerUrl": "https://www.deezer.com/track/3563936791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2701b980e08981ea9a028fe998442c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Gênesis 3 (espontâneo)",
+   "artist": "Altomonte",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/5/0/635ea048ef2be32c3bbe1a4723d37b59.mp3?hdnea=exp=1787252959~acl=/api/1/1/6/3/5/0/635ea048ef2be32c3bbe1a4723d37b59.mp3*~data=user_id=0,application_id=42~hmac=d6584ab7877eb002fa31851cde0016b01d6abb4f4aac809eb37d74b919a048ee",
+   "deezerUrl": "https://www.deezer.com/track/3467325911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb7c5009a58bcb0b6446bcc5e56ea548/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "Você Sempre Será",
+   "artist": "Marjorie Estiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/a/0/79af053564da16230b99941eee21eb9a.mp3?hdnea=exp=1787252959~acl=/api/1/1/7/9/a/0/79af053564da16230b99941eee21eb9a.mp3*~data=user_id=0,application_id=42~hmac=a152011ba53481e073d07976e161593f8e732e9004a6a5f2a91d5a9189685754",
+   "deezerUrl": "https://www.deezer.com/track/923122082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cf95228ba60fc81f788e72371581eb2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianrock",
+   "why": "search"
+  },
+  {
+   "title": "BACH/BRUNNER",
+   "artist": "nublu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/c/0/dfcf324eeeae9f9dd309491c602c2919.mp3?hdnea=exp=1787252959~acl=/api/1/1/d/f/c/0/dfcf324eeeae9f9dd309491c602c2919.mp3*~data=user_id=0,application_id=42~hmac=8b5abe0e2037e7cf56d80e0345e3117ea01235359657af66b94973724727a543",
+   "deezerUrl": "https://www.deezer.com/track/3380944951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c04148a1ff0a86e58708bd91c6995ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Estonia VIP",
+   "artist": "Indivision",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/d/0/4ddff555a0914e7dfc064992185d60d6.mp3?hdnea=exp=1787252960~acl=/api/1/1/4/d/d/0/4ddff555a0914e7dfc064992185d60d6.mp3*~data=user_id=0,application_id=42~hmac=0eda8d76e39b1dacb7dadaa677b9efb08574221f87930d08ae684ade94621214",
+   "deezerUrl": "https://www.deezer.com/track/1441828052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/227127fe2061f5d4ed0c71e438383a02/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianindie",
+   "why": "search"
+  },
+  {
+   "title": "Naturaleza (feat. Estopa)",
+   "artist": "India Martinez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/4/0/18478cb594476d75c3464a6e8815375a.mp3?hdnea=exp=1787252960~acl=/api/1/1/1/8/4/0/18478cb594476d75c3464a6e8815375a.mp3*~data=user_id=0,application_id=42~hmac=2ff9fd80e58d62bc599f72abd4e7c3fd1005a3eef51a658bfff7c9c20b31ac77",
+   "deezerUrl": "https://www.deezer.com/track/16631630",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fd382a607058e219f6c3495c4701ca8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianindie",
+   "why": "search"
+  },
+  {
+   "title": "El Estudiante Pobre",
+   "artist": "Los Hermanos Zuleta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/1/0/6c164b6a531423a5c720012c0799c19c.mp3?hdnea=exp=1787252960~acl=/api/1/1/6/c/1/0/6c164b6a531423a5c720012c0799c19c.mp3*~data=user_id=0,application_id=42~hmac=f9b7c2eba11ea7101b5c34f7aba1abfbf18510bdd4df26205eab4419477c5bd7",
+   "deezerUrl": "https://www.deezer.com/track/71149296",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57832f2c37617abe028341a54037337a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianindie",
+   "why": "search"
+  },
+  {
+   "title": "TU CALORRO (Live)",
+   "artist": "Lola Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/2/0/b2258c7f17e49de4e772cc1c5f5a5d0f.mp3?hdnea=exp=1787252960~acl=/api/1/1/b/2/2/0/b2258c7f17e49de4e772cc1c5f5a5d0f.mp3*~data=user_id=0,application_id=42~hmac=92048df6ebd0b80ee893c68b9f6f4ec5e1eb0372ae0f788206f1810e20cbcd98",
+   "deezerUrl": "https://www.deezer.com/track/3741173522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77f6bd4ff35dcd4bf075819767a66d85/250x250-000000-80-0-0.jpg",
+   "genreSlug": "estonianindie",
+   "why": "search"
+  }
+ ]
+}

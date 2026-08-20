@@ -1,0 +1,186 @@
+{
+ "citySlug": "jacksonville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Old Wop",
+   "artist": "Whoppa Wit Da Choppa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/1/0/d017ffcb4f567105c9a7c36a0af3d29a.mp3?hdnea=exp=1787252879~acl=/api/1/1/d/0/1/0/d017ffcb4f567105c9a7c36a0af3d29a.mp3*~data=user_id=0,application_id=42~hmac=882cb4398a10a8720825d6af6bef09d411ea48399ba9034fc559e97355af997b",
+   "deezerUrl": "https://www.deezer.com/track/2276310077",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38b3d9fb3798d9ff8f6b98b2d6c80382/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Muhammad Ali",
+   "artist": "Spinabenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/c/0/62c90c72d8b5e757eb4347135d9d49c9.mp3?hdnea=exp=1787252879~acl=/api/1/1/6/2/c/0/62c90c72d8b5e757eb4347135d9d49c9.mp3*~data=user_id=0,application_id=42~hmac=0e69cc6f45da3e5f50e0b1ed91389ab1b1f89c64336ddcf322a996d69781d0d9",
+   "deezerUrl": "https://www.deezer.com/track/3720303662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9aa6fe7c2f36c6e55e16444c5f5e1a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "KU",
+   "artist": "Spinabenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/d/0/f9ddc5107fd4b961d8a8112e7d4c35ae.mp3?hdnea=exp=1787252879~acl=/api/1/1/f/9/d/0/f9ddc5107fd4b961d8a8112e7d4c35ae.mp3*~data=user_id=0,application_id=42~hmac=728003d3273e6e73725834986f34fe7b7d560f4780ff22090c121b101d6cde3b",
+   "deezerUrl": "https://www.deezer.com/track/3720303602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9aa6fe7c2f36c6e55e16444c5f5e1a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cookout Slide 2.0",
+   "artist": "Coby Sosaa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/6/0/d566bed839b06ff32c238e3752be4de1.mp3?hdnea=exp=1787252879~acl=/api/1/1/d/5/6/0/d566bed839b06ff32c238e3752be4de1.mp3*~data=user_id=0,application_id=42~hmac=39e95828d6285c179523eb8b024e9915df7a528be0dd81df1e88fb6c0bdb1bb1",
+   "deezerUrl": "https://www.deezer.com/track/1766286197",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/922ba8d9962214acf807d95284fb721a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vanish Mode (feat. FastMoney Goon)",
+   "artist": "Whoppa Wit Da Choppa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/0/0/820cbc1b9a6f43a6642526c74500e5fb.mp3?hdnea=exp=1787252879~acl=/api/1/1/8/2/0/0/820cbc1b9a6f43a6642526c74500e5fb.mp3*~data=user_id=0,application_id=42~hmac=9d90cead49d213d2fb91f01b9c3655e0d6de119e384b70227306e46134bc4439",
+   "deezerUrl": "https://www.deezer.com/track/3126730541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8607c22320d77a9f194ebcc0e1f9d4c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "50K",
+   "artist": "Foolio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/e/0/a6ec7ccd55417d8a95f63eae15a999f8.mp3?hdnea=exp=1787252880~acl=/api/1/1/a/6/e/0/a6ec7ccd55417d8a95f63eae15a999f8.mp3*~data=user_id=0,application_id=42~hmac=dc7ec60db1be3501669b3d2b5b75d4c627667fbc2f00f0f06695de413fcfe69f",
+   "deezerUrl": "https://www.deezer.com/track/2929348331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/044d60838bb0fc7560a940e591d470ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "related"
+  },
+  {
+   "title": "Flow State",
+   "artist": "Yungeen Ace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/2/0/c024d99e9195b100c4e35722858be446.mp3?hdnea=exp=1787252880~acl=/api/1/1/c/0/2/0/c024d99e9195b100c4e35722858be446.mp3*~data=user_id=0,application_id=42~hmac=7eade62c1e959eda5fedc969fc6cc49ca292c0e666650426c47842be2e8d2335",
+   "deezerUrl": "https://www.deezer.com/track/4183995242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd2f237b0002f7ed4a7f6eac95a0ceb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "related"
+  },
+  {
+   "title": "Dead Opps Pt. 2",
+   "artist": "Foolio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/5/0/4251bc27343aa9d73c9a3d06b3f5797e.mp3?hdnea=exp=1787252880~acl=/api/1/1/4/2/5/0/4251bc27343aa9d73c9a3d06b3f5797e.mp3*~data=user_id=0,application_id=42~hmac=8a8bc9b8828466baccbe73362b000ceeb2c4455917e96b8d277baf56a9dfc46d",
+   "deezerUrl": "https://www.deezer.com/track/1799183417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8659d5d16aca35a0dec1d89fbcfc6274/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "related"
+  },
+  {
+   "title": "Pain & War Is Art",
+   "artist": "Yungeen Ace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/b/0/8db47e653d87a502691a0cb4b45a6f98.mp3?hdnea=exp=1787252880~acl=/api/1/1/8/d/b/0/8db47e653d87a502691a0cb4b45a6f98.mp3*~data=user_id=0,application_id=42~hmac=ef4341b063f20552394c2ec875f84691085e622078e4dedd9c5573187d1738f0",
+   "deezerUrl": "https://www.deezer.com/track/4063214301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b050a07253b1dd3d715a2d0da7a417fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridadrill",
+   "why": "related"
+  },
+  {
+   "title": "My Old Bitches",
+   "artist": "Rico Cartel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/1/0/1d14d540b05361bb5bb1bd1f4932ccdf.mp3?hdnea=exp=1787252881~acl=/api/1/1/1/d/1/0/1d14d540b05361bb5bb1bd1f4932ccdf.mp3*~data=user_id=0,application_id=42~hmac=a19560dd876608261b1ad1a455924d2e170d3bb6f65eee6f451e2fdbcf11f398",
+   "deezerUrl": "https://www.deezer.com/track/1399866212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0491c80deb32ea3fd3909962b4817b1e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Operation Wop",
+   "artist": "Rico Cartel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/9/0/b5904518e637c91442fe4d734dd8974d.mp3?hdnea=exp=1787252881~acl=/api/1/1/b/5/9/0/b5904518e637c91442fe4d734dd8974d.mp3*~data=user_id=0,application_id=42~hmac=3fafb6c6103ea8565d155f7dfebb7715a2fc96c1b74022643915ab6bc9948346",
+   "deezerUrl": "https://www.deezer.com/track/2489589541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8ae1305a0c8708ad3a7812184263d51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "RECHTS RAN",
+   "artist": "Ikkimel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/9/0/24994f0f86e3db2f74ceb1bac7de943d.mp3?hdnea=exp=1787252881~acl=/api/1/1/2/4/9/0/24994f0f86e3db2f74ceb1bac7de943d.mp3*~data=user_id=0,application_id=42~hmac=a53ed28858e79acd01039a51a7debd4f9aad79cd19b6e54c851690992db600e8",
+   "deezerUrl": "https://www.deezer.com/track/4015782121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6fd385ed3c03114771f621dd83468a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Niemals geht man so ganz (Radio Version)",
+   "artist": "Ella Endlich",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/7/0/be7313c39228be6a12d8e3d3ff7d5e5f.mp3?hdnea=exp=1787252881~acl=/api/1/1/b/e/7/0/be7313c39228be6a12d8e3d3ff7d5e5f.mp3*~data=user_id=0,application_id=42~hmac=5b4daa03ae8fb4cf534e9666a79c26ee457e53124c01c87244665451eed7a68e",
+   "deezerUrl": "https://www.deezer.com/track/62200555",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1fa54e8cbe7cff3cf5ee432b1ad42b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "In meinem Kopf",
+   "artist": "Raket One",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/4/0/fd4fa829f34ea25107d09b9a2dca88d7.mp3?hdnea=exp=1787252881~acl=/api/1/1/f/d/4/0/fd4fa829f34ea25107d09b9a2dca88d7.mp3*~data=user_id=0,application_id=42~hmac=5807b2f1b26a6df72fc4c529fc98d370aaaeae072ff89315edd73a7fbeb0e0f8",
+   "deezerUrl": "https://www.deezer.com/track/4087862421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a5c9b87739f860781efc6a3c89ee171/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Is This Now",
+   "artist": "Florian Christl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/b/0/98b9ad847f6834acdd83ffd9d85f6aca.mp3?hdnea=exp=1787252881~acl=/api/1/1/9/8/b/0/98b9ad847f6834acdd83ffd9d85f6aca.mp3*~data=user_id=0,application_id=42~hmac=2ffd1bcb9182949b7239fd3ce44d985b0a0fd446e01c06d5d6a9251882f090b1",
+   "deezerUrl": "https://www.deezer.com/track/1889439747",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e52fe09ccac99ec4eaa33933703a2158/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Sand",
+   "artist": "Florian Christl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/4/0/4e4835d64760732cf171cacd6ecbc4be.mp3?hdnea=exp=1787252881~acl=/api/1/1/4/e/4/0/4e4835d64760732cf171cacd6ecbc4be.mp3*~data=user_id=0,application_id=42~hmac=184dc4368a3ba2e72d44c559e05dff18eb0c82798dcc83c20884c80c567a347c",
+   "deezerUrl": "https://www.deezer.com/track/1775834697",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/737900d02c8126c3228e483821dca065/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Florida Keys (feat. Raekwon)",
+   "artist": "88 ULTRA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/f/0/47fd02089c9ce0d7cfed567dd0cf7a6d.mp3?hdnea=exp=1787252881~acl=/api/1/1/4/7/f/0/47fd02089c9ce0d7cfed567dd0cf7a6d.mp3*~data=user_id=0,application_id=42~hmac=8c6ab39926b18c4c86c832859858ebe3311cb01b95c36692d40ed21112d8f351",
+   "deezerUrl": "https://www.deezer.com/track/4156952232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53f13b7c384efc49d235e7a612d7783c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "floridarap",
+   "why": "search"
+  },
+  {
+   "title": "Tashauna (Album Version)",
+   "artist": "Rossington Collins Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/3/0/513e42ef75a287f76c1a186fbf4d0f94.mp3?hdnea=exp=1787253033~acl=/api/1/1/5/1/3/0/513e42ef75a287f76c1a186fbf4d0f94.mp3*~data=user_id=0,application_id=42~hmac=d8f720de0a40e27cc195f85d144ce6edc4cff3c99b695e80b038d32a41c4520b",
+   "deezerUrl": "https://www.deezer.com/track/1560609",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffd74d707a8a25492e5df8601b22fa03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southernrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Seems Like Everyday (Album Version)",
+   "artist": "Rossington Collins Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/d/0/cad13b1bc150ee085a63b3c9891df2b3.mp3?hdnea=exp=1787253033~acl=/api/1/1/c/a/d/0/cad13b1bc150ee085a63b3c9891df2b3.mp3*~data=user_id=0,application_id=42~hmac=8242802c91f2b7b24ab37f87c577ea5d6b054aa669924809791750d4aafe425f",
+   "deezerUrl": "https://www.deezer.com/track/1560614",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffd74d707a8a25492e5df8601b22fa03/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southernrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fortunate Son",
+   "artist": "John Fogerty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/3/0/8f3708902b7438805596a042b526653f.mp3?hdnea=exp=1787253034~acl=/api/1/1/8/f/3/0/8f3708902b7438805596a042b526653f.mp3*~data=user_id=0,application_id=42~hmac=abe0fe695818c7c5671d7d9d5a5fc35944c376404e5a2a84102e279195efb4b9",
+   "deezerUrl": "https://www.deezer.com/track/67116902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/203721089479bd214bca6fdf608f9a8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southernrock",
+   "why": "related"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "citySlug": "chattanooga",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Gold in Their Souls",
+   "artist": "Strung Like a Horse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/a/0/7ca2d4388c1317cbe1e8591faac96dfc.mp3?hdnea=exp=1787253145~acl=/api/1/1/7/c/a/0/7ca2d4388c1317cbe1e8591faac96dfc.mp3*~data=user_id=0,application_id=42~hmac=01ec1be7887af46e3354183feebede30e26d82a56ba53b1d6e43f22317bc328b",
+   "deezerUrl": "https://www.deezer.com/track/2858372652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4843b53ee9a57f59d98a4f5d0d832785/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chattanoogaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fuck What They Think",
+   "artist": "Jam in the Van",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/b/0/03b667bf9b00ee79b6947d57f3aec9ec.mp3?hdnea=exp=1787253145~acl=/api/1/1/0/3/b/0/03b667bf9b00ee79b6947d57f3aec9ec.mp3*~data=user_id=0,application_id=42~hmac=d0e0b2fa90a0a754f93767e64908c0c9b6fd7bc85e39ede4bfccd2b8f15d447f",
+   "deezerUrl": "https://www.deezer.com/track/1830080407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/630639696941ab691fafa57c8a6bb2ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chattanoogaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fuck What They Think",
+   "artist": "Strung Like a Horse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/f/0/93f9372ce7e659e174a4cab5adf69c47.mp3?hdnea=exp=1787253145~acl=/api/1/1/9/3/f/0/93f9372ce7e659e174a4cab5adf69c47.mp3*~data=user_id=0,application_id=42~hmac=7e2e003f3c84f8ee69085f1a81b1392169c9f282ba10e99327bccc4b21b36b53",
+   "deezerUrl": "https://www.deezer.com/track/2858372632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4843b53ee9a57f59d98a4f5d0d832785/250x250-000000-80-0-0.jpg",
+   "genreSlug": "chattanoogaindie",
+   "why": "exemplar"
+  }
+ ]
+}

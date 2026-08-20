@@ -1,0 +1,186 @@
+{
+ "citySlug": "riga",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Whippin' boy",
+   "artist": "Manu Lanvin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/0/0/4401cdc06b5ed0f8e3b467507fb66cfb.mp3?hdnea=exp=1787252999~acl=/api/1/1/4/4/0/0/4401cdc06b5ed0f8e3b467507fb66cfb.mp3*~data=user_id=0,application_id=42~hmac=ecb53ce9670a04c54b1e5c2a444a159389b769a4fd7b8120ce6d325f37863c96",
+   "deezerUrl": "https://www.deezer.com/track/1699630367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c082109affcf6ab4e72ddcec0ff13a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "The Departure",
+   "artist": "Lavinia Meijer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/f/0/84f793faaca7c9d277ee706a4ec42aeb.mp3?hdnea=exp=1787252999~acl=/api/1/1/8/4/f/0/84f793faaca7c9d277ee706a4ec42aeb.mp3*~data=user_id=0,application_id=42~hmac=a6dd17f4b9c0149533f68e6290b728ee1f9d3d48f018421d5a12aceab880b87d",
+   "deezerUrl": "https://www.deezer.com/track/2584585862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9081f945ae3e31e08c6e62031bf1aed0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock'n'roll",
+   "artist": "Katsina",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/8/0/0182d6100deed6388992a2cfae36ced0.mp3?hdnea=exp=1787252999~acl=/api/1/1/0/1/8/0/0182d6100deed6388992a2cfae36ced0.mp3*~data=user_id=0,application_id=42~hmac=7a2a5a4b6cf6f72f79bf65ee32083e15a3798acf469e83f90c788e49f3dd16f4",
+   "deezerUrl": "https://www.deezer.com/track/3377644501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86fe605b3c913bd52a953d48633d6034/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "R U There?",
+   "artist": "Manu Lanvin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/7/0/ff72cacc2a140532b8ca8db907089254.mp3?hdnea=exp=1787252999~acl=/api/1/1/f/f/7/0/ff72cacc2a140532b8ca8db907089254.mp3*~data=user_id=0,application_id=42~hmac=f2eac1abded408754cf5a279439a7b41f1293ace7d64294fecad2c279aeed198",
+   "deezerUrl": "https://www.deezer.com/track/1699630347",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c082109affcf6ab4e72ddcec0ff13a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "Punk Rock Blue",
+   "artist": "Latvian Radio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/e/0/3fec75a1400846a0b6601507bbca068e.mp3?hdnea=exp=1787252999~acl=/api/1/1/3/f/e/0/3fec75a1400846a0b6601507bbca068e.mp3*~data=user_id=0,application_id=42~hmac=bf09db8cc478d796c1452c7c899277d6d3b698ee45091fe9ccc052f412afb390",
+   "deezerUrl": "https://www.deezer.com/track/807602152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2fff6f5a1f10db2d59d9db2cb8cc283/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "Raclette Party",
+   "artist": "DJ Matafan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/e/0/16e333e1bc47d938549100c6eac95592.mp3?hdnea=exp=1787252999~acl=/api/1/1/1/6/e/0/16e333e1bc47d938549100c6eac95592.mp3*~data=user_id=0,application_id=42~hmac=676f4c1e15848dc077e57d93fe550559a3df1f14687075a9d194ea73649f6e60",
+   "deezerUrl": "https://www.deezer.com/track/868241252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce1faba3be1aba69c680df212df23cad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "Sueños Compartidos",
+   "artist": "Laureano Brizuela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/3/0/5f392426d1864f4b6987293d3014c6b8.mp3?hdnea=exp=1787252999~acl=/api/1/1/5/f/3/0/5f392426d1864f4b6987293d3014c6b8.mp3*~data=user_id=0,application_id=42~hmac=dca1bbf6827530d898dcdd6afee53e9ea1daf1303d1df7ca816941843deb5c7d",
+   "deezerUrl": "https://www.deezer.com/track/1761179217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/05ddc27b52518408427c8e4ab46a0f9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "Visages - Idéal Mental",
+   "artist": "Lorien Testard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/2/0/002ac1de108f5ce43b03ebbf1b8183e1.mp3?hdnea=exp=1787252999~acl=/api/1/1/0/0/2/0/002ac1de108f5ce43b03ebbf1b8183e1.mp3*~data=user_id=0,application_id=42~hmac=5acb0c8e4294305b9994b0e257596e2c2864d4591150beee97c99c245118140d",
+   "deezerUrl": "https://www.deezer.com/track/3315247381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f20170f882ac3751d1ec3d8e8900b153/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianmetal",
+   "why": "search"
+  },
+  {
+   "title": "Katrina",
+   "artist": "Metah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/c/0/27cf7b3d8b97df7a77846bc2cd910238.mp3?hdnea=exp=1787252999~acl=/api/1/1/2/7/c/0/27cf7b3d8b97df7a77846bc2cd910238.mp3*~data=user_id=0,application_id=42~hmac=4d56b283e1605c1ee03dce80c02445e67658cdaa1b10a717448c497f97b34fb5",
+   "deezerUrl": "https://www.deezer.com/track/3588378551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0e0fee310ddea8465f3816b6ecc3fd3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianmetal",
+   "why": "search"
+  },
+  {
+   "title": "Sitiet bungas",
+   "artist": "Autobuss debesis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/8/0/92806e1ebc7478185cbcc6fe37fc25e7.mp3?hdnea=exp=1787253000~acl=/api/1/1/9/2/8/0/92806e1ebc7478185cbcc6fe37fc25e7.mp3*~data=user_id=0,application_id=42~hmac=17dae676b55bb38cb702fb1d0ece5edf9abbbb59a617768f19058cc5b07d6d6c",
+   "deezerUrl": "https://www.deezer.com/track/3439309221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9972786cffca19610776e68085df909/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ir Tikai Tveice",
+   "artist": "Autobuss debesis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/4/0/384b9d95f2d12387c6fe95bb4d586e46.mp3?hdnea=exp=1787253000~acl=/api/1/1/3/8/4/0/384b9d95f2d12387c6fe95bb4d586e46.mp3*~data=user_id=0,application_id=42~hmac=718cf159e2c63593caddb2e21fec78dd26a76b0dccbb50ed6031695cbe2930ae",
+   "deezerUrl": "https://www.deezer.com/track/108837754",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fe5e423c8d0f5bedaecd662aacc7a9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Apvij Rokas",
+   "artist": "Imants Kalnins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/f/0/f6f66e0e8c7983ec0e561a67cb1f5cb0.mp3?hdnea=exp=1787253000~acl=/api/1/1/f/6/f/0/f6f66e0e8c7983ec0e561a67cb1f5cb0.mp3*~data=user_id=0,application_id=42~hmac=20c2f6542e8d164c7682d193642136b6b096dc03d650cd78f48fee7545d7cb22",
+   "deezerUrl": "https://www.deezer.com/track/88634157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/233b574b01172e0f27b5279f559f74b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Aplis",
+   "artist": "Imants Kalnins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/b/0/f6ba5c92d6bda862026f6b0b6ef19ee1.mp3?hdnea=exp=1787253000~acl=/api/1/1/f/6/b/0/f6ba5c92d6bda862026f6b0b6ef19ee1.mp3*~data=user_id=0,application_id=42~hmac=894ea34c429a7c33e8bb00a46304f121225784c940564393fe5ed793056d4dd1",
+   "deezerUrl": "https://www.deezer.com/track/826862272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c66cd9d94aa4dde3fadf0cc0cd54226e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Vidēji Glīts",
+   "artist": "Bermudu Divstūris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/3/0/c731a00500f6e0fad6e1c9791f6d1d32.mp3?hdnea=exp=1787253000~acl=/api/1/1/c/7/3/0/c731a00500f6e0fad6e1c9791f6d1d32.mp3*~data=user_id=0,application_id=42~hmac=9d764b97e4ff86afce2e1a67c1dc3bd8ea057ff4daae415205a19c2a7ec3ffb7",
+   "deezerUrl": "https://www.deezer.com/track/1750775037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29a1a768e3b0bc4cfa2a1f51acc6cde8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Čiekuri",
+   "artist": "Reigani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/a/0/d9ac9469c8243eff7a4292f2178290f7.mp3?hdnea=exp=1787253000~acl=/api/1/1/d/9/a/0/d9ac9469c8243eff7a4292f2178290f7.mp3*~data=user_id=0,application_id=42~hmac=4e55e5d50c10b45f4eb65eb242020ca4954e79eeea3080db7d3d8d8ae126d8be",
+   "deezerUrl": "https://www.deezer.com/track/453664482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c866c2343e26da9bb0974e9624c8005/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Hiver",
+   "artist": "DJ Matafan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/2/0/fe276f5eb319c316c596d92c73c791b3.mp3?hdnea=exp=1787252999~acl=/api/1/1/f/e/2/0/fe276f5eb319c316c596d92c73c791b3.mp3*~data=user_id=0,application_id=42~hmac=ae8681f467eb2913b9343a5ce8052611331b5271ea5897e609113f0f8c0e6973",
+   "deezerUrl": "https://www.deezer.com/track/868241232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce1faba3be1aba69c680df212df23cad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianrock",
+   "why": "search"
+  },
+  {
+   "title": "LAIM' UZ MANA RĒĶIN'",
+   "artist": "Bermudu Divstūris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/6/0/88621b8aefc8a20d02d2882e3358bb1b.mp3?hdnea=exp=1787253000~acl=/api/1/1/8/8/6/0/88621b8aefc8a20d02d2882e3358bb1b.mp3*~data=user_id=0,application_id=42~hmac=598d5de15a7e2dc245f08fa30694c7883065f288a238be721dc6881d65151a37",
+   "deezerUrl": "https://www.deezer.com/track/2431276325",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f06dbb2fbac91660cb0d16d1081f1d2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Viņi dejoja vienu vasaru",
+   "artist": "Menuets",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/d/0/d4d594366ecf9c2c1b3ea6210ea10881.mp3?hdnea=exp=1787253000~acl=/api/1/1/d/4/d/0/d4d594366ecf9c2c1b3ea6210ea10881.mp3*~data=user_id=0,application_id=42~hmac=9799d02ae19f562c2e0adaa802d6120eaee60e1a69bbc0ef03def81c73483da0",
+   "deezerUrl": "https://www.deezer.com/track/131849620",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d107c6336fa06d2a2c7f0c0c4692653c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "related"
+  },
+  {
+   "title": "Mom & Dad (feat. Iggy Pop)",
+   "artist": "Lavinia Meijer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/1/0/4715787ef06dfb0d39345f7ac10f1186.mp3?hdnea=exp=1787253001~acl=/api/1/1/4/7/1/0/4715787ef06dfb0d39345f7ac10f1186.mp3*~data=user_id=0,application_id=42~hmac=4bb2da703aa136c9e89b1386dc4d5ce554f2aff9b2c53097b928654adb5c5e91",
+   "deezerUrl": "https://www.deezer.com/track/1684820017",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89ce66429fbc73db66912da178dfc343/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "search"
+  },
+  {
+   "title": "Fallin' (Cotxi Po) Funana (feat. Eurosoundz & Kelguim)",
+   "artist": "Ladiantz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/5/0/705750764b6931f67dd43f3249f95896.mp3?hdnea=exp=1787253001~acl=/api/1/1/7/0/5/0/705750764b6931f67dd43f3249f95896.mp3*~data=user_id=0,application_id=42~hmac=6ff2c2d4ce91336cffd12a9d7802c0e277e7643bdfb6d671496a06512f984764",
+   "deezerUrl": "https://www.deezer.com/track/2385050145",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a200e25a8e7b56da2b4430a791620613/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latvianpop",
+   "why": "search"
+  }
+ ]
+}

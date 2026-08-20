@@ -1,0 +1,186 @@
+{
+ "citySlug": "birmingham-alabama",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "My Home (Second)",
+   "artist": "SACRED HARP SINGERS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/2/0/102b0aaa358019f5794907a55ea60141.mp3?hdnea=exp=1787252862~acl=/api/1/1/1/0/2/0/102b0aaa358019f5794907a55ea60141.mp3*~data=user_id=0,application_id=42~hmac=0fb73b63d3e323db436fd162ca15cd81708842ab0fbe4e006bbe110323c3501b",
+   "deezerUrl": "https://www.deezer.com/track/8602429",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0903e85e3ff14e62da74c568438e5056/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacredharp",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'm Going Home",
+   "artist": "SACRED HARP SINGERS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/5/0/415d2ae182762ce8e4a22e2b726f1138.mp3?hdnea=exp=1787252862~acl=/api/1/1/4/1/5/0/415d2ae182762ce8e4a22e2b726f1138.mp3*~data=user_id=0,application_id=42~hmac=cfe270f01b19346e0170b947ec2ff15e34403268b0861b78c99084e5f7e35b1b",
+   "deezerUrl": "https://www.deezer.com/track/6081158",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aac93f3e38b2d69009bea0987dafc39b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacredharp",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crystal Harp 432 Hz Lotus C# (Crystal Serenity)",
+   "artist": "Sacred Forest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/9/0/0d930b2402da87a21c58d6c791bc687e.mp3?hdnea=exp=1787252862~acl=/api/1/1/0/d/9/0/0d930b2402da87a21c58d6c791bc687e.mp3*~data=user_id=0,application_id=42~hmac=6134250c6601f8c38a3f4f398dc39b39b0cdd133ad9e47ec71490ee9f3fae570",
+   "deezerUrl": "https://www.deezer.com/track/3503805021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c420d885ccd3c606a436e1765aacef62/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacredharp",
+   "why": "search"
+  },
+  {
+   "title": "Babylon Is Fallen (117)",
+   "artist": "Sacred Harp Singers of Chatahochee Singing Convention",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/3/0/543203acc0ee0e29a9138601eb67632c.mp3?hdnea=exp=1787252862~acl=/api/1/1/5/4/3/0/543203acc0ee0e29a9138601eb67632c.mp3*~data=user_id=0,application_id=42~hmac=3dbbaf3006cdc7fb72902829e947fcd1afcfa95284e2b909202ab5ff9cee5540",
+   "deezerUrl": "https://www.deezer.com/track/1515292972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc016b5534128e290814492cd636b46e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacredharp",
+   "why": "search"
+  },
+  {
+   "title": "The Sacred Harp",
+   "artist": "Paul Simon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/d/0/a3d39fc7c44847ff01a4b00bf8715350.mp3?hdnea=exp=1787252862~acl=/api/1/1/a/3/d/0/a3d39fc7c44847ff01a4b00bf8715350.mp3*~data=user_id=0,application_id=42~hmac=b6960fd8ec8128e9216d3a1ad243a61ebe3cece9eb534890cf5df062ec7d864f",
+   "deezerUrl": "https://www.deezer.com/track/3293447921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d53c1789af8fe61a135b28aa498de1e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sacredharp",
+   "why": "search"
+  },
+  {
+   "title": "Mother's Last Word To Her Son",
+   "artist": "Washington Phillips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/5/0/b85921a1f5253f6bfa75e22357c71ccf.mp3?hdnea=exp=1787252863~acl=/api/1/1/b/8/5/0/b85921a1f5253f6bfa75e22357c71ccf.mp3*~data=user_id=0,application_id=42~hmac=d8a1efde9c37f28b5bdb11ca580cebf34232716320711f6191810a2402de7539",
+   "deezerUrl": "https://www.deezer.com/track/1375444062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd2012a85666cb6c1b1fc789c23b1224/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagegospel",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Am Born To Preach The Gospel",
+   "artist": "Washington Phillips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/a/0/46ad3348083d3b6c5f99fc953bc4f9cd.mp3?hdnea=exp=1787252863~acl=/api/1/1/4/6/a/0/46ad3348083d3b6c5f99fc953bc4f9cd.mp3*~data=user_id=0,application_id=42~hmac=fa08d904aec8b6b18fe563329dffcde7f05627a704d08dfe62a17d878c76d00a",
+   "deezerUrl": "https://www.deezer.com/track/1375444112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd2012a85666cb6c1b1fc789c23b1224/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagegospel",
+   "why": "exemplar"
+  },
+  {
+   "title": "Honey In The Rock",
+   "artist": "Blind Mamie Forehand",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/f/0/dff8dfa7cd90107a0a4689dd7b34ae03.mp3?hdnea=exp=1787252863~acl=/api/1/1/d/f/f/0/dff8dfa7cd90107a0a4689dd7b34ae03.mp3*~data=user_id=0,application_id=42~hmac=079db396233570d87402ffbb1f4a8d8a4479126588955c63b1b6af90ffc0316a",
+   "deezerUrl": "https://www.deezer.com/track/66040974",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a3b2ebef8fb58e5bcf8fcceebd901ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagegospel",
+   "why": "exemplar"
+  },
+  {
+   "title": "Devil Got My Woman",
+   "artist": "Skip James",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/2/0/77241244871c83797e5c1e45d042b0ae.mp3?hdnea=exp=1787252863~acl=/api/1/1/7/7/2/0/77241244871c83797e5c1e45d042b0ae.mp3*~data=user_id=0,application_id=42~hmac=1fcd1f427017e21f2c95d97617e89644ccfb156ea4c67dda952015e1d5c1033f",
+   "deezerUrl": "https://www.deezer.com/track/3269460",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71245159302ce92589efa5177aa8956c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagegospel",
+   "why": "related"
+  },
+  {
+   "title": "Tap Dancin' daddy",
+   "artist": "Taylor Hollingsworth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/1/0/2a16702afde512f7294c99f7542bfde5.mp3?hdnea=exp=1787252864~acl=/api/1/1/2/a/1/0/2a16702afde512f7294c99f7542bfde5.mp3*~data=user_id=0,application_id=42~hmac=0f386c9fedb9634d5b04c5d97af6f176afa5364dcfc6be3f6656547d05a9a86f",
+   "deezerUrl": "https://www.deezer.com/track/698009822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8402b07e21274863ecae4fd587c1ee63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shady People",
+   "artist": "Taylor Hollingsworth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/2/0/812b6a21d0e48f4dfdc090646599848c.mp3?hdnea=exp=1787252864~acl=/api/1/1/8/1/2/0/812b6a21d0e48f4dfdc090646599848c.mp3*~data=user_id=0,application_id=42~hmac=1f3358cbc014c9be4a08bf962c4380a188fae6f2c1480dd04ab53ef0a3f66224",
+   "deezerUrl": "https://www.deezer.com/track/4007875151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ba67b85df197f8a4794b3b60a6bb287/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lost in Mississippi",
+   "artist": "Dead Fingers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/a/0/bea01b38c17e214fe139791a13a52aa8.mp3?hdnea=exp=1787252864~acl=/api/1/1/b/e/a/0/bea01b38c17e214fe139791a13a52aa8.mp3*~data=user_id=0,application_id=42~hmac=4facd2b11bcdc7ec9f734bb5bf5d3fd44adaba6a68e67ae5df0f19cdfb99a849",
+   "deezerUrl": "https://www.deezer.com/track/139954955",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/834b46bc51930d110c7d0801749327ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ring Around Saturn",
+   "artist": "Dead Fingers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/9/0/439e1421ffe4f3429e8564789699b002.mp3?hdnea=exp=1787252864~acl=/api/1/1/4/3/9/0/439e1421ffe4f3429e8564789699b002.mp3*~data=user_id=0,application_id=42~hmac=8ed0e9cc56ef5d6351341cc7cd2945aa4ea9602bb582d3546f59e3e775ec92e7",
+   "deezerUrl": "https://www.deezer.com/track/139954947",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/834b46bc51930d110c7d0801749327ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back N Forth",
+   "artist": "Lil Bam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/9/0/3e9457a30dcd68897e709bbb8a613b04.mp3?hdnea=exp=1787252865~acl=/api/1/1/3/e/9/0/3e9457a30dcd68897e709bbb8a613b04.mp3*~data=user_id=0,application_id=42~hmac=8d2306a2942846eb29dcb3f7e1e1261476bf5496c04cd1778dc5db8ab4e94915",
+   "deezerUrl": "https://www.deezer.com/track/1913726227",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44be898f335f21c395c951d4a0cf4bd6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rapper & Trapper",
+   "artist": "Lil Bam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/e/0/8fe97f1d86e82d9858dd6656924a6767.mp3?hdnea=exp=1787252865~acl=/api/1/1/8/f/e/0/8fe97f1d86e82d9858dd6656924a6767.mp3*~data=user_id=0,application_id=42~hmac=b0ec9487d3cd0a72617e6e6a1c7008ddcd8be375181f7e3d4031d4ea39190e57",
+   "deezerUrl": "https://www.deezer.com/track/1856901327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41e47f11065a4e4fabb13f681cd585f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cash Race (feat. Lil Bam)",
+   "artist": "BashfortheWorld",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/2/0/03221de30b298fbcc07cfbeaf301566a.mp3?hdnea=exp=1787252865~acl=/api/1/1/0/3/2/0/03221de30b298fbcc07cfbeaf301566a.mp3*~data=user_id=0,application_id=42~hmac=86a72a7b60f3997cd136a7ce69afa91cf73c7131deccd83b3f833cf039f12107",
+   "deezerUrl": "https://www.deezer.com/track/3648907632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a986b9c74e69236d87ef936a3431c2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamarap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Miseducation (feat. Lil Wayne)",
+   "artist": "Calboy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/c/0/5ecb8617c9a9c39479efdb2114cc5b7d.mp3?hdnea=exp=1787252865~acl=/api/1/1/5/e/c/0/5ecb8617c9a9c39479efdb2114cc5b7d.mp3*~data=user_id=0,application_id=42~hmac=51f634c521ac4cb46c3da06278be85a9d8194992e5ae7b8f2ad3c9d57df48976",
+   "deezerUrl": "https://www.deezer.com/track/1277180892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3602f4bc5494ed71e44281abc181703d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamarap",
+   "why": "related"
+  },
+  {
+   "title": "The Mycelium Resistance",
+   "artist": "Gideon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/b/0/f2b7d5532e0dc8d4c57870947e9e4465.mp3?hdnea=exp=1787252866~acl=/api/1/1/f/2/b/0/f2b7d5532e0dc8d4c57870947e9e4465.mp3*~data=user_id=0,application_id=42~hmac=116e49914f5e75d26f0a6ed035b683f9c7d488e8692372a1354c6d202bb7d9f5",
+   "deezerUrl": "https://www.deezer.com/track/1126652512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e80e935d69da0ac92ce91e5b440bbfe2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Upside Down",
+   "artist": "Gideon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/9/0/089520b9322c90b02ce4873f6a3b440e.mp3?hdnea=exp=1787252866~acl=/api/1/1/0/8/9/0/089520b9322c90b02ce4873f6a3b440e.mp3*~data=user_id=0,application_id=42~hmac=d2cf6f4c34dba1dd74b69ea5540ccfac28e09ab14ae57b45ffaa8a20c1fa43a1",
+   "deezerUrl": "https://www.deezer.com/track/1838970447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16a8eacf6ee9ae7072068d7dc6b42a95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Money Where Your Mouth Is",
+   "artist": "Lakeview",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/4/0/c445eda6a6f110c6c2b7010b93d071fc.mp3?hdnea=exp=1787252866~acl=/api/1/1/c/4/4/0/c445eda6a6f110c6c2b7010b93d071fc.mp3*~data=user_id=0,application_id=42~hmac=cd4de3bec97daaae0fd5d49ddcd643e263b2e534a3b7d7f7ec3ad5d7af3b0a4d",
+   "deezerUrl": "https://www.deezer.com/track/2768605161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/811bf3c4fc8d2c904cd9dd969b5bd3a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  }
+ ]
+}

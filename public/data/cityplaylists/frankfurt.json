@@ -1,0 +1,186 @@
+{
+ "citySlug": "frankfurt",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Secrets",
+   "artist": "Butch & Rhonda Coleman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/d/0/b8da85c597f0ecbd3d4eaa75288bcfc9.mp3?hdnea=exp=1787252780~acl=/api/1/1/b/8/d/0/b8da85c597f0ecbd3d4eaa75288bcfc9.mp3*~data=user_id=0,application_id=42~hmac=9fb3ce55833117b12bb0b987f98ceb096ff85bc8fd33f56b2e023d51e45d4f5f",
+   "deezerUrl": "https://www.deezer.com/track/714259432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7a24fa479b4d542689da1caba5df5b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frankfurtelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nobody's Wounded (Live)",
+   "artist": "Deine Lakaien",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/5/0/4e51b1d1bcc6fc4bdb0419124fd4a234.mp3?hdnea=exp=1787252780~acl=/api/1/1/4/e/5/0/4e51b1d1bcc6fc4bdb0419124fd4a234.mp3*~data=user_id=0,application_id=42~hmac=f6eb195b44b37e5f3e60fbd41f22e593148116f48524c750234a9be3e92e34ed",
+   "deezerUrl": "https://www.deezer.com/track/1910417987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/691fba86126987af91fe8a073bb0c26c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frankfurtelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Over and Done (Live)",
+   "artist": "Deine Lakaien",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/8/0/6883f77933ac419185118b208e0a93cc.mp3?hdnea=exp=1787252780~acl=/api/1/1/6/8/8/0/6883f77933ac419185118b208e0a93cc.mp3*~data=user_id=0,application_id=42~hmac=0de82d41af7c4e8fdbee20290bef596f3f9e5bee27b2c26c06d38e8aa6f56695",
+   "deezerUrl": "https://www.deezer.com/track/1910417957",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/691fba86126987af91fe8a073bb0c26c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frankfurtelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Don't Mess With Frankfurt",
+   "artist": "Van Sohl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/3/0/833010ba36835d69dbb30fb64c474d1b.mp3?hdnea=exp=1787252780~acl=/api/1/1/8/3/3/0/833010ba36835d69dbb30fb64c474d1b.mp3*~data=user_id=0,application_id=42~hmac=894a0bb026646eab099facd7ca282e0a6cd61da3d4ff4ecd037987b6fb106d79",
+   "deezerUrl": "https://www.deezer.com/track/63543088",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddb604ca2fcd1ea449c72447df0833f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frankfurtelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Docudrama",
+   "artist": "Bangs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/f/0/aef299d543723ec155008846ed388925.mp3?hdnea=exp=1787252780~acl=/api/1/1/a/e/f/0/aef299d543723ec155008846ed388925.mp3*~data=user_id=0,application_id=42~hmac=bbca5af1bab739478dbf5bf6f97ab23a58435a179c75cd61f3357869687a289f",
+   "deezerUrl": "https://www.deezer.com/track/30508901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a06a97c4fc03e2ba70ba1217001ded66/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Burnout",
+   "artist": "Bangs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/6/0/7e63239d05e05045b6c3c7dd5e56f886.mp3?hdnea=exp=1787252780~acl=/api/1/1/7/e/6/0/7e63239d05e05045b6c3c7dd5e56f886.mp3*~data=user_id=0,application_id=42~hmac=75471d52db0e00c303623e7fa2f8124c20d0c53f075b3dd6d42d28b78017663f",
+   "deezerUrl": "https://www.deezer.com/track/30507901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1337f7bfdebc7024909e091f78c662a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Von hier",
+   "artist": "Takt32",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/1/0/5d172d098f93348af3a4385b23a3c826.mp3?hdnea=exp=1787252780~acl=/api/1/1/5/d/1/0/5d172d098f93348af3a4385b23a3c826.mp3*~data=user_id=0,application_id=42~hmac=d2f0082fe560b91a15136976db5e705b2122546552d0f331ab7eb8459712020c",
+   "deezerUrl": "https://www.deezer.com/track/3866454781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2a7f8816bafa8a970dedd6625096e31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mabalabala",
+   "artist": "Officixl RSA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/4/0/4540b54f95948c1fb2dc253486090e27.mp3?hdnea=exp=1787252542~acl=/api/1/1/4/5/4/0/4540b54f95948c1fb2dc253486090e27.mp3*~data=user_id=0,application_id=42~hmac=3751798cccad586ffc183535c241d30f4a8ce35fdcaa2fe627e1fc6e955bd11f",
+   "deezerUrl": "https://www.deezer.com/track/3841083891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba87d8cb9673243d3da8ed0ce46b564a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Izolo",
+   "artist": "Benzoo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/b/0/54b636d0489c4523615c2260cb872baf.mp3?hdnea=exp=1787252542~acl=/api/1/1/5/4/b/0/54b636d0489c4523615c2260cb872baf.mp3*~data=user_id=0,application_id=42~hmac=e444803b4163fcb12ffc616148789c799f1e5ad04dd5fab4edabea918bdfa77c",
+   "deezerUrl": "https://www.deezer.com/track/3482620981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/531eda05f5b1e54104ca8c5c06154310/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mopepe",
+   "artist": "Benzoo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/c/0/9cc6f3c1d12c9141691b28e1692ed7d3.mp3?hdnea=exp=1787252542~acl=/api/1/1/9/c/c/0/9cc6f3c1d12c9141691b28e1692ed7d3.mp3*~data=user_id=0,application_id=42~hmac=6e301667bc3208b82a34ffdad75c961ae5e9853a7aa9b835e4039a3826d7c517",
+   "deezerUrl": "https://www.deezer.com/track/3851800101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/003fef2c7875b6baf146b3ff3b067994/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'll Follow the Sun (Extended Version)",
+   "artist": "Mr.President",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/5/0/e55372b3ec4ba596c3a72caa1ef89b8b.mp3?hdnea=exp=1787252782~acl=/api/1/1/e/5/5/0/e55372b3ec4ba596c3a72caa1ef89b8b.mp3*~data=user_id=0,application_id=42~hmac=10ae0ec3f922a0a8ba2c05868e1a0a2d43734bd9fd9b16ad851df78882d185bf",
+   "deezerUrl": "https://www.deezer.com/track/135194688",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b5a8331f308908ac903572bcae9f332/250x250-000000-80-0-0.jpg",
+   "genreSlug": "eurodance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Up'n Away (Extended Mix)",
+   "artist": "Mr.President",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/8/0/0a8f071c7ca8c67821a7766b22ab95a0.mp3?hdnea=exp=1787252782~acl=/api/1/1/0/a/8/0/0a8f071c7ca8c67821a7766b22ab95a0.mp3*~data=user_id=0,application_id=42~hmac=21f6d699cf06f56f7c5b7599a1a7c6aacd6f8e640b86c95da23d4f4f0a4e8925",
+   "deezerUrl": "https://www.deezer.com/track/135194698",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b5a8331f308908ac903572bcae9f332/250x250-000000-80-0-0.jpg",
+   "genreSlug": "eurodance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Liege wieder wach",
+   "artist": "Jamule",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/8/0/9782828557bd97e36a9155d4e09ab110.mp3?hdnea=exp=1787252783~acl=/api/1/1/9/7/8/0/9782828557bd97e36a9155d4e09ab110.mp3*~data=user_id=0,application_id=42~hmac=36ef4aa6cd661f6da4c1cc62a965c11796226aff12880225575a9f0f55dc8d58",
+   "deezerUrl": "https://www.deezer.com/track/1345065642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7c6c3248a98c1073687de61ca97d0db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "LOVEBOMB",
+   "artist": "Jamule",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/a/0/53af766678c7a0216396d373029624c8.mp3?hdnea=exp=1787252783~acl=/api/1/1/5/3/a/0/53af766678c7a0216396d373029624c8.mp3*~data=user_id=0,application_id=42~hmac=c84e4ea3d77e1b380be9e51c059cf6c81f819fead76729b97c731f22a1dbf4ea",
+   "deezerUrl": "https://www.deezer.com/track/2904106451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/505c8e3a1f209e129f83d6f8fd6a916f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Festivalwecker",
+   "artist": "Dirty Thirty",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/2/0/f024ba6ae5521867731c5b45dd90ff46.mp3?hdnea=exp=1787252784~acl=/api/1/1/f/0/2/0/f024ba6ae5521867731c5b45dd90ff46.mp3*~data=user_id=0,application_id=42~hmac=434a80d75cc8a323e747f00d48c75f3ec9736d786d7597ffc85dbef93f79b588",
+   "deezerUrl": "https://www.deezer.com/track/4013959871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c450c80bb5e16b8d2ae29a0102f31c01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantechno",
+   "why": "search"
+  },
+  {
+   "title": "JÄGERMEISTER (300 dB Edit)",
+   "artist": "Luca-Dante Spadafora",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/9/0/4d9830877ecd772135661945f7856bb7.mp3?hdnea=exp=1787252784~acl=/api/1/1/4/d/9/0/4d9830877ecd772135661945f7856bb7.mp3*~data=user_id=0,application_id=42~hmac=ecc10300352a55485dda02b8decc0c097753400fbb86aca3a9929da1464b3853",
+   "deezerUrl": "https://www.deezer.com/track/3140096101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa0be1f726fd2522d39f4b863a37308e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantechno",
+   "why": "search"
+  },
+  {
+   "title": "Hardcore Vibez",
+   "artist": "Winston",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c908f329abd73e1cdeeb0bc550c984a3.mp3?hdnea=exp=1787252785~acl=/api/1/1/c/9/0/0/c908f329abd73e1cdeeb0bc550c984a3.mp3*~data=user_id=0,application_id=42~hmac=135d84b5c3c3e9d81fba304b910e66dd274070098d3102347576a161ca7094f9",
+   "deezerUrl": "https://www.deezer.com/track/608504462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/201511a18c3702eb5f195e7f552e698f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschooldeutschrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "S.A.S.S",
+   "artist": "Hands Off Gretel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/1/0/da1adcb94ed55cce05872b3571c1d9c1.mp3?hdnea=exp=1787252781~acl=/api/1/1/d/a/1/0/da1adcb94ed55cce05872b3571c1d9c1.mp3*~data=user_id=0,application_id=42~hmac=f7ac6656d391ec3cc5bbb1433b24af1e0e308c2eafc1a68147e21e77bcb8840c",
+   "deezerUrl": "https://www.deezer.com/track/621361542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ba9f5201a013e4acb80b2fc11e1fc63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "related"
+  },
+  {
+   "title": "Oh Shit",
+   "artist": "Hands Off Gretel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/f/0/1ff839618c7026d0e2e4e1bcdd859ba7.mp3?hdnea=exp=1787252781~acl=/api/1/1/1/f/f/0/1ff839618c7026d0e2e4e1bcdd859ba7.mp3*~data=user_id=0,application_id=42~hmac=8dd61fd781bcd55f5d10701a42a9eb96fe637a4be0f8811990b0da3ae715b8ba",
+   "deezerUrl": "https://www.deezer.com/track/132291846",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53aac4d9d361342993f0ed15133b7394/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "related"
+  },
+  {
+   "title": "Maggot",
+   "artist": "Slutever",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/f/0/fbfb72c955aa899e6b527d42f87e9fe3.mp3?hdnea=exp=1787252781~acl=/api/1/1/f/b/f/0/fbfb72c955aa899e6b527d42f87e9fe3.mp3*~data=user_id=0,application_id=42~hmac=30da54d0420eb232cffa6773ba791512cce0ef6cb4cf3d1154a8206e2708141c",
+   "deezerUrl": "https://www.deezer.com/track/120067542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d791e602aecb0244971093d0b6a99dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanundergroundrap",
+   "why": "related"
+  }
+ ]
+}

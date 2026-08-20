@@ -1,0 +1,186 @@
+{
+ "citySlug": "glasgow",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Concrete Lips",
+   "artist": "Pleasure Heads",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/4/0/764982b6a4634f164b9d2d430414a606.mp3?hdnea=exp=1787252367~acl=/api/1/1/7/6/4/0/764982b6a4634f164b9d2d430414a606.mp3*~data=user_id=0,application_id=42~hmac=4f54cfe877b46c2941935c33b7737493ef1ba9b121cb4ed3a088133e46ee63d7",
+   "deezerUrl": "https://www.deezer.com/track/416094962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3767caa89fe84238e00a287420d0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "glasgowindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hi",
+   "artist": "Robert Glasper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/a/0/e9afb7b407ce3fdef43ab658c51110ac.mp3?hdnea=exp=1787252367~acl=/api/1/1/e/9/a/0/e9afb7b407ce3fdef43ab658c51110ac.mp3*~data=user_id=0,application_id=42~hmac=dbe3460e0ff88ba006383e596684bae0656b14c6cda5c8c8e46d89bac1badf5a",
+   "deezerUrl": "https://www.deezer.com/track/1952719787",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3bf690a5e98e05328ea8be22e1be58f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "glasgowindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Room (Live)",
+   "artist": "H.U.V.A. NETWORK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/6/0/a86a99a61357997b53cce8d98649e038.mp3?hdnea=exp=1787252367~acl=/api/1/1/a/8/6/0/a86a99a61357997b53cce8d98649e038.mp3*~data=user_id=0,application_id=42~hmac=7d888f32455b84c1798f0334930cce17e08503b89a7eb466d66bd7d88be4c375",
+   "deezerUrl": "https://www.deezer.com/track/3338889551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee2133ca9d5111e83a1fecbdaf36082b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "glasgowindie",
+   "why": "search"
+  },
+  {
+   "title": "Dimitri",
+   "artist": "The Dunts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/8/0/8d81bcb9081c91fd1cb95fd0e998e343.mp3?hdnea=exp=1787252367~acl=/api/1/1/8/d/8/0/8d81bcb9081c91fd1cb95fd0e998e343.mp3*~data=user_id=0,application_id=42~hmac=e96e889e6c87875b6a7ada126d220bc4cba49c7ca14904aef35a02ed0d39ed00",
+   "deezerUrl": "https://www.deezer.com/track/423465592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/403281ebf22e600060f2c1c86f42fe23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Decisions",
+   "artist": "The Dunts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/0/0/1d081712c95a66413d07066cfdf97128.mp3?hdnea=exp=1787252367~acl=/api/1/1/1/d/0/0/1d081712c95a66413d07066cfdf97128.mp3*~data=user_id=0,application_id=42~hmac=e4dd79408cf0891aa48959369ff22db95ceb0c0eadf56175bd9bdc8b5d09a32c",
+   "deezerUrl": "https://www.deezer.com/track/674161442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee7aec373116646caab082dd0144d4a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scottish National Anthem (Indie Rock)",
+   "artist": "Bobby Cole",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/d/0/97d50475eed9e217455f7268143ac433.mp3?hdnea=exp=1787252368~acl=/api/1/1/9/7/d/0/97d50475eed9e217455f7268143ac433.mp3*~data=user_id=0,application_id=42~hmac=a8ac030a0e7751ea3757858e5db9e2c983b0bffbc58d85988ea7c438df0e628f",
+   "deezerUrl": "https://www.deezer.com/track/646449452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a60a82c827121ea382fe85869dd1771/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindierock",
+   "why": "search"
+  },
+  {
+   "title": "Seven (Drumhell) (Mixed)",
+   "artist": "Koreless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/4/0/c74517f6d31bb4273c3b6e49c66c55a5.mp3?hdnea=exp=1787252368~acl=/api/1/1/c/7/4/0/c74517f6d31bb4273c3b6e49c66c55a5.mp3*~data=user_id=0,application_id=42~hmac=3441feff62c9331b98d593d769635614bf2084009b5f2812180fe34739a6d89f",
+   "deezerUrl": "https://www.deezer.com/track/2431253125",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9b9e32968cd5105c5b5ff3631ee404c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Joy Squad",
+   "artist": "Koreless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/2/0/a927244176e50789d81d6725d2670671.mp3?hdnea=exp=1787252368~acl=/api/1/1/a/9/2/0/a927244176e50789d81d6725d2670671.mp3*~data=user_id=0,application_id=42~hmac=8d093d0d805a81de4d8ab22709a5cbef0435f8a4a6362af8ccd75473a3f648fa",
+   "deezerUrl": "https://www.deezer.com/track/1407984212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a1ce9d8ab5cf59e83f1d4d1ff71fde9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "More Love (Rampa &ME Remix)",
+   "artist": "Moderat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/0/0/3c06b8ddc03e0a3d020e1f1a74ea8666.mp3?hdnea=exp=1787252369~acl=/api/1/1/3/c/0/0/3c06b8ddc03e0a3d020e1f1a74ea8666.mp3*~data=user_id=0,application_id=42~hmac=9c13785402b3e90a397fa8cb5db44b68c6aaed4a76a1681b0424d439bdf342fd",
+   "deezerUrl": "https://www.deezer.com/track/2486813731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c78cf4f348947a12a7d927b73876a28/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishelectronic",
+   "why": "related"
+  },
+  {
+   "title": "What You Do To Me",
+   "artist": "Teenage Fanclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/9/0/1996057275d71a601c3f73dacec01d2b.mp3?hdnea=exp=1787252370~acl=/api/1/1/1/9/9/0/1996057275d71a601c3f73dacec01d2b.mp3*~data=user_id=0,application_id=42~hmac=12fb2773b4546ec809162b3f338924d68a949d5e203b61411c015317473b8cc5",
+   "deezerUrl": "https://www.deezer.com/track/96380300",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab6d2e7181fbb2009685cdef98126073/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Everything Flows",
+   "artist": "Teenage Fanclub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/d/0/54d1d8dcd9af14a03ac6a5fd4861ed5d.mp3?hdnea=exp=1787252370~acl=/api/1/1/5/4/d/0/54d1d8dcd9af14a03ac6a5fd4861ed5d.mp3*~data=user_id=0,application_id=42~hmac=f123c2e3f47e0395ce6f61bd7dd080e98ea515129bbebc51a54c786677f3bf93",
+   "deezerUrl": "https://www.deezer.com/track/2126278537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b44870911fc700a19694676efd407aa6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dreams Burn Down (2001 Remaster)",
+   "artist": "Ride",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/a/0/21a5bc578f13c5d901b01b81e855a084.mp3?hdnea=exp=1787252370~acl=/api/1/1/2/1/a/0/21a5bc578f13c5d901b01b81e855a084.mp3*~data=user_id=0,application_id=42~hmac=cf0618a3a607c28ea140b8d1dd94b4143f41bd945b47132d312f35ea5deea4f8",
+   "deezerUrl": "https://www.deezer.com/track/65088087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f996ba7571479b12e92c9ac46994cca6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishindie",
+   "why": "related"
+  },
+  {
+   "title": "Loch Lomond",
+   "artist": "DJ Marco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/d/0/c1de59982f6821ff281b3e1f723e4535.mp3?hdnea=exp=1787252371~acl=/api/1/1/c/1/d/0/c1de59982f6821ff281b3e1f723e4535.mp3*~data=user_id=0,application_id=42~hmac=25c4ee80b8281a07a875da8713f9dcae6e80b82e81f12872390b19d869cdb1a7",
+   "deezerUrl": "https://www.deezer.com/track/1325312052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fa39296f0019183fe84842eb086e92b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishtechno",
+   "why": "search"
+  },
+  {
+   "title": "Whole of the Moon",
+   "artist": "DJ Marco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/4/0/104950ad14db4ee7285474a61479fd49.mp3?hdnea=exp=1787252371~acl=/api/1/1/1/0/4/0/104950ad14db4ee7285474a61479fd49.mp3*~data=user_id=0,application_id=42~hmac=ec5867679770296fed2ccd15ebe953de6a009a54aab53113842baafb2ab7d8f7",
+   "deezerUrl": "https://www.deezer.com/track/1325311952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fa39296f0019183fe84842eb086e92b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishtechno",
+   "why": "search"
+  },
+  {
+   "title": "Keep Yourself Warm",
+   "artist": "Frightened Rabbit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/d/0/bddb59295effa53227f966567a245d1f.mp3?hdnea=exp=1787252371~acl=/api/1/1/b/d/d/0/bddb59295effa53227f966567a245d1f.mp3*~data=user_id=0,application_id=42~hmac=85eb75af7a76a453a18370c808107148d6e6d874aed9b37c380e122b03d8b12f",
+   "deezerUrl": "https://www.deezer.com/track/856484292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebe05c8606ddb23432722fea0bd47fee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Head Rolls Off",
+   "artist": "Frightened Rabbit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/8/0/218eab442dfa167bb2035b3496dbc8cb.mp3?hdnea=exp=1787252371~acl=/api/1/1/2/1/8/0/218eab442dfa167bb2035b3496dbc8cb.mp3*~data=user_id=0,application_id=42~hmac=b939ac78fb354960563692051ca32ac8ae159e407f65f543985e33da430f9925",
+   "deezerUrl": "https://www.deezer.com/track/856484272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebe05c8606ddb23432722fea0bd47fee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cowardly Custard",
+   "artist": "King Creosote",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/d/0/60daeed827fb2ae986e94d827dda64a3.mp3?hdnea=exp=1787252373~acl=/api/1/1/6/0/d/0/60daeed827fb2ae986e94d827dda64a3.mp3*~data=user_id=0,application_id=42~hmac=b2ec23bb095905ffe4da8a76fd8c91dce8d0a47abbd1c7596bb2b062b9ae3256",
+   "deezerUrl": "https://www.deezer.com/track/2422045995",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f196962edcf9fa168f3c4923ecd76b28/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "There's None Of That",
+   "artist": "King Creosote",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/b/0/5db3644c1fc6c7f4d9b8db8c3a6eb984.mp3?hdnea=exp=1787252373~acl=/api/1/1/5/d/b/0/5db3644c1fc6c7f4d9b8db8c3a6eb984.mp3*~data=user_id=0,application_id=42~hmac=74cdb3e8a958c9b8549ee3e1c81f951014bba784e89154b35740cb19cca234f0",
+   "deezerUrl": "https://www.deezer.com/track/2422046015",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f196962edcf9fa168f3c4923ecd76b28/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hush of the Hebrides",
+   "artist": "Lullaby Moon Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/6/0/5b655f37546992ce10c432554a23cbf5.mp3?hdnea=exp=1787252375~acl=/api/1/1/5/b/6/0/5b655f37546992ce10c432554a23cbf5.mp3*~data=user_id=0,application_id=42~hmac=c3b42a44fd74a22e1e7760822ad9a4cd79be3dae923fbb2e908fa339733b7292",
+   "deezerUrl": "https://www.deezer.com/track/4183080902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bac36313bedd604e12f6da5fb8dcc3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishhush",
+   "why": "search"
+  },
+  {
+   "title": "Symphony No. 2 in E Minor, Op. 27: III. Adagio",
+   "artist": "Royal Scottish National Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/d/0/86d805befb382b189812b3c86a7e06a2.mp3?hdnea=exp=1787252375~acl=/api/1/1/8/6/d/0/86d805befb382b189812b3c86a7e06a2.mp3*~data=user_id=0,application_id=42~hmac=b1cbb654dad4b051ebd51b06b47d6ad65354444e286c6c94a87ff1bad73b217e",
+   "deezerUrl": "https://www.deezer.com/track/2631640742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb856589a0081947472eaf62fb89fc2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "scottishhush",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "berlin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "PsychoHeresy (feat. Grand Solar Man)",
+   "artist": "ElyOtto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/b/0/c9b5e84f4e5e9667add3de695a966733.mp3?hdnea=exp=1787251923~acl=/api/1/1/c/9/b/0/c9b5e84f4e5e9667add3de695a966733.mp3*~data=user_id=0,application_id=42~hmac=ba951d8789a2b0754f3da76108ef009ae231c771dbf7ce915df8390afa6ab1ee",
+   "deezerUrl": "https://www.deezer.com/track/2648870452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/335ae62fe04f77cdfd1bf5f055cabfdf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "psychokore",
+   "why": "search"
+  },
+  {
+   "title": "Psycholover",
+   "artist": "The Freebeez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/3/0/223402fb8e4a5f21a851ee6448dd62dc.mp3?hdnea=exp=1787251923~acl=/api/1/1/2/2/3/0/223402fb8e4a5f21a851ee6448dd62dc.mp3*~data=user_id=0,application_id=42~hmac=f03c669af42c2d688670ea008ef134b14fb4cf32a682f627b0ccb749da6af325",
+   "deezerUrl": "https://www.deezer.com/track/2351998",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/873e101af6c161c580ba3aff210f0c57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "psychokore",
+   "why": "search"
+  },
+  {
+   "title": "Cauchemar psychomoteur (Live acoustique)",
+   "artist": "Paul Personne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/4/0/ea4941e2925eedc37acca76bed99c0fa.mp3?hdnea=exp=1787251923~acl=/api/1/1/e/a/4/0/ea4941e2925eedc37acca76bed99c0fa.mp3*~data=user_id=0,application_id=42~hmac=1426f17ab5e124bac0190aa1f019f50543d05bf5ae189dcd5db4f8353196bbc8",
+   "deezerUrl": "https://www.deezer.com/track/13353040",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da19cd1a438b0d49fbea46b41474e884/250x250-000000-80-0-0.jpg",
+   "genreSlug": "psychokore",
+   "why": "search"
+  },
+  {
+   "title": "In The End",
+   "artist": "Noes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/d/0/2bd9952adfd1aec05870ebf078a6583c.mp3?hdnea=exp=1787251924~acl=/api/1/1/2/b/d/0/2bd9952adfd1aec05870ebf078a6583c.mp3*~data=user_id=0,application_id=42~hmac=87eaf97673c3e3215ae57e0eb1a106336e2ce4c8a6adce95189d29d95ec8eafe",
+   "deezerUrl": "https://www.deezer.com/track/2191012277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a515ad3b051e6f344983e4f94b4f8e44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ostrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nie zuvor",
+   "artist": "Electra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/4/0/13459542b8b7194ee49d7c7ee2673f79.mp3?hdnea=exp=1787251924~acl=/api/1/1/1/3/4/0/13459542b8b7194ee49d7c7ee2673f79.mp3*~data=user_id=0,application_id=42~hmac=afddf3e67e9c206a2c9f4719a552c65615d19fbaac829214e3acf7a705a9764d",
+   "deezerUrl": "https://www.deezer.com/track/71255658",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5612fb746cef6b1d1c0c7d8885f7b5fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ostrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Where Have You Been (feat. KHALI)",
+   "artist": "Electra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/3/0/4530d805b131bf8e596840341378f579.mp3?hdnea=exp=1787251924~acl=/api/1/1/4/5/3/0/4530d805b131bf8e596840341378f579.mp3*~data=user_id=0,application_id=42~hmac=8984788a30e339bb92611641132adff3edaf0a349b776300ebe431a7b2b0dfef",
+   "deezerUrl": "https://www.deezer.com/track/2145440117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82813de9d6b25c3dfa2f0dbedaa8ed3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ostrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Infinidad",
+   "artist": "Solee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/6/0/f467b9bf7c39e396f6f16ca13efe0055.mp3?hdnea=exp=1787251926~acl=/api/1/1/f/4/6/0/f467b9bf7c39e396f6f16ca13efe0055.mp3*~data=user_id=0,application_id=42~hmac=54877466b2c35cdcdcc79f8a64540eb4053f41a4fcc5422a63d0ff70887b1d0f",
+   "deezerUrl": "https://www.deezer.com/track/411105592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/195ad699b1c2ba5f773633cb47ae0798/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepeurohouse",
+   "why": "related"
+  },
+  {
+   "title": "Phoenix (Unique Repeat Remix)",
+   "artist": "Solee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/4/0/124cd8821ca058151f5fcdb210c149b7.mp3?hdnea=exp=1787251926~acl=/api/1/1/1/2/4/0/124cd8821ca058151f5fcdb210c149b7.mp3*~data=user_id=0,application_id=42~hmac=8ccf2b31ba7af47db563c3704fc94a453566d57e1d2b78d28f507d061924ac9c",
+   "deezerUrl": "https://www.deezer.com/track/94200478",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c645a0e529f69cd741f16def1b964bf6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepeurohouse",
+   "why": "related"
+  },
+  {
+   "title": "Vela",
+   "artist": "Sascha Braemer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/f/0/eef4dd7a2df41e4244a13d31f47cd75e.mp3?hdnea=exp=1787251926~acl=/api/1/1/e/e/f/0/eef4dd7a2df41e4244a13d31f47cd75e.mp3*~data=user_id=0,application_id=42~hmac=9c185e4b575116d1f111a419c98b987f680716e33e7376e171f4406760bf9620",
+   "deezerUrl": "https://www.deezer.com/track/775227092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f29761a9752a5c66991f056a8157864/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepeurohouse",
+   "why": "related"
+  },
+  {
+   "title": "Jeux d'enfants, GB 142/Op. 22: III. La Poupée. Berceuse",
+   "artist": "Tal & Groethuysen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/3/0/9e3832704e8b98185dc2ff2a5a38276c.mp3?hdnea=exp=1787251927~acl=/api/1/1/9/e/3/0/9e3832704e8b98185dc2ff2a5a38276c.mp3*~data=user_id=0,application_id=42~hmac=93b3c68eb371488a00ae7e8b59ad314423290b4f46110d9b442711bd7bde89e6",
+   "deezerUrl": "https://www.deezer.com/track/3306028251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/237a18f6be5f345ac5c5544c1038e2f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sonata for 2 Pianos in D Major, K. 448/375a: II. Andante",
+   "artist": "Tal & Groethuysen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/6/0/1467504dc0211446ecd1cc3df589ec9f.mp3?hdnea=exp=1787251927~acl=/api/1/1/1/4/6/0/1467504dc0211446ecd1cc3df589ec9f.mp3*~data=user_id=0,application_id=42~hmac=36671fbe04772d65745540af08add73a01cdec682e8cb506e6b424e81c5867eb",
+   "deezerUrl": "https://www.deezer.com/track/1359202612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37637e78d5903fe5d01b940a0f83fa63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Feuilles d'automne, Op. 29: III. Con afflizione",
+   "artist": "Gabriele Bagnati",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/8/0/7a808ebc67ac33dea0c65bd9f823d52b.mp3?hdnea=exp=1787251927~acl=/api/1/1/7/a/8/0/7a808ebc67ac33dea0c65bd9f823d52b.mp3*~data=user_id=0,application_id=42~hmac=0ee7cdf5da944591420fe90989d08d4a80b2e4d0039e7aa071239c1baaaf69af",
+   "deezerUrl": "https://www.deezer.com/track/3324332071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/750c03aa2ead55e7d9fa2ada6dc5a119/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "2wei",
+   "artist": "Remoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/5/0/e65b2a67b4c5a97ae065853be393b459.mp3?hdnea=exp=1787251928~acl=/api/1/1/e/6/5/0/e65b2a67b4c5a97ae065853be393b459.mp3*~data=user_id=0,application_id=42~hmac=a1dffec52d049cae5fa5a8006dc7e9e362ee650b61d77dbf5ea4e146e700330f",
+   "deezerUrl": "https://www.deezer.com/track/482696772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cec46892909a75a5d62445a113b7b37f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Was ich mach",
+   "artist": "Vega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/5/0/6b5d46d823a9efee9847c50cac93079b.mp3?hdnea=exp=1787251929~acl=/api/1/1/6/b/5/0/6b5d46d823a9efee9847c50cac93079b.mp3*~data=user_id=0,application_id=42~hmac=79ae68af4a1c7bc2bbf8f473cbbd65e595df14cb2eccbe3895e2ed43c1296fc4",
+   "deezerUrl": "https://www.deezer.com/track/3546226341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2b0b71a5f2f8c669142fcc299a21ed0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanrb",
+   "why": "related"
+  },
+  {
+   "title": "Duke (Original Mix)",
+   "artist": "marcus meinhardt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/c/0/5fc45310ce3f03b6f134e551f484c0c8.mp3?hdnea=exp=1787251930~acl=/api/1/1/5/f/c/0/5fc45310ce3f03b6f134e551f484c0c8.mp3*~data=user_id=0,application_id=42~hmac=3f92fc2c8171ff82eda03b559546f237335642ca8f4f55789ecbed969bc300cf",
+   "deezerUrl": "https://www.deezer.com/track/535135542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33eab76ceebf527e8eb8646c6a7ebef6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bamboo (Mixed)",
+   "artist": "marcus meinhardt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/4/0/b44d0ea4558afefc132309a1dcd92f4e.mp3?hdnea=exp=1787251930~acl=/api/1/1/b/4/4/0/b44d0ea4558afefc132309a1dcd92f4e.mp3*~data=user_id=0,application_id=42~hmac=f2ee8a049cd0bb46821ca260bb779de641d906f418267fbfecc82afdcb39a808",
+   "deezerUrl": "https://www.deezer.com/track/1928250497",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82cf0f237cb7249c75980b5d9d6735f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantechhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "euer vs ehren",
+   "artist": "Holy Modee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/a/0/5da06c5b074f2bb9f65d7384bfefb37e.mp3?hdnea=exp=1787251931~acl=/api/1/1/5/d/a/0/5da06c5b074f2bb9f65d7384bfefb37e.mp3*~data=user_id=0,application_id=42~hmac=2a62c951619ebe6fc2a4732002185e60b502d17dc0eefd81cb1a77c058e6a265",
+   "deezerUrl": "https://www.deezer.com/track/132647350",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/972db37f84b2d35d08187faca328b6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germancloudrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "drogen vs jeden tag",
+   "artist": "Holy Modee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/d/0/17dbd7fb5f992f5885f80d4d2dd55be0.mp3?hdnea=exp=1787251931~acl=/api/1/1/1/7/d/0/17dbd7fb5f992f5885f80d4d2dd55be0.mp3*~data=user_id=0,application_id=42~hmac=210b2922e17cb391d854a8a8a53ee5656c0ca0d4a479de73df0fccf90e7e4697",
+   "deezerUrl": "https://www.deezer.com/track/132647356",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/972db37f84b2d35d08187faca328b6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germancloudrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Depresso fortunato",
+   "artist": "Olly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/c/0/17c331c12910652c3751be733c1f4f1f.mp3?hdnea=exp=1787251933~acl=/api/1/1/1/7/c/0/17c331c12910652c3751be733c1f4f1f.mp3*~data=user_id=0,application_id=42~hmac=f367369ecf428d28e8298e101eaec7ab87d8dc2ec0aec319aec4bd4512025d75",
+   "deezerUrl": "https://www.deezer.com/track/3380110771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9960e7e742ada3ef61210ac3abe0343/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'amore va",
+   "artist": "Olly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/8/0/628a1064f0286febc0a9d1cdb069e38e.mp3?hdnea=exp=1787251933~acl=/api/1/1/6/2/8/0/628a1064f0286febc0a9d1cdb069e38e.mp3*~data=user_id=0,application_id=42~hmac=090096344ac348ed0579eedd9d58fd10e74a2e98eecf6f7309f366c033d6fea4",
+   "deezerUrl": "https://www.deezer.com/track/2459155585",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9c6f8509c5aa77b59d02d42ede71363/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanpop",
+   "why": "exemplar"
+  }
+ ]
+}

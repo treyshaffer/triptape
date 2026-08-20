@@ -1,0 +1,33 @@
+{
+ "citySlug": "cornwall",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Lazy Wednesdays",
+   "artist": "tapes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/e/0/73e5763d1fe7ce6fbb4f43333238ebca.mp3?hdnea=exp=1787253144~acl=/api/1/1/7/3/e/0/73e5763d1fe7ce6fbb4f43333238ebca.mp3*~data=user_id=0,application_id=42~hmac=0a522d8aa0b18d599fd6c8b21a56ad187fe073d2d90fee505a3bfc3e7ade9edc",
+   "deezerUrl": "https://www.deezer.com/track/489639472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d055409aaa19b76bf44e5fb15475b674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cornwallindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "blue",
+   "artist": "tapes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/6/0/2c638c8b41ffa9af4bc5445e824f7bd2.mp3?hdnea=exp=1787253144~acl=/api/1/1/2/c/6/0/2c638c8b41ffa9af4bc5445e824f7bd2.mp3*~data=user_id=0,application_id=42~hmac=ffc0320cb011acc54b1065d13605759ac65180816aa78292605e3980b49d642f",
+   "deezerUrl": "https://www.deezer.com/track/489639502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d055409aaa19b76bf44e5fb15475b674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cornwallindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Boxer (Indie Rock Mix)",
+   "artist": "Lost in Cornwall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/3/0/6d3341c3c2e3592428740fafd723ce01.mp3?hdnea=exp=1787253145~acl=/api/1/1/6/d/3/0/6d3341c3c2e3592428740fafd723ce01.mp3*~data=user_id=0,application_id=42~hmac=a3d37832cecbc3885cb5017567be1ba37c637db22e5e829359ee17cea1933815",
+   "deezerUrl": "https://www.deezer.com/track/3276236061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e52ed83a4dfca165a9978adb4665850/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cornwallindie",
+   "why": "search"
+  }
+ ]
+}

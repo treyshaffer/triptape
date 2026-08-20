@@ -1,0 +1,186 @@
+{
+ "citySlug": "philadelphia",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "One Eye",
+   "artist": "Quilly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/8/0/63809e306094e49df2cab8459162d33b.mp3?hdnea=exp=1787252530~acl=/api/1/1/6/3/8/0/63809e306094e49df2cab8459162d33b.mp3*~data=user_id=0,application_id=42~hmac=96c34f55bb6b49bb5b73334f7f734cd78f03da915b59bd2901479128791683aa",
+   "deezerUrl": "https://www.deezer.com/track/2594319522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8a1d57edcc1012bfb2265d7979966f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Soul of Osama",
+   "artist": "Quilly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/2/0/42248e75e6e0f9d1b264a8a5bad8238b.mp3?hdnea=exp=1787252530~acl=/api/1/1/4/2/2/0/42248e75e6e0f9d1b264a8a5bad8238b.mp3*~data=user_id=0,application_id=42~hmac=cfa4761f313809068d1d957f63b4e33d6e71e37d28eff68599a2f8e76b01999f",
+   "deezerUrl": "https://www.deezer.com/track/3065546681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c95891078b914c46097ed6bd7d51f5cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "GoldBergHain (Quodlibet on \"Kraut und Rüben haben mich vertrieben\") for Violin & String Orchestra",
+   "artist": "Niklas Liepe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/9/0/ff98731e0c7bae00ad1e773309a55277.mp3?hdnea=exp=1787252530~acl=/api/1/1/f/f/9/0/ff98731e0c7bae00ad1e773309a55277.mp3*~data=user_id=0,application_id=42~hmac=ee0152d88c7ecb4b47169330b789eb86783d227acdc00457366c103ffb4aa8b2",
+   "deezerUrl": "https://www.deezer.com/track/1072799422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/798a0d1bbeb1b08285557b96ef7c270d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyrap",
+   "why": "search"
+  },
+  {
+   "title": "Born and Raised",
+   "artist": "Paille",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/4/0/0844ee9a53adc6091333fd5c144faf53.mp3?hdnea=exp=1787252530~acl=/api/1/1/0/8/4/0/0844ee9a53adc6091333fd5c144faf53.mp3*~data=user_id=0,application_id=42~hmac=3af81fb0dabe76cbf1df9e243a37e9e46aa0ecf30c00408d544afccf436bc9da",
+   "deezerUrl": "https://www.deezer.com/track/2777062691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cdf14316e688310f96b8d4cfdeb1163/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyrap",
+   "why": "search"
+  },
+  {
+   "title": "Irrevocable, Motherfucker",
+   "artist": "Glocca Morra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/4/0/584ae97f91b1ae2af46ba13ad8075932.mp3?hdnea=exp=1787252530~acl=/api/1/1/5/8/4/0/584ae97f91b1ae2af46ba13ad8075932.mp3*~data=user_id=0,application_id=42~hmac=5e048c12584072ad9271ed1d240cc88c4913ea38ee1c7f1b6facc14c7116508e",
+   "deezerUrl": "https://www.deezer.com/track/844381352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be7e9cbce65068f96b1af1f00c33effb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "40 Hugger / Get Fucked",
+   "artist": "Glocca Morra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/4/0/d64f7693ea667e41151f5567e4bf99a9.mp3?hdnea=exp=1787252530~acl=/api/1/1/d/6/4/0/d64f7693ea667e41151f5567e4bf99a9.mp3*~data=user_id=0,application_id=42~hmac=63fd8e917a96ab44a26642b3d5b6ae9023c4a2bb80f67855890be95e1e293e6f",
+   "deezerUrl": "https://www.deezer.com/track/844381432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be7e9cbce65068f96b1af1f00c33effb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Horror",
+   "artist": "Algernon Cadwallader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/9/0/689e2c6ab28ca0be5ffc17e54da8e2c4.mp3?hdnea=exp=1787252531~acl=/api/1/1/6/8/9/0/689e2c6ab28ca0be5ffc17e54da8e2c4.mp3*~data=user_id=0,application_id=42~hmac=a6fcb0bd4f434434c8c571a1766595ca516ffb860c800007f5941280a2b8c93a",
+   "deezerUrl": "https://www.deezer.com/track/2104873047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb2f30ab7eb3a7624ad5972650bd4441/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyindie",
+   "why": "related"
+  },
+  {
+   "title": "Motivational Song",
+   "artist": "Algernon Cadwallader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/1/0/3d110190198a3368bbffab1898f2b803.mp3?hdnea=exp=1787252531~acl=/api/1/1/3/d/1/0/3d110190198a3368bbffab1898f2b803.mp3*~data=user_id=0,application_id=42~hmac=4f5d1ef78cbbbe03e893ad1352b3cdaeab8ec898ed321a7dd9a7879e5f730c31",
+   "deezerUrl": "https://www.deezer.com/track/2104873057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb2f30ab7eb3a7624ad5972650bd4441/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillyindie",
+   "why": "related"
+  },
+  {
+   "title": "Drill in Philly (Philly Drill)",
+   "artist": "2-20 OnTheBeat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/c/0/01c4870629a81a42c4d1c76b363d1323.mp3?hdnea=exp=1787252532~acl=/api/1/1/0/1/c/0/01c4870629a81a42c4d1c76b363d1323.mp3*~data=user_id=0,application_id=42~hmac=b53356c6321d47511fd6c2e7d9cf356955c2bbdffb6c08b134f5a2da991f46ba",
+   "deezerUrl": "https://www.deezer.com/track/3451032651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b73a9b4e6c7e41fef49373b6f48a596f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillydrill",
+   "why": "search"
+  },
+  {
+   "title": "This Is Not a Drill",
+   "artist": "Henry Jackman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/d/0/cadca4ad243cd0a71da6847cecc033ab.mp3?hdnea=exp=1787252532~acl=/api/1/1/c/a/d/0/cadca4ad243cd0a71da6847cecc033ab.mp3*~data=user_id=0,application_id=42~hmac=b73d30e4e01cd9705bc6cc9e465448c95dd4b4b1b55dc070022804c41dbf2a67",
+   "deezerUrl": "https://www.deezer.com/track/3429285861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd430f4db4ce7e1a0c42d111e3a3259c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillydrill",
+   "why": "search"
+  },
+  {
+   "title": "Freestyle Drill Ivoire 4",
+   "artist": "Himra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/a/0/7fa5dc7e685e23e7934c63a243863a5b.mp3?hdnea=exp=1787252532~acl=/api/1/1/7/f/a/0/7fa5dc7e685e23e7934c63a243863a5b.mp3*~data=user_id=0,application_id=42~hmac=80519debb6bf62c4b2994bf907d04360eebacbebda7b8aab3f6ab66214471092",
+   "deezerUrl": "https://www.deezer.com/track/3250252451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f4836af5646649144b6e5950c5c32c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillydrill",
+   "why": "search"
+  },
+  {
+   "title": "Lights (Drill Remix)",
+   "artist": "Morgan Phillips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/9/0/669e14198a119e5e13ad2ccce077e5c2.mp3?hdnea=exp=1787252532~acl=/api/1/1/6/6/9/0/669e14198a119e5e13ad2ccce077e5c2.mp3*~data=user_id=0,application_id=42~hmac=9f4991f77db545e732e2d2b8e629710369263a0c310ca60f34d1901d15e51cd9",
+   "deezerUrl": "https://www.deezer.com/track/1820036187",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb26f6941197d7ac56b31e07e307db7b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillydrill",
+   "why": "search"
+  },
+  {
+   "title": "Sideshow",
+   "artist": "Blue Magic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/4/0/a9495868d195a5f44da9d033df882243.mp3?hdnea=exp=1787252532~acl=/api/1/1/a/9/4/0/a9495868d195a5f44da9d033df882243.mp3*~data=user_id=0,application_id=42~hmac=fa2a8d40ec643a4dd9bd3399b5b773797fb45a77e4f0d61194ca66c393406b76",
+   "deezerUrl": "https://www.deezer.com/track/4509396",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17a64c17f297b5987e3fb5531784b07d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillysoul",
+   "why": "exemplar"
+  },
+  {
+   "title": "Your Spell Stayed on My Mind",
+   "artist": "Blue Magic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/4/0/11438d8113200539c0460208f6777374.mp3?hdnea=exp=1787252532~acl=/api/1/1/1/1/4/0/11438d8113200539c0460208f6777374.mp3*~data=user_id=0,application_id=42~hmac=0b6f7a51931dfa5316c3ee7a2b9aabc0d7a625bf7ef2e8f4285f9a69ce8f17ce",
+   "deezerUrl": "https://www.deezer.com/track/864825842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f633990821fcebdc7080915f007c7b5b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillysoul",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Rubberband Man",
+   "artist": "The Spinners",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/8/0/8f8f091106b23836b9c0dd97498b55bd.mp3?hdnea=exp=1787252533~acl=/api/1/1/8/f/8/0/8f8f091106b23836b9c0dd97498b55bd.mp3*~data=user_id=0,application_id=42~hmac=fc4cdfe69de78e3b80c18779f3880a92d23c6d33341756f7957575f93521b37c",
+   "deezerUrl": "https://www.deezer.com/track/686335",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17819ddbb6a52ea810abe0fcd0fb1ff0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "phillysoul",
+   "why": "related"
+  },
+  {
+   "title": "Watch Yourself (feat. Jason Hominsky)",
+   "artist": "Enemy Mind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/8/0/5a80265e4e42a6b2fdb2a627c3c6f933.mp3?hdnea=exp=1787252534~acl=/api/1/1/5/a/8/0/5a80265e4e42a6b2fdb2a627c3c6f933.mp3*~data=user_id=0,application_id=42~hmac=859e414e3ebf822399e5446bb344b0c35e733ab0d3920f04df5a1718730ac2b8",
+   "deezerUrl": "https://www.deezer.com/track/661721882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d66010815e998e015f89a9c6502b463/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pennsylvaniahardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jazz Organ Stomp",
+   "artist": "The Church Organ All Stars",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/f/0/a5fc9c60e73dae360969806f6602b3b2.mp3?hdnea=exp=1787252535~acl=/api/1/1/a/5/f/0/a5fc9c60e73dae360969806f6602b3b2.mp3*~data=user_id=0,application_id=42~hmac=a1d19e28ad5872664fc4cade6e4a233db8487c5ed2cc9f49f3b3a32891a3b39f",
+   "deezerUrl": "https://www.deezer.com/track/68744490",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d14f36c3f587108e49ee092b3ac65ee7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jazzorgan",
+   "why": "search"
+  },
+  {
+   "title": "Organic Onions",
+   "artist": "Jazzrausch Bigband",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/a/0/a7afe09b3c9a7e29e3182940a6e4cfe5.mp3?hdnea=exp=1787252535~acl=/api/1/1/a/7/a/0/a7afe09b3c9a7e29e3182940a6e4cfe5.mp3*~data=user_id=0,application_id=42~hmac=ee4674c0745da0a846d3329b3a6a42d86e33cf97c3222a17b74beb7af9548d96",
+   "deezerUrl": "https://www.deezer.com/track/2892966671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c490296df0319c251a6bff0cb230ccf7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jazzorgan",
+   "why": "search"
+  },
+  {
+   "title": "Walkin' Along La La La",
+   "artist": "The Phil Spector Wall Of Sound Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/7/0/1c7a096835ec0cf830eee90f49747409.mp3?hdnea=exp=1787252535~acl=/api/1/1/1/c/7/0/1c7a096835ec0cf830eee90f49747409.mp3*~data=user_id=0,application_id=42~hmac=2f73f5dc7e21c26fe7e54efaf6e2313533f4eb754f12e682228fa49f5b26cdaf",
+   "deezerUrl": "https://www.deezer.com/track/82699400",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99f1484086a33445b4b37fac123745b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicgirlgroup",
+   "why": "exemplar"
+  },
+  {
+   "title": "Calling Out",
+   "artist": "Remember Sports",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/d/0/c9d578b64a4eb34b8602fe4a00231574.mp3?hdnea=exp=1787252536~acl=/api/1/1/c/9/d/0/c9d578b64a4eb34b8602fe4a00231574.mp3*~data=user_id=0,application_id=42~hmac=61890fbfde58032d56a70965ede1214b2ebe651e17f754eded7261ec339311bf",
+   "deezerUrl": "https://www.deezer.com/track/1002477702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d9bfa9b1ccb10b22f267e528f9ba328/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bubblegrunge",
+   "why": "exemplar"
+  }
+ ]
+}

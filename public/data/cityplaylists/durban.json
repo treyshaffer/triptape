@@ -1,0 +1,186 @@
+{
+ "citySlug": "durban",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Samurai Jack",
+   "artist": "Newlandz Finest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/6/0/5e6e06f84cfa6481d9aeb00733a51b9d.mp3?hdnea=exp=1787252776~acl=/api/1/1/5/e/6/0/5e6e06f84cfa6481d9aeb00733a51b9d.mp3*~data=user_id=0,application_id=42~hmac=1d8e798613a46c1b3954600f87176a7021649030c7edf45ff20e70607d844c37",
+   "deezerUrl": "https://www.deezer.com/track/2213148397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88270ae18e82d6ab6cbd19ecbd911fd8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mega Bass",
+   "artist": "Newlandz Finest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/c/0/4ec236ca7785da36598a71f83ad90193.mp3?hdnea=exp=1787252776~acl=/api/1/1/4/e/c/0/4ec236ca7785da36598a71f83ad90193.mp3*~data=user_id=0,application_id=42~hmac=fb47efc088e2c279888045847a8afe4933b8acd4620c0889bb62fc5deaf5b0e3",
+   "deezerUrl": "https://www.deezer.com/track/1412416102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec53ad61ccf3034c2533fd1e2fa0833c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inkathazo (Gqom Mix)",
+   "artist": "Freaks Uyashelela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/8/0/d88bdfb2395cd63b18bf14dedbc85ff3.mp3?hdnea=exp=1787252776~acl=/api/1/1/d/8/8/0/d88bdfb2395cd63b18bf14dedbc85ff3.mp3*~data=user_id=0,application_id=42~hmac=815e75f13d4fcc16454237adcf6ae8e03d8cda3e69f2060cf65e2935fe8dc83c",
+   "deezerUrl": "https://www.deezer.com/track/2023839627",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb83d7eec3258fcb79e1e2365ae7ab56/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "search"
+  },
+  {
+   "title": "Mad Dwgs",
+   "artist": "GqoMLorD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/0/0/650ab6bb8d3c993130e4238fced013a5.mp3?hdnea=exp=1787252776~acl=/api/1/1/6/5/0/0/650ab6bb8d3c993130e4238fced013a5.mp3*~data=user_id=0,application_id=42~hmac=75010cc91b1ae289075123ae5aa8b7297585c518eb48c430ad4d69ef5f91b021",
+   "deezerUrl": "https://www.deezer.com/track/4184915912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2efcbe281b89cfbac034323ed76202e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "search"
+  },
+  {
+   "title": "We Don't Play the Same Gqom (feat. General C'Mamane)",
+   "artist": "QUE DJ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/1/0/55135cdc87d60503d930dab04fe00e11.mp3?hdnea=exp=1787252776~acl=/api/1/1/5/5/1/0/55135cdc87d60503d930dab04fe00e11.mp3*~data=user_id=0,application_id=42~hmac=fc70f4c8299480b534c7c4f3fb0ac63b6570c27a1bf54ce185f0d6c10aebbf8e",
+   "deezerUrl": "https://www.deezer.com/track/1099877252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a9b1b74a0c458916d844b3f3b237aec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "search"
+  },
+  {
+   "title": "Money Tree (Gqom)",
+   "artist": "General C'mamane",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/e/0/4de0b18fbb427fd48d0d8e10f4550b05.mp3?hdnea=exp=1787252776~acl=/api/1/1/4/d/e/0/4de0b18fbb427fd48d0d8e10f4550b05.mp3*~data=user_id=0,application_id=42~hmac=76c12c8cc84c4189149352fd2d46d0e8cff096b6e1937c25129c720e09688645",
+   "deezerUrl": "https://www.deezer.com/track/3297467001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee2641339207b9aec7de41b3c7f79ad4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "search"
+  },
+  {
+   "title": "Ya Einy Ya Leily (Gqompiano)",
+   "artist": "YOUREOMAR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/f/0/32f81753537b272a28bcac4168a8057b.mp3?hdnea=exp=1787252776~acl=/api/1/1/3/2/f/0/32f81753537b272a28bcac4168a8057b.mp3*~data=user_id=0,application_id=42~hmac=a3d4b20bb0df596746b4a73c2509dc93edf4e28f5700bbb8a0737c48b7bae5d7",
+   "deezerUrl": "https://www.deezer.com/track/2648770002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c40c58bdf5cb6cf9a97d00d774f8df71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gqom",
+   "why": "search"
+  },
+  {
+   "title": "He Brought Me This Far",
+   "artist": "Sipho Makhabane",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/2/0/3e29fc20c1c7596b6e808a4a780e06c9.mp3?hdnea=exp=1787252776~acl=/api/1/1/3/e/2/0/3e29fc20c1c7596b6e808a4a780e06c9.mp3*~data=user_id=0,application_id=42~hmac=41bf47a5619e8e2eb5d6083548637a3ccaedc51c2926b6b055eaf8052366df1e",
+   "deezerUrl": "https://www.deezer.com/track/1861432007",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1931f5866ffb40dce88de8851a257680/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricangospel",
+   "why": "exemplar"
+  },
+  {
+   "title": "Walk In The Light",
+   "artist": "Sipho Makhabane",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/a/0/60a1ce365798b21aa2259786af9076c8.mp3?hdnea=exp=1787252776~acl=/api/1/1/6/0/a/0/60a1ce365798b21aa2259786af9076c8.mp3*~data=user_id=0,application_id=42~hmac=97b7c50e02a59a8655d9d68ddd0c9fbeb01301b525097a21aa83936ba8361ee9",
+   "deezerUrl": "https://www.deezer.com/track/4143009951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2bdbcfd2a102f1dd8fede671d0a9a69f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricangospel",
+   "why": "exemplar"
+  },
+  {
+   "title": "Angingedwa (Live From South Africa / 2007)",
+   "artist": "Rebecca Malope",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/5/0/d357aa49e01992aadc26eb9102ff823c.mp3?hdnea=exp=1787252777~acl=/api/1/1/d/3/5/0/d357aa49e01992aadc26eb9102ff823c.mp3*~data=user_id=0,application_id=42~hmac=883b0c6b55f05a81776e446873d4c7739a2775cecd6bb5ec5376e3698c2bcf9d",
+   "deezerUrl": "https://www.deezer.com/track/1421610012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bc537a2fd60e1d59b826628d02a2cfc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricangospel",
+   "why": "related"
+  },
+  {
+   "title": "Beggin' (Frank Walker Remix)",
+   "artist": "Madcon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/7/0/8e791a0e38de233ade05514b558eca55.mp3?hdnea=exp=1787252778~acl=/api/1/1/8/e/7/0/8e791a0e38de233ade05514b558eca55.mp3*~data=user_id=0,application_id=42~hmac=dfed3fefa39f509bd1469d7b3767c2467c6efb3711e7753a090005eaf52b9580",
+   "deezerUrl": "https://www.deezer.com/track/1402276262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc3e249e8184d1e570f75c24bd5a36ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Papaoutai (Afro Soul) | EASY to EXPERT but...",
+   "artist": "PACIL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/7/0/6b7570019a3cb49ae262108108a7cef5.mp3?hdnea=exp=1787252778~acl=/api/1/1/6/b/7/0/6b7570019a3cb49ae262108108a7cef5.mp3*~data=user_id=0,application_id=42~hmac=3e3b5ecfbae2fa862529e7867bde67565087f4685ab6e7218b5ef38166ec8edc",
+   "deezerUrl": "https://www.deezer.com/track/3809824472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38ea9fecf1fb78a39c4bd70dbe49f8e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Disco Tech (Afro House Edit)",
+   "artist": "Soulis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/8/0/8084c6c55e5b41f505353baf55d6cd58.mp3?hdnea=exp=1787252778~acl=/api/1/1/8/0/8/0/8084c6c55e5b41f505353baf55d6cd58.mp3*~data=user_id=0,application_id=42~hmac=52be18cab9477c4f645916848c1acab5d5c753e054017797047afc3bd202db4f",
+   "deezerUrl": "https://www.deezer.com/track/3848474321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/51d7e2fd9cb441c63ec62e03c8e80d9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrosoul",
+   "why": "search"
+  },
+  {
+   "title": "Shaza (feat. Okmalumkoolkat & Cassper Nyovest)",
+   "artist": "Yanga Chief",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/6/0/3f60d5f062db80106dc0b43bb2d0ef56.mp3?hdnea=exp=1787252354~acl=/api/1/1/3/f/6/0/3f60d5f062db80106dc0b43bb2d0ef56.mp3*~data=user_id=0,application_id=42~hmac=552e63af05fdd413ef9c37b7a962dba5b23cc3ecc6a9411214501c5046300b03",
+   "deezerUrl": "https://www.deezer.com/track/2071638557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2a569dda15db7985a97d25ca8642bdb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ziphi",
+   "artist": "Professor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/c/0/76c181233fd844190c60fdbb5600f26b.mp3?hdnea=exp=1787252354~acl=/api/1/1/7/6/c/0/76c181233fd844190c60fdbb5600f26b.mp3*~data=user_id=0,application_id=42~hmac=10e265cdd5b17191bab162cd9017cb1d7de9007076a81f4bff664cfec892f7c1",
+   "deezerUrl": "https://www.deezer.com/track/3075531471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1113275d303e044af044d1cac0330c73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bhemisa (feat. Scotts Maphuma, Bhudescar, uGeneral official, Kabza De Small & Toss)",
+   "artist": "Trompies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/7/0/2277f1e69cc5c31f4db4a5930e4fd3b2.mp3?hdnea=exp=1787252779~acl=/api/1/1/2/2/7/0/2277f1e69cc5c31f4db4a5930e4fd3b2.mp3*~data=user_id=0,application_id=42~hmac=273e709a9b51d45edd7fa661deb290ed6b746302ed980c0f5e5548e36e3ea068",
+   "deezerUrl": "https://www.deezer.com/track/3691692182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c31d229e8d4483436ec68a36e1d9b1db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Shosholoza",
+   "artist": "Trompies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/3/0/e239f07eb1baba21e12435e7d6bd7d3a.mp3?hdnea=exp=1787252779~acl=/api/1/1/e/2/3/0/e239f07eb1baba21e12435e7d6bd7d3a.mp3*~data=user_id=0,application_id=42~hmac=ccbf5ba7c3eedc09f10762cda7c966826fa3b8229592ebe198e85f07cf60507d",
+   "deezerUrl": "https://www.deezer.com/track/2147870237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d069be3fd6c2d8f5143f267a4da67d6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kwaito",
+   "why": "related"
+  },
+  {
+   "title": "Love Peace & Happiness",
+   "artist": "House Victimz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/4/0/ee41afad6934d2e97ed92ba800b63749.mp3?hdnea=exp=1787252353~acl=/api/1/1/e/e/4/0/ee41afad6934d2e97ed92ba800b63749.mp3*~data=user_id=0,application_id=42~hmac=44d31cf350609501e6525fd35e0fb60825e5e1377df9b15e9585c533d2b44cf3",
+   "deezerUrl": "https://www.deezer.com/track/2536984321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/356c014c7a61f37378d9700c34125c30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shine (feat. Cani B & Kenny Allen)",
+   "artist": "House Victimz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/6/0/376d562cdbf7a97f8c9508c4585c80da.mp3?hdnea=exp=1787252353~acl=/api/1/1/3/7/6/0/376d562cdbf7a97f8c9508c4585c80da.mp3*~data=user_id=0,application_id=42~hmac=31e876f4f5cbbd74d632b8a3631cd25e787c1ac20db3bed4335ede8e1d99d682",
+   "deezerUrl": "https://www.deezer.com/track/2957524871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29e7e87a1c0ede32df5ba9b721a04731/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Let You Know",
+   "artist": "Sketchy Bongo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/4/0/39433b2bacbf3ed8926a7e9c36256d94.mp3?hdnea=exp=1787252357~acl=/api/1/1/3/9/4/0/39433b2bacbf3ed8926a7e9c36256d94.mp3*~data=user_id=0,application_id=42~hmac=c11a043028765828617185da69ccfa939a3c6693cc8ab3619de1da052f458af7",
+   "deezerUrl": "https://www.deezer.com/track/122334242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9269abf8472d0fed4c22ee816b80f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southafricanpop",
+   "why": "exemplar"
+  }
+ ]
+}

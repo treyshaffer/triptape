@@ -1,0 +1,186 @@
+{
+ "citySlug": "bogota",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Desert Eagle",
+   "artist": "No Rules Clan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/7/0/9274d59eeb490a1f18fc8dc500d2e131.mp3?hdnea=exp=1787252788~acl=/api/1/1/9/2/7/0/9274d59eeb490a1f18fc8dc500d2e131.mp3*~data=user_id=0,application_id=42~hmac=9e64049c935e0c015f1a551c8148d15dfcebf3655667baec70e3a99e49e2ce19",
+   "deezerUrl": "https://www.deezer.com/track/679331992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c57f6842eb411dec4c8ec756f873c98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Grupo Niche",
+   "artist": "Sison Beats/Nemesis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/9/0/6393547fee7cf45095a151fd0aed8b3a.mp3?hdnea=exp=1787252788~acl=/api/1/1/6/3/9/0/6393547fee7cf45095a151fd0aed8b3a.mp3*~data=user_id=0,application_id=42~hmac=6fa5476c2688d859fa81cf7e43f5071ced2bc529e2f40ea0bd4e6e6894d74e88",
+   "deezerUrl": "https://www.deezer.com/track/799124302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9dcdc77dede56687b13b0df7bc0469e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pantone",
+   "artist": "No Rules Clan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/1/0/4716964da30fadd1adfeeceec9c3d127.mp3?hdnea=exp=1787252788~acl=/api/1/1/4/7/1/0/4716964da30fadd1adfeeceec9c3d127.mp3*~data=user_id=0,application_id=42~hmac=bdbbb13c2e1bb654c687a7e51f8c99e495710051d34902591549e6c9174fb386",
+   "deezerUrl": "https://www.deezer.com/track/679332052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c57f6842eb411dec4c8ec756f873c98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Final del Cuento",
+   "artist": "Penyair",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/8/0/2b83b4b4d9c223ba7a7b82acd6b190c3.mp3?hdnea=exp=1787252788~acl=/api/1/1/2/b/8/0/2b83b4b4d9c223ba7a7b82acd6b190c3.mp3*~data=user_id=0,application_id=42~hmac=631a7b8899a3680c11df9e314994b7622794ee6ca5d5bade70c70fe423325a5d",
+   "deezerUrl": "https://www.deezer.com/track/3829244141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c745d727d44ac4a8dc9335e18b3b5993/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Popurrí Colombiano: Agüita de Caña/ Cumbia Sampuesana/ Cumbia Cienaguera/ La Burra Tuerta",
+   "artist": "Los Vela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/7/0/097462005c13181d06b3675a93ddf345.mp3?hdnea=exp=1787252790~acl=/api/1/1/0/9/7/0/097462005c13181d06b3675a93ddf345.mp3*~data=user_id=0,application_id=42~hmac=ed988e02968690c81d2dd66d5834ec270de1b77cfb8f215ad439f5307edeb0ec",
+   "deezerUrl": "https://www.deezer.com/track/1769649357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ec80dc04ca76f1169025ca4f99c308d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianpop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri Colombiano",
+   "artist": "Massore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/2/0/722ff717127b3af53a9298142aba42ea.mp3?hdnea=exp=1787252790~acl=/api/1/1/7/2/2/0/722ff717127b3af53a9298142aba42ea.mp3*~data=user_id=0,application_id=42~hmac=1c38aa4bf0b1b5b3a9779552936d179d7b5e84ee660f5cbec1952559d80ca33d",
+   "deezerUrl": "https://www.deezer.com/track/362708571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62aa8911e7a641cf5185768f6b217c3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianpop",
+   "why": "search"
+  },
+  {
+   "title": "Popurri Colombiano No. 2",
+   "artist": "Grupo Chicapala",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/5/0/c55c63039e84c5afa4d9c69150e13662.mp3?hdnea=exp=1787252790~acl=/api/1/1/c/5/5/0/c55c63039e84c5afa4d9c69150e13662.mp3*~data=user_id=0,application_id=42~hmac=0305a47b42259a22db3ccc274fefea01f072e7c13192599ed6b58519c19865ac",
+   "deezerUrl": "https://www.deezer.com/track/2331728725",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a8f16b6d7cbb15bf1e13a050d725d1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianpop",
+   "why": "search"
+  },
+  {
+   "title": "Popurrí Colombiano: Mueve Pa'tras / El Huihuicho / La Golosa / La Ametralladora (En Vivo)",
+   "artist": "Erick y Grupo Massore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/8/0/6b81e4c1623b6ec18fcc1a92e4ff5062.mp3?hdnea=exp=1787252790~acl=/api/1/1/6/b/8/0/6b81e4c1623b6ec18fcc1a92e4ff5062.mp3*~data=user_id=0,application_id=42~hmac=7206d0c19704dc94ae32c0e5f856dc09e531da563138f67ad748cedcdcfbad93",
+   "deezerUrl": "https://www.deezer.com/track/1013985942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e83e6e794fb7275475a000ed07dc2a23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianpop",
+   "why": "search"
+  },
+  {
+   "title": "Cruz de Batalla",
+   "artist": "1280 Almas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/e/0/b6e0e70af90524c63877635f29876274.mp3?hdnea=exp=1787252790~acl=/api/1/1/b/6/e/0/b6e0e70af90524c63877635f29876274.mp3*~data=user_id=0,application_id=42~hmac=b7fdc0c0c3d9aa23509103e3e6d90c2e3c4bb7a4640caad3aa41ce5eea589f90",
+   "deezerUrl": "https://www.deezer.com/track/829242272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9769ef9053b745a0c57d9d3a54c36aa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Negrita",
+   "artist": "1280 Almas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/7/0/e574b2275edbbe3713c49cd05799cafb.mp3?hdnea=exp=1787252790~acl=/api/1/1/e/5/7/0/e574b2275edbbe3713c49cd05799cafb.mp3*~data=user_id=0,application_id=42~hmac=46f39d0e432a795c77867a3ab48c4236b7430471e062ec419191fe7bc593c8d8",
+   "deezerUrl": "https://www.deezer.com/track/829242382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9769ef9053b745a0c57d9d3a54c36aa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Dios Que Adora",
+   "artist": "La Derecha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/0/0/fe0892b497689cbd2a8f4bc151ea7803.mp3?hdnea=exp=1787252790~acl=/api/1/1/f/e/0/0/fe0892b497689cbd2a8f4bc151ea7803.mp3*~data=user_id=0,application_id=42~hmac=2c51acfb4e6450fc6f51b67c340025512b262b956ccbc2ccc241d03bf7239219",
+   "deezerUrl": "https://www.deezer.com/track/563626762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1544603775072de5517e0403b317efaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Si Te Busco",
+   "artist": "La Derecha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/1/0/2019f11fd842ee209a93ffe1917bca8a.mp3?hdnea=exp=1787252790~acl=/api/1/1/2/0/1/0/2019f11fd842ee209a93ffe1917bca8a.mp3*~data=user_id=0,application_id=42~hmac=d651defe949b4d868c1aa6ce53aafd5d9f9e43bae47ee39e77477c9e57b1c9c7",
+   "deezerUrl": "https://www.deezer.com/track/2988464341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5a5ff74bd4ccfef8d655c2eee862f6e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Cumbia De La Guitarra",
+   "artist": "Celso Piña",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/a/0/95ab205c4c09c70e800bb8c6cb2158e6.mp3?hdnea=exp=1787252792~acl=/api/1/1/9/5/a/0/95ab205c4c09c70e800bb8c6cb2158e6.mp3*~data=user_id=0,application_id=42~hmac=571558c17db7772ecc47fc47da4b88974e71c5b36eb11488c37499b629f0184f",
+   "deezerUrl": "https://www.deezer.com/track/862926812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b32216a5ade2352e44d68fd37ef8ab22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punkcolombiano",
+   "why": "search"
+  },
+  {
+   "title": "el post-punk colombiano me la chupa",
+   "artist": "p o e t i t s",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/e/0/51e07a6f97ff1883cf0d6d49b5872f4c.mp3?hdnea=exp=1787252792~acl=/api/1/1/5/1/e/0/51e07a6f97ff1883cf0d6d49b5872f4c.mp3*~data=user_id=0,application_id=42~hmac=00cba5895ffd566df37d3619754bd9566db00bddbc51fb4e19c50cbb2b4a3589",
+   "deezerUrl": "https://www.deezer.com/track/4065191431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/696aa8cbf1dc2a0bb2b83aef1d63ad57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punkcolombiano",
+   "why": "search"
+  },
+  {
+   "title": "Mi Carrito",
+   "artist": "Celso Piña",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/b/0/edb30613b5cee977d4e3798556c4f918.mp3?hdnea=exp=1787252792~acl=/api/1/1/e/d/b/0/edb30613b5cee977d4e3798556c4f918.mp3*~data=user_id=0,application_id=42~hmac=60b245a4b39ff703e013ff0982f790c7ecaad1b1289d5ed30a49ae76b2625b7f",
+   "deezerUrl": "https://www.deezer.com/track/862926832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b32216a5ade2352e44d68fd37ef8ab22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "punkcolombiano",
+   "why": "search"
+  },
+  {
+   "title": "Sangre India",
+   "artist": "La Tropa Colombiana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/a/0/fda3358129680dd905904762bc88b5ce.mp3?hdnea=exp=1787252792~acl=/api/1/1/f/d/a/0/fda3358129680dd905904762bc88b5ce.mp3*~data=user_id=0,application_id=42~hmac=a4ba90f433b534af1e9ba21db637c1ad84d18dace32cdfe1beb9a3b6c1ca4319",
+   "deezerUrl": "https://www.deezer.com/track/831793362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/215e54c90d7ae3e642bbdff703b62647/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indio Colombiano (Guitar Version)",
+   "artist": "Guitarras De Oro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/3/0/8632a56250449256d0f034074ea51ebf.mp3?hdnea=exp=1787252792~acl=/api/1/1/8/6/3/0/8632a56250449256d0f034074ea51ebf.mp3*~data=user_id=0,application_id=42~hmac=ac9e204a9c6b712dd41674034a307a7cdc798fbd16d5408008f370629f498c49",
+   "deezerUrl": "https://www.deezer.com/track/5964727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a648b61bb6b16b52ca0dcd2c15ffc227/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianindie",
+   "why": "search"
+  },
+  {
+   "title": "Colombiana",
+   "artist": "Kaptain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/4/0/97490b58e296470b9a2747b9936dfaea.mp3?hdnea=exp=1787252792~acl=/api/1/1/9/7/4/0/97490b58e296470b9a2747b9936dfaea.mp3*~data=user_id=0,application_id=42~hmac=98219d903895635cc959d4e36c3f3bab3cd1bbd5f7f7e361f27172e24c27b85d",
+   "deezerUrl": "https://www.deezer.com/track/3239721801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/401a02ee25ea0e440043f5877e561366/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianindie",
+   "why": "search"
+  },
+  {
+   "title": "No me opongo",
+   "artist": "CERO39",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/4/0/6e45ecfedb670e697a6dd3ca429257a2.mp3?hdnea=exp=1787252793~acl=/api/1/1/6/e/4/0/6e45ecfedb670e697a6dd3ca429257a2.mp3*~data=user_id=0,application_id=42~hmac=822723a3e04a528d2cfb1ab31d738fea67589b97a8eb5d1ccba37bbed8bad9ce",
+   "deezerUrl": "https://www.deezer.com/track/2813228982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/406ee379b7d8469b7ed1a5f7e8ac8bc8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latintronica",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Punta",
+   "artist": "BUDAYA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/b/0/48bc17c190fd18421f0e48c7b4beb267.mp3?hdnea=exp=1787252793~acl=/api/1/1/4/8/b/0/48bc17c190fd18421f0e48c7b4beb267.mp3*~data=user_id=0,application_id=42~hmac=b0fe79e7dfa330413dca8fe8b661d179e74728d0b095eb3dd572d24949568ced",
+   "deezerUrl": "https://www.deezer.com/track/3537081281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82335fc611488651ed6c5265851075c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latintronica",
+   "why": "exemplar"
+  }
+ ]
+}

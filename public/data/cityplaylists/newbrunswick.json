@@ -1,0 +1,78 @@
+{
+ "citySlug": "newbrunswick",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Chus pas une femme à marier",
+   "artist": "Les Hay Babies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/e/0/42e952418f7c2bccc9eb7b1cd4cfad15.mp3?hdnea=exp=1787253198~acl=/api/1/1/4/2/e/0/42e952418f7c2bccc9eb7b1cd4cfad15.mp3*~data=user_id=0,application_id=42~hmac=382ef405f2d6e657c63fe52568645edcacb0259f2f2f92dfaf14c8e397c26abf",
+   "deezerUrl": "https://www.deezer.com/track/4129507141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9edf86d024f887803ddc144219d98e23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fontaine à vœux",
+   "artist": "Les Hay Babies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/8/0/2b8e9a5f9357dd505443ac6e1e66de6d.mp3?hdnea=exp=1787253198~acl=/api/1/1/2/b/8/0/2b8e9a5f9357dd505443ac6e1e66de6d.mp3*~data=user_id=0,application_id=42~hmac=29b72ea02364cf3d865e8a05f369b06af33f5b3a39c5553bd0ec7c82ef9493cf",
+   "deezerUrl": "https://www.deezer.com/track/1036254802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b44d5c7d6a4f0508eae6fb61934e41f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Intuition #1",
+   "artist": "Avec pas d'casque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/2/0/f12a639235d89d7abfe77604691e00fe.mp3?hdnea=exp=1787253198~acl=/api/1/1/f/1/2/0/f12a639235d89d7abfe77604691e00fe.mp3*~data=user_id=0,application_id=42~hmac=206884e1049f07e39b3eb7403973e92a3496059cd02f357045415bd1faa69eb7",
+   "deezerUrl": "https://www.deezer.com/track/65760326",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96e1a660480f37b03d06be72266bb576/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  },
+  {
+   "title": "Sumerset",
+   "artist": "Rau_Ze",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/0/0/eb0cac2a56162dc9932b6b00bfddda9d.mp3?hdnea=exp=1787253199~acl=/api/1/1/e/b/0/0/eb0cac2a56162dc9932b6b00bfddda9d.mp3*~data=user_id=0,application_id=42~hmac=391039938e6379eddf62779afc7cf07ee63d4a5c444441645528c0664fefded5",
+   "deezerUrl": "https://www.deezer.com/track/2682858152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e3130cb82fc90befeb2752072693b97a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  },
+  {
+   "title": "Veiller le feu",
+   "artist": "Avec pas d'casque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/a/0/38ab2cdbce6be40e056c4886fc5ed3cc.mp3?hdnea=exp=1787253198~acl=/api/1/1/3/8/a/0/38ab2cdbce6be40e056c4886fc5ed3cc.mp3*~data=user_id=0,application_id=42~hmac=6c879e604a2db71da5adf28e8153374627eb79b0d6adbf93ff553a45933ee6ba",
+   "deezerUrl": "https://www.deezer.com/track/65760333",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96e1a660480f37b03d06be72266bb576/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  },
+  {
+   "title": "L'Habitude",
+   "artist": "Rau_Ze",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/4/0/3a4cbb078b6325e578564540c65fb26f.mp3?hdnea=exp=1787253199~acl=/api/1/1/3/a/4/0/3a4cbb078b6325e578564540c65fb26f.mp3*~data=user_id=0,application_id=42~hmac=12d49c80b7ff11b135cdffc7820510fc643f9210c4623a3addf0f2fdf8f03f2b",
+   "deezerUrl": "https://www.deezer.com/track/2417512185",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/788d9fb3a6463704424f46d900a89cc6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  },
+  {
+   "title": "Moosehorn Lake",
+   "artist": "P'tit Belliveau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/e/0/fce9ed6e23412e0233d60d636203dc5e.mp3?hdnea=exp=1787253199~acl=/api/1/1/f/c/e/0/fce9ed6e23412e0233d60d636203dc5e.mp3*~data=user_id=0,application_id=42~hmac=d7b0da017a4c81b1141525e0f49823527ba4756e3c7967bea7ab0172bc6297c5",
+   "deezerUrl": "https://www.deezer.com/track/3168202611",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48b5113565b34b270431cc934c672357/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  },
+  {
+   "title": "Income Tax",
+   "artist": "P'tit Belliveau",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/6/0/0d678392a44e5107502c5c05568a37b0.mp3?hdnea=exp=1787253199~acl=/api/1/1/0/d/6/0/0d678392a44e5107502c5c05568a37b0.mp3*~data=user_id=0,application_id=42~hmac=c79a6957a79c8ffee55a124c4e1f1951f2197c1188625504558a12be15069780",
+   "deezerUrl": "https://www.deezer.com/track/3168202641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48b5113565b34b270431cc934c672357/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newbrunswickindie",
+   "why": "related"
+  }
+ ]
+}

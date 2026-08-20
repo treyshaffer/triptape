@@ -1,0 +1,186 @@
+{
+ "citySlug": "saopaulo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Vai Saber?",
+   "artist": "Larissa Luz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/e/0/73e9d39feeabd37996e6785c73ebd597.mp3?hdnea=exp=1787252154~acl=/api/1/1/7/3/e/0/73e9d39feeabd37996e6785c73ebd597.mp3*~data=user_id=0,application_id=42~hmac=bba07f3fb98bda548d83db9de7b93998c6f377cdcf555f651e02e22c7fb97217",
+   "deezerUrl": "https://www.deezer.com/track/629497412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6a130727039d84082265d98f8ea8ea7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicapaulista",
+   "why": "related"
+  },
+  {
+   "title": "Convênio no Orum",
+   "artist": "Mateus Aleluia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/0/0/560354c1cafab2136e3626ceca2e30b9.mp3?hdnea=exp=1787252153~acl=/api/1/1/5/6/0/0/560354c1cafab2136e3626ceca2e30b9.mp3*~data=user_id=0,application_id=42~hmac=226b09c8b5e1877c0b510a893cb7baf27bcbc2d9ebe6c83ffaf58c8d1c37f354",
+   "deezerUrl": "https://www.deezer.com/track/491954602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc15f08e2d4ad4ccca0db00661caef4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicapaulista",
+   "why": "related"
+  },
+  {
+   "title": "Olorum",
+   "artist": "Mateus Aleluia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/a/0/36ae4d79297ad9b94d2b879c428b42ce.mp3?hdnea=exp=1787252153~acl=/api/1/1/3/6/a/0/36ae4d79297ad9b94d2b879c428b42ce.mp3*~data=user_id=0,application_id=42~hmac=88251e69589e6fff667dd264ec9f627c10e5ab2ef480d25ebf873431e79b3fdf",
+   "deezerUrl": "https://www.deezer.com/track/995518772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eb1fb4eee4b953c2b50b71559e93303/250x250-000000-80-0-0.jpg",
+   "genreSlug": "novamusicapaulista",
+   "why": "related"
+  },
+  {
+   "title": "Pra Não Esquecer De Mim",
+   "artist": "Aaron Modesto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/8/0/b485b9d1375e0846092d5851c8fcdaf7.mp3?hdnea=exp=1787252154~acl=/api/1/1/b/4/8/0/b485b9d1375e0846092d5851c8fcdaf7.mp3*~data=user_id=0,application_id=42~hmac=7b3c191a2539bb7d94785b9b9b538831b395f31a54c96ff732625ebc4d190703",
+   "deezerUrl": "https://www.deezer.com/track/3638560132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf3dbd63703a8f9f046384e2a53be4f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkpaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Positividade",
+   "artist": "MC Bola",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/5/0/7d5ba33e67f60205ada3e54a57a07a1b.mp3?hdnea=exp=1787252154~acl=/api/1/1/7/d/5/0/7d5ba33e67f60205ada3e54a57a07a1b.mp3*~data=user_id=0,application_id=42~hmac=6c46907c9a6bf255caed428ae131a7c1f17d61ac67de06b2539d3d566adcd5bd",
+   "deezerUrl": "https://www.deezer.com/track/1436044602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae3b2c5ea3b126a52e2c63524e9da5bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkpaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Giro dos Artistas",
+   "artist": "Mc Bruninho da Praia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/1/0/a017a166939eb5df4358c41bc05aab1f.mp3?hdnea=exp=1787252154~acl=/api/1/1/a/0/1/0/a017a166939eb5df4358c41bc05aab1f.mp3*~data=user_id=0,application_id=42~hmac=d5e74a5f54375bfb57bd85032de2e3febec7aad3328004bd1f1d084bdace8dc5",
+   "deezerUrl": "https://www.deezer.com/track/1327693182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ca93475697db79fa94bffcac37ff327/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkpaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Leva Meu Samba",
+   "artist": "Luana Carvalho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/4/0/154a03ca9ec81db86d2b7f6a81847b1a.mp3?hdnea=exp=1787252156~acl=/api/1/1/1/5/4/0/154a03ca9ec81db86d2b7f6a81847b1a.mp3*~data=user_id=0,application_id=42~hmac=2447a7c6ffd4a9d2df0d1cdd770bfbbd283e7ef6c51fc0092d62dee2b000c322",
+   "deezerUrl": "https://www.deezer.com/track/1420491722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a2add87ad0621adc658e9fb618aee5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sambapaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Maria não volta mais",
+   "artist": "Quinteto Em Branco E Preto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/f/0/a8faa28ec199c6a15bdbfbb6d275a8b8.mp3?hdnea=exp=1787252156~acl=/api/1/1/a/8/f/0/a8faa28ec199c6a15bdbfbb6d275a8b8.mp3*~data=user_id=0,application_id=42~hmac=484ad0779c979953371a31aae71e9a0d78b474d94d7586948e586446b4ac8d4c",
+   "deezerUrl": "https://www.deezer.com/track/1735837697",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbb531c7449b53cc9f051938b22ce52c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sambapaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Samba pop",
+   "artist": "Quinteto Em Branco E Preto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/e/0/d6e60614dda7159e3b4249f797c1e7bb.mp3?hdnea=exp=1787252156~acl=/api/1/1/d/6/e/0/d6e60614dda7159e3b4249f797c1e7bb.mp3*~data=user_id=0,application_id=42~hmac=cf45a324f75cb6e191689674872aaf49326450fc6f0ea0a352902e7c0c85d000",
+   "deezerUrl": "https://www.deezer.com/track/1735837687",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbb531c7449b53cc9f051938b22ce52c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sambapaulista",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cada um por Si",
+   "artist": "Sistema Negro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/8/0/5c8a2fb0d27c87330a54cd0b3ef34cee.mp3?hdnea=exp=1787252158~acl=/api/1/1/5/c/8/0/5c8a2fb0d27c87330a54cd0b3ef34cee.mp3*~data=user_id=0,application_id=42~hmac=93384ab7a4df7a7b260c63fba5fc05ae934e80dbe9f3579f9daf8324558b5da2",
+   "deezerUrl": "https://www.deezer.com/track/410578832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/276f99636872d11cbdf6ae6d81ebf6bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnacionalantigo",
+   "why": "related"
+  },
+  {
+   "title": "Verdadeiro Criminoso",
+   "artist": "DMN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/7/0/187477c2fc85ffa755d6b83443eab7bc.mp3?hdnea=exp=1787252158~acl=/api/1/1/1/8/7/0/187477c2fc85ffa755d6b83443eab7bc.mp3*~data=user_id=0,application_id=42~hmac=3484dd584a9daaa00b4459fdf43aff5fca50357200648a9c5c5acd4726d40050",
+   "deezerUrl": "https://www.deezer.com/track/2537920081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6251873b178aa5933253b2be9e02626/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnacionalantigo",
+   "why": "related"
+  },
+  {
+   "title": "BlaBlaCar (feat. Malik Montana)",
+   "artist": "DMN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/d/0/cbd2215a000dcd398633335bafe178a4.mp3?hdnea=exp=1787252158~acl=/api/1/1/c/b/d/0/cbd2215a000dcd398633335bafe178a4.mp3*~data=user_id=0,application_id=42~hmac=5fcbe6344829bb16e49964691adec8d5ba550d5113b070c7d0b9e152eedf92eb",
+   "deezerUrl": "https://www.deezer.com/track/756805292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85ce7a546728ab35853707f448112af4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnacionalantigo",
+   "why": "related"
+  },
+  {
+   "title": "Convite Pro Erro",
+   "artist": "Gustavo Moura & Rafael",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/c/0/21c6c3d5e06e94ba6c4027826670ae13.mp3?hdnea=exp=1787252158~acl=/api/1/1/2/1/c/0/21c6c3d5e06e94ba6c4027826670ae13.mp3*~data=user_id=0,application_id=42~hmac=c19690dd9a71a2e6562fa154d050439e6ecc7ce52f5e8e385604a58d68d5c6da",
+   "deezerUrl": "https://www.deezer.com/track/2609057452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45ef3d8757ef84b4c81a8282e8297d2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sertanejopop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Migué",
+   "artist": "Gustavo Moura & Rafael",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/3/0/d73d9a2e48d0c615fb607f764400cc1a.mp3?hdnea=exp=1787252158~acl=/api/1/1/d/7/3/0/d73d9a2e48d0c615fb607f764400cc1a.mp3*~data=user_id=0,application_id=42~hmac=c03b48630f7be3fd435f2d76f9a423be740915a36abc9717b2a2e031ff8f118c",
+   "deezerUrl": "https://www.deezer.com/track/2609053762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a6d6216633900e4fbbeca55e7a145eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sertanejopop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Escreve o Teu Nome em Nós (Ao Vivo)",
+   "artist": "Adoração Central",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/e/0/0de9b683f674792f6565b844ee446fae.mp3?hdnea=exp=1787252160~acl=/api/1/1/0/d/e/0/0de9b683f674792f6565b844ee446fae.mp3*~data=user_id=0,application_id=42~hmac=5d86c9635f87ecdecfeacaa768c255fe3c176b73f29ea398b67af95ff8cb690f",
+   "deezerUrl": "https://www.deezer.com/track/1550472562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/104c6a544353c26033d2e62a61471d00/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adoracao",
+   "why": "exemplar"
+  },
+  {
+   "title": "Avivamento",
+   "artist": "Adoração Central",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/0/0/8500db113d6b3e78f3b07bf70a0ade16.mp3?hdnea=exp=1787252160~acl=/api/1/1/8/5/0/0/8500db113d6b3e78f3b07bf70a0ade16.mp3*~data=user_id=0,application_id=42~hmac=1e537b8457377185bed41e67b6785d420fbe31cd7e41d9d4d176354860f713a8",
+   "deezerUrl": "https://www.deezer.com/track/1562920452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91c5b9573708035ae94e90612a62617f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adoracao",
+   "why": "exemplar"
+  },
+  {
+   "title": "Destrua o Controle",
+   "artist": "Militantes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/9/0/a59db9d0091eab2b0a28dd7ec07de222.mp3?hdnea=exp=1787252161~acl=/api/1/1/a/5/9/0/a59db9d0091eab2b0a28dd7ec07de222.mp3*~data=user_id=0,application_id=42~hmac=4f2b4b224696abe5fa1ff7f8227666356e8514b4da56ff8d15e14b3f20dd1c9b",
+   "deezerUrl": "https://www.deezer.com/track/944996632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1be3a8e66d707b3a070aa77da2ccd220/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgospelbrasileiro",
+   "why": "exemplar"
+  },
+  {
+   "title": "Luz do Mundo",
+   "artist": "Militantes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/9/0/e99c3fafe7d12beaef01b42a52b69ef3.mp3?hdnea=exp=1787252161~acl=/api/1/1/e/9/9/0/e99c3fafe7d12beaef01b42a52b69ef3.mp3*~data=user_id=0,application_id=42~hmac=ab2668c1b297c0127c5d13e7c4b7357cead56f1ad2d98b7249b08e3977795150",
+   "deezerUrl": "https://www.deezer.com/track/104550108",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/926f994ce60e5a9e4e805e9f109fcd71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgospelbrasileiro",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ela Fica Solta",
+   "artist": "DJ GM",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/3/0/7734d3dde911582254e27540eee00564.mp3?hdnea=exp=1787252163~acl=/api/1/1/7/7/3/0/7734d3dde911582254e27540eee00564.mp3*~data=user_id=0,application_id=42~hmac=ce9a527611b870d39e18e4f6de9199b8041ae839d6198229f426d623db6327bc",
+   "deezerUrl": "https://www.deezer.com/track/4005962581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83db6cad230b77c94a86a1ef7cd2ff82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkconsciente",
+   "why": "exemplar"
+  },
+  {
+   "title": "Combustível Da Fé",
+   "artist": "Mc Lele JP",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/8/0/bd84264597eaa462861f4b7799f540d1.mp3?hdnea=exp=1787252163~acl=/api/1/1/b/d/8/0/bd84264597eaa462861f4b7799f540d1.mp3*~data=user_id=0,application_id=42~hmac=a2ac6de361b702018cf40e6dc8316eeab0320ea56dc1699a638c3988e9e8b823",
+   "deezerUrl": "https://www.deezer.com/track/3916605401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad99742fea3a779f76c0618027d07a30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "funkconsciente",
+   "why": "exemplar"
+  }
+ ]
+}

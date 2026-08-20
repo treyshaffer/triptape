@@ -58,6 +58,8 @@ export interface TripStop {
   playlistId: string | null;
   /** True if this stop was chosen to smooth the seam between two legs. */
   isBridge: boolean;
+  /** Set when a lens gap was filled with the city's nearest-to-lens genre. */
+  via?: 'translated';
 }
 
 export interface ComboOptions {
@@ -75,3 +77,42 @@ export interface ComboOptions {
   /** genre slug -> super-genre id lookup (AppData.supers). */
   supers?: Record<string, string>;
 }
+
+/** One track on a generated City Tape, with provenance. */
+export interface TapeTrack {
+  title: string;
+  artist: string;
+  previewUrl: string;
+  deezerUrl: string | null;
+  cover: string | null;
+  genreSlug: string;
+  /** Which sourcing channel found it — every track can answer "why me?". */
+  why: 'exemplar' | 'related' | 'search' | 'preview';
+}
+
+/** A generated per-city playlist (see src/lib/cityTape.ts + scripts/build-city-tapes.ts). */
+export interface CityTape {
+  citySlug: string;
+  seed: number;
+  tracks: TapeTrack[];
+}
+
+/** A playable waypoint on the walk between two cities' chapters (Journey Tape). */
+export interface TransitStop {
+  /** City slugs of the seam this transit belongs to. */
+  fromCity: string;
+  toCity: string;
+  genreSlug: string;
+  name: string;
+  color: string;
+  previewUrl: string;
+  example: string | null;
+  playlistId: string | null;
+  /** 0..1 position along the seam walk (endpoints excluded). */
+  t: number;
+}
+
+/** The full journey: city stops interleaved with transit walks at the seams. */
+export type JourneyItem =
+  | { kind: 'stop'; stop: TripStop }
+  | { kind: 'transit'; transit: TransitStop };

@@ -1,0 +1,78 @@
+{
+ "citySlug": "asheville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "All Day All Night",
+   "artist": "River Whyless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/b/0/6fbefeac4d4a8687bf081305a3e685d1.mp3?hdnea=exp=1787253171~acl=/api/1/1/6/f/b/0/6fbefeac4d4a8687bf081305a3e685d1.mp3*~data=user_id=0,application_id=42~hmac=984994136185173ab5aa29fab3af02a85afc5d324da8df79013f9aa3edb0ba7e",
+   "deezerUrl": "https://www.deezer.com/track/1665321682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31ab881327bad578394e262ebfe8e6f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Life Crisis",
+   "artist": "River Whyless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/9/0/479ac5faa3a0ab2d468b06ecce7e6b34.mp3?hdnea=exp=1787253171~acl=/api/1/1/4/7/9/0/479ac5faa3a0ab2d468b06ecce7e6b34.mp3*~data=user_id=0,application_id=42~hmac=956cc247285741a444dbb3672cfb5b5385f26c0211c8c48cb1ac33633731ba6c",
+   "deezerUrl": "https://www.deezer.com/track/1651547352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61a41b228758c4abfda9a7906b205a81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Stable Song",
+   "artist": "Gregory Alan Isakov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/6/0/1d6604dab27c2c49048c1c6b63c0d9f7.mp3?hdnea=exp=1787253171~acl=/api/1/1/1/d/6/0/1d6604dab27c2c49048c1c6b63c0d9f7.mp3*~data=user_id=0,application_id=42~hmac=e93efba436d62a84400a07c4ec787c64f765a61ca107e4a00092ac3606b4c03b",
+   "deezerUrl": "https://www.deezer.com/track/9591352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff971728c5956e8c8942f8b0028bf712/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Featherstone",
+   "artist": "The Paper Kites",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/d/0/a8d0933362bf0a20b33a34010527e324.mp3?hdnea=exp=1787253171~acl=/api/1/1/a/8/d/0/a8d0933362bf0a20b33a34010527e324.mp3*~data=user_id=0,application_id=42~hmac=0dca2930b3d1fa7ee5b25430e444d54f806491e35c20ec8744dd550bd04159a0",
+   "deezerUrl": "https://www.deezer.com/track/1648024972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e5a0205d9ef28c9aabf6c6d271fc3da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Sweet Heat Lightning",
+   "artist": "Gregory Alan Isakov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/6/0/dc6a34995550636abe0bbd5e0e760abc.mp3?hdnea=exp=1787253171~acl=/api/1/1/d/c/6/0/dc6a34995550636abe0bbd5e0e760abc.mp3*~data=user_id=0,application_id=42~hmac=1381ccccf56f0391fb283c9555ce6baaeb39158828652034f95ca1a478b0ec6c",
+   "deezerUrl": "https://www.deezer.com/track/2217147387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ee667d3abf042424e6085ce28ef7890/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Willow Tree March",
+   "artist": "The Paper Kites",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/4/0/3d48936b1fe226888c77b8417b8b4ec4.mp3?hdnea=exp=1787253171~acl=/api/1/1/3/d/4/0/3d48936b1fe226888c77b8417b8b4ec4.mp3*~data=user_id=0,application_id=42~hmac=cb90a33f792ad9791b3b37c3b457541c75b6bc62a57f10c70dd35e963d783987",
+   "deezerUrl": "https://www.deezer.com/track/1648024992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e5a0205d9ef28c9aabf6c6d271fc3da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Time After Time",
+   "artist": "Iron & Wine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/c/0/07c5eb8dc1a5041f3d97054aaaaab4ab.mp3?hdnea=exp=1787252510~acl=/api/1/1/0/7/c/0/07c5eb8dc1a5041f3d97054aaaaab4ab.mp3*~data=user_id=0,application_id=42~hmac=9151ae0a451829bd9869b731313071aeb08cf4e4f723fb8a6684c30a7a44a0fc",
+   "deezerUrl": "https://www.deezer.com/track/134634334",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61ec5245a63608622c96dde4ed38bf43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Flightless Bird, American Mouth",
+   "artist": "Iron & Wine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/2/0/d5290c64e4843bb0307f7cd397099746.mp3?hdnea=exp=1787252510~acl=/api/1/1/d/5/2/0/d5290c64e4843bb0307f7cd397099746.mp3*~data=user_id=0,application_id=42~hmac=7f0bbab9f045f43e9eea876c465024b7cdf902976f338cddf2ec73fc46155e4b",
+   "deezerUrl": "https://www.deezer.com/track/1137194402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/143cde9110159cbce325eb306d2dea68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ashevilleindie",
+   "why": "related"
+  }
+ ]
+}

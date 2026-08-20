@@ -1,0 +1,186 @@
+{
+ "citySlug": "bratislava",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Okolo Nas",
+   "artist": "Jana Kirschner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/6/0/3965b3a59b594826053a96912714a823.mp3?hdnea=exp=1787252801~acl=/api/1/1/3/9/6/0/3965b3a59b594826053a96912714a823.mp3*~data=user_id=0,application_id=42~hmac=99f0c4d1830d43ed733923ef40fa2cccfe780e6df8018783eec2535f18ad5d5b",
+   "deezerUrl": "https://www.deezer.com/track/6959857",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e45bde99ce288ba5429797273aacc468/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pokoj v dusi (Radio Version)",
+   "artist": "Jana Kirschner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/f/0/c8f1e21a35ffb856032a1846fd6be2ed.mp3?hdnea=exp=1787252801~acl=/api/1/1/c/8/f/0/c8f1e21a35ffb856032a1846fd6be2ed.mp3*~data=user_id=0,application_id=42~hmac=85c8ddded21601dc2e2afda15d0ce7109395b3ad2d18b4823228c6a509790680",
+   "deezerUrl": "https://www.deezer.com/track/1091666532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07dd3014c6f5a7eb3c9a5dfc62075f87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Prvni Noc V Novem Byte (Radio Edit)",
+   "artist": "Jaromir Nohavica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/2/0/d12bac1f97726818c239dbbe3cfafaa7.mp3?hdnea=exp=1787252801~acl=/api/1/1/d/1/2/0/d12bac1f97726818c239dbbe3cfafaa7.mp3*~data=user_id=0,application_id=42~hmac=7637a1669e76679b4f4ec0858462e2bc17957c25394c2f98f3ffc9b29c1cc35f",
+   "deezerUrl": "https://www.deezer.com/track/7553445",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d63ae65a6c0ecaa1170ea18f2ddd4df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Slovenský Klín",
+   "artist": "Chinaski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/f/0/affbf38a0db375df0407165e5d1ec699.mp3?hdnea=exp=1787252801~acl=/api/1/1/a/f/f/0/affbf38a0db375df0407165e5d1ec699.mp3*~data=user_id=0,application_id=42~hmac=87ad5c56235a573088dad9485c84cf5187f5a594946bcd4c40fddc18db8c8c84",
+   "deezerUrl": "https://www.deezer.com/track/373744721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bffbb2c5a2bf1b1bf41f55e6e5c40d57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "related"
+  },
+  {
+   "title": "Klara",
+   "artist": "Chinaski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/2/0/e222abe4c13bf7286028a4320d7351fa.mp3?hdnea=exp=1787252801~acl=/api/1/1/e/2/2/0/e222abe4c13bf7286028a4320d7351fa.mp3*~data=user_id=0,application_id=42~hmac=b3d65019530ed2ba9f98c07d2728552fc47bafd9959be4ebb7e3c1439dc19d3e",
+   "deezerUrl": "https://www.deezer.com/track/6949503",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b743b540b09429c22ef2f8b329379ec3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "related"
+  },
+  {
+   "title": "DTLA 92' (feat. Mayowa)",
+   "artist": "Gladiator & PRXZM",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/e/0/31e468b1d410f49927f10a969c764823.mp3?hdnea=exp=1787252802~acl=/api/1/1/3/1/e/0/31e468b1d410f49927f10a969c764823.mp3*~data=user_id=0,application_id=42~hmac=ebb1569adf70d4ac0d8b4876f74c64926453f5bc1ada3a9f082d0325828a2c55",
+   "deezerUrl": "https://www.deezer.com/track/142888874",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c06fd313413d9a283dda8e934d2e33e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Quintet No.11: in E Flat Major: Menuetto",
+   "artist": "Slovak Sinfonietta Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/5/0/df5598fd9ba4700920268ae51182f3a0.mp3?hdnea=exp=1787252802~acl=/api/1/1/d/f/5/0/df5598fd9ba4700920268ae51182f3a0.mp3*~data=user_id=0,application_id=42~hmac=a56ee6a19027cb417c2a28a1f381acdb2e848fd69ec7990187fe2cbe018c508d",
+   "deezerUrl": "https://www.deezer.com/track/42264261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd6cd0a6a5af762e2105dd9aec5e9adb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakrock",
+   "why": "search"
+  },
+  {
+   "title": "Scheherazade, Op. 35: IV. The Bagdad Festival. The Ship Dashing Upon the Rock.",
+   "artist": "Slovak Philharmonic Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/5/0/4a5fc9960a06f1acf3909b3476133be6.mp3?hdnea=exp=1787252802~acl=/api/1/1/4/a/5/0/4a5fc9960a06f1acf3909b3476133be6.mp3*~data=user_id=0,application_id=42~hmac=83cfb51aaacd50a069983de8263a96c8cb9cf0823b4579d2225542d89b60e051",
+   "deezerUrl": "https://www.deezer.com/track/2226433257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c03faea951f792514db04c8cc1558779/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakrock",
+   "why": "search"
+  },
+  {
+   "title": "Rock & Roll Revolution",
+   "artist": "Saliva",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/5/0/dc5646cb45adca5ad5410d75ae993b91.mp3?hdnea=exp=1787252802~acl=/api/1/1/d/c/5/0/dc5646cb45adca5ad5410d75ae993b91.mp3*~data=user_id=0,application_id=42~hmac=047271bdcf739017cb296b4b719a46f86b78375795390ca68ff920e5312eecbe",
+   "deezerUrl": "https://www.deezer.com/track/100418322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3631e0906044c5ab842b78521cbcaaa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakrock",
+   "why": "search"
+  },
+  {
+   "title": "Know When You Know",
+   "artist": "Tolstoys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/4/0/e74c8497934f84bbce73f81b40266b0c.mp3?hdnea=exp=1787252803~acl=/api/1/1/e/7/4/0/e74c8497934f84bbce73f81b40266b0c.mp3*~data=user_id=0,application_id=42~hmac=2dc43c0d387d71c56cf6b18ba5b36e7870872399d31afe6e3ce03b95376b2d40",
+   "deezerUrl": "https://www.deezer.com/track/3232882861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32ec159d1e21a3510141ed564c34869c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Time In Space",
+   "artist": "Tolstoys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/4/0/dc4f9290866efc68f93cbb3ef5b61a6c.mp3?hdnea=exp=1787252803~acl=/api/1/1/d/c/4/0/dc4f9290866efc68f93cbb3ef5b61a6c.mp3*~data=user_id=0,application_id=42~hmac=864bddb5abd28c89df9a8edc203196ffcd287195821e4c6717443bc24291984e",
+   "deezerUrl": "https://www.deezer.com/track/2726974411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6db74873d761f7c487aabf10a447d173/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Layla",
+   "artist": "Henri Salvador",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/9/0/d4907eb3b93b71792ec12533492ce680.mp3?hdnea=exp=1787252803~acl=/api/1/1/d/4/9/0/d4907eb3b93b71792ec12533492ce680.mp3*~data=user_id=0,application_id=42~hmac=f2d2506b563406ab87ad4f972a7aacb961f008b6a2a4e38d6fcfe768bcd5932b",
+   "deezerUrl": "https://www.deezer.com/track/549811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3e76f75f33f4d9387cd2fcddc16ca94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakindie",
+   "why": "search"
+  },
+  {
+   "title": "Lego",
+   "artist": "Jimmy Pé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/7/0/db7deb84b7bab567b87e70b3a63cc27a.mp3?hdnea=exp=1787252803~acl=/api/1/1/d/b/7/0/db7deb84b7bab567b87e70b3a63cc27a.mp3*~data=user_id=0,application_id=42~hmac=c1628261ed59e3b06ff8a325352d855a487a2646823e81ffea94c805e4f34404",
+   "deezerUrl": "https://www.deezer.com/track/2805405162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ece8b12ecd89be51eb259ae2d0b54ad2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Elevator Operator",
+   "artist": "Electric Callboy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/b/0/5bb65510a38de74b381fe91b3c56de4a.mp3?hdnea=exp=1787252804~acl=/api/1/1/5/b/b/0/5bb65510a38de74b381fe91b3c56de4a.mp3*~data=user_id=0,application_id=42~hmac=b9d4072f685199250fe4c759048c3a2a0be85013c5ac37b375986196da3e411b",
+   "deezerUrl": "https://www.deezer.com/track/4200344312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/227c1e54f1f47af5aa0b506508e0284b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Piráti na jachtách",
+   "artist": "Separ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/b/0/f1beb39793b1e026f39c32f5c973cdf4.mp3?hdnea=exp=1787252804~acl=/api/1/1/f/1/b/0/f1beb39793b1e026f39c32f5c973cdf4.mp3*~data=user_id=0,application_id=42~hmac=eed78b9f7af3649a66a340922fcdfe3e33855ed96b110eae8553c5324dfc8234",
+   "deezerUrl": "https://www.deezer.com/track/4110279711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53c724eb086ffa69b96534de927b4d6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Finish Him",
+   "artist": "Grimaso",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/d/0/1cd987af9d40bc201e4da46575c0add8.mp3?hdnea=exp=1787252804~acl=/api/1/1/1/c/d/0/1cd987af9d40bc201e4da46575c0add8.mp3*~data=user_id=0,application_id=42~hmac=ee838a1f6b1e80d4ae9eec05691c7fed524ddf035a5fb04f2d04172a5b265505",
+   "deezerUrl": "https://www.deezer.com/track/996633902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a3a5a8adcde9cfe578cca2f72f35bec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tancuj len tak",
+   "artist": "Separ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/f/0/eaf3c73a8469df4ff643db96b9c4e77b.mp3?hdnea=exp=1787252804~acl=/api/1/1/e/a/f/0/eaf3c73a8469df4ff643db96b9c4e77b.mp3*~data=user_id=0,application_id=42~hmac=ac57e36ab25ee72bbdba92bc7703e9895ab7caaa7fe83a4e3618d7cd5b5b6bdd",
+   "deezerUrl": "https://www.deezer.com/track/3241121751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/522e215edfbad0bf7e2f40baffd718ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Perderme (Contígo)",
+   "artist": "Bacilos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/2/0/ea2fc19629fb76abf86148a89d93a02b.mp3?hdnea=exp=1787252805~acl=/api/1/1/e/a/2/0/ea2fc19629fb76abf86148a89d93a02b.mp3*~data=user_id=0,application_id=42~hmac=ba37e72350b1542bb53005f54783171d9c3a6a564fedb99c510485814101f00b",
+   "deezerUrl": "https://www.deezer.com/track/3527754871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63a093d81014170332959b7c5ccbc9c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czskhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Intuición",
+   "artist": "Karlo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/3/0/ed356d95f13a167463ff1375c3bcbb6b.mp3?hdnea=exp=1787252805~acl=/api/1/1/e/d/3/0/ed356d95f13a167463ff1375c3bcbb6b.mp3*~data=user_id=0,application_id=42~hmac=d9364526d92d4a07431f44dbf86b171f9d236aad857659e9370326bcf5551746",
+   "deezerUrl": "https://www.deezer.com/track/3060069331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/631ad42a0cb3918dda0325a8222e5769/250x250-000000-80-0-0.jpg",
+   "genreSlug": "czskhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Лететь как птица",
+   "artist": "Slavik Pogosov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/2/0/f127b124ce4428dfac02f0c43428dcf5.mp3?hdnea=exp=1787252802~acl=/api/1/1/f/1/2/0/f127b124ce4428dfac02f0c43428dcf5.mp3*~data=user_id=0,application_id=42~hmac=b6852a41cfd06f508d884d4fc40b6f136d21df237ad12a7d484c4dbff6722b3c",
+   "deezerUrl": "https://www.deezer.com/track/1163250042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16c622f2bbed38620785985b6fb1b5ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slovakpop",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "citySlug": "gainesville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "All Got Sick",
+   "artist": "Dikembe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/5/0/5259d285dec9b57bc2f578b1c66194dd.mp3?hdnea=exp=1787253141~acl=/api/1/1/5/2/5/0/5259d285dec9b57bc2f578b1c66194dd.mp3*~data=user_id=0,application_id=42~hmac=1aff02cceee3d0c3033d087bdcbdbcbbc8c329012302a37db6c8087d404548d4",
+   "deezerUrl": "https://www.deezer.com/track/1021402092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e138b729ba97072624907959334b5103/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Luc Bongley",
+   "artist": "Dikembe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/4/0/c94e6d4b373f8753d92a62dc1256340c.mp3?hdnea=exp=1787253141~acl=/api/1/1/c/9/4/0/c94e6d4b373f8753d92a62dc1256340c.mp3*~data=user_id=0,application_id=42~hmac=a5adf006d119dfa4b419cb7a1032de1a3d92f4a84e96c02253abbd672705583c",
+   "deezerUrl": "https://www.deezer.com/track/2878340212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f00658b1c8a9a18bbab78ee387e56385/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "In Every Inch, In Every Mile",
+   "artist": "Mat Kerekes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/c/0/8fca42d07105df9075a1e4252ca8476e.mp3?hdnea=exp=1787253142~acl=/api/1/1/8/f/c/0/8fca42d07105df9075a1e4252ca8476e.mp3*~data=user_id=0,application_id=42~hmac=7711c1dea9680c968bc20dff0ac799df3920153c2bf520bff98eb4382db4645c",
+   "deezerUrl": "https://www.deezer.com/track/1008459522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8cbbd5ffe2a60c1369adcff9299628ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Danger",
+   "artist": "Mat Kerekes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/d/0/bdddc67674f6e87732f6d78e2ead49ff.mp3?hdnea=exp=1787253142~acl=/api/1/1/b/d/d/0/bdddc67674f6e87732f6d78e2ead49ff.mp3*~data=user_id=0,application_id=42~hmac=68117a8113cbe49c47340c93880bed6ef9344b7564e88b94539d8764a7f5463d",
+   "deezerUrl": "https://www.deezer.com/track/1739491997",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca514f49765c2ed2d33468699c1af6d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "The Loneliness Inside Me Is a Place",
+   "artist": "Empire! Empire! (I Was A Lonely Estate)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/5/0/0d56c05845e3255b966e967c0a60a241.mp3?hdnea=exp=1787253142~acl=/api/1/1/0/d/5/0/0d56c05845e3255b966e967c0a60a241.mp3*~data=user_id=0,application_id=42~hmac=19a1f509340b861d7107140009ad008146e9b9f98eb2e4a0f80a2fcc2e7be2e9",
+   "deezerUrl": "https://www.deezer.com/track/87540029",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cef24764aa33ae8fe13ca451920c6158/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "I Was Somewhere Cold, Dark... and Lonely",
+   "artist": "Empire! Empire! (I Was A Lonely Estate)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/b/0/3eb76ad7f1420222eabb66c3a45cdec6.mp3?hdnea=exp=1787253142~acl=/api/1/1/3/e/b/0/3eb76ad7f1420222eabb66c3a45cdec6.mp3*~data=user_id=0,application_id=42~hmac=033b0b8dc313aeab8bf0a1944626c02bde853dbd357cf974c9c4ee28c799bd73",
+   "deezerUrl": "https://www.deezer.com/track/837901692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c1bcf44fa220d48e6d907cc7d6da09e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Flashlight",
+   "artist": "The Front Bottoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/f/0/92f387ff3fe796f2b00f5a4c8000c138.mp3?hdnea=exp=1787252982~acl=/api/1/1/9/2/f/0/92f387ff3fe796f2b00f5a4c8000c138.mp3*~data=user_id=0,application_id=42~hmac=4c13cf142bdea81c1ab9dba2fd6626c82496fe2efdb86a8f9c755f1ab0430d42",
+   "deezerUrl": "https://www.deezer.com/track/989017302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f96ad469a75d514cf172f421a657284/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Father",
+   "artist": "The Front Bottoms",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/d/0/71def045a2355296cbbc2fa67cf559e6.mp3?hdnea=exp=1787252982~acl=/api/1/1/7/1/d/0/71def045a2355296cbbc2fa67cf559e6.mp3*~data=user_id=0,application_id=42~hmac=6187409d535d049dee9beffcf66f8268072d6ea87eb84d722d34c0c972ae866b",
+   "deezerUrl": "https://www.deezer.com/track/989017362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f96ad469a75d514cf172f421a657284/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gainesvilleindie",
+   "why": "related"
+  }
+ ]
+}

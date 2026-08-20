@@ -1,0 +1,78 @@
+{
+ "citySlug": "haifa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Used to Love Her",
+   "artist": "Israeli Punks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/0/0/f2098ad672349c471d6a754822560d39.mp3?hdnea=exp=1787252579~acl=/api/1/1/f/2/0/0/f2098ad672349c471d6a754822560d39.mp3*~data=user_id=0,application_id=42~hmac=2fecfdefaaa50830857d2cf7ac140e8d7bf819f14463889fa12767586d757db1",
+   "deezerUrl": "https://www.deezer.com/track/3077721521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9092577fedf5d4363bbc85f2a262c2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Demonios Mentales",
+   "artist": "Ysrael Barajas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/f/0/35fa8ec1cac321ce4843b08bc589d8ce.mp3?hdnea=exp=1787252579~acl=/api/1/1/3/5/f/0/35fa8ec1cac321ce4843b08bc589d8ce.mp3*~data=user_id=0,application_id=42~hmac=3adbce4c6a8a79776e81b6e6b63b24d815e3c9feb314abe5c2b59d512b6204e4",
+   "deezerUrl": "https://www.deezer.com/track/2410579345",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d6349f9b4229a97db5fa66a0594c8ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Metal Mountain",
+   "artist": "The Israeli Punks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/0/0/fb0858e103ad376a70ba19a6fd7ce9c0.mp3?hdnea=exp=1787252579~acl=/api/1/1/f/b/0/0/fb0858e103ad376a70ba19a6fd7ce9c0.mp3*~data=user_id=0,application_id=42~hmac=d22bc5615165dd3f3c05c9453fd27f8b1ce398743a2a49c2170290b1fdb98db6",
+   "deezerUrl": "https://www.deezer.com/track/1703309357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec856fd0a9f7f2598060b964189560e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "O Lamento de Israel - Metal Band",
+   "artist": "Sergio Lopes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/8/0/8d8f32827467cabffedd49ebeee1b124.mp3?hdnea=exp=1787252579~acl=/api/1/1/8/d/8/0/8d8f32827467cabffedd49ebeee1b124.mp3*~data=user_id=0,application_id=42~hmac=7bff677054ecc69ca567df8d9cc96359c31668fa99817072377cde2cd01ab2c9",
+   "deezerUrl": "https://www.deezer.com/track/3105266261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/367d27baacee5eea5c389b81d72b4313/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Metal Mountain",
+   "artist": "Israeli Punks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/f/0/4cf839b5080322f910bfb2f527c97ffc.mp3?hdnea=exp=1787252579~acl=/api/1/1/4/c/f/0/4cf839b5080322f910bfb2f527c97ffc.mp3*~data=user_id=0,application_id=42~hmac=c9e30bbff42d54da3295359a91642302cf81d81c7a7614be4b539310cfdee61c",
+   "deezerUrl": "https://www.deezer.com/track/548491692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41cde6aaac76bf5261ccc0f0d0b77afa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Praise the Israeli Hard Metal",
+   "artist": "Lil lind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/d/0/76dde09538faa2343db173db04c851ad.mp3?hdnea=exp=1787252579~acl=/api/1/1/7/6/d/0/76dde09538faa2343db173db04c851ad.mp3*~data=user_id=0,application_id=42~hmac=9de2591d970db6abef3783c086beb23f6d46acbfcca4aabe293840b283e3e3dc",
+   "deezerUrl": "https://www.deezer.com/track/4104573241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37dd1f618cd422f89aef9d5eddbcc516/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Israel",
+   "artist": "Toots & The Maytals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/0/0/7b032ae49abe1995dff867001bb27916.mp3?hdnea=exp=1787252579~acl=/api/1/1/7/b/0/0/7b032ae49abe1995dff867001bb27916.mp3*~data=user_id=0,application_id=42~hmac=61d5affd6e6e6c9b6b1ee456849486b49c66d481cff330668ff5d47647e3eb6f",
+   "deezerUrl": "https://www.deezer.com/track/3856489171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ebea83cc3d213b648f8324a05c4dca2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Amor Clandestino",
+   "artist": "Natalia Lafourcade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/8/0/4289d4359d84c8833c509141aadc9812.mp3?hdnea=exp=1787252579~acl=/api/1/1/4/2/8/0/4289d4359d84c8833c509141aadc9812.mp3*~data=user_id=0,application_id=42~hmac=97d2d02a6e01096367ee913f6c87a18dcdf1db80de26577dd03c23848f13dd7d",
+   "deezerUrl": "https://www.deezer.com/track/3274357811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e57e62d4255d2f50a009133572dd070f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  }
+ ]
+}

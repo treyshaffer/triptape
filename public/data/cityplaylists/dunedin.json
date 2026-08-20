@@ -1,0 +1,114 @@
+{
+ "citySlug": "dunedin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Part Past Part Fiction",
+   "artist": "The Chills",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/7/0/5678db8aed815b50b974cefedf4beb7a.mp3?hdnea=exp=1787253224~acl=/api/1/1/5/6/7/0/5678db8aed815b50b974cefedf4beb7a.mp3*~data=user_id=0,application_id=42~hmac=772cbe27212f280e794937406044e93fdcdc0bd2e625760850e0c47bd6237c90",
+   "deezerUrl": "https://www.deezer.com/track/2476575",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/710d67fed90c5f39def6a6a10dd71817/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pink Frost",
+   "artist": "The Chills",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/c/0/40cda271aaa18e50078d2b05d7a6ceb5.mp3?hdnea=exp=1787253224~acl=/api/1/1/4/0/c/0/40cda271aaa18e50078d2b05d7a6ceb5.mp3*~data=user_id=0,application_id=42~hmac=5e7d05d031759111349b906db78dd6a822e42e90127430a879f30a31f3081f0c",
+   "deezerUrl": "https://www.deezer.com/track/2294522465",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1fecebf9804a856b7d05bf8512a33a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Let's Go",
+   "artist": "The Feelies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/5/0/df56492c8a7c2fc9f9ff268059f888ed.mp3?hdnea=exp=1787253224~acl=/api/1/1/d/f/5/0/df56492c8a7c2fc9f9ff268059f888ed.mp3*~data=user_id=0,application_id=42~hmac=66821428d32267f0d510d38343ad2f5b85fe86b58e1a05f452ecc556ed70edd0",
+   "deezerUrl": "https://www.deezer.com/track/989018652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e3f03b0dbdfdeab4301cdf8fc6403ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "Blonde",
+   "artist": "The Wedding Present",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/7/0/2d786ed71c7bcf8dd4dc7eb499dbb63c.mp3?hdnea=exp=1787253225~acl=/api/1/1/2/d/7/0/2d786ed71c7bcf8dd4dc7eb499dbb63c.mp3*~data=user_id=0,application_id=42~hmac=d3075203642fcd26bb76af39ce26ecf1dcfebe19fa4562f550822ede48385d16",
+   "deezerUrl": "https://www.deezer.com/track/13183039",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9bc8a4ecd0ec1eb01b276f721384beae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "Forces At Work",
+   "artist": "The Feelies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/3/0/04346d4360b0ae6d79e6f0ac0fba6f10.mp3?hdnea=exp=1787253224~acl=/api/1/1/0/4/3/0/04346d4360b0ae6d79e6f0ac0fba6f10.mp3*~data=user_id=0,application_id=42~hmac=2b4dd4e86297b95bec3c2336fffffb418fb136b9b2cc4a8c40ef4428571e20ef",
+   "deezerUrl": "https://www.deezer.com/track/989175542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0954ef9caabde182ea7e46e3eb9a7594/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "Rowche Rumble (Bonus Track)",
+   "artist": "The Fall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/3/0/453c354b3db5b8f4f270fc6d64d69dcf.mp3?hdnea=exp=1787253224~acl=/api/1/1/4/5/3/0/453c354b3db5b8f4f270fc6d64d69dcf.mp3*~data=user_id=0,application_id=42~hmac=f69ec2ff8ec7047df5eabc0704df4d63c6ea09155819e686a457c088963338c8",
+   "deezerUrl": "https://www.deezer.com/track/790592202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ac3609974eaafb244b60ec16133f689/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "Totally Wired",
+   "artist": "The Fall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/d/0/c3d7596533f99717b17748dbe8db5c07.mp3?hdnea=exp=1787253224~acl=/api/1/1/c/3/d/0/c3d7596533f99717b17748dbe8db5c07.mp3*~data=user_id=0,application_id=42~hmac=932b6f893d9c8b8f5bf655ed7f7f5698fae1ead15a3d272e3793fcf4ebce4291",
+   "deezerUrl": "https://www.deezer.com/track/3785991062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90570d03d02167f562cb0dfe51b03f9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "My Favourite Dress",
+   "artist": "The Wedding Present",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/4/0/7645cce3ea702a024f3800bda4c0512e.mp3?hdnea=exp=1787253225~acl=/api/1/1/7/6/4/0/7645cce3ea702a024f3800bda4c0512e.mp3*~data=user_id=0,application_id=42~hmac=0ca800a3e5d32c02daab070f46ac3d3fbc54e3f4edba21ebe2481260e02d4139",
+   "deezerUrl": "https://www.deezer.com/track/586893302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7883ae82d78499e71ff908eddfc35f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "Blindness (Original)",
+   "artist": "enessaresmi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/8/0/fa85a89e7a373524fcc0affb63cc61e7.mp3?hdnea=exp=1787253224~acl=/api/1/1/f/a/8/0/fa85a89e7a373524fcc0affb63cc61e7.mp3*~data=user_id=0,application_id=42~hmac=0e99ecf4f3eae49e41e6e9e64cae0d718a62a37a21c4f740887d364563cdbb01",
+   "deezerUrl": "https://www.deezer.com/track/2149684867",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8f056c8362d6f259d782518b3926caa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "related"
+  },
+  {
+   "title": "finding butterflies",
+   "artist": "blissfool",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/3/0/cb3fb8657f103c6afa23d33467e50984.mp3?hdnea=exp=1787253225~acl=/api/1/1/c/b/3/0/cb3fb8657f103c6afa23d33467e50984.mp3*~data=user_id=0,application_id=42~hmac=f0eac696d1bfbc8885e55ead340bafc66e7692456d2de779df8778525d00ab41",
+   "deezerUrl": "https://www.deezer.com/track/3790846312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7704473aa601b72e6d5d74a02228fe46/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "search"
+  },
+  {
+   "title": "Undignified (Excuse Me)",
+   "artist": "Dunsin Oyekan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/3/0/723d087321b35e4ed0aa848d10995c77.mp3?hdnea=exp=1787253225~acl=/api/1/1/7/2/3/0/723d087321b35e4ed0aa848d10995c77.mp3*~data=user_id=0,application_id=42~hmac=f50ebfb38c8394be35cf07b43fc6e8d98b81bcd31de6639c99ff55bb01f03c25",
+   "deezerUrl": "https://www.deezer.com/track/2475834851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f29961639c9867a9e4f9683656a0be4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "search"
+  },
+  {
+   "title": "Runnin'",
+   "artist": "Frazey Ford",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/3/0/e0354ebf16bd286b866cb9c61b3cd417.mp3?hdnea=exp=1787253225~acl=/api/1/1/e/0/3/0/e0354ebf16bd286b866cb9c61b3cd417.mp3*~data=user_id=0,application_id=42~hmac=52b01a0254e1caede39ce8e1330de4a3902ec419b121361154f97fcaf23d3ff8",
+   "deezerUrl": "https://www.deezer.com/track/1634398352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cae7661c8ca1a5dda7b21caa405d971/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dunedinindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "houston",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Time",
+   "artist": "Pro-Pain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/0/0/f30dd3b12276073c01c637043270b9d7.mp3?hdnea=exp=1787252573~acl=/api/1/1/f/3/0/0/f30dd3b12276073c01c637043270b9d7.mp3*~data=user_id=0,application_id=42~hmac=36f36f5d80d78a2074c7d07ec184e338dff6583804edd099e9780cbb23095c81",
+   "deezerUrl": "https://www.deezer.com/track/2753097391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ef83db3c990202ccba33d9128366a7a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lesson Learned",
+   "artist": "Pro-Pain",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/4/0/d64065466c25163e705d51012f760a12.mp3?hdnea=exp=1787252573~acl=/api/1/1/d/6/4/0/d64065466c25163e705d51012f760a12.mp3*~data=user_id=0,application_id=42~hmac=2cfdb01f5a24b3f23cb54214c6381da9d05aa87a0ee47014aec124fa4d7a085c",
+   "deezerUrl": "https://www.deezer.com/track/2752096591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8697da476da984bf3eddded0919bb9a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Monstrocity",
+   "artist": "Meshuggah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/3/0/c13ae704508e6584e402a9280bc080e4.mp3?hdnea=exp=1787252574~acl=/api/1/1/c/1/3/0/c13ae704508e6584e402a9280bc080e4.mp3*~data=user_id=0,application_id=42~hmac=bd60b0a015c27b38bec12cb82fd857c364f793a2a337ff5ded8a17b8d1fa7af1",
+   "deezerUrl": "https://www.deezer.com/track/3065178961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d657744d2d8598907604b0da92c0979f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonrap",
+   "why": "related"
+  },
+  {
+   "title": "And the Dead Will Walk",
+   "artist": "Ektomorf",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/3/0/e83c871dce65182a0939b8714c1b6d4f.mp3?hdnea=exp=1787252574~acl=/api/1/1/e/8/3/0/e83c871dce65182a0939b8714c1b6d4f.mp3*~data=user_id=0,application_id=42~hmac=05dd9eee549c4d91ccefc40810153145840d93c05cb0937e0fe30c87d9fe3f45",
+   "deezerUrl": "https://www.deezer.com/track/1110198542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff220e3c4f85e795e0a9cf0bf0c0b7b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonrap",
+   "why": "related"
+  },
+  {
+   "title": "Paradise",
+   "artist": "The Tontons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/7/0/077b1b8daf785a5e14ff9d92e58c80c7.mp3?hdnea=exp=1787252574~acl=/api/1/1/0/7/7/0/077b1b8daf785a5e14ff9d92e58c80c7.mp3*~data=user_id=0,application_id=42~hmac=e0642b6b01d04d2c04c6660c311719756e20310027d8545d306653afd80f1ffa",
+   "deezerUrl": "https://www.deezer.com/track/74821151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3c54a72c97f5eee0f6fd23191abff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Magic Hour",
+   "artist": "The Tontons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/c/0/29cdb92e15fb04cb2a20d0d9bea84c97.mp3?hdnea=exp=1787252574~acl=/api/1/1/2/9/c/0/29cdb92e15fb04cb2a20d0d9bea84c97.mp3*~data=user_id=0,application_id=42~hmac=ec7d9dcc89854c6eea26072442d2c43360f63ff0b1d57b633b68e456fc512ed2",
+   "deezerUrl": "https://www.deezer.com/track/74821146",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3c54a72c97f5eee0f6fd23191abff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Houston",
+   "artist": "VSO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/c/0/d4c9e1c3f121235ca87abe668088f0e0.mp3?hdnea=exp=1787252575~acl=/api/1/1/d/4/c/0/d4c9e1c3f121235ca87abe668088f0e0.mp3*~data=user_id=0,application_id=42~hmac=4822e5923a143c7f6dca7d9b67e6925d87efb0758a6d500c4be60e96bcc30a95",
+   "deezerUrl": "https://www.deezer.com/track/1055080252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/771aae00949997f4f29e2384f63a2f63/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonindie",
+   "why": "search"
+  },
+  {
+   "title": "the skies seem far too small",
+   "artist": "AMXNRADIO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/3/0/4e3482cdaaabdcd9ffd8078ed739c110.mp3?hdnea=exp=1787252575~acl=/api/1/1/4/e/3/0/4e3482cdaaabdcd9ffd8078ed739c110.mp3*~data=user_id=0,application_id=42~hmac=a23f256538a34a7d8894557aa13f161b2a7c65f489eb8d3084c6e7bd5a25f9ec",
+   "deezerUrl": "https://www.deezer.com/track/3552719331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/197d13328682a3c6f4260c39dd2f49c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "houstonindie",
+   "why": "search"
+  },
+  {
+   "title": "Servin A Duce (Screwed)",
+   "artist": "DJ Screw",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/2/0/3928f75145a3cfa913036d7810126c39.mp3?hdnea=exp=1787252575~acl=/api/1/1/3/9/2/0/3928f75145a3cfa913036d7810126c39.mp3*~data=user_id=0,application_id=42~hmac=d0562fc059978245e85943b07a8a9935970fe7a9bd18d62d874cac8703fb182d",
+   "deezerUrl": "https://www.deezer.com/track/64347214",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/444c1af760da326c9edcfbab20d1b2c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dirtytexasrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ghetto Life",
+   "artist": "20-2-Life",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/a/0/3ca37feda093445cd750a56112b1d51d.mp3?hdnea=exp=1787252575~acl=/api/1/1/3/c/a/0/3ca37feda093445cd750a56112b1d51d.mp3*~data=user_id=0,application_id=42~hmac=e726c587ef73d67e44911ed1678c6dc4b29e329a331354e0a5b7c8fc510ce9e2",
+   "deezerUrl": "https://www.deezer.com/track/2386935355",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee724442eececf8f66148b33211b0380/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dirtytexasrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Twenty Two Life",
+   "artist": "20-2-Life",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/e/0/a6eec2e40e5b3b2c3d3138c15a252430.mp3?hdnea=exp=1787252575~acl=/api/1/1/a/6/e/0/a6eec2e40e5b3b2c3d3138c15a252430.mp3*~data=user_id=0,application_id=42~hmac=2caf0aff331c3950abb8a4eec9e477833afbd31c4650552bc2c48e634645464c",
+   "deezerUrl": "https://www.deezer.com/track/2386935375",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee724442eececf8f66148b33211b0380/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dirtytexasrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Texas Gangster (Remix)",
+   "artist": "Swisha House",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/8/0/2d882a41657b0e9de60f3379dacc0cb8.mp3?hdnea=exp=1787252576~acl=/api/1/1/2/d/8/0/2d882a41657b0e9de60f3379dacc0cb8.mp3*~data=user_id=0,application_id=42~hmac=0fc6e4ded94ee20826a372297c1ab75b03f2e2713ba1e9c30dd980acb988926d",
+   "deezerUrl": "https://www.deezer.com/track/11784974",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fd412572c539eddc5f201f532ae316d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "choppedandscrewed",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hope of the City (Screwed and Chopped)",
+   "artist": "The New Cool",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/8/0/3f8b45eecdb5e82f53ac726b1f5b11af.mp3?hdnea=exp=1787252576~acl=/api/1/1/3/f/8/0/3f8b45eecdb5e82f53ac726b1f5b11af.mp3*~data=user_id=0,application_id=42~hmac=a21f6213984421b0cfddddb50c73cdd66abd4f82bf39da6a9f6b8d9dfed7b2ed",
+   "deezerUrl": "https://www.deezer.com/track/1401865272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c084b21d61ccaf24198e87ecba27811f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "choppedandscrewed",
+   "why": "search"
+  },
+  {
+   "title": "Til I Collapse (Chopped and Screwed)",
+   "artist": "DJ Drobitussin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/1/0/2d18cc81ecbf9ba17961696bd602ef23.mp3?hdnea=exp=1787252576~acl=/api/1/1/2/d/1/0/2d18cc81ecbf9ba17961696bd602ef23.mp3*~data=user_id=0,application_id=42~hmac=5ba087af1da10f8c67f91ac96e0e2648c92001f4d3698a9c60a94985f703f0bb",
+   "deezerUrl": "https://www.deezer.com/track/511136662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3330b4658872ae0ec5df08317baf7268/250x250-000000-80-0-0.jpg",
+   "genreSlug": "choppedandscrewed",
+   "why": "search"
+  },
+  {
+   "title": "Purple Drank",
+   "artist": "Microwave Rollie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/7/0/6d74d8889e72d113b08df6880254b970.mp3?hdnea=exp=1787252577~acl=/api/1/1/6/d/7/0/6d74d8889e72d113b08df6880254b970.mp3*~data=user_id=0,application_id=42~hmac=4b5f00aed088e88950fc592694c397a411a1b2e45b908951c9b6d725d72fb602",
+   "deezerUrl": "https://www.deezer.com/track/405300462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea1fa6277e9656a7cc7070de3180f97e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaslatinrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trappin Out",
+   "artist": "Microwave Rollie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/e/0/90e77c9ff695c8eecf024cd15bf153e8.mp3?hdnea=exp=1787252577~acl=/api/1/1/9/0/e/0/90e77c9ff695c8eecf024cd15bf153e8.mp3*~data=user_id=0,application_id=42~hmac=22167b62f55ad4ab4a3fb0b03d13f791781ddededaaf1e57a736a248ade54621",
+   "deezerUrl": "https://www.deezer.com/track/405300522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea1fa6277e9656a7cc7070de3180f97e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaslatinrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Corazones Rotos",
+   "artist": "Los Rehenes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/5/0/b95d66dba3f4762ee34b71747f04fd5d.mp3?hdnea=exp=1787252577~acl=/api/1/1/b/9/5/0/b95d66dba3f4762ee34b71747f04fd5d.mp3*~data=user_id=0,application_id=42~hmac=86186a8b509f1ba46950bddc2d50f827f4877367823818f016fb8eca1c91b43c",
+   "deezerUrl": "https://www.deezer.com/track/3298522061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57c69a488e94cec872f01ec0f95008b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gruperasinmortales",
+   "why": "search"
+  },
+  {
+   "title": "Drive Slow",
+   "artist": "Lil’ Flip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/6/0/326095b07b9797d8f30782fbd157ec26.mp3?hdnea=exp=1787252578~acl=/api/1/1/3/2/6/0/326095b07b9797d8f30782fbd157ec26.mp3*~data=user_id=0,application_id=42~hmac=6d538bf42d28d1386beb13928309441dd2614f5b3e76fcb98980efc577b2be63",
+   "deezerUrl": "https://www.deezer.com/track/60916670",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/472b9ea60bbde94437ebf1260dcd0115/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dirtysouthrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "In His Grave",
+   "artist": "Sniper 66",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/9/0/4499fd874a43c52d79c0a37580fbe686.mp3?hdnea=exp=1787252578~acl=/api/1/1/4/4/9/0/4499fd874a43c52d79c0a37580fbe686.mp3*~data=user_id=0,application_id=42~hmac=6bf7b587d9f342de7ebe2caa7c3414368f08c9fe9816c9bb3190b2a1576fb19d",
+   "deezerUrl": "https://www.deezer.com/track/584049792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb87f16eedf3a8ff411c4382cb02b7b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Doesn't Matter Anymore",
+   "artist": "Sniper 66",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/3/0/d93d5bc4603d5451d745d0a9450403b4.mp3?hdnea=exp=1787252578~acl=/api/1/1/d/9/3/0/d93d5bc4603d5451d745d0a9450403b4.mp3*~data=user_id=0,application_id=42~hmac=59bc937417d1825d1fe672ef83505387dbf01244872381f4967ba33f0eb20d0e",
+   "deezerUrl": "https://www.deezer.com/track/140155247",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5102026eb894c6e0d67bc0ce4781b669/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspunk",
+   "why": "exemplar"
+  }
+ ]
+}

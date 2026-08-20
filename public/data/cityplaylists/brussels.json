@@ -1,0 +1,186 @@
+{
+ "citySlug": "brussels",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Jacques Brel",
+   "artist": "Udeyfa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/f/0/a6fbe335208fd2ea129bfc18c8017fbe.mp3?hdnea=exp=1787252806~acl=/api/1/1/a/6/f/0/a6fbe335208fd2ea129bfc18c8017fbe.mp3*~data=user_id=0,application_id=42~hmac=7c523b870c33bb450cc72ebeb4c9e88d80e7730174fed1c5a3e615ad926e1d50",
+   "deezerUrl": "https://www.deezer.com/track/2622139742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/452a7459d56139cccd9f179aa61bf820/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "exemplar"
+  },
+  {
+   "title": "Célèbre",
+   "artist": "Fresh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/e/0/17e34a7eb0958b221d0e98c7f5e4c299.mp3?hdnea=exp=1787252806~acl=/api/1/1/1/7/e/0/17e34a7eb0958b221d0e98c7f5e4c299.mp3*~data=user_id=0,application_id=42~hmac=6b74d8c519ab87d9c09d5e0e713c40aa0964448f2791acf172f88b32af52bc72",
+   "deezerUrl": "https://www.deezer.com/track/2235544797",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/862803cac9ab7fd2f25addb3613c87e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "exemplar"
+  },
+  {
+   "title": "Smarties",
+   "artist": "Decimo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/c/0/f2cd94a54bb7d6fc262932cf129f494b.mp3?hdnea=exp=1787252807~acl=/api/1/1/f/2/c/0/f2cd94a54bb7d6fc262932cf129f494b.mp3*~data=user_id=0,application_id=42~hmac=1753d755b8e2a293054f943f70cecfb7b329b787b5df2b425614ddc27d3566a2",
+   "deezerUrl": "https://www.deezer.com/track/3462928991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbc04cf8140394d55206f103e8b99cc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "related"
+  },
+  {
+   "title": "PRINCES",
+   "artist": "26keuss",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/2/0/022da9b2dcb28028c597d73d91565b87.mp3?hdnea=exp=1787252807~acl=/api/1/1/0/2/2/0/022da9b2dcb28028c597d73d91565b87.mp3*~data=user_id=0,application_id=42~hmac=064ba608007e743d8a7bc6cf7c33616c0c2cffb6caa268ddbd4ad20eb46a4d83",
+   "deezerUrl": "https://www.deezer.com/track/3747816132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fa8146bfab7932dbfa3f675eb846ec9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "related"
+  },
+  {
+   "title": "Enemies",
+   "artist": "Ken Vybz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/9/0/c39132f91ac9f1020cf54958053124bb.mp3?hdnea=exp=1787252807~acl=/api/1/1/c/3/9/0/c39132f91ac9f1020cf54958053124bb.mp3*~data=user_id=0,application_id=42~hmac=7c0906ae90568f79564fcd37cb607fab46273257afdb1a63e4d42613a184f79c",
+   "deezerUrl": "https://www.deezer.com/track/4009497441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ef3edf17c6348e1c18f91760fa0c425/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "related"
+  },
+  {
+   "title": "SACOCHE",
+   "artist": "26keuss",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/3/0/7f329b00dcf35a34186f03fd74badb7c.mp3?hdnea=exp=1787252807~acl=/api/1/1/7/f/3/0/7f329b00dcf35a34186f03fd74badb7c.mp3*~data=user_id=0,application_id=42~hmac=fdf7607ad5b45c3fa39857361e0ac7105ac0d29b4a7ad0778a3547898f671768",
+   "deezerUrl": "https://www.deezer.com/track/4069607841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e5a33df0a54f1190d64ea97bd20e621/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "related"
+  },
+  {
+   "title": "CHAMP",
+   "artist": "Matra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/d/0/07d4885651db690def06e65804658bd3.mp3?hdnea=exp=1787252807~acl=/api/1/1/0/7/d/0/07d4885651db690def06e65804658bd3.mp3*~data=user_id=0,application_id=42~hmac=75d42da8b80339f00b1e3a5b010150acdd207f676c18a389dc6101bccca48c76",
+   "deezerUrl": "https://www.deezer.com/track/3826745781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c8ef74b29f02fb70dfa342ddf590d2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapbelge",
+   "why": "related"
+  },
+  {
+   "title": "AMBRAS",
+   "artist": "STIKSTOF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/4/0/704d2baa579742f4116444f23d49cef6.mp3?hdnea=exp=1787252713~acl=/api/1/1/7/0/4/0/704d2baa579742f4116444f23d49cef6.mp3*~data=user_id=0,application_id=42~hmac=efbd1ac245461aee0f6ca19704866f33777c49176f312b422c433d78c77a8286",
+   "deezerUrl": "https://www.deezer.com/track/1628349522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1864f5a1a32db807fc5a995a6cd403a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "ZOIZO",
+   "artist": "STIKSTOF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/b/0/25b39e51b52c73a8d95e4cc4dd02857f.mp3?hdnea=exp=1787252713~acl=/api/1/1/2/5/b/0/25b39e51b52c73a8d95e4cc4dd02857f.mp3*~data=user_id=0,application_id=42~hmac=fc5d5e5608db535c92bee172ecb824b8fbfcdab3be28f9658e57bcf1c0bc68f8",
+   "deezerUrl": "https://www.deezer.com/track/1446393252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bffbdb98bef49008abb9bbc88484288c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "SMAAKT NAAR WATER",
+   "artist": "Ronnie Flex",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/e/0/4ce844c3152b1043f116159a58d67634.mp3?hdnea=exp=1787252713~acl=/api/1/1/4/c/e/0/4ce844c3152b1043f116159a58d67634.mp3*~data=user_id=0,application_id=42~hmac=ace399965b944546825c853a0173272ff1775cd92da41dd22c91910c28434bab",
+   "deezerUrl": "https://www.deezer.com/track/4200568122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87f4ff5e9c33861cb978686c1d9608b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Drank & Drugs",
+   "artist": "Lil Kleine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/9/0/059c4d0a8664a157334cd58a57d2cfb2.mp3?hdnea=exp=1787252713~acl=/api/1/1/0/5/9/0/059c4d0a8664a157334cd58a57d2cfb2.mp3*~data=user_id=0,application_id=42~hmac=a1b84e8bb1f4111dac2200247600b3b4f56b997f9690c93ac8789576381308c8",
+   "deezerUrl": "https://www.deezer.com/track/3420349041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0e02090fc2ce90478939404948877f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Lege Fles",
+   "artist": "Zwangere Guy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/2/0/5820b88b474a26a0df5d0de443b4fa03.mp3?hdnea=exp=1787252713~acl=/api/1/1/5/8/2/0/5820b88b474a26a0df5d0de443b4fa03.mp3*~data=user_id=0,application_id=42~hmac=862f8b670128847417b3e966b0b50d2b552cf37174a0f917800e580fce9c3c35",
+   "deezerUrl": "https://www.deezer.com/track/3559147051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9e0d604b962995d5a5c6004acb0a1ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Nacht In Amsterdam",
+   "artist": "Bazart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/4/0/0049a7559503c298d8f1e35bf6d3f2b3.mp3?hdnea=exp=1787252711~acl=/api/1/1/0/0/4/0/0049a7559503c298d8f1e35bf6d3f2b3.mp3*~data=user_id=0,application_id=42~hmac=8e74cb20514b31919a8ac19f38f5059447eaa95a7311fa103722215f7450ab02",
+   "deezerUrl": "https://www.deezer.com/track/3837821471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eeb1a4ce0012ad4b43adb978317666e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blijf Nog Even Hier",
+   "artist": "Guusje",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/7/0/487c91ce55d45e135c26214eaf09fa79.mp3?hdnea=exp=1787252711~acl=/api/1/1/4/8/7/0/487c91ce55d45e135c26214eaf09fa79.mp3*~data=user_id=0,application_id=42~hmac=25275cb8192d9c4cdf1e1c6e6b54f46b0d9476a7c606e73697352bbb6431fee5",
+   "deezerUrl": "https://www.deezer.com/track/2275667737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8e03751ae2dce0c5d145387829552d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Begin Opnieuw",
+   "artist": "Bazart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/e/0/07e6f90f78467bb591e6f7d51eab6dc5.mp3?hdnea=exp=1787252711~acl=/api/1/1/0/7/e/0/07e6f90f78467bb591e6f7d51eab6dc5.mp3*~data=user_id=0,application_id=42~hmac=510b8295ebb2e6e84fed822882eb04c6d31715decce28a06f71631c471ae9c26",
+   "deezerUrl": "https://www.deezer.com/track/3497065621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce7d9ace83fbe383f32fcb84a0c7e2cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Verover Mij",
+   "artist": "Niels Destadsbader",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/3/0/fd3dff5ba1707ba8aca6ab0ec1a3ea79.mp3?hdnea=exp=1787252712~acl=/api/1/1/f/d/3/0/fd3dff5ba1707ba8aca6ab0ec1a3ea79.mp3*~data=user_id=0,application_id=42~hmac=8a2a478479a096099ed5aacfc47ea74fcd7e7d97c54c12d6925499c86f19677c",
+   "deezerUrl": "https://www.deezer.com/track/471861452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/867a626cd4a62ed76d14042322aef050/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "related"
+  },
+  {
+   "title": "Devotion (Show Me Love 2023 Techno Mix - Radio Edit)",
+   "artist": "Deborah De Luca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/f/0/71f2f26b86cb41d626b63b384a2acc3d.mp3?hdnea=exp=1787252715~acl=/api/1/1/7/1/f/0/71f2f26b86cb41d626b63b384a2acc3d.mp3*~data=user_id=0,application_id=42~hmac=7be545b77babe82611f245d60941cb7d0f5e0bd42dc3290e7f5de669f45384af",
+   "deezerUrl": "https://www.deezer.com/track/2407005405",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5a0f4be6636025bc49c588ffc2894cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgiantechno",
+   "why": "related"
+  },
+  {
+   "title": "run",
+   "artist": "Amelie Lens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/a/0/bda9b4a4636e3dd24bd8ba6b81defec1.mp3?hdnea=exp=1787252715~acl=/api/1/1/b/d/a/0/bda9b4a4636e3dd24bd8ba6b81defec1.mp3*~data=user_id=0,application_id=42~hmac=970b654b7ae3edd58e2fe595046c9c6144af6631cf8b605df1c826122a94f64e",
+   "deezerUrl": "https://www.deezer.com/track/4160058162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/430642ca14ccff0900591cdb320a734e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgiantechno",
+   "why": "related"
+  },
+  {
+   "title": "Mediterranean Sea",
+   "artist": "Admiral Freebee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/5/0/765296769f3289357210127478e1ab0a.mp3?hdnea=exp=1787252710~acl=/api/1/1/7/6/5/0/765296769f3289357210127478e1ab0a.mp3*~data=user_id=0,application_id=42~hmac=29b6dc8fdb19349ed87d8a68c7e8342bb29b4f2505980b9f7adc3f4789a6003c",
+   "deezerUrl": "https://www.deezer.com/track/1107785",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c60a21d14fb7dbd65274c47a6f192039/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tekst",
+   "artist": "De Mens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/3/0/573906c451f050f28ba185d85e132269.mp3?hdnea=exp=1787252706~acl=/api/1/1/5/7/3/0/573906c451f050f28ba185d85e132269.mp3*~data=user_id=0,application_id=42~hmac=51581c539979cd625cb7a1e8764c4a0074f902d6e382f664456c062960e6122e",
+   "deezerUrl": "https://www.deezer.com/track/3558487561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b926dabaf15084b6135611d920334fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianrock",
+   "why": "exemplar"
+  }
+ ]
+}

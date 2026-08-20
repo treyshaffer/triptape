@@ -1,0 +1,114 @@
+{
+ "citySlug": "rochester",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Now",
+   "artist": "Joywave",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/a/0/1ea9ceb6146c990bd2c9057f4befd9ec.mp3?hdnea=exp=1787253070~acl=/api/1/1/1/e/a/0/1ea9ceb6146c990bd2c9057f4befd9ec.mp3*~data=user_id=0,application_id=42~hmac=8fe8dca9bd4170e9a5ff1fad21b84fdfaf011574ccbfb257842597155fae16d0",
+   "deezerUrl": "https://www.deezer.com/track/98115962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68c73899dbcbc70c5292e90113e48ad6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "F.E.A.R.",
+   "artist": "Joywave",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/c/0/ebc6cf469cf8746ababe5452521d1186.mp3?hdnea=exp=1787253070~acl=/api/1/1/e/b/c/0/ebc6cf469cf8746ababe5452521d1186.mp3*~data=user_id=0,application_id=42~hmac=d32702ad2fe2ee18d848270e6793feba5be1c533f3e2cdffc20604a6ef68753c",
+   "deezerUrl": "https://www.deezer.com/track/898854502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22ee0d7e80ed8ba1a68c0f2c913bf355/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "30% Off!",
+   "artist": "Best Frenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/b/0/4eb590bea17c4b662173ff032615edf9.mp3?hdnea=exp=1787253070~acl=/api/1/1/4/e/b/0/4eb590bea17c4b662173ff032615edf9.mp3*~data=user_id=0,application_id=42~hmac=68f2d364ef1d47a2700271d9fa53a71fcececbe3fb604a8c8c5d0d4355b79800",
+   "deezerUrl": "https://www.deezer.com/track/1226785172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfe454c1802576da97cd49937aa1cdb6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ugly Ending",
+   "artist": "Best Frenz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/2/0/f02f824032d19f2371968766edfc5983.mp3?hdnea=exp=1787253070~acl=/api/1/1/f/0/2/0/f02f824032d19f2371968766edfc5983.mp3*~data=user_id=0,application_id=42~hmac=c58013c374094ec3ca405472ea25ee9a83954af13ccf6572845b27b5e6fc832b",
+   "deezerUrl": "https://www.deezer.com/track/1226785142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfe454c1802576da97cd49937aa1cdb6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Business of Emotion",
+   "artist": "BIG DATA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/0/0/8b04c8a195b1881b073dd0ec426d5527.mp3?hdnea=exp=1787253071~acl=/api/1/1/8/b/0/0/8b04c8a195b1881b073dd0ec426d5527.mp3*~data=user_id=0,application_id=42~hmac=9a8ad1484df4d79619c8e9dc91b9c309bf1bba053ca118e4f4c741408cec5f87",
+   "deezerUrl": "https://www.deezer.com/track/2096150687",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/66f2c076196591bd717aa31ab26eb4fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Puzzle Pieces",
+   "artist": "Saint Motel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/f/0/bcf190af203ff89224935056e0d0a5a0.mp3?hdnea=exp=1787253071~acl=/api/1/1/b/c/f/0/bcf190af203ff89224935056e0d0a5a0.mp3*~data=user_id=0,application_id=42~hmac=3f8472c3ad02a84f63344261fd78c5199e2137633ddfddaf258bc778b975ea6f",
+   "deezerUrl": "https://www.deezer.com/track/77361283",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07cd474dfa77b7d9cef423dcc6f1ae60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Put Me to Work",
+   "artist": "BIG DATA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/d/0/e1da71f8cbf26f9d700ee16a2dc4ddbe.mp3?hdnea=exp=1787253071~acl=/api/1/1/e/1/d/0/e1da71f8cbf26f9d700ee16a2dc4ddbe.mp3*~data=user_id=0,application_id=42~hmac=d833c53d9777418e89ccf11cace36cc35fc285003e2312f2ab68f44e530ea191",
+   "deezerUrl": "https://www.deezer.com/track/1875078177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0b04d4ccf718b841be7ab0680f82e2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Fire",
+   "artist": "Barns Courtney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/9/0/709afacd3a10d0271f72e11b9b7bc85e.mp3?hdnea=exp=1787253071~acl=/api/1/1/7/0/9/0/709afacd3a10d0271f72e11b9b7bc85e.mp3*~data=user_id=0,application_id=42~hmac=adc4d14f7c8eb7c94cf64e67dc540fc011a97ea8e52c6ec1e5acefe4f8546907",
+   "deezerUrl": "https://www.deezer.com/track/410107962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc5ac4dbf0bab3e00ca150a87bdf4c5d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Glitter & Gold",
+   "artist": "Barns Courtney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/5/0/70537d5b10ab895d1150d555ec2c2430.mp3?hdnea=exp=1787253071~acl=/api/1/1/7/0/5/0/70537d5b10ab895d1150d555ec2c2430.mp3*~data=user_id=0,application_id=42~hmac=5734fc6b3fb7d5834e8a0162ac07177decca8460b13c19f9c65671d276ad074a",
+   "deezerUrl": "https://www.deezer.com/track/410107972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc5ac4dbf0bab3e00ca150a87bdf4c5d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Sweet Talk",
+   "artist": "Saint Motel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/3/0/3a323074d626ed8e90881e0d65325304.mp3?hdnea=exp=1787253071~acl=/api/1/1/3/a/3/0/3a323074d626ed8e90881e0d65325304.mp3*~data=user_id=0,application_id=42~hmac=f447e1d211ffbdf4323243cfa0c40ec30f252b74dc46f47c166bdb02e80bbb3b",
+   "deezerUrl": "https://www.deezer.com/track/134522408",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da317b80da64ceec614e7735ab2f8359/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rochesternyindie",
+   "why": "related"
+  },
+  {
+   "title": "Hope Runs Deep",
+   "artist": "Perspectives NY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/0/0/50006a738f69cd165f943c24e6b7a7d2.mp3?hdnea=exp=1787253072~acl=/api/1/1/5/0/0/0/50006a738f69cd165f943c24e6b7a7d2.mp3*~data=user_id=0,application_id=42~hmac=1641a758dd3443e2c6797b41f9d9e653c8390cbfff69eb6ea7133957162cf87f",
+   "deezerUrl": "https://www.deezer.com/track/1596945722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d36566a44b04237a163ca1f07b0a19bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernnymetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Firebrand",
+   "artist": "Perspectives NY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/5/0/1e51be94b133b6ce21ab639f4fbd9d00.mp3?hdnea=exp=1787253072~acl=/api/1/1/1/e/5/0/1e51be94b133b6ce21ab639f4fbd9d00.mp3*~data=user_id=0,application_id=42~hmac=5682d22fe7492c172f91f67a6b935c09ac7230c3829d723005cc871ca09fc33a",
+   "deezerUrl": "https://www.deezer.com/track/2111276057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74f62ff7f290ffada9ad34727300f81c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernnymetal",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "citySlug": "knoxville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Boys",
+   "artist": "Cereus Bright",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/0/0/ed042e3433a759fd7fcc6eea7f78dd31.mp3?hdnea=exp=1787253212~acl=/api/1/1/e/d/0/0/ed042e3433a759fd7fcc6eea7f78dd31.mp3*~data=user_id=0,application_id=42~hmac=0549732d2c0a19989ee5d6ad624adf98bda421ff79e51316506557eb0102663a",
+   "deezerUrl": "https://www.deezer.com/track/2651585202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6433af47577e21ca4e7dfaf25ed34152/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "American Dream",
+   "artist": "Cereus Bright",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/1/0/371b2e5d6ff7cce4ea1e63516b05edd7.mp3?hdnea=exp=1787253212~acl=/api/1/1/3/7/1/0/371b2e5d6ff7cce4ea1e63516b05edd7.mp3*~data=user_id=0,application_id=42~hmac=515781406b47619ca0d98b434d77da2072792de76fe4172a5f6e919c66bacf24",
+   "deezerUrl": "https://www.deezer.com/track/1705191757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/418c888e1038a101db8d35ec91f6047b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fire and the Flood",
+   "artist": "Vance Joy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/1/0/c81bb3933413758f95aa4008a1e9e0b9.mp3?hdnea=exp=1787253213~acl=/api/1/1/c/8/1/0/c81bb3933413758f95aa4008a1e9e0b9.mp3*~data=user_id=0,application_id=42~hmac=1c808480fb395059d1b466e365e3b74e76a64667684e8a7a8b81b5f97e2f04a2",
+   "deezerUrl": "https://www.deezer.com/track/2946221141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bef4a662736d043867e7f4617c355020/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Tiger Blood",
+   "artist": "Houndmouth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/1/0/0d146aa47ac28a5c5fba488ecf3122b4.mp3?hdnea=exp=1787253213~acl=/api/1/1/0/d/1/0/0d146aa47ac28a5c5fba488ecf3122b4.mp3*~data=user_id=0,application_id=42~hmac=d8137fa32c5c8b4096a0255f849e0034b6b5d1065d24401e6b4983610013cf61",
+   "deezerUrl": "https://www.deezer.com/track/3911007041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d030af52a1cef79cc85b93e78e33d0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Georgia",
+   "artist": "Vance Joy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/b/0/9ab78f3804ca85ba36fc6e7a7f10ffa0.mp3?hdnea=exp=1787253213~acl=/api/1/1/9/a/b/0/9ab78f3804ca85ba36fc6e7a7f10ffa0.mp3*~data=user_id=0,application_id=42~hmac=4161194d8aeac3adf6dfd1c97ce584a60a35eef86b36ab185de372404cc365e1",
+   "deezerUrl": "https://www.deezer.com/track/83841472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3f67e81d134e4036fd2e68a062210c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "We Don't Know",
+   "artist": "The Strumbellas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/6/0/f061c9f00733b9168a87c64e212b7dfd.mp3?hdnea=exp=1787253212~acl=/api/1/1/f/0/6/0/f061c9f00733b9168a87c64e212b7dfd.mp3*~data=user_id=0,application_id=42~hmac=8e49a783ee185a786e43afe4c1b0e5ca6212bccd7132d43fb8fc9f50cefbc90b",
+   "deezerUrl": "https://www.deezer.com/track/3026047461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a31c4bc295cc99b645fac6d528fa9c0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Spirits",
+   "artist": "The Strumbellas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/5/0/f15641a0c0315bad185d12c5041afba2.mp3?hdnea=exp=1787253212~acl=/api/1/1/f/1/5/0/f15641a0c0315bad185d12c5041afba2.mp3*~data=user_id=0,application_id=42~hmac=c85bfe63b7f3e411713b77eb555878c08c9a3908b7e3115037c5d1efb1b0dd6b",
+   "deezerUrl": "https://www.deezer.com/track/3026047441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a31c4bc295cc99b645fac6d528fa9c0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "For No One",
+   "artist": "Houndmouth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/c/0/d6c08633c167b32b259fccb67846b1ee.mp3?hdnea=exp=1787253213~acl=/api/1/1/d/6/c/0/d6c08633c167b32b259fccb67846b1ee.mp3*~data=user_id=0,application_id=42~hmac=ffcdbf71f8cc1172036320e7327e093e05425a3adfc64575859a08c7b9e06729",
+   "deezerUrl": "https://www.deezer.com/track/96260054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39faa92cf7d284e619ed8396dfa49eb3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "knoxvilleindie",
+   "why": "related"
+  }
+ ]
+}

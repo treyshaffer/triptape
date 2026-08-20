@@ -1,0 +1,186 @@
+{
+ "citySlug": "chapelhill",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Quinn Beast",
+   "artist": "Archers Of Loaf",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/f/0/8cf35f536ab73171e39d8a89a0603b22.mp3?hdnea=exp=1787253003~acl=/api/1/1/8/c/f/0/8cf35f536ab73171e39d8a89a0603b22.mp3*~data=user_id=0,application_id=42~hmac=ffc048a9fe63fb1816667af28b26a3eacfe879d30a0d39ca90ab6739a35e3d53",
+   "deezerUrl": "https://www.deezer.com/track/11203683",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a233c87e09d429993d787f8faa41e32c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Raleigh Days",
+   "artist": "Archers Of Loaf",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/3/0/6637b04ce9065da91f14e456ffbaa5c9.mp3?hdnea=exp=1787253003~acl=/api/1/1/6/6/3/0/6637b04ce9065da91f14e456ffbaa5c9.mp3*~data=user_id=0,application_id=42~hmac=b6ffd2c64ccc577cd7e8e28dd4d25b9aed0417218b0fe49728ef6b2d0b15297a",
+   "deezerUrl": "https://www.deezer.com/track/3551148551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fb19407158f8398b0b3084b70b5f120/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Will Work For Food",
+   "artist": "Halo Benders",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/6/0/0c6066d8ce5ad58d870e5265501bf8bc.mp3?hdnea=exp=1787253004~acl=/api/1/1/0/c/6/0/0c6066d8ce5ad58d870e5265501bf8bc.mp3*~data=user_id=0,application_id=42~hmac=69b7a37e9a1c77e74c7b40eea0e3e3309da07981c0a2b55b02ef65a5d93270c3",
+   "deezerUrl": "https://www.deezer.com/track/102620648",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4b2379e1e7848153b396a089f9dc53c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "I Would Hurt a Fly",
+   "artist": "Built To Spill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/8/0/7785f1863837f741664b920e9615bae0.mp3?hdnea=exp=1787253004~acl=/api/1/1/7/7/8/0/7785f1863837f741664b920e9615bae0.mp3*~data=user_id=0,application_id=42~hmac=0b29fd3d38f2b8f4f051777e92c7c7b0cd9ae2ccf07707b1534f345941c9918f",
+   "deezerUrl": "https://www.deezer.com/track/14628574",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34b56748962eecb4da067025cfb2ab36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "Canned Oxygen",
+   "artist": "Halo Benders",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/1/0/f215ac30dec2659e1d7e797241daa0b9.mp3?hdnea=exp=1787253004~acl=/api/1/1/f/2/1/0/f215ac30dec2659e1d7e797241daa0b9.mp3*~data=user_id=0,application_id=42~hmac=816b44721ce1dc64d95c6f92a1962842f42572b30c911da866824376b163c0bc",
+   "deezerUrl": "https://www.deezer.com/track/102620654",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4b2379e1e7848153b396a089f9dc53c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "Chinaberry Tree",
+   "artist": "Vic Chesnutt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/7/0/3174e5806f9edd9d39c5d339a73321ca.mp3?hdnea=exp=1787253004~acl=/api/1/1/3/1/7/0/3174e5806f9edd9d39c5d339a73321ca.mp3*~data=user_id=0,application_id=42~hmac=602c6cc2af4f7a798e5e61752f7caf764ee27cd07cf68743ca8182c8de6de4e3",
+   "deezerUrl": "https://www.deezer.com/track/501212032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/978afdebb89318fa53e9fde1a0428450/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "Chain",
+   "artist": "Vic Chesnutt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/a/0/40a80514659d90c9b6a8f34c762c81cf.mp3?hdnea=exp=1787253004~acl=/api/1/1/4/0/a/0/40a80514659d90c9b6a8f34c762c81cf.mp3*~data=user_id=0,application_id=42~hmac=367b792578e5a8bb7d1686652d623713134e9dcd702a48fc8bd212ce0bfebafa",
+   "deezerUrl": "https://www.deezer.com/track/501212042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/978afdebb89318fa53e9fde1a0428450/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "Made-Up Dreams",
+   "artist": "Built To Spill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/4/0/8547d04810c1b266193de28f142211d1.mp3?hdnea=exp=1787253004~acl=/api/1/1/8/5/4/0/8547d04810c1b266193de28f142211d1.mp3*~data=user_id=0,application_id=42~hmac=9a72508c933d9d05360767af776edcf756cf7dce8392080f5c9124db4b6f82a4",
+   "deezerUrl": "https://www.deezer.com/track/14628576",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34b56748962eecb4da067025cfb2ab36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "related"
+  },
+  {
+   "title": "Meow",
+   "artist": "Ms. Indie Pop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/7/0/64722119f2d93ff5892c277ad7482c4d.mp3?hdnea=exp=1787253004~acl=/api/1/1/6/4/7/0/64722119f2d93ff5892c277ad7482c4d.mp3*~data=user_id=0,application_id=42~hmac=13ad2bf3e4198e9391e40075301b986f8ddea837e9957d2e3a9c4ad60374ad38",
+   "deezerUrl": "https://www.deezer.com/track/3121566711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91df44d6203d419c6ae7dbeaa987c6ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "triangleindie",
+   "why": "search"
+  },
+  {
+   "title": "Shape",
+   "artist": "Watchhouse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/2/0/bf2950bb01d00f7f9f421ae1c487afe5.mp3?hdnea=exp=1787253005~acl=/api/1/1/b/f/2/0/bf2950bb01d00f7f9f421ae1c487afe5.mp3*~data=user_id=0,application_id=42~hmac=babc8ddd3643f91c051448849b1ea4cd60b64daf3dbc319e1f6da2a0b4352bd0",
+   "deezerUrl": "https://www.deezer.com/track/3208815501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b94a4dc7cd4edd0b9ae3bcb31c82dfb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "exemplar"
+  },
+  {
+   "title": "Golden Embers",
+   "artist": "Watchhouse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/d/0/05d5338f67ecc0953d7c9be9b7b5188e.mp3?hdnea=exp=1787253005~acl=/api/1/1/0/5/d/0/05d5338f67ecc0953d7c9be9b7b5188e.mp3*~data=user_id=0,application_id=42~hmac=47fd1a017bc5f9bb0013eed771eeedb21a16f12cde4fe2552ca5c446322dc975",
+   "deezerUrl": "https://www.deezer.com/track/554854652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e179938dd7c601d9b4572d9a362b0fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "exemplar"
+  },
+  {
+   "title": "Live Oak",
+   "artist": "Jason Isbell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/c/0/47c848ed9fa7951587bbb8ce573e6566.mp3?hdnea=exp=1787253005~acl=/api/1/1/4/7/c/0/47c848ed9fa7951587bbb8ce573e6566.mp3*~data=user_id=0,application_id=42~hmac=fd57a3180b92dd019c6eae8e2c6be48a1db64f36d6cbf82533165ab5277628e7",
+   "deezerUrl": "https://www.deezer.com/track/67904158",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8663deb7ad499ddecb56734376748ea3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "related"
+  },
+  {
+   "title": "And It's Still Alright",
+   "artist": "Nathaniel Rateliff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/2/0/8822bfe7063a4b20817d06c4e047a940.mp3?hdnea=exp=1787253005~acl=/api/1/1/8/8/2/0/8822bfe7063a4b20817d06c4e047a940.mp3*~data=user_id=0,application_id=42~hmac=9b680a66776d901195e3564ea3d26bbf31724c406b2dda49ff0d79914dd4b5cf",
+   "deezerUrl": "https://www.deezer.com/track/845448502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2971a73aa53504851b46e6398a012788/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "related"
+  },
+  {
+   "title": "King of Oklahoma",
+   "artist": "Jason Isbell And The 400 Unit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/5/0/595ca4747612cc04ddbb751e2f9a49e5.mp3?hdnea=exp=1787253005~acl=/api/1/1/5/9/5/0/595ca4747612cc04ddbb751e2f9a49e5.mp3*~data=user_id=0,application_id=42~hmac=1bb143c048064e7d8a082c936a79e0fb84886dd6f2b649ea499a4d0dada9d06c",
+   "deezerUrl": "https://www.deezer.com/track/2309589395",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d24ab2974861ef22ee4dbbb3df8b7900/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "related"
+  },
+  {
+   "title": "What A Drag",
+   "artist": "Nathaniel Rateliff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/5/0/105d4be81a0d0e4256bb956b8a9ea9d9.mp3?hdnea=exp=1787253005~acl=/api/1/1/1/0/5/0/105d4be81a0d0e4256bb956b8a9ea9d9.mp3*~data=user_id=0,application_id=42~hmac=7a0980b2c3c4a0b492feb4dc6969efd9a01def4fabffb176f907fbff3ede826a",
+   "deezerUrl": "https://www.deezer.com/track/872361632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2971a73aa53504851b46e6398a012788/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaroots",
+   "why": "related"
+  },
+  {
+   "title": "Mercy Avenue",
+   "artist": "Hiss Golden Messenger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/1/0/de132136cad06d2fb570c6a91f6c7fb7.mp3?hdnea=exp=1787253006~acl=/api/1/1/d/e/1/0/de132136cad06d2fb570c6a91f6c7fb7.mp3*~data=user_id=0,application_id=42~hmac=c75cb65d5dccd1c7e003deaec8c93e2bc241d3a046a23341801c31ba919aa2f3",
+   "deezerUrl": "https://www.deezer.com/track/3721989142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9e3b4022235f209bd205a5fa5bcf9e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Last Orders",
+   "artist": "Hiss Golden Messenger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/7/0/60769bc27898449864b2acfceda835d7.mp3?hdnea=exp=1787253006~acl=/api/1/1/6/0/7/0/60769bc27898449864b2acfceda835d7.mp3*~data=user_id=0,application_id=42~hmac=addc243cde18f68fd796f68b9ebaf737fea077b5e34aa2cddb4b8f3b9bbdbd30",
+   "deezerUrl": "https://www.deezer.com/track/3721989172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9e3b4022235f209bd205a5fa5bcf9e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "See You Around (Toronto)",
+   "artist": "I’m With Her",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/6/0/f66f0e708d379494eddbc7861283f77e.mp3?hdnea=exp=1787253007~acl=/api/1/1/f/6/6/0/f66f0e708d379494eddbc7861283f77e.mp3*~data=user_id=0,application_id=42~hmac=0fad1293ca21c682b134f82c424a2481a4a12b968f18f95074d7c80ea0a665ad",
+   "deezerUrl": "https://www.deezer.com/track/3952508631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3afea8c12cc99fcac52b32cb36e3b89d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaindie",
+   "why": "related"
+  },
+  {
+   "title": "Zoom 97",
+   "artist": "Kurt Vile",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/9/0/469770105a24c1dfc4d243f0083169ca.mp3?hdnea=exp=1787253007~acl=/api/1/1/4/6/9/0/469770105a24c1dfc4d243f0083169ca.mp3*~data=user_id=0,application_id=42~hmac=e9c717b365e1919e6f1cb1c48cbd318750882df95e4f80c1cab40df2ad2042a1",
+   "deezerUrl": "https://www.deezer.com/track/4037383071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c360b2583288446d98f00fe9a5ddbe94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaindie",
+   "why": "related"
+  },
+  {
+   "title": "Pretty Pimpin",
+   "artist": "Kurt Vile",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/3/0/d1323dec3628cc501d3e954014719e2c.mp3?hdnea=exp=1787253007~acl=/api/1/1/d/1/3/0/d1323dec3628cc501d3e954014719e2c.mp3*~data=user_id=0,application_id=42~hmac=a37a89ea8cb59c57b274f555cb40ed01f904c889f7c1976ece159765395a7c84",
+   "deezerUrl": "https://www.deezer.com/track/107741676",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4ed5cede3fcf8e81a0e0201c8103bfc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northcarolinaindie",
+   "why": "related"
+  }
+ ]
+}

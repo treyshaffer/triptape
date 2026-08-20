@@ -1,0 +1,105 @@
+{
+ "citySlug": "florence",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Memoria",
+   "artist": "Diaframma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/f/0/87fb2ca6bf26a06d1eb8a67fcb2b5e50.mp3?hdnea=exp=1787253157~acl=/api/1/1/8/7/f/0/87fb2ca6bf26a06d1eb8a67fcb2b5e50.mp3*~data=user_id=0,application_id=42~hmac=54ede265eb980f865a7f6820ee2fca75b5b03d101f25453e95b2fa033db7163e",
+   "deezerUrl": "https://www.deezer.com/track/13839154",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b1c8d30a48c122cece5a0111e7fe924/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Siberia",
+   "artist": "Diaframma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/5/0/7d552a1fa131862c5fb2d491c420cbb3.mp3?hdnea=exp=1787253157~acl=/api/1/1/7/d/5/0/7d552a1fa131862c5fb2d491c420cbb3.mp3*~data=user_id=0,application_id=42~hmac=eca2725e253b176926d18da23dd679203b50e28619f45457ecc8672977aab02c",
+   "deezerUrl": "https://www.deezer.com/track/13839149",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b1c8d30a48c122cece5a0111e7fe924/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oh! Oh! Oh!",
+   "artist": "Faust'o",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/2/0/322b19c23bc0876c8bbd726601fdfdef.mp3?hdnea=exp=1787253158~acl=/api/1/1/3/2/2/0/322b19c23bc0876c8bbd726601fdfdef.mp3*~data=user_id=0,application_id=42~hmac=3c0041def4914aa1303f2ff0e6caca91df38d077a0e241728b14dad3d1a99093",
+   "deezerUrl": "https://www.deezer.com/track/16665983",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f478d879cdc81caa42b8807f03a40f4c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "related"
+  },
+  {
+   "title": "Tex",
+   "artist": "Litfiba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/1/0/8e12656d1fb780af6c504ea517ad6d5c.mp3?hdnea=exp=1787253158~acl=/api/1/1/8/e/1/0/8e12656d1fb780af6c504ea517ad6d5c.mp3*~data=user_id=0,application_id=42~hmac=7f221129a8593b1b2e7f26780558c62575b37e433dd6be630457a9e4d88ec83f",
+   "deezerUrl": "https://www.deezer.com/track/690646",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36e77652b307c9913caccc1943f2c792/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "related"
+  },
+  {
+   "title": "Lulu' e Marlene",
+   "artist": "Litfiba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/f/0/28f8092e40e2df71f88c72a7a6dc40c2.mp3?hdnea=exp=1787253158~acl=/api/1/1/2/8/f/0/28f8092e40e2df71f88c72a7a6dc40c2.mp3*~data=user_id=0,application_id=42~hmac=cee87736c07e8de217d04f2242cc5a6f8bfc7c5b86416902df7ae639ef5c0225",
+   "deezerUrl": "https://www.deezer.com/track/690597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46fb902284eae8585ab07b4666b7d7c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "related"
+  },
+  {
+   "title": "Addicted To Love",
+   "artist": "Florence + The Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/e/0/d0ea648c6370c3618fd386c97e4f23ae.mp3?hdnea=exp=1787253158~acl=/api/1/1/d/0/e/0/d0ea648c6370c3618fd386c97e4f23ae.mp3*~data=user_id=0,application_id=42~hmac=f2ad8f6c4001a3857735a5c79d8f60d99b31a1a124532fb64c9a61d5238b4667",
+   "deezerUrl": "https://www.deezer.com/track/752699762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/731e73f39c93c25038745a4656ea424f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "search"
+  },
+  {
+   "title": "FIRENZE",
+   "artist": "Libeccio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/0/0/010d091d916c5c93f93d745492a46407.mp3?hdnea=exp=1787253158~acl=/api/1/1/0/1/0/0/010d091d916c5c93f93d745492a46407.mp3*~data=user_id=0,application_id=42~hmac=566dd4aad59e0f2411c7f0c70e736a50f5d7a69d9b2592c76c3ccf954078e0e3",
+   "deezerUrl": "https://www.deezer.com/track/3586733641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba178096fd42c119026a47a9b54f92a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "search"
+  },
+  {
+   "title": "Cornflake Girl (Recorded At RAK Studios, London)",
+   "artist": "Florence + The Machine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/c/0/e1c0632c2402d8f7a1ae0197778b386d.mp3?hdnea=exp=1787253158~acl=/api/1/1/e/1/c/0/e1c0632c2402d8f7a1ae0197778b386d.mp3*~data=user_id=0,application_id=42~hmac=fabf98a361b01eb68d29ad26d767be1dcc39f807ed7180f981825a5a620265f7",
+   "deezerUrl": "https://www.deezer.com/track/1853470327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4a74c2d9cbb00d2e92ab446ccb386ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "search"
+  },
+  {
+   "title": "Just a Lifetime",
+   "artist": "Legendary Pink Dots",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/c/0/83c88c1af699b8f340989bfc92592420.mp3?hdnea=exp=1787253158~acl=/api/1/1/8/3/c/0/83c88c1af699b8f340989bfc92592420.mp3*~data=user_id=0,application_id=42~hmac=21b23ec9e719ec3755dc27195a7dec6153e23c48d29e03741f0d4cc2a8e1694c",
+   "deezerUrl": "https://www.deezer.com/track/64568167",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/525dd61960624505ce2e7f42aa50c8be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "related"
+  },
+  {
+   "title": "The Talent Contest",
+   "artist": "Legendary Pink Dots",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/8/0/e68d287f1698267aa58330e8cecc0ab8.mp3?hdnea=exp=1787253158~acl=/api/1/1/e/6/8/0/e68d287f1698267aa58330e8cecc0ab8.mp3*~data=user_id=0,application_id=42~hmac=2560d4a3d09de493ef2ac0ce1189bc76d996ad4d765da81fc6b97d81a3f5b45c",
+   "deezerUrl": "https://www.deezer.com/track/65362055",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abc6f48363a28918cfe28cccb4bfaec7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "related"
+  },
+  {
+   "title": "La Diferencia",
+   "artist": "Vicente Fernández",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/b/0/34bf68474ae17e81677cf18029073490.mp3?hdnea=exp=1787253158~acl=/api/1/1/3/4/b/0/34bf68474ae17e81677cf18029073490.mp3*~data=user_id=0,application_id=42~hmac=f0829cb9bc70e8eecf9664412c687fd18913083cbf75fd01357e519cef2660b8",
+   "deezerUrl": "https://www.deezer.com/track/6487659",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9195f4bc387fc2f1ab93c72cbaa86f06/250x250-000000-80-0-0.jpg",
+   "genreSlug": "firenzeindie",
+   "why": "search"
+  }
+ ]
+}

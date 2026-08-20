@@ -1,0 +1,15 @@
+{
+ "citySlug": "rebro",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Precious Mind (Quiet Future)",
+   "artist": "Moby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/e/0/28e98ea50c3a722a5ff294635ecd3120.mp3?hdnea=exp=1787253211~acl=/api/1/1/2/8/e/0/28e98ea50c3a722a5ff294635ecd3120.mp3*~data=user_id=0,application_id=42~hmac=0c96e97c2cabb7c5b6d1688b1d75795a1c1fc92e668d30b7cc5ff431328b64d2",
+   "deezerUrl": "https://www.deezer.com/track/3932404891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dffd50c759c3e711a0ccc466d60cdab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orebroindie",
+   "why": "search"
+  }
+ ]
+}

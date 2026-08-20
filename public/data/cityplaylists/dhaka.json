@@ -1,0 +1,123 @@
+{
+ "citySlug": "dhaka",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cotton Eye Joe",
+   "artist": "Power Surge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/f/0/93f70066c633934e6b3918fb2c42ea94.mp3?hdnea=exp=1787253022~acl=/api/1/1/9/3/f/0/93f70066c633934e6b3918fb2c42ea94.mp3*~data=user_id=0,application_id=42~hmac=8d55f9a9738927b2d5910de0184c73ee1bc3b07c278baf219ae57f90dfd5ff6f",
+   "deezerUrl": "https://www.deezer.com/track/2761288211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18a9f6b0ce0601f83464d235db4667c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dancing Queen",
+   "artist": "Power Surge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/f/0/dbf7f3a5f983e9b722c23d4a90f66b0e.mp3?hdnea=exp=1787253022~acl=/api/1/1/d/b/f/0/dbf7f3a5f983e9b722c23d4a90f66b0e.mp3*~data=user_id=0,application_id=42~hmac=1b61c18839afe1df3dadf94da71b66eb1ce0eeb723cfdf2dd2e2c0b99db18430",
+   "deezerUrl": "https://www.deezer.com/track/2814003642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cad65f8398d4c0dd3c823965bdc0ca5d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Murder On The Dancefloor (Slowed)",
+   "artist": "Leontine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/8/0/04826926333079c952fee95a55c7e312.mp3?hdnea=exp=1787253022~acl=/api/1/1/0/4/8/0/04826926333079c952fee95a55c7e312.mp3*~data=user_id=0,application_id=42~hmac=5fc78e36a8aea72a6a22e704ada7b6a602c98f7630a456129056173183909811",
+   "deezerUrl": "https://www.deezer.com/track/2691324522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c07a40ccb6e5f760661ceee6cc509674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Bangaranga (Eurovision)",
+   "artist": "Leontine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/d/0/e1d04d70de189f26e09db9b73cc7e145.mp3?hdnea=exp=1787253022~acl=/api/1/1/e/1/d/0/e1d04d70de189f26e09db9b73cc7e145.mp3*~data=user_id=0,application_id=42~hmac=cac09429a9139e90cf72c56f1252262742edba5ef72f0def34a9ca051882c73a",
+   "deezerUrl": "https://www.deezer.com/track/4092090801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ede0702de8531cffd99650a4ea1677d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Rave in the Grave",
+   "artist": "AronChupa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/5/0/f85ddab9def4e311d01e23a4c67dc6f3.mp3?hdnea=exp=1787253023~acl=/api/1/1/f/8/5/0/f85ddab9def4e311d01e23a4c67dc6f3.mp3*~data=user_id=0,application_id=42~hmac=a3057362ced3e49b52cf1ff3f254c5bf822c4b69b9eb36bddf58372a3065fe2b",
+   "deezerUrl": "https://www.deezer.com/track/491382702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/efd17c90c3e5b027292507bed48a1e06/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Play - Di Young Remix",
+   "artist": "K-391",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/2/0/8a2ce895115c8a75ab7f16c97e74ced0.mp3?hdnea=exp=1787253022~acl=/api/1/1/8/a/2/0/8a2ce895115c8a75ab7f16c97e74ced0.mp3*~data=user_id=0,application_id=42~hmac=bb608d2eb23ac186df89d6c28e012dc2f472ec498c7cbcb88acdd4472e8a6acb",
+   "deezerUrl": "https://www.deezer.com/track/779033802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3eb87d22a7e978d8cbec39b70e8ab0e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Little Swing",
+   "artist": "AronChupa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/0/0/8c02f4f910ab12462dd84ff83debc096.mp3?hdnea=exp=1787253023~acl=/api/1/1/8/c/0/0/8c02f4f910ab12462dd84ff83debc096.mp3*~data=user_id=0,application_id=42~hmac=9e3eebf2f5a033ca81689fe3de647248891e3ac3619de2c0b05757f8ade454e6",
+   "deezerUrl": "https://www.deezer.com/track/119874544",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e271260c5dafa24342c2acfbf3e972a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Play It Loud",
+   "artist": "Tungevaag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/a/0/bdae9eaaefb64c91447bb76dfb2d1f67.mp3?hdnea=exp=1787253022~acl=/api/1/1/b/d/a/0/bdae9eaaefb64c91447bb76dfb2d1f67.mp3*~data=user_id=0,application_id=42~hmac=5061abfdbc8248368cbda3a462768eaa287df821e0ebcdfea64d25c8a747dda2",
+   "deezerUrl": "https://www.deezer.com/track/3247412161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97a388a0aeb3acfe102f5da1a1bfc1ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Seven Nation Army",
+   "artist": "Tungevaag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/2/0/1f203073f99c27a026dc8fb5a2010db4.mp3?hdnea=exp=1787253022~acl=/api/1/1/1/f/2/0/1f203073f99c27a026dc8fb5a2010db4.mp3*~data=user_id=0,application_id=42~hmac=bac05d373b0edafc47b96a743f3c806bd2e0cf50807b010539829366317af8ed",
+   "deezerUrl": "https://www.deezer.com/track/2876386142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/589b15cd62ddee3f239b3c16b2a9468c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southasianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Kemon Laage Rock Vibe'ta",
+   "artist": "i.iz.Dunzo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4a0062acf456d3b7407ef09aeac7afd.mp3?hdnea=exp=1787253024~acl=/api/1/1/d/4/a/0/d4a0062acf456d3b7407ef09aeac7afd.mp3*~data=user_id=0,application_id=42~hmac=5b05de452713aec02af82c6ddd81881003b2143c687afbac96f7d7c2165282cc",
+   "deezerUrl": "https://www.deezer.com/track/3053885531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d4af98b841db90d323390cc875d57b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bangladeshirock",
+   "why": "search"
+  },
+  {
+   "title": "Rock N Rollin Bangladeshi (feat. Manu Garcia Sanchez & Omi Islam)",
+   "artist": "Zulfe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/4/0/1f42d15fe723eb14ea1f137c4d8c381d.mp3?hdnea=exp=1787253024~acl=/api/1/1/1/f/4/0/1f42d15fe723eb14ea1f137c4d8c381d.mp3*~data=user_id=0,application_id=42~hmac=5ec2409273799e9f6f4b94e6a61fcb993efb8af09927bfefe7252516dba93899",
+   "deezerUrl": "https://www.deezer.com/track/1607253552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28fd7aaeda0ab35293b3ee54dcacc072/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bangladeshirock",
+   "why": "search"
+  },
+  {
+   "title": "Bangladesh",
+   "artist": "Ian McConnell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/e/0/65e748897557b4d0b193674d5ca9b650.mp3?hdnea=exp=1787252884~acl=/api/1/1/6/5/e/0/65e748897557b4d0b193674d5ca9b650.mp3*~data=user_id=0,application_id=42~hmac=656ea4c961026231f0d31ed42a3f428037b23c4fb1713c8315951aeec3e40895",
+   "deezerUrl": "https://www.deezer.com/track/4044612951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8888eccf76792d19722444b0d90c9587/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbanglapop",
+   "why": "search"
+  },
+  {
+   "title": "Mechanic (Poodee Edit)",
+   "artist": "Ian McConnell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/0/0/6c07bc5f942c7d43e0218a8a4832c497.mp3?hdnea=exp=1787252884~acl=/api/1/1/6/c/0/0/6c07bc5f942c7d43e0218a8a4832c497.mp3*~data=user_id=0,application_id=42~hmac=ece0bcc2d4b3f9557c50f425004b8bc8361b9dc49be60d00e654aa34c4db66f1",
+   "deezerUrl": "https://www.deezer.com/track/4168789932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8cde928800b10ffda48501dfdb97b777/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbanglapop",
+   "why": "search"
+  }
+ ]
+}

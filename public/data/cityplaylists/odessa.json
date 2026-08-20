@@ -1,0 +1,69 @@
+{
+ "citySlug": "odessa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Noches de Angustia",
+   "artist": "Los Palmeros de San Carlos Chih.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/6/0/7d65ddfb1bdfb15148ba539517ffdfdd.mp3?hdnea=exp=1787253235~acl=/api/1/1/7/d/6/0/7d65ddfb1bdfb15148ba539517ffdfdd.mp3*~data=user_id=0,application_id=42~hmac=589b606535b618e587f66541b6d67ce80ef384dd0c4b80546b8ce543e6420473",
+   "deezerUrl": "https://www.deezer.com/track/12585251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b1a43414d0a3e613eef35c7e998d128/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Corazon Sincero",
+   "artist": "Los Palmeros de San Carlos Chih.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/3/0/ab34f0ed634235bc4c8c09a118d0514e.mp3?hdnea=exp=1787253235~acl=/api/1/1/a/b/3/0/ab34f0ed634235bc4c8c09a118d0514e.mp3*~data=user_id=0,application_id=42~hmac=b0c5b98c86bb6ffa03619bde74773a675d5e4beb7a3c3983444142e4196f96d7",
+   "deezerUrl": "https://www.deezer.com/track/12585249",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b1a43414d0a3e613eef35c7e998d128/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Deep Like Mariana (feat. Dondrell209 & RedRum)",
+   "artist": "Norte Lado Radio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/2/0/5924c72c689fbfad6fbd3e921ca7911f.mp3?hdnea=exp=1787253236~acl=/api/1/1/5/9/2/0/5924c72c689fbfad6fbd3e921ca7911f.mp3*~data=user_id=0,application_id=42~hmac=20e4c3884ac37b23bb58bea5db50947a3101b96805c45acbfe98454ed06d8c0a",
+   "deezerUrl": "https://www.deezer.com/track/3659210302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c285c429120d1e1f7d03326e46c513b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "search"
+  },
+  {
+   "title": "Rolling In The Deep",
+   "artist": "Tamarindo Norteño",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/6/0/ef6913ac972bd9205d2074b37a3ee8fd.mp3?hdnea=exp=1787253236~acl=/api/1/1/e/f/6/0/ef6913ac972bd9205d2074b37a3ee8fd.mp3*~data=user_id=0,application_id=42~hmac=25f828fb2206cf4919b770ab68a624ab7b2b8b355b9a3bcd5d617e703c16033b",
+   "deezerUrl": "https://www.deezer.com/track/82757226",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb7cb0e0b50ea851b905d5481c375013/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "search"
+  },
+  {
+   "title": "Decepcion",
+   "artist": "Adolfo Urias y su Lobo Norteño",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/b/0/89b657a691a50bb080997ce9984da2a3.mp3?hdnea=exp=1787253236~acl=/api/1/1/8/9/b/0/89b657a691a50bb080997ce9984da2a3.mp3*~data=user_id=0,application_id=42~hmac=98c43f1a0baba3dad8b94c4f6855bc414b6341e276b0bb213acfb8425c5b80ee",
+   "deezerUrl": "https://www.deezer.com/track/1207161552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7734d1551bd7859aba3d95907788677a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "search"
+  },
+  {
+   "title": "Norteño Extranjero",
+   "artist": "BygKyd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/1/0/1b166bf43f92b2d2fed00c1c5463645d.mp3?hdnea=exp=1787253236~acl=/api/1/1/1/b/1/0/1b166bf43f92b2d2fed00c1c5463645d.mp3*~data=user_id=0,application_id=42~hmac=986addc441a217c08e2db6473caa46578c4939249ab86d1b837fe7a60582ba02",
+   "deezerUrl": "https://www.deezer.com/track/3528145791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd44178f98d8fef4e0fa052541257f77/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "search"
+  },
+  {
+   "title": "Deep In The Heart Of Texas",
+   "artist": "La Energia Nortena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/1/0/8515c5b055195a883350240af022061c.mp3?hdnea=exp=1787253236~acl=/api/1/1/8/5/1/0/8515c5b055195a883350240af022061c.mp3*~data=user_id=0,application_id=42~hmac=e463082eac1fe51abf8676c5e14a0322021bf81b7eca644f26d3349c40adea2d",
+   "deezerUrl": "https://www.deezer.com/track/1480297352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8531ab6609e5dcf3ec70ccfb69469b0a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "deepnorteno",
+   "why": "search"
+  }
+ ]
+}

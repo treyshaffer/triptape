@@ -1,0 +1,141 @@
+{
+ "citySlug": "winnipeg",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Out of My Head (Live)",
+   "artist": "Begonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/4/0/d745ccd91874d162999b00d1d55a8aa5.mp3?hdnea=exp=1787253061~acl=/api/1/1/d/7/4/0/d745ccd91874d162999b00d1d55a8aa5.mp3*~data=user_id=0,application_id=42~hmac=e839d420bab7342b3f3ce5e3a59dfc7c320b333314d6cbe513f7bdc5c2e1c27f",
+   "deezerUrl": "https://www.deezer.com/track/3348552371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d29c743976a53e9998b77c28fad27f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Juniper (Radio Edit)",
+   "artist": "Begonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/0/0/e6088e224f84b8dc24742915ee74fd52.mp3?hdnea=exp=1787253061~acl=/api/1/1/e/6/0/0/e6088e224f84b8dc24742915ee74fd52.mp3*~data=user_id=0,application_id=42~hmac=813a722ee94b0bf788894aa3319873178183e06a04c8c077cf6b0d172678fe51",
+   "deezerUrl": "https://www.deezer.com/track/356085751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fdafecd61a30a1adf2d7b0bd44a1271/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Could Spend a Lifetime",
+   "artist": "deadmen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/0/0/550497a5f7cdcab2d037c0565ad93e60.mp3?hdnea=exp=1787253061~acl=/api/1/1/5/5/0/0/550497a5f7cdcab2d037c0565ad93e60.mp3*~data=user_id=0,application_id=42~hmac=4bef9f23ee99dd4bc1f7560861e79224ca9e5c8f4226b04e031dd9e371294d57",
+   "deezerUrl": "https://www.deezer.com/track/3348503391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b28bff5b4de12b4a571251eba84f4e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fussin'",
+   "artist": "Royal Canoe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/2/0/cf2601c4ddfbc2cf44629f2956f9ac92.mp3?hdnea=exp=1787253061~acl=/api/1/1/c/f/2/0/cf2601c4ddfbc2cf44629f2956f9ac92.mp3*~data=user_id=0,application_id=42~hmac=1aca2a1d3a59c23bca66d7dc432a907079c05635da9cf2ac5d6c06f1769f7360",
+   "deezerUrl": "https://www.deezer.com/track/3348607561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78a76cf7086c44d3e952b49e33f396c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chamada do Índio",
+   "artist": "Bumba Boi da Maioba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/2/0/642130931b358b0b5e22cc408deb54bf.mp3?hdnea=exp=1787253062~acl=/api/1/1/6/4/2/0/642130931b358b0b5e22cc408deb54bf.mp3*~data=user_id=0,application_id=42~hmac=46044eb6a69d323695355132a28a6d62e45c4b356f0ffb47250ee1bd56c5f732",
+   "deezerUrl": "https://www.deezer.com/track/3385979831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6138bb6c70f32c42613eed4fb9c1c18/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Índia Iracema",
+   "artist": "Osmano & Manito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/6/0/6e68a25a427872a78612b5d1bd56340a.mp3?hdnea=exp=1787253062~acl=/api/1/1/6/e/6/0/6e68a25a427872a78612b5d1bd56340a.mp3*~data=user_id=0,application_id=42~hmac=8b144abd401f83fe19fc012f37a1648160c3592ab9b4d8715e0bca12d9c5f18a",
+   "deezerUrl": "https://www.deezer.com/track/129814758",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a74e63edf175b5fa948c1d0a475509b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Indio Guerreiro Flechador",
+   "artist": "Bumba Boi da Maioba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/3/0/9d3ba9a13547c362cb8d737c9bb9533a.mp3?hdnea=exp=1787253062~acl=/api/1/1/9/d/3/0/9d3ba9a13547c362cb8d737c9bb9533a.mp3*~data=user_id=0,application_id=42~hmac=e2698886c930f226e7c5b0b6ce8f44c97085cf208d69035bc6650ea6264f24ab",
+   "deezerUrl": "https://www.deezer.com/track/2317760215",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/361fff229151b54aa389707c03869d48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Mystic Chant",
+   "artist": "Indian Spirit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/7/0/1e77319cd18d3a851cd9e2f14e3ee3d4.mp3?hdnea=exp=1787253062~acl=/api/1/1/1/e/7/0/1e77319cd18d3a851cd9e2f14e3ee3d4.mp3*~data=user_id=0,application_id=42~hmac=bd57ecc8b90ab3ea9cf58bb600de1038058c43eee7c94a5ab0b5013b4415bb2d",
+   "deezerUrl": "https://www.deezer.com/track/56747561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/257427000b1380c0cd9bf47031f1908f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Spirit of the Ancient",
+   "artist": "Indian Spirit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/9/0/7a9a9fcf27f40d88913ea744de9f3f52.mp3?hdnea=exp=1787253062~acl=/api/1/1/7/a/9/0/7a9a9fcf27f40d88913ea744de9f3f52.mp3*~data=user_id=0,application_id=42~hmac=5f140b72d827a77bed3b1089049745313aebfac889ff88acb5931d4e602715bf",
+   "deezerUrl": "https://www.deezer.com/track/56747521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/257427000b1380c0cd9bf47031f1908f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Le grand Manitou",
+   "artist": "Patapouf",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/c/0/87c604146b5ec7cfeeeff3d97b819882.mp3?hdnea=exp=1787253062~acl=/api/1/1/8/7/c/0/87c604146b5ec7cfeeeff3d97b819882.mp3*~data=user_id=0,application_id=42~hmac=608c163ecf029f7f49a64ade02d79aac93e1dfc62037ceacc9ea1399b61a1958",
+   "deezerUrl": "https://www.deezer.com/track/3102536021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b989cbe60138e8f6704a0193187545e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "manitobaindie",
+   "why": "search"
+  },
+  {
+   "title": "Quiet Drumming",
+   "artist": "James Holden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/2/0/8e27d2e1f804b05dbbaf45d59811c0df.mp3?hdnea=exp=1787253062~acl=/api/1/1/8/e/2/0/8e27d2e1f804b05dbbaf45d59811c0df.mp3*~data=user_id=0,application_id=42~hmac=9309dc281737625abca4f30bb5e0ea82a9ee433e568c393405fd920a2ca83a51",
+   "deezerUrl": "https://www.deezer.com/track/3838727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfa6c8b61772e2783c5810466f2e832f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "winnipeghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Cozy Fireplace To Sleep and Rest with Christmas Fireplace",
+   "artist": "Piano and Ocean Waves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/2/0/452aa9d4c9a01abc31070b7f6e47cb5d.mp3?hdnea=exp=1787253062~acl=/api/1/1/4/5/2/0/452aa9d4c9a01abc31070b7f6e47cb5d.mp3*~data=user_id=0,application_id=42~hmac=5b249851dfc355bf079ff50c56819108d575c99c453c6080a2fc5345dc663101",
+   "deezerUrl": "https://www.deezer.com/track/1057274252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2a3a44ad22c0303a5a16cd7b369698e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "winnipeghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Idiot Clapsolo",
+   "artist": "James Holden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/b/0/6ab3d0134cccd97ba90ba9500a8fc165.mp3?hdnea=exp=1787253062~acl=/api/1/1/6/a/b/0/6ab3d0134cccd97ba90ba9500a8fc165.mp3*~data=user_id=0,application_id=42~hmac=d48c84b3444874a7cd276eda152c073b24ee2dbeb25382a77903589b3254bd43",
+   "deezerUrl": "https://www.deezer.com/track/3838726",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfa6c8b61772e2783c5810466f2e832f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "winnipeghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Birthday (Remix)",
+   "artist": "Evi Edna Ogholi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/2/0/212dfb8f6771db8c2aeab65050bb1358.mp3?hdnea=exp=1787253062~acl=/api/1/1/2/1/2/0/212dfb8f6771db8c2aeab65050bb1358.mp3*~data=user_id=0,application_id=42~hmac=51c3b2d41df1366e0a76d638f5e56feb87a5d9e15970b36ff6df596b0e771645",
+   "deezerUrl": "https://www.deezer.com/track/1076679932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6c49abad8eb5b4388e248e9574b8805/250x250-000000-80-0-0.jpg",
+   "genreSlug": "winnipeghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Winning Everyday",
+   "artist": "Ty Frankel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/3/0/3a32b06d275d6c02950cf34209273760.mp3?hdnea=exp=1787253062~acl=/api/1/1/3/a/3/0/3a32b06d275d6c02950cf34209273760.mp3*~data=user_id=0,application_id=42~hmac=2c36add68b934b5c70ea355bedaf5e520826d56dfe6c5c85893b1c0d4fae9518",
+   "deezerUrl": "https://www.deezer.com/track/847805752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0fe58d4371738dd1bbb19a98da3305a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "winnipeghiphop",
+   "why": "search"
+  }
+ ]
+}

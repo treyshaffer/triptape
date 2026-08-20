@@ -1,0 +1,186 @@
+{
+ "citySlug": "portland",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Show You a Body",
+   "artist": "Haley Heynderickx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/d/0/b7df501a29715465f67d67ca651a2537.mp3?hdnea=exp=1787252503~acl=/api/1/1/b/7/d/0/b7df501a29715465f67d67ca651a2537.mp3*~data=user_id=0,application_id=42~hmac=521ab6cbefab200352c65d2e9c883b08f78259e09a7686c8adcba9fe2cfdf94b",
+   "deezerUrl": "https://www.deezer.com/track/446979742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb0ee9bf6af5e96bdf17758cd06d775b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drinking Song",
+   "artist": "Haley Heynderickx",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/8/0/d188202952ec9efd73940f0af91411d9.mp3?hdnea=exp=1787252503~acl=/api/1/1/d/1/8/0/d188202952ec9efd73940f0af91411d9.mp3*~data=user_id=0,application_id=42~hmac=c0c82e2942607fc0c0917aa0744226cb4fe08f01baec72739bae07dbefb7ec2e",
+   "deezerUrl": "https://www.deezer.com/track/446979772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb0ee9bf6af5e96bdf17758cd06d775b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "43",
+   "artist": "Florist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/0/0/f705ea88827f626ba750c725074d33a3.mp3?hdnea=exp=1787252503~acl=/api/1/1/f/7/0/0/f705ea88827f626ba750c725074d33a3.mp3*~data=user_id=0,application_id=42~hmac=0858c40a1932c2f4ec2ad98aee3a6c18c0f8f1471a5bc62d0e08b2c79ddd7cb6",
+   "deezerUrl": "https://www.deezer.com/track/1685453247",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46b146af693fb1f37324affc6b74aaa2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandindie",
+   "why": "related"
+  },
+  {
+   "title": "Futile Devices",
+   "artist": "Sufjan Stevens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/0/0/420ef7f31865dc0b1ca3d2fe772dbfb2.mp3?hdnea=exp=1787252503~acl=/api/1/1/4/2/0/0/420ef7f31865dc0b1ca3d2fe772dbfb2.mp3*~data=user_id=0,application_id=42~hmac=869eae9ed86bf6b18a8000cd9bb5cc40db479b53d55845eb54c82098043228ec",
+   "deezerUrl": "https://www.deezer.com/track/62719572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9dd4b3ca48decea703f3fb1941339ae4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandindie",
+   "why": "related"
+  },
+  {
+   "title": "Necrometamorphosis",
+   "artist": "Witch Vomit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/1/0/b11f2e69644ccb4d9d5a8be14252ff02.mp3?hdnea=exp=1787252504~acl=/api/1/1/b/1/1/0/b11f2e69644ccb4d9d5a8be14252ff02.mp3*~data=user_id=0,application_id=42~hmac=e46779d0029bc52c04f4e8a02a3cfda13d150a44d8f2679bfc529f02cb45cd85",
+   "deezerUrl": "https://www.deezer.com/track/1399457952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9783e2b2e9c86a9679e36ff8c398205d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Doomed in the Realm of the Dead",
+   "artist": "Witch Vomit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/0/0/8b030d5c5b8046a1141ea9122054171b.mp3?hdnea=exp=1787252504~acl=/api/1/1/8/b/0/0/8b030d5c5b8046a1141ea9122054171b.mp3*~data=user_id=0,application_id=42~hmac=040a76ea5a6820a826e86a9f627b19f2fae5254a8c4c95ef994d533b7b348f4a",
+   "deezerUrl": "https://www.deezer.com/track/369665381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2bf23e11a55326d21595605f5ecdafce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "De Dødes Attest",
+   "artist": "Tulus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/4/0/4a48727a179a537288ea50895b885745.mp3?hdnea=exp=1787252505~acl=/api/1/1/4/a/4/0/4a48727a179a537288ea50895b885745.mp3*~data=user_id=0,application_id=42~hmac=2c8bb2afffde15db664d50d14c13e6abf4b31cf4458ff56001b17a4c1125641c",
+   "deezerUrl": "https://www.deezer.com/track/648003332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffaa37720fccfe0dabe01c7b3b4fd936/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandmetal",
+   "why": "related"
+  },
+  {
+   "title": "Varg",
+   "artist": "Tulus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/9/0/8a93b104fe996ea36c9daa063afc9878.mp3?hdnea=exp=1787252505~acl=/api/1/1/8/a/9/0/8a93b104fe996ea36c9daa063afc9878.mp3*~data=user_id=0,application_id=42~hmac=309e6ed58a848192d9d93f4b41f2ea16e9b8a75c6b359b9da81235c26281d624",
+   "deezerUrl": "https://www.deezer.com/track/648003312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffaa37720fccfe0dabe01c7b3b4fd936/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandmetal",
+   "why": "related"
+  },
+  {
+   "title": "Jansport",
+   "artist": "Mic Capes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/e/0/22e9dcb941097c949b897320959d0cb6.mp3?hdnea=exp=1787252505~acl=/api/1/1/2/2/e/0/22e9dcb941097c949b897320959d0cb6.mp3*~data=user_id=0,application_id=42~hmac=db9c89d879550912d92e1c27a50399e5a62678a56dd29ca163ef42c695cdec7c",
+   "deezerUrl": "https://www.deezer.com/track/83577308",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/995652dd1a804c938a5c5af173b7af55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "TIRED (GRATEFUL)",
+   "artist": "Mic Capes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/e/0/f0e1c30b2e1fcd5ea448c2fcdefc5a9d.mp3?hdnea=exp=1787252505~acl=/api/1/1/f/0/e/0/f0e1c30b2e1fcd5ea448c2fcdefc5a9d.mp3*~data=user_id=0,application_id=42~hmac=d884eb9bdb40eb7511694755850e6db3d6a52549150a5d0872882380b3537009",
+   "deezerUrl": "https://www.deezer.com/track/1430525152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91755dd11997f428850b650b934d7f74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "My Happiness",
+   "artist": "Sanrio Puroland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/9/0/c79bf46767ec60b401fa4a702f332a08.mp3?hdnea=exp=1787252506~acl=/api/1/1/c/7/9/0/c79bf46767ec60b401fa4a702f332a08.mp3*~data=user_id=0,application_id=42~hmac=19578c433c65e04d212b12f933bd53a8122dd96899d6c1b3f130f6996c835c45",
+   "deezerUrl": "https://www.deezer.com/track/4083130891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7dba9a5d631ff319e34f766d1dc6871f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Telepathic Love",
+   "artist": "Wipers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/1/0/6c1cb2085a6492b59640937e0a25dabe.mp3?hdnea=exp=1787252506~acl=/api/1/1/6/c/1/0/6c1cb2085a6492b59640937e0a25dabe.mp3*~data=user_id=0,application_id=42~hmac=9c0182aa3054dc729efdff6c4e7c3e748883bccd10bf0df24d016b59f5f923bb",
+   "deezerUrl": "https://www.deezer.com/track/105958132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c79f1fbd723d612ac7464f6edfa5319e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Up Front",
+   "artist": "Wipers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/e/0/2fe6d95e948e242e12309d574a3e2236.mp3?hdnea=exp=1787252506~acl=/api/1/1/2/f/e/0/2fe6d95e948e242e12309d574a3e2236.mp3*~data=user_id=0,application_id=42~hmac=5ab1db0100ee956115d8d9de9d55fab6cef0af558076b3652e946a18f0b47e57",
+   "deezerUrl": "https://www.deezer.com/track/105958210",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a92e691a8105fbdb72b4b480caf868a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Never Talking to You Again",
+   "artist": "Hüsker Dü",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/3/0/083a87096ad4ed6d7748ad56a4bdaab9.mp3?hdnea=exp=1787252506~acl=/api/1/1/0/8/3/0/083a87096ad4ed6d7748ad56a4bdaab9.mp3*~data=user_id=0,application_id=42~hmac=d90b1cef7cea881065dee07a96931ad1be33a91aafeab186ba0f34596fd60401",
+   "deezerUrl": "https://www.deezer.com/track/4028487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e127737dfd3c0683f2b075528d0b7e92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "portlandpunk",
+   "why": "related"
+  },
+  {
+   "title": "Face in a Night Time Mirror, Pt. 2",
+   "artist": "Wolves In The Throne Room",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/d/0/d9d225292731a4ef6037ccd68d619d42.mp3?hdnea=exp=1787252507~acl=/api/1/1/d/9/d/0/d9d225292731a4ef6037ccd68d619d42.mp3*~data=user_id=0,application_id=42~hmac=098713bfa72b139231340a9dd8cb3c365b6409e09a5d04e7f35c1a9eeacd8994",
+   "deezerUrl": "https://www.deezer.com/track/123940384",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4f7a05d170a980efcaddcabdc7ac7bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cascadianblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vastness And Sorrow",
+   "artist": "Wolves In The Throne Room",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/e/0/d2e30f5c0413c58f944de423d81a5619.mp3?hdnea=exp=1787252507~acl=/api/1/1/d/2/e/0/d2e30f5c0413c58f944de423d81a5619.mp3*~data=user_id=0,application_id=42~hmac=fbe6dd8c1a0cb0b3faf54614a62dc855d83c86bc1a9dcce66b3b0c50dc80d0c8",
+   "deezerUrl": "https://www.deezer.com/track/16367238",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecbb324fd37d8a9268620ba35153df82/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cascadianblackmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Continuo",
+   "artist": "Barry Walker Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/d/0/40d9f05c461f8af384bfb41d27e7734b.mp3?hdnea=exp=1787252508~acl=/api/1/1/4/0/d/0/40d9f05c461f8af384bfb41d27e7734b.mp3*~data=user_id=0,application_id=42~hmac=9d9a0b09b8c4acfb3dd01034d7504686f3d72b00d045f8e7afd825ffdd9ee60b",
+   "deezerUrl": "https://www.deezer.com/track/627098232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/712ab0253793909eb60eca35ce235c9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cascadiapsych",
+   "why": "exemplar"
+  },
+  {
+   "title": "Don't Ask",
+   "artist": "John Craigie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/b/0/e1bfa81bfd0780653d53675c7012229a.mp3?hdnea=exp=1787252510~acl=/api/1/1/e/1/b/0/e1bfa81bfd0780653d53675c7012229a.mp3*~data=user_id=0,application_id=42~hmac=7aeb30a1881d69e5f309d439c2f918bc477b8f4275630316093231542845a03e",
+   "deezerUrl": "https://www.deezer.com/track/2301045295",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f98d76c9ba423cd35e2e509c1dd898e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Judas",
+   "artist": "John Craigie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/5/0/3c5828c1c3fd9d87cf549a87236d4c7a.mp3?hdnea=exp=1787252510~acl=/api/1/1/3/c/5/0/3c5828c1c3fd9d87cf549a87236d4c7a.mp3*~data=user_id=0,application_id=42~hmac=47ddf6f57a9ab482245cf81f4d0328bce8e85bf7d008917865af9a82f214f112",
+   "deezerUrl": "https://www.deezer.com/track/2481007701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4c68f01b685ad680f1454440f9e4d18/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nühevan",
+   "artist": "Trauma Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/6/0/4b64ca8f7e85e66d922ddc18abc0e8d8.mp3?hdnea=exp=1787252511~acl=/api/1/1/4/b/6/0/4b64ca8f7e85e66d922ddc18abc0e8d8.mp3*~data=user_id=0,application_id=42~hmac=1ce9bc4bb08c95b021c6c6dee4c0e795fa5caf2abe9557d8cc08046dac1193fd",
+   "deezerUrl": "https://www.deezer.com/track/1245388972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c71213445e16689c5091811614898c06/250x250-000000-80-0-0.jpg",
+   "genreSlug": "americanshoegaze",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "athens-georgia",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "ONDINE",
+   "artist": "Lisa Portelli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/9/0/419011ea0f98ddf978e783ead98a75e5.mp3?hdnea=exp=1787253008~acl=/api/1/1/4/1/9/0/419011ea0f98ddf978e783ead98a75e5.mp3*~data=user_id=0,application_id=42~hmac=88b4f2b35e1cd84d164d6e7665e133d384f8204e418e097e72043f1bef7f1976",
+   "deezerUrl": "https://www.deezer.com/track/3171917591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2158a605b987602b8217ddf974d2261d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Porgy",
+   "artist": "Ethel Waters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/9/0/cb9371b7fecc2839c2c3d69f98d34237.mp3?hdnea=exp=1787253008~acl=/api/1/1/c/b/9/0/cb9371b7fecc2839c2c3d69f98d34237.mp3*~data=user_id=0,application_id=42~hmac=be2225b2f93a7ce622099ded1e116117c4803c4663eadd367a59361c83354f23",
+   "deezerUrl": "https://www.deezer.com/track/1056879062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/beb6904a4ec9398f59927ba7e28930e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Admita (Ao Vivo)",
+   "artist": "Matheus & Kauan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/a/0/6ca9fe33088e5ee837678cd24fca6a82.mp3?hdnea=exp=1787253008~acl=/api/1/1/6/c/a/0/6ca9fe33088e5ee837678cd24fca6a82.mp3*~data=user_id=0,application_id=42~hmac=ab65b3db472f94b0e43110f75badd0f33ed6b534dae7a07411324517da0bce11",
+   "deezerUrl": "https://www.deezer.com/track/3778460332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9285d91ce3cfcc46b28ec98e1a61fab8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Athens Omonia Square",
+   "artist": "Indie Vibes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/3/0/963bf38f29b558795e4b87499fdbe28d.mp3?hdnea=exp=1787253008~acl=/api/1/1/9/6/3/0/963bf38f29b558795e4b87499fdbe28d.mp3*~data=user_id=0,application_id=42~hmac=6cea3632534f5f2aad46b494d386283ef0b55f7d9b7dad07b360c48bdc1328b2",
+   "deezerUrl": "https://www.deezer.com/track/1817101297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cc8e3b561d0ed2a8a157ab9c8757fd7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Purcell: Timon of Athens, Z. 632: Duet and Chorus. \"Come, Let Us Agree\" (Cupid, Bacchus, Chorus)",
+   "artist": "John Eliot Gardiner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/f/0/f1f271427aedf80fbddc64e75709ea8b.mp3?hdnea=exp=1787253008~acl=/api/1/1/f/1/f/0/f1f271427aedf80fbddc64e75709ea8b.mp3*~data=user_id=0,application_id=42~hmac=0c26de33516e9bf81de670ae70d701ec4aef952ab2198f483d141116f537023e",
+   "deezerUrl": "https://www.deezer.com/track/1688902377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/279943d6089c620ec299125f6558feba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Purcell: Abdelazer, Z. 570: II. Rondeau",
+   "artist": "John Eliot Gardiner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/8/0/718bd195442c2d976b07e2103acff1ff.mp3?hdnea=exp=1787253008~acl=/api/1/1/7/1/8/0/718bd195442c2d976b07e2103acff1ff.mp3*~data=user_id=0,application_id=42~hmac=3c33e95d57cc8736dddcb8d3687c25cb30ba1d7d3897ab6bf6b39fd7e6b79b46",
+   "deezerUrl": "https://www.deezer.com/track/5038714",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f948dee17d02371316839072c3292ce5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "To Athens",
+   "artist": "John Williams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/e/0/80e5f1d82eb2a6f310ccf60c8155e196.mp3?hdnea=exp=1787253008~acl=/api/1/1/8/0/e/0/80e5f1d82eb2a6f310ccf60c8155e196.mp3*~data=user_id=0,application_id=42~hmac=18a0bfae346be3151cbf8d3d3926e33ea984273524fb72de84270ac76870f5ad",
+   "deezerUrl": "https://www.deezer.com/track/2336770785",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0439f6f2b7137b55e0ce5b51156ff95c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "athensindie",
+   "why": "search"
+  },
+  {
+   "title": "Big Elephant Ilaro Pt. 6 (Live)",
+   "artist": "Alh. Wasiu Alabi Pasuma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/6/0/876b77959c50e1ff3763d32e389e9922.mp3?hdnea=exp=1787253008~acl=/api/1/1/8/7/6/0/876b77959c50e1ff3763d32e389e9922.mp3*~data=user_id=0,application_id=42~hmac=a6d2511c04299e98b05a7010744901e60d9164531bba66136ed03f499ffd55f9",
+   "deezerUrl": "https://www.deezer.com/track/4185208672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61bd739eabb2b83f0a5fb07aed075a29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Single Deep Elephant Growl Take 6",
+   "artist": "Hollywood Edge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/a/0/80a2603ff1e3582721886cde882ac5eb.mp3?hdnea=exp=1787253008~acl=/api/1/1/8/0/a/0/80a2603ff1e3582721886cde882ac5eb.mp3*~data=user_id=0,application_id=42~hmac=d2df7a079ba0f372b09481f1e5c1c445882032618cfbef3d6cb3e587947931fa",
+   "deezerUrl": "https://www.deezer.com/track/108009352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e82ae417ace7eeabc0165774981d203f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Peanuts 2 N Elephant",
+   "artist": "Lil Wayne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/9/0/809c97aa2f6cf6b4e58e406ea3d9ee00.mp3?hdnea=exp=1787253008~acl=/api/1/1/8/0/9/0/809c97aa2f6cf6b4e58e406ea3d9ee00.mp3*~data=user_id=0,application_id=42~hmac=006a6bc31e2bed32eaa2f857e688d46415a40fced3fac0317ec57b7eee5aa94c",
+   "deezerUrl": "https://www.deezer.com/track/3401916681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25ce34d96f9f68e0b8a9bdf752913f5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Zepha",
+   "artist": "Elephant Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/5/0/d05b93f3897ba11b6e91c00a74b98748.mp3?hdnea=exp=1787253008~acl=/api/1/1/d/0/5/0/d05b93f3897ba11b6e91c00a74b98748.mp3*~data=user_id=0,application_id=42~hmac=4bfa4db48a9baf024d93a58f1d7f25fb0de7ece394fd18c1103da3d9bdd99c9d",
+   "deezerUrl": "https://www.deezer.com/track/1913589477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28b87b5e7d41c574298112a7ced14626/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "L'éléphant surprenant",
+   "artist": "Comptines TV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/3/0/573e3977c956ad2e60fc961976d7c452.mp3?hdnea=exp=1787253008~acl=/api/1/1/5/7/3/0/573e3977c956ad2e60fc961976d7c452.mp3*~data=user_id=0,application_id=42~hmac=54775db08de525bf0076c54cfb88be7f17231af1d2ed70ed80922942c2d47911",
+   "deezerUrl": "https://www.deezer.com/track/547384742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2df187785fc1c29f442c6613f4d3a225/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "6: The Elephant's Foot",
+   "artist": "King Rest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/7/0/fa7c539ced4df8c2770d8852bdd67352.mp3?hdnea=exp=1787253008~acl=/api/1/1/f/a/7/0/fa7c539ced4df8c2770d8852bdd67352.mp3*~data=user_id=0,application_id=42~hmac=f3f29a683ec9768f757c46224a5d398891e48afbe861d5ed07ecc8caad4cd4a8",
+   "deezerUrl": "https://www.deezer.com/track/2105035597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c31438af505010e936680429f47a9aba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Pink Skies (Live)",
+   "artist": "Wiley from Atlanta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/0/0/3109294650e6676a08d81fffda5c8a27.mp3?hdnea=exp=1787252347~acl=/api/1/1/3/1/0/0/3109294650e6676a08d81fffda5c8a27.mp3*~data=user_id=0,application_id=42~hmac=585f3be2adf9f052ba3b622785d280d2eb5d98599192452d330cfddacf7fdbe3",
+   "deezerUrl": "https://www.deezer.com/track/723069592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0458eeb4b02f1899ee76a6103e8c946/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantapunk",
+   "why": "search"
+  },
+  {
+   "title": "Blurry",
+   "artist": "Stand Atlantic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/3/0/d33a4efe527d9907ae602b081fce6131.mp3?hdnea=exp=1787252347~acl=/api/1/1/d/3/3/0/d33a4efe527d9907ae602b081fce6131.mp3*~data=user_id=0,application_id=42~hmac=b793fc60102a457fbdbf79bd04e9ad90450403387a821e635afddfbc6561316d",
+   "deezerUrl": "https://www.deezer.com/track/1002846642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8920f9a54065ba49f43120a807fa8d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlantapunk",
+   "why": "search"
+  },
+  {
+   "title": "Cowy Has an Elephant",
+   "artist": "Lingokids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/7/0/6f710fd0a3114940603e47d4ed6de04b.mp3?hdnea=exp=1787253008~acl=/api/1/1/6/f/7/0/6f710fd0a3114940603e47d4ed6de04b.mp3*~data=user_id=0,application_id=42~hmac=4dd2e2c717cc61016e574a60735a022b9ab1daed3bdc7cc4b9ffd7b8dbc5f8e1",
+   "deezerUrl": "https://www.deezer.com/track/1689550727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19656a3fa294c4ecd82d8831d916c49c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Chapter 6 - Ella the Elegant Elephant",
+   "artist": "Carmela D'Amico",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/5/0/245caa64e553435fdac40e258459c3bd.mp3?hdnea=exp=1787253008~acl=/api/1/1/2/4/5/0/245caa64e553435fdac40e258459c3bd.mp3*~data=user_id=0,application_id=42~hmac=c1fe1bf79a21330a1e5cac16fd21438298bea98c1cc967946abbf96c2350dd0b",
+   "deezerUrl": "https://www.deezer.com/track/973201962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f9465360ba8757b9d07fe444eee6493/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Fall Of Aegeus",
+   "artist": "Elephant Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/7/0/a9760f3ab3ba01ecfa13fccf4ac5443c.mp3?hdnea=exp=1787253008~acl=/api/1/1/a/9/7/0/a9760f3ab3ba01ecfa13fccf4ac5443c.mp3*~data=user_id=0,application_id=42~hmac=645829e5b1d8c0c049c2187dced9611910f55aa96e8e1ccac6afa1eff7e8719b",
+   "deezerUrl": "https://www.deezer.com/track/1913589437",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/28b87b5e7d41c574298112a7ced14626/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "6 Leaves Elephant",
+   "artist": "Stella Z",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/8/0/4b897a0dfd40aeb0c9b31ceeb0b9e7f6.mp3?hdnea=exp=1787253008~acl=/api/1/1/4/b/8/0/4b897a0dfd40aeb0c9b31ceeb0b9e7f6.mp3*~data=user_id=0,application_id=42~hmac=842ff978777886b250776bb5f14581ee7acd2e3fe26f345203a4dad7b7e7cab9",
+   "deezerUrl": "https://www.deezer.com/track/2113789767",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/490cbfdf213c1158ece9292ea155e75f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  },
+  {
+   "title": "Hello Hamburg",
+   "artist": "Fresh by 6 & Elephant Head",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/c/0/07c1872efa087220d64083d2b59564ca.mp3?hdnea=exp=1787253008~acl=/api/1/1/0/7/c/0/07c1872efa087220d64083d2b59564ca.mp3*~data=user_id=0,application_id=42~hmac=4cfcbd0747635b69d1f01c5143d42c8b23befbb12fbbfaa3ecad795062918f39",
+   "deezerUrl": "https://www.deezer.com/track/633760072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97a7a74a08798ecf37ffca8c9c7b964f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "elephant6",
+   "why": "search"
+  }
+ ]
+}

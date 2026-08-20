@@ -1,0 +1,186 @@
+{
+ "citySlug": "honolulu",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Kid Dynamo",
+   "artist": "The Buggles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/1/0/4e10833f40399e6ef6f640c8f04951d3.mp3?hdnea=exp=1787252940~acl=/api/1/1/4/e/1/0/4e10833f40399e6ef6f640c8f04951d3.mp3*~data=user_id=0,application_id=42~hmac=fb851322c1b241d75d056849d62a38b14e65d5df6d51af40d271b25ae4f79049",
+   "deezerUrl": "https://www.deezer.com/track/2449585",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/439a6dac5585b1d5adfa7af05ae5f205/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Astroboy (And The Proles On Parade)",
+   "artist": "The Buggles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/c/0/46c2241d1a0c35dd6f390832ef12390e.mp3?hdnea=exp=1787252940~acl=/api/1/1/4/6/c/0/46c2241d1a0c35dd6f390832ef12390e.mp3*~data=user_id=0,application_id=42~hmac=8e6e368aaadc9a39f46693a7833fdd031d6bc40c1406663f7b8cc91b6fbee67b",
+   "deezerUrl": "https://www.deezer.com/track/2449589",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/439a6dac5585b1d5adfa7af05ae5f205/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Two Tribes",
+   "artist": "Frankie Goes To Hollywood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/9/0/279caa49b9ff3d4d1d0476d8fa850843.mp3?hdnea=exp=1787252940~acl=/api/1/1/2/7/9/0/279caa49b9ff3d4d1d0476d8fa850843.mp3*~data=user_id=0,application_id=42~hmac=fcfcf278c33c9a0043ac0d10989949fb14e9b53f2ae5c52a1fb3cbb8ac6f2dbd",
+   "deezerUrl": "https://www.deezer.com/track/479843792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd85f3ff2f1424d7f545c98e94c84e96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "related"
+  },
+  {
+   "title": "In The Year 2525",
+   "artist": "Visage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/0/0/2c09a58cfa9353d6272246250063cdf9.mp3?hdnea=exp=1787252940~acl=/api/1/1/2/c/0/0/2c09a58cfa9353d6272246250063cdf9.mp3*~data=user_id=0,application_id=42~hmac=4105d0f47fe127ab5929cc1dbe74df71db07986daee265d80f7c232525a81c0c",
+   "deezerUrl": "https://www.deezer.com/track/2285087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/781c39ede94bbc40ae3b2744b3673ae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "related"
+  },
+  {
+   "title": "Fade To Grey",
+   "artist": "Visage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/0/0/de07b5762bd7cffe1a561404dbd220f1.mp3?hdnea=exp=1787252940~acl=/api/1/1/d/e/0/0/de07b5762bd7cffe1a561404dbd220f1.mp3*~data=user_id=0,application_id=42~hmac=659ba63d8e7ee142de7ef32a66e4f71aba6a3d1dbed838f86510547148c08687",
+   "deezerUrl": "https://www.deezer.com/track/2285082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/781c39ede94bbc40ae3b2744b3673ae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "related"
+  },
+  {
+   "title": "Relax",
+   "artist": "Frankie Goes To Hollywood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/9/0/e299b1c2ff8ee1041be33389a4d6393d.mp3?hdnea=exp=1787252940~acl=/api/1/1/e/2/9/0/e299b1c2ff8ee1041be33389a4d6393d.mp3*~data=user_id=0,application_id=42~hmac=5bb88503c6ded83733eb41e348544c4a1231bee721bc7fc4a10a3ea24f1a00b7",
+   "deezerUrl": "https://www.deezer.com/track/479307582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7db8029ac6dc501d020192940bd06832/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "related"
+  },
+  {
+   "title": "Coffee Shop Indie",
+   "artist": "Hawaiian Road",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/f/0/0efd4036fe2ae2e26dfdd8229e01765f.mp3?hdnea=exp=1787252940~acl=/api/1/1/0/e/f/0/0efd4036fe2ae2e26dfdd8229e01765f.mp3*~data=user_id=0,application_id=42~hmac=4291c0a71735bc45ec4484650184dd5c82a07960a53b95b72de01d96e94f5021",
+   "deezerUrl": "https://www.deezer.com/track/2195298067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac17da91f56954a845f369cd3fd118c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "search"
+  },
+  {
+   "title": "Hawaiian Beat",
+   "artist": "Rockstar DJ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/a/0/33af6574b19d349569a1a260b954c219.mp3?hdnea=exp=1787252940~acl=/api/1/1/3/3/a/0/33af6574b19d349569a1a260b954c219.mp3*~data=user_id=0,application_id=42~hmac=bcf22f3e945cc668762f185b614b0a112a90f2635c4dd06b5e31183754522933",
+   "deezerUrl": "https://www.deezer.com/track/3121727821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9a22fb947587a0214722c0a94c1d900/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiianindie",
+   "why": "search"
+  },
+  {
+   "title": "Tsumeato",
+   "artist": "Hibiku",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/1/0/be11404850fae28c61e98028870835c9.mp3?hdnea=exp=1787252941~acl=/api/1/1/b/e/1/0/be11404850fae28c61e98028870835c9.mp3*~data=user_id=0,application_id=42~hmac=c3419a55cf8cc263a60dfe4991c3de12f0cf5858ca903f23a985c07ddfb52cb9",
+   "deezerUrl": "https://www.deezer.com/track/2116019927",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7220ec4e6c7b327daf76c47be34d930/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "exemplar"
+  },
+  {
+   "title": "Over The Rainbow",
+   "artist": "The Hawaiian Rainbow Singers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/7/0/5a7b5caedbe71fa74919f5148c0410c7.mp3?hdnea=exp=1787252941~acl=/api/1/1/5/a/7/0/5a7b5caedbe71fa74919f5148c0410c7.mp3*~data=user_id=0,application_id=42~hmac=380b0fa46dc5d4af8b829805ea1fffce727356ca4c6d9fd78d6448400c4ee997",
+   "deezerUrl": "https://www.deezer.com/track/1394513",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb2025aed75b03d05a9ff3a29016cf25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "search"
+  },
+  {
+   "title": "Hawaiian Tropic",
+   "artist": "Golden Retriever",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/b/0/1abce83dbe242ffb662b702ec263ae43.mp3?hdnea=exp=1787252941~acl=/api/1/1/1/a/b/0/1abce83dbe242ffb662b702ec263ae43.mp3*~data=user_id=0,application_id=42~hmac=afa9323f2fa0c3a1efe06ccc99328a95e9e8e354f2eef5cd393169252a5526ad",
+   "deezerUrl": "https://www.deezer.com/track/1673703127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/570caa4f9976356abe7657ef9e5f6b6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "search"
+  },
+  {
+   "title": "Hawaiian Like Me",
+   "artist": "Israel Kamakawiwo'ole",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/c/0/61cbf98970b3953d1288e215173c92d7.mp3?hdnea=exp=1787252941~acl=/api/1/1/6/1/c/0/61cbf98970b3953d1288e215173c92d7.mp3*~data=user_id=0,application_id=42~hmac=5126243663c1f25abba020b2af2d93102152a16e1debab55965a99937c0058ef",
+   "deezerUrl": "https://www.deezer.com/track/418130772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82eae07e8eda8a91ff1bcc0919807a71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "search"
+  },
+  {
+   "title": "Hawaiian Roller Coaster Ride",
+   "artist": "Iam Tongi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/a/0/4ca15f34a2e328a3e3231be4381ecf60.mp3?hdnea=exp=1787252941~acl=/api/1/1/4/c/a/0/4ca15f34a2e328a3e3231be4381ecf60.mp3*~data=user_id=0,application_id=42~hmac=97748308156243afdf18abf4dba0d1dd58f17341b154d49ea44f0728da197970",
+   "deezerUrl": "https://www.deezer.com/track/3369469621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39a13c3d45ffe0f56f1ee8827aad5b44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "search"
+  },
+  {
+   "title": "Jeté III: Hawaiian Roller Coaster Ride (From “Lilo & Stitch”)",
+   "artist": "Bruno Lawrence Raco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/5/0/4e5b75b6e37834dde11e6b886bb3b8ad.mp3?hdnea=exp=1787252941~acl=/api/1/1/4/e/5/0/4e5b75b6e37834dde11e6b886bb3b8ad.mp3*~data=user_id=0,application_id=42~hmac=6a3879ccdafe784061277982c66487240fd3daf970387fc809f9040ee53cc9ed",
+   "deezerUrl": "https://www.deezer.com/track/3892936801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6becda231160fc40d4920caefb94e4cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hawaiian",
+   "why": "search"
+  },
+  {
+   "title": "Can We Be",
+   "artist": "Kawao",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/c/0/52c835bbe520e17160843cff9daa4dd6.mp3?hdnea=exp=1787252942~acl=/api/1/1/5/2/c/0/52c835bbe520e17160843cff9daa4dd6.mp3*~data=user_id=0,application_id=42~hmac=7d093f996b37f927892cee2fababaf509553a08d25f46b29046624caaf3558be",
+   "deezerUrl": "https://www.deezer.com/track/3587133221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/631cd275a481921d54f43a50ce0b1568/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jawaiian",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sweet Hawaii",
+   "artist": "Kawao",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/b/0/e2b43f7504538157fe1c51b822d58d42.mp3?hdnea=exp=1787252942~acl=/api/1/1/e/2/b/0/e2b43f7504538157fe1c51b822d58d42.mp3*~data=user_id=0,application_id=42~hmac=83688bdc588951512fea66b056e64205ad979d4a3769af188fb1f7e62ef037c6",
+   "deezerUrl": "https://www.deezer.com/track/3587117361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b2aa717fcf6fad514a49524b5eb64257/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jawaiian",
+   "why": "exemplar"
+  },
+  {
+   "title": "Let Me Love You",
+   "artist": "J Boog",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/8/0/2f89106e5190ac7581fbc29bff19f5d8.mp3?hdnea=exp=1787252943~acl=/api/1/1/2/f/8/0/2f89106e5190ac7581fbc29bff19f5d8.mp3*~data=user_id=0,application_id=42~hmac=1f3f467a97b950ed85a2edb1906c23a43e426976d1da1a7f271a7d0491464a2f",
+   "deezerUrl": "https://www.deezer.com/track/134323210",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3ac0c47f6303e79e1d9102556686ae8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jawaiian",
+   "why": "related"
+  },
+  {
+   "title": "Opalite",
+   "artist": "Jake Shimabukuro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/7/0/757cc95305d440c02ecc5f32fcab2c5c.mp3?hdnea=exp=1787252943~acl=/api/1/1/7/5/7/0/757cc95305d440c02ecc5f32fcab2c5c.mp3*~data=user_id=0,application_id=42~hmac=3e00b1fd258f4092b469741ef51629666caeaf51ae0299cbedb0e7246211a47e",
+   "deezerUrl": "https://www.deezer.com/track/4001772051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f55275f2ac7a1a19c18099a75f10c00e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukulele",
+   "why": "exemplar"
+  },
+  {
+   "title": "What Was I Made For?",
+   "artist": "Jake Shimabukuro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/1/0/6b14601b8fe663b839e6d187f2b7a8b3.mp3?hdnea=exp=1787252943~acl=/api/1/1/6/b/1/0/6b14601b8fe663b839e6d187f2b7a8b3.mp3*~data=user_id=0,application_id=42~hmac=f6e86d73b0e874f2caee34aeaf0331820059bda42f3a7731f1546d48090979dd",
+   "deezerUrl": "https://www.deezer.com/track/4001772081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f55275f2ac7a1a19c18099a75f10c00e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukulele",
+   "why": "exemplar"
+  },
+  {
+   "title": "You're Gonna Need a Bigger Ukulele",
+   "artist": "Chris Christodoulou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/8/0/df8d0b27a95a4035dc738cd919e3e84e.mp3?hdnea=exp=1787252944~acl=/api/1/1/d/f/8/0/df8d0b27a95a4035dc738cd919e3e84e.mp3*~data=user_id=0,application_id=42~hmac=bf60b54823e0a051044b4fd9957506343a74ae369eb10379dca6301a9ada9444",
+   "deezerUrl": "https://www.deezer.com/track/1031757872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00d67a80b70777c4e738e4204dd6de47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukulele",
+   "why": "search"
+  }
+ ]
+}

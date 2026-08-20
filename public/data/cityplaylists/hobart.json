@@ -1,0 +1,51 @@
+{
+ "citySlug": "hobart",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sonny",
+   "artist": "Luca Brasi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/b/0/7fb4f5048262ec3438a760d356520ee0.mp3?hdnea=exp=1787253142~acl=/api/1/1/7/f/b/0/7fb4f5048262ec3438a760d356520ee0.mp3*~data=user_id=0,application_id=42~hmac=b3515fb0722f29a2aea9a8f97e1c182cbf2460254c5639c4d942d8f37a39dd6b",
+   "deezerUrl": "https://www.deezer.com/track/2339002085",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a4b8215232d3f54dfb9aa9c426c0d71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tassieindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dying to Feel Alive",
+   "artist": "Luca Brasi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/a/0/81aa7917043553d673a7c9c7d2d903e4.mp3?hdnea=exp=1787253142~acl=/api/1/1/8/1/a/0/81aa7917043553d673a7c9c7d2d903e4.mp3*~data=user_id=0,application_id=42~hmac=c5a30271055aad5d531c9dd5870bfa0ece16a1593c650c5abf5d0c5e24312119",
+   "deezerUrl": "https://www.deezer.com/track/1044898702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42524ad1271b80804abd1bb6d93b6252/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tassieindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Diz Quanto Custa",
+   "artist": "Liniker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/a/0/73ababbd8780aae02f6cd256701b87cf.mp3?hdnea=exp=1787253143~acl=/api/1/1/7/3/a/0/73ababbd8780aae02f6cd256701b87cf.mp3*~data=user_id=0,application_id=42~hmac=0b0eb7c9167f87f577528a7e56df8a3faaf920442ef4f9dd1c31d08aa304d93a",
+   "deezerUrl": "https://www.deezer.com/track/3260893831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c13e45aade5095b8a2cbb1f7dca1014/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tassieindie",
+   "why": "search"
+  },
+  {
+   "title": "Amor de Índio",
+   "artist": "Gabriel Sater",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/d/0/17d9c04247c06d590f0451b925d4a3fd.mp3?hdnea=exp=1787253143~acl=/api/1/1/1/7/d/0/17d9c04247c06d590f0451b925d4a3fd.mp3*~data=user_id=0,application_id=42~hmac=a6ac426914c932887db9dd7e5e9c1e665d6e12179076f3d6cb39d1694f2a5a41",
+   "deezerUrl": "https://www.deezer.com/track/1730978837",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49eb64480933b07b3c1c42ede9923508/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tassieindie",
+   "why": "search"
+  },
+  {
+   "title": "Cachimbo da Paz (feat. Lulu Santos)",
+   "artist": "Gabriel O Pensador",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/d/0/8bde984647749eabcfb0a0cb509066c2.mp3?hdnea=exp=1787253143~acl=/api/1/1/8/b/d/0/8bde984647749eabcfb0a0cb509066c2.mp3*~data=user_id=0,application_id=42~hmac=c939d7d419cb0c08b280ab81f94439c6ed62633ff5af7c9f037a2f59d16817f8",
+   "deezerUrl": "https://www.deezer.com/track/15116695",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ff4efa35375b0cb586a195d8b47cdf5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tassieindie",
+   "why": "search"
+  }
+ ]
+}

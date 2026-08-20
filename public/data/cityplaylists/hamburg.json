@@ -1,0 +1,186 @@
+{
+ "citySlug": "hamburg",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Samy Deluxe, Pt. II",
+   "artist": "Dynamite Deluxe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/8/0/d684a62ab9c164e7ec19c737001a3458.mp3?hdnea=exp=1787252537~acl=/api/1/1/d/6/8/0/d684a62ab9c164e7ec19c737001a3458.mp3*~data=user_id=0,application_id=42~hmac=4a996607af130e2cd5c8ec9393bc1af9f6ed65d2df06af19f8f7b395b3d48b2c",
+   "deezerUrl": "https://www.deezer.com/track/730268362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93dfb258f91ad770dcd29a0d4fd03b94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburghiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Deluxe Soundsystem",
+   "artist": "Dynamite Deluxe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/1/0/fa1e1f2db7e9df36300eeb8f3707d52e.mp3?hdnea=exp=1787252537~acl=/api/1/1/f/a/1/0/fa1e1f2db7e9df36300eeb8f3707d52e.mp3*~data=user_id=0,application_id=42~hmac=07a81010c3dba157fe9806e5d15bf3a12bce7a93f313846bbf7f516bba1a6fac",
+   "deezerUrl": "https://www.deezer.com/track/730268462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93dfb258f91ad770dcd29a0d4fd03b94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburghiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kapitel 1",
+   "artist": "Torch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/1/0/f01be4560aaf66ca22332f980592f390.mp3?hdnea=exp=1787252538~acl=/api/1/1/f/0/1/0/f01be4560aaf66ca22332f980592f390.mp3*~data=user_id=0,application_id=42~hmac=367a83cfc1180e4ca309a4bdfc12e0d442f878123bea0a1838c818505170c998",
+   "deezerUrl": "https://www.deezer.com/track/2423653325",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48f37694c7e3bf186be242c3e06d98bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburghiphop",
+   "why": "related"
+  },
+  {
+   "title": "Kapitel 67 - Die Hamburg Köln Connection",
+   "artist": "Esat Batman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/b/0/deb15bbbf619a012c16e280de30be633.mp3?hdnea=exp=1787252538~acl=/api/1/1/d/e/b/0/deb15bbbf619a012c16e280de30be633.mp3*~data=user_id=0,application_id=42~hmac=bfad681579d112658a2668577d8f4ba02709c1d23e4583ffc45c21419bc916eb",
+   "deezerUrl": "https://www.deezer.com/track/3660548042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5ed7427a6a92a5399bd786a8acc2594/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Keys Don´t Match",
+   "artist": "Stimming",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/8/0/718c4a6c619612decdae0ca5ac5f552f.mp3?hdnea=exp=1787252539~acl=/api/1/1/7/1/8/0/718c4a6c619612decdae0ca5ac5f552f.mp3*~data=user_id=0,application_id=42~hmac=35c5c2dcee21ae13ee3e5321afcdaad04f6ec997da6b1701ea81ec3caed4d177",
+   "deezerUrl": "https://www.deezer.com/track/3208116081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1102698e9422b03ee07cc7a4ce4e399f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Pulsar 144",
+   "artist": "Stimming",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/8/0/ce860ae9becedae3446936e7b452ea32.mp3?hdnea=exp=1787252539~acl=/api/1/1/c/e/8/0/ce860ae9becedae3446936e7b452ea32.mp3*~data=user_id=0,application_id=42~hmac=057c95335dbb6849300c24d9ee6f9eed3f805c852b881249179e764ab61ccfc6",
+   "deezerUrl": "https://www.deezer.com/track/3208116121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1102698e9422b03ee07cc7a4ce4e399f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Improvisation for Soundtable, Double Bass, Electronic Pedals and Loop",
+   "artist": "Andreas Metzler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/f/0/8dfa777b1bd11d2bd8cb5e602a1424d9.mp3?hdnea=exp=1787252539~acl=/api/1/1/8/d/f/0/8dfa777b1bd11d2bd8cb5e602a1424d9.mp3*~data=user_id=0,application_id=42~hmac=f4cf7a4d37ea648c37acc77bad985e649434f222e542f84ec8476162c0dc8139",
+   "deezerUrl": "https://www.deezer.com/track/3174579491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfe05c76ad29e2161348d8eb25a01152/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Wichtig (Extended Version)",
+   "artist": "Die Sterne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/9/0/c69c3e1281ce9c0b76bdf4830b446747.mp3?hdnea=exp=1787252540~acl=/api/1/1/c/6/9/0/c69c3e1281ce9c0b76bdf4830b446747.mp3*~data=user_id=0,application_id=42~hmac=b5d004b957876dbf1281e643d7dab1dbf16c3ebfe0ebd7939d948861250b5810",
+   "deezerUrl": "https://www.deezer.com/track/1754276227",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d445792d18decce7d2272a8a871c066/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgerschule",
+   "why": "exemplar"
+  },
+  {
+   "title": "Was hat dich bloß so ruiniert",
+   "artist": "Die Sterne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/e/0/7ce9595aeffa9b9ac17c58845b30f1bf.mp3?hdnea=exp=1787252540~acl=/api/1/1/7/c/e/0/7ce9595aeffa9b9ac17c58845b30f1bf.mp3*~data=user_id=0,application_id=42~hmac=a961dbf2625080e3176a5ca42a33b915257de02eb6dc139a55f27212a1cd65a0",
+   "deezerUrl": "https://www.deezer.com/track/1758782807",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67215e9072a5f20b463b9adad53532b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgerschule",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mindestens in 1000 Jahren (Radio Edit)",
+   "artist": "Frittenbude",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/d/0/66d0372a241eb46c9fddf3a0ba0bf354.mp3?hdnea=exp=1787252540~acl=/api/1/1/6/6/d/0/66d0372a241eb46c9fddf3a0ba0bf354.mp3*~data=user_id=0,application_id=42~hmac=cfd54b10a0266ed327dc1728e5ed8f129a9aa6cc630b5121dbdf490036ae185b",
+   "deezerUrl": "https://www.deezer.com/track/1703218697",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fd0e37d86f9fe2a9fda9e86b16e661b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgerschule",
+   "why": "related"
+  },
+  {
+   "title": "Phase",
+   "artist": "Olli Schulz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/e/0/fde46aeb2c9a07da83aef167ae4b5cee.mp3?hdnea=exp=1787252541~acl=/api/1/1/f/d/e/0/fde46aeb2c9a07da83aef167ae4b5cee.mp3*~data=user_id=0,application_id=42~hmac=cf6ee669ac929f5c5ad75522d1f3af69f26232d150d0521249b54b379bc99ba2",
+   "deezerUrl": "https://www.deezer.com/track/92681890",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4f6bf7a197c2a80b4d5ff8bbe2dc118/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dann schlägt dein Herz",
+   "artist": "Olli Schulz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/8/0/d9842039cec7e21276beed3fff117fb6.mp3?hdnea=exp=1787252541~acl=/api/1/1/d/9/8/0/d9842039cec7e21276beed3fff117fb6.mp3*~data=user_id=0,application_id=42~hmac=12e069fd7d631120c5f61b58f274b407c04df9225509e24f0ab5c48c3e9727ff",
+   "deezerUrl": "https://www.deezer.com/track/502263422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bcea3a85b3e5123590fdd6cb074079a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wozu, wozu, wozu?",
+   "artist": "Max Prosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/f/0/26f03f04681f1764e0f7a7da02f059b1.mp3?hdnea=exp=1787252541~acl=/api/1/1/2/6/f/0/26f03f04681f1764e0f7a7da02f059b1.mp3*~data=user_id=0,application_id=42~hmac=2d64c83ebacffb44f9a06248a8579d1c9054e16695259e19b86daa7ea703aae1",
+   "deezerUrl": "https://www.deezer.com/track/459422362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80aad21ad8e04ba2736ba6988c2a94e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hamburgindie",
+   "why": "related"
+  },
+  {
+   "title": "Mabalabala",
+   "artist": "Officixl RSA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/4/0/4540b54f95948c1fb2dc253486090e27.mp3?hdnea=exp=1787252542~acl=/api/1/1/4/5/4/0/4540b54f95948c1fb2dc253486090e27.mp3*~data=user_id=0,application_id=42~hmac=3751798cccad586ffc183535c241d30f4a8ce35fdcaa2fe627e1fc6e955bd11f",
+   "deezerUrl": "https://www.deezer.com/track/3841083891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba87d8cb9673243d3da8ed0ce46b564a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fast Fast (feat. Roscosteazy, Optimist Music ZA & JussGigi)",
+   "artist": "031CHOPPA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/1/0/6e1870bff61756a594fc4d9ec5012b3a.mp3?hdnea=exp=1787252542~acl=/api/1/1/6/e/1/0/6e1870bff61756a594fc4d9ec5012b3a.mp3*~data=user_id=0,application_id=42~hmac=c3d669c102a0cca0aec7bf66c3754ac97ed7f3444a4b972abbfa835e549132a5",
+   "deezerUrl": "https://www.deezer.com/track/3918538671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9edf824b744edcd1111bbf9f4ec5ef0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lowkey",
+   "artist": "Linez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/f/0/e2f1c9bc9ab20a33bf936c91673a391b.mp3?hdnea=exp=1787252543~acl=/api/1/1/e/2/f/0/e2f1c9bc9ab20a33bf936c91673a391b.mp3*~data=user_id=0,application_id=42~hmac=2097a9a2d427688b18f48cd59e1d6d934a12682204c799e0380fc862e8738839",
+   "deezerUrl": "https://www.deezer.com/track/705749242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7b9b1cabdf9e4c753d381aa309ad7ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trapped In A Corner (Live in Germany April 13th 1993)",
+   "artist": "Death",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/6/0/b668854e27e3e013cd4c95c106f7dff0.mp3?hdnea=exp=1787252543~acl=/api/1/1/b/6/6/0/b668854e27e3e013cd4c95c106f7dff0.mp3*~data=user_id=0,application_id=42~hmac=ef4eeeffe9d2ed10064206e943bbf01cad16296849f7e97bd4e3ff249b1a33fa",
+   "deezerUrl": "https://www.deezer.com/track/14022314",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9aa47d7d1122efbb7599a34720f4d201/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germantrap",
+   "why": "search"
+  },
+  {
+   "title": "Die Party",
+   "artist": "Dota Kehr",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/d/0/6edc4d91a1267f00601b7236f1e25d1a.mp3?hdnea=exp=1787252541~acl=/api/1/1/6/e/d/0/6edc4d91a1267f00601b7236f1e25d1a.mp3*~data=user_id=0,application_id=42~hmac=4d2dee5d61a8aa7bbafef1ec9a71ab4b42d1d6dfc4e981ed8994f4f6c37cf5f7",
+   "deezerUrl": "https://www.deezer.com/track/3502466041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1720fa7810c97cde4fad57a8c6aa9b92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanindie",
+   "why": "related"
+  },
+  {
+   "title": "Wir rufen Dich, Galaktika",
+   "artist": "Dota Kehr",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/3/0/a239da91658c73cacec2fba68efc3629.mp3?hdnea=exp=1787252541~acl=/api/1/1/a/2/3/0/a239da91658c73cacec2fba68efc3629.mp3*~data=user_id=0,application_id=42~hmac=6cc7b56808982f0b1b27aebaf5b1e815c66497d7140e9a041289027318b3a51f",
+   "deezerUrl": "https://www.deezer.com/track/1217028302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec2827dc564999d30eedac36bd472391/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanindie",
+   "why": "related"
+  },
+  {
+   "title": "Контакты",
+   "artist": "Brainstorm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/b/0/53b941e482445ca363825a252b621cfd.mp3?hdnea=exp=1787252545~acl=/api/1/1/5/3/b/0/53b941e482445ca363825a252b621cfd.mp3*~data=user_id=0,application_id=42~hmac=dd5ebaaf76296cec839de9207abeffa887e48867324950999ef4fed3865b0875",
+   "deezerUrl": "https://www.deezer.com/track/492281812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f346a26311618cecfcb0b9ba45facf1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "germanpowermetal",
+   "why": "exemplar"
+  }
+ ]
+}

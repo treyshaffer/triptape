@@ -1,0 +1,186 @@
+{
+ "citySlug": "oakland",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "All Hats",
+   "artist": "Beeda Weeda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/f/0/a2f15a65ebcc4ed02503b8cabfa5c77b.mp3?hdnea=exp=1787252702~acl=/api/1/1/a/2/f/0/a2f15a65ebcc4ed02503b8cabfa5c77b.mp3*~data=user_id=0,application_id=42~hmac=e03a4f20c0e1ff2c85f5991c6a33180670fe11b133f7cd838ed33a2edb2b4964",
+   "deezerUrl": "https://www.deezer.com/track/3882539541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/853d5694baee40647e5cb9370dba84a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back Against the Wall",
+   "artist": "Beeda Weeda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/f/0/37f3bc6fdac9413d53af02cbceb941ca.mp3?hdnea=exp=1787252702~acl=/api/1/1/3/7/f/0/37f3bc6fdac9413d53af02cbceb941ca.mp3*~data=user_id=0,application_id=42~hmac=b305f62e9fcb958d7bb48edf990f436febbf60ad8d0eac2bdd274fd6934aaaf0",
+   "deezerUrl": "https://www.deezer.com/track/1354794462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57e142d5b4250c36860bba2133c1e438/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "What Happened?",
+   "artist": "Outlander",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/9/0/6498585dbd5f67a253db52eaa9464159.mp3?hdnea=exp=1787252702~acl=/api/1/1/6/4/9/0/6498585dbd5f67a253db52eaa9464159.mp3*~data=user_id=0,application_id=42~hmac=99a65772b96662a0a30768a01e765acb43cffa6c749c9534feb2d266f26946cd",
+   "deezerUrl": "https://www.deezer.com/track/623345882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dca913e2c3332d9ccd73f5dce5980b80/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandhiphop",
+   "why": "search"
+  },
+  {
+   "title": "I Wish Myself To Be Happier",
+   "artist": "Oakman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/a/0/e5a9c0ee7ac0e9b32f857cec275d45b2.mp3?hdnea=exp=1787252702~acl=/api/1/1/e/5/a/0/e5a9c0ee7ac0e9b32f857cec275d45b2.mp3*~data=user_id=0,application_id=42~hmac=d20cfe0f6370152c8ed3ebdb7db66e0d209232df4c90231f90da521108547010",
+   "deezerUrl": "https://www.deezer.com/track/2583844712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/711320fd4b1dfbe991c5840dc8b4fbd8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Momma's Groove (Jimpster's Hip Replacement Mix)",
+   "artist": "Osunlade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/2/0/3829211082621356cf7b76e6fe412b61.mp3?hdnea=exp=1787252702~acl=/api/1/1/3/8/2/0/3829211082621356cf7b76e6fe412b61.mp3*~data=user_id=0,application_id=42~hmac=df4f3bcf8621b8a3151b6f34aa49c3ebc8630e81a557bbd5a9c56ecd7ed0e0f8",
+   "deezerUrl": "https://www.deezer.com/track/3703433732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3114c36940cb3d8f553f3b4852cec55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Tenderness",
+   "artist": "Jay Som",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/e/0/edea7302af40f050dbffea7a0f8805e6.mp3?hdnea=exp=1787252702~acl=/api/1/1/e/d/e/0/edea7302af40f050dbffea7a0f8805e6.mp3*~data=user_id=0,application_id=42~hmac=ced161dd1883aed40c0fc9d430b9f731fd8d5bc2452e97a0cff0847c9bcff06d",
+   "deezerUrl": "https://www.deezer.com/track/1982234517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f87b999fd51ed5c18b4b7c20517e55a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Peace Out",
+   "artist": "Jay Som",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/3/0/6635adfb5d050bc6a3618b1ed093f32b.mp3?hdnea=exp=1787252702~acl=/api/1/1/6/6/3/0/6635adfb5d050bc6a3618b1ed093f32b.mp3*~data=user_id=0,application_id=42~hmac=7530f5c883a94372e4d4097259e29cbd53e9b57e1f7f2f0db0f77ad7a406e528",
+   "deezerUrl": "https://www.deezer.com/track/1982234487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f87b999fd51ed5c18b4b7c20517e55a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Boring Again",
+   "artist": "Luna Li",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/c/0/65cc3b2d0cd54962ec1ae2433c9db8a6.mp3?hdnea=exp=1787252702~acl=/api/1/1/6/5/c/0/65cc3b2d0cd54962ec1ae2433c9db8a6.mp3*~data=user_id=0,application_id=42~hmac=3b148a8158be3ca7014762f104ee5a4c0eae6af3d5581b85eaf4dad343fd93e7",
+   "deezerUrl": "https://www.deezer.com/track/1942371557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/efcddb600b2a9d736a5b6b49dfa15026/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Everybody Wants to Love You",
+   "artist": "Japanese Breakfast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/3/0/36356b28e72012c187650573eaf2179f.mp3?hdnea=exp=1787252703~acl=/api/1/1/3/6/3/0/36356b28e72012c187650573eaf2179f.mp3*~data=user_id=0,application_id=42~hmac=91a35ce341876f20c2e3e3d22018d64cfab00bf4c070ad690dea105b1835b6ed",
+   "deezerUrl": "https://www.deezer.com/track/1514439372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e52fe03f9e7c7d8a55e963252ca623e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandindie",
+   "why": "related"
+  },
+  {
+   "title": "Be Sweet",
+   "artist": "Japanese Breakfast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/7/0/977afa740b5dfe5e00ff8757b128c127.mp3?hdnea=exp=1787252703~acl=/api/1/1/9/7/7/0/977afa740b5dfe5e00ff8757b128c127.mp3*~data=user_id=0,application_id=42~hmac=17d9460a756885161e459334fcd3f70ebe436593a8d3fb88f5330784ac1140ee",
+   "deezerUrl": "https://www.deezer.com/track/1257797152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0d5207d075adb652643a29ae8851e7b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oaklandindie",
+   "why": "related"
+  },
+  {
+   "title": "Super Sic Wit It",
+   "artist": "Mistah F.A.B.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/9/0/249dfce4778647d59d08d3fe60aa278c.mp3?hdnea=exp=1787252631~acl=/api/1/1/2/4/9/0/249dfce4778647d59d08d3fe60aa278c.mp3*~data=user_id=0,application_id=42~hmac=a36424b9be14100c2f4f09fbeccd94779843f80253340b1b4123498eeaa6de54",
+   "deezerUrl": "https://www.deezer.com/track/3311290471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8b01876cca344d6adc6d4391a96bfa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hyphy",
+   "why": "exemplar"
+  },
+  {
+   "title": "Money On Ya' Head",
+   "artist": "Turf Talk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/d/0/9edce2e0059042b0590a2903bf7a9521.mp3?hdnea=exp=1787252631~acl=/api/1/1/9/e/d/0/9edce2e0059042b0590a2903bf7a9521.mp3*~data=user_id=0,application_id=42~hmac=12c6cce89f1738db96185f75f8a1a96e9d2538ac5c1eb41e2b4e55c97cd49abe",
+   "deezerUrl": "https://www.deezer.com/track/3641357352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c471837396998636309d3ae171f8402/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hyphy",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hubba Rock",
+   "artist": "Turf Talk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/a/0/15a689aaeed163a211e2b29bd749c124.mp3?hdnea=exp=1787252631~acl=/api/1/1/1/5/a/0/15a689aaeed163a211e2b29bd749c124.mp3*~data=user_id=0,application_id=42~hmac=0fa39177e5226cee8536e5f26dbee8feafe8801b1a8bbcac79eff399228a99f0",
+   "deezerUrl": "https://www.deezer.com/track/66222355",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9785b482adf54a593d1612ffe1aeed1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hyphy",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fuck Being Broke",
+   "artist": "Lil Yase",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/a/0/dda47f87555874b1ee7ae0e53168d445.mp3?hdnea=exp=1787252704~acl=/api/1/1/d/d/a/0/dda47f87555874b1ee7ae0e53168d445.mp3*~data=user_id=0,application_id=42~hmac=c6057255e3d17a5faad0e561a2c86edcdfb911130e121042e6f9330a4cb1cc05",
+   "deezerUrl": "https://www.deezer.com/track/132605158",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/481914f169f6cd2cc4696900b9f4642d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "calirap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mad",
+   "artist": "Lil Yase",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/9/0/e390cd67f64aa68bb8b88037b5655238.mp3?hdnea=exp=1787252704~acl=/api/1/1/e/3/9/0/e390cd67f64aa68bb8b88037b5655238.mp3*~data=user_id=0,application_id=42~hmac=683c650cba373a0e352adaec7f32cc80e75ba30d7acc0919454268fe1de81822",
+   "deezerUrl": "https://www.deezer.com/track/630650462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0868ec95b789113c5925b9526861e11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "calirap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Every 1's a Winner",
+   "artist": "Ty Segall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/3/0/89308e94cc639c4a4319105ecb8c4e6b.mp3?hdnea=exp=1787252627~acl=/api/1/1/8/9/3/0/89308e94cc639c4a4319105ecb8c4e6b.mp3*~data=user_id=0,application_id=42~hmac=972d3315d35ef5531d7c99e12ea865c3926410732f3803ba2b2aa2ea2436a257",
+   "deezerUrl": "https://www.deezer.com/track/477768762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b169519b60173b8bb82869cb95326e07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Freaks Come Out",
+   "artist": "Dru Down",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/b/0/aaba92ba2f6837005fa121f02b163df8.mp3?hdnea=exp=1787252147~acl=/api/1/1/a/a/b/0/aaba92ba2f6837005fa121f02b163df8.mp3*~data=user_id=0,application_id=42~hmac=8bbd8a5e27892509da4acb5db23368843b07c19764bba719e2ca91d283ac09dd",
+   "deezerUrl": "https://www.deezer.com/track/24796241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/761883a5a8b2b9a3c685ae6ada8e0491/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Weak Moves",
+   "artist": "Dru Down",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/4/0/1f47e83d1a6b72ac270d03436d033751.mp3?hdnea=exp=1787252147~acl=/api/1/1/1/f/4/0/1f47e83d1a6b72ac270d03436d033751.mp3*~data=user_id=0,application_id=42~hmac=e1280e61e29562025304d02c24dd02ffc0ec9fe662bca071f0e407e979546419",
+   "deezerUrl": "https://www.deezer.com/track/6308134",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3da3038074701d57f8a78464cad9d740/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westcoastrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'ma Keep Bangin'",
+   "artist": "Jayo Felony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/f/0/30f884a7869f1ad77bb509a7262306b6.mp3?hdnea=exp=1787252151~acl=/api/1/1/3/0/f/0/30f884a7869f1ad77bb509a7262306b6.mp3*~data=user_id=0,application_id=42~hmac=db1eceedfce0d8db9785eb9fa5b669244ee3eac1cbd07b128b8818142f9f8eaf",
+   "deezerUrl": "https://www.deezer.com/track/2507457",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e6604913e3aeee72c7a5e007e627c1de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "gfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Paging Dr. Moon or Gun",
+   "artist": "Themselves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/d/0/62dcbd96c2a910d3eddcbb998e470fd6.mp3?hdnea=exp=1787252705~acl=/api/1/1/6/2/d/0/62dcbd96c2a910d3eddcbb998e470fd6.mp3*~data=user_id=0,application_id=42~hmac=78c050396d82b86755ece3a8ac07b59b51f79f39af97bedc7b8495a67efd3a10",
+   "deezerUrl": "https://www.deezer.com/track/824500162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b157ab3bb384ad5785140eca2bb68ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "abstracthiphop",
+   "why": "exemplar"
+  }
+ ]
+}

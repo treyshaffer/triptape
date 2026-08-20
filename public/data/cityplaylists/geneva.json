@@ -1,0 +1,87 @@
+{
+ "citySlug": "geneva",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dusty",
+   "artist": "Lilly Palmer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/c/0/bbccc5df8cda14530d1b2f514ce8aa46.mp3?hdnea=exp=1787253234~acl=/api/1/1/b/b/c/0/bbccc5df8cda14530d1b2f514ce8aa46.mp3*~data=user_id=0,application_id=42~hmac=7a1711eb382a15142f7f1d20f4c2d2a06126c3dec8c93bf932af384ff556ede7",
+   "deezerUrl": "https://www.deezer.com/track/558132352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bd815a1c850f21dad7999d5eac71753/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Elle danse sexy (Remix)",
+   "artist": "Logobi GT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/9/0/8591ffb93eecae2e255c7a2395a6d893.mp3?hdnea=exp=1787253234~acl=/api/1/1/8/5/9/0/8591ffb93eecae2e255c7a2395a6d893.mp3*~data=user_id=0,application_id=42~hmac=b33c15c8ce327d0c61c3f29a16c6b53ac92c05da2b7057fd162a382be24212ca",
+   "deezerUrl": "https://www.deezer.com/track/12347256",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ccec1d608ae7898d64a599555f30c2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Weißer Hai",
+   "artist": "Loco Erno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/9/0/b49a80290257e7a61c89a0cd4bf56fa9.mp3?hdnea=exp=1787253234~acl=/api/1/1/b/4/9/0/b49a80290257e7a61c89a0cd4bf56fa9.mp3*~data=user_id=0,application_id=42~hmac=e00dd377a236f1d6f0f2479245203ddf80ea47d235119dfcf096bf547952978e",
+   "deezerUrl": "https://www.deezer.com/track/2174091097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90496e7f8b28405ee75155c00637a371/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Swiss Vibe Melodic Deep Techno Dj Set",
+   "artist": "Queen Belma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/7/0/5f75b4a16916c9dd363ee492342ae1ce.mp3?hdnea=exp=1787253234~acl=/api/1/1/5/f/7/0/5f75b4a16916c9dd363ee492342ae1ce.mp3*~data=user_id=0,application_id=42~hmac=0ff0375a0b7101cb78972c2fb4ee7d3297f8cb949289101e0ce0589804e13b36",
+   "deezerUrl": "https://www.deezer.com/track/3402764011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/512e77c27150af0861cc33b780ba3beb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Techno Titan",
+   "artist": "Mr Dee Swiss House",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/d/0/b6da0b6369ac7a7787938b38a698f37e.mp3?hdnea=exp=1787253234~acl=/api/1/1/b/6/d/0/b6da0b6369ac7a7787938b38a698f37e.mp3*~data=user_id=0,application_id=42~hmac=71237843f9749a01cfbdcbd94ae936fec914bab2f2751faf23102b765cab31be",
+   "deezerUrl": "https://www.deezer.com/track/2927934511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/644ef898026b4f594b6523da4d41a59a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Guilt",
+   "artist": "Boldy James",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/0/0/5a0679f64ea5a094a5dda8c196074de2.mp3?hdnea=exp=1787253234~acl=/api/1/1/5/a/0/0/5a0679f64ea5a094a5dda8c196074de2.mp3*~data=user_id=0,application_id=42~hmac=e22ce55c06b42dae7136121a41ce3a3b3bad5340afee592924f7e1ae9d38e2c3",
+   "deezerUrl": "https://www.deezer.com/track/1589685752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1da3c7961c70d73dee642a19453383e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "No Laughing Matter",
+   "artist": "Boldy James",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/4/0/ad4d0072e3e0493fb9da7b198325ef0c.mp3?hdnea=exp=1787253234~acl=/api/1/1/a/d/4/0/ad4d0072e3e0493fb9da7b198325ef0c.mp3*~data=user_id=0,application_id=42~hmac=4e29c42991cc3645afb71bf248a6618645bdeb6a9f40437744ec2766200aa1ab",
+   "deezerUrl": "https://www.deezer.com/track/1589685692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1da3c7961c70d73dee642a19453383e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Take Me Out",
+   "artist": "Scissor Sisters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/2/0/b92050425b6b5b945a7f03c026f35f38.mp3?hdnea=exp=1787253234~acl=/api/1/1/b/9/2/0/b92050425b6b5b945a7f03c026f35f38.mp3*~data=user_id=0,application_id=42~hmac=3b34d4b0d16dfb55d5e5082ebc525b0c053b024f7353d191ca7b98fd8e25f7b6",
+   "deezerUrl": "https://www.deezer.com/track/3129140421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cafc71283f72cef09ebdf047db36c38a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  },
+  {
+   "title": "Chicken Strips & Ass",
+   "artist": "That Mexican OT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/7/0/0271fa6c97b1f867c06890c5cdf4a905.mp3?hdnea=exp=1787253234~acl=/api/1/1/0/2/7/0/0271fa6c97b1f867c06890c5cdf4a905.mp3*~data=user_id=0,application_id=42~hmac=981af69daafe2fd0cadfee638c87c4447fcded547e1c71558ea2d6a939cd400e",
+   "deezerUrl": "https://www.deezer.com/track/2676479252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d39fc17cf030b6b6076a437fa903a85f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "swisstechno",
+   "why": "search"
+  }
+ ]
+}

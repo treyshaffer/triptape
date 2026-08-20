@@ -1,0 +1,78 @@
+{
+ "citySlug": "nottingham",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Adventures in Success",
+   "artist": "Do Nothing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/5/0/9457ffb383148634643f4e7b433c0d05.mp3?hdnea=exp=1787253196~acl=/api/1/1/9/4/5/0/9457ffb383148634643f4e7b433c0d05.mp3*~data=user_id=0,application_id=42~hmac=166ea14bbf8d09a76d9c6318ff59c13a07180633615e073be206c8723a8805d2",
+   "deezerUrl": "https://www.deezer.com/track/977210022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f53e4c01aa8c481286d7ac89a261ec4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gangs",
+   "artist": "Do Nothing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/9/0/7e9d9b37567990e14be8b7e1e22dc8c5.mp3?hdnea=exp=1787253196~acl=/api/1/1/7/e/9/0/7e9d9b37567990e14be8b7e1e22dc8c5.mp3*~data=user_id=0,application_id=42~hmac=a579347b71c7381f813783a69950acdd57cc3d25732b796b3caf99d9496357c7",
+   "deezerUrl": "https://www.deezer.com/track/1343126122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce40051ece727b56fdfbc56e435b22b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "NYC (disambiguation)",
+   "artist": "BODEGA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/2/0/88267b9c1ce643601a38e21f3b5a582c.mp3?hdnea=exp=1787252459~acl=/api/1/1/8/8/2/0/88267b9c1ce643601a38e21f3b5a582c.mp3*~data=user_id=0,application_id=42~hmac=b8d6e472a80754737f6a9859d3eb6cf049487d6deb7961448006ab3eb7a9cac6",
+   "deezerUrl": "https://www.deezer.com/track/1528981622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c38573789a1a0bda3ea3380a2334f48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  },
+  {
+   "title": "Angie",
+   "artist": "shame",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/5/0/e554645c095df2e7a4377ab556ea624a.mp3?hdnea=exp=1787252331~acl=/api/1/1/e/5/5/0/e554645c095df2e7a4377ab556ea624a.mp3*~data=user_id=0,application_id=42~hmac=47da13d73d460118b711128ebe0b119805b872a55d8818a31fa0ad9995bc46d8",
+   "deezerUrl": "https://www.deezer.com/track/440367742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e10395cb99ef2326f25c6683a68890d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  },
+  {
+   "title": "Weather Me",
+   "artist": "BODEGA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/5/0/245f12bb3ca45b959b0ed86e3b827f67.mp3?hdnea=exp=1787252459~acl=/api/1/1/2/4/5/0/245f12bb3ca45b959b0ed86e3b827f67.mp3*~data=user_id=0,application_id=42~hmac=f182d36af31e995749cd8d2442a3239c3902326c918ad4bfadcc3031d8e69ac3",
+   "deezerUrl": "https://www.deezer.com/track/4052380911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb7188e824163d78666f98456135729e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  },
+  {
+   "title": "Tasteless",
+   "artist": "shame",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4afc6d799d457e1e6fe0c31eaa69b8f.mp3?hdnea=exp=1787252331~acl=/api/1/1/d/4/a/0/d4afc6d799d457e1e6fe0c31eaa69b8f.mp3*~data=user_id=0,application_id=42~hmac=21877b1757a78e90db5ba3b3946c6829dd6f335e3b9031705383f594fea20c32",
+   "deezerUrl": "https://www.deezer.com/track/440367692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e10395cb99ef2326f25c6683a68890d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  },
+  {
+   "title": "New Beginnings",
+   "artist": "Yard Act",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/d/0/29d302bee53e4ee2330fb16019975b54.mp3?hdnea=exp=1787252459~acl=/api/1/1/2/9/d/0/29d302bee53e4ee2330fb16019975b54.mp3*~data=user_id=0,application_id=42~hmac=65000653783b54df6b00a58a0ef5c9386be20e592085c9f4210b91644ff6650f",
+   "deezerUrl": "https://www.deezer.com/track/4144817282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/adfcc254115bee8b434fe2d6714b6b1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  },
+  {
+   "title": "100% Endurance",
+   "artist": "Yard Act",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/e/0/2ee541d657fd11ce7e85c86f797da85e.mp3?hdnea=exp=1787252459~acl=/api/1/1/2/e/e/0/2ee541d657fd11ce7e85c86f797da85e.mp3*~data=user_id=0,application_id=42~hmac=62b26857efb7b816c2fbe5b5012cc1016e6d338a5268a0760f3e53ba10d4e940",
+   "deezerUrl": "https://www.deezer.com/track/1621264652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0dc1694459e8523efdaf81f31616da9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nottinghamindie",
+   "why": "related"
+  }
+ ]
+}

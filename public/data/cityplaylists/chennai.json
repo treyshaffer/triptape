@@ -1,0 +1,186 @@
+{
+ "citySlug": "chennai",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ada Kunguma Poo",
+   "artist": "The M.S. Viswanathan Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/e/0/caec0a65f5e5aa2f0d768585b034b0c0.mp3?hdnea=exp=1787252468~acl=/api/1/1/c/a/e/0/caec0a65f5e5aa2f0d768585b034b0c0.mp3*~data=user_id=0,application_id=42~hmac=e3c9349f1a264c6a9a1098cc68586882f55917b4284bd85ed6b088afa6faf006",
+   "deezerUrl": "https://www.deezer.com/track/1950185277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d754ec2498e558d7a46b35ebf5092b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kollywood",
+   "why": "search"
+  },
+  {
+   "title": "Back of a car",
+   "artist": "A Good Year",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/a/0/a7ad6f32ce8487a1dc25e5ff61fcfb10.mp3?hdnea=exp=1787252468~acl=/api/1/1/a/7/a/0/a7ad6f32ce8487a1dc25e5ff61fcfb10.mp3*~data=user_id=0,application_id=42~hmac=0b26433a985a2768331cd125c3e454f93f6604002cce520056616625d3b89443",
+   "deezerUrl": "https://www.deezer.com/track/3934847381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22f408eba0d063f0a72dd641dcc5e553/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kollywood",
+   "why": "search"
+  },
+  {
+   "title": "Easy",
+   "artist": "Koilwood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/8/0/3086822a4e3eb80ccf68e45dc1c42a70.mp3?hdnea=exp=1787252468~acl=/api/1/1/3/0/8/0/3086822a4e3eb80ccf68e45dc1c42a70.mp3*~data=user_id=0,application_id=42~hmac=24010a8286b2abfa7f741f1a5473dc3af91d8c5710e54e999bfe7228109144ac",
+   "deezerUrl": "https://www.deezer.com/track/3842209661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2339e485d7244035c8395c1ee1540cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kollywood",
+   "why": "search"
+  },
+  {
+   "title": "Moonlit Carnatic Flow (Carnatic Fusion Instrumental)",
+   "artist": "Arryene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/1/0/1a1989fd4970143c26ebd7ef2f8aeeae.mp3?hdnea=exp=1787252469~acl=/api/1/1/1/a/1/0/1a1989fd4970143c26ebd7ef2f8aeeae.mp3*~data=user_id=0,application_id=42~hmac=0ecd8595193bed6c31b6437dc2fe635ee68697cd53ea6ac006872a4a90ff2922",
+   "deezerUrl": "https://www.deezer.com/track/4068453141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f0cc7f9e9af792feac4d798657dcbe4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticinstrumental",
+   "why": "search"
+  },
+  {
+   "title": "Mariveregathi - Nramani",
+   "artist": "Dr. N. Ramani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/7/0/f47d4c69185c58d46881119b6c268a69.mp3?hdnea=exp=1787252469~acl=/api/1/1/f/4/7/0/f47d4c69185c58d46881119b6c268a69.mp3*~data=user_id=0,application_id=42~hmac=032f3b04aff9e2053b3f58a35e574fd860a6e606eb82df413c4022a318f72be7",
+   "deezerUrl": "https://www.deezer.com/track/3347322921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5daf397aa5e0bc66fccecf5fdf864c57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticinstrumental",
+   "why": "search"
+  },
+  {
+   "title": "Anandamruthakarshini -Carnatic Classical Instrumental",
+   "artist": "Peroor Jayaprakash",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/2/0/532021a34d5a311e3971f3cd0fc34d09.mp3?hdnea=exp=1787252469~acl=/api/1/1/5/3/2/0/532021a34d5a311e3971f3cd0fc34d09.mp3*~data=user_id=0,application_id=42~hmac=c6b50b83e426090c00361e1ef7ee569b140a0c9ea72959cf750bea2b7e9003ed",
+   "deezerUrl": "https://www.deezer.com/track/3391516511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ba14a4a9996115ec73f0cdd2a249913/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticinstrumental",
+   "why": "search"
+  },
+  {
+   "title": "Yei Kadavulae",
+   "artist": "Sam C. S.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/d/0/a4db69111db9d4d1a2c0b2783ffc2107.mp3?hdnea=exp=1787252470~acl=/api/1/1/a/4/d/0/a4db69111db9d4d1a2c0b2783ffc2107.mp3*~data=user_id=0,application_id=42~hmac=cd94408009c44cd7f1094238fb789009f18d8ba5c8565b14b9c1830deb2ec505",
+   "deezerUrl": "https://www.deezer.com/track/623994132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/010981cd63e7c6485ec79432e1c33f67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Apdi Pakaadhadi (From \"Jada\")",
+   "artist": "Sam C. S.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/e/0/a5e4e961584e4eb4e39a60b993703fd7.mp3?hdnea=exp=1787252470~acl=/api/1/1/a/5/e/0/a5e4e961584e4eb4e39a60b993703fd7.mp3*~data=user_id=0,application_id=42~hmac=fe4f9dcea3710c8d2d0b416728b7012db2466c1b7eb7d6e464830653bea95105",
+   "deezerUrl": "https://www.deezer.com/track/815014522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69438e79712a2b45108f99479f79f2ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Do The Dance",
+   "artist": "Sid Sriram",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/6/0/966ce29dec4784dddbe7868e30a8e61a.mp3?hdnea=exp=1787252471~acl=/api/1/1/9/6/6/0/966ce29dec4784dddbe7868e30a8e61a.mp3*~data=user_id=0,application_id=42~hmac=cd368056804341734f2bb8b57ef7cd41a7f217fd09c32a007d0f58398935b79c",
+   "deezerUrl": "https://www.deezer.com/track/2206733577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9eaeeae67282194d500924ac262e88e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilpop",
+   "why": "related"
+  },
+  {
+   "title": "Kadhaippoma (From \"Oh My Kadavule\")",
+   "artist": "Leon James",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/8/0/d48d3f18d3eb4342f11710944d7422f4.mp3?hdnea=exp=1787252472~acl=/api/1/1/d/4/8/0/d48d3f18d3eb4342f11710944d7422f4.mp3*~data=user_id=0,application_id=42~hmac=07ccf08a87bea5da676060882147b2942703ca5a2204bebc9a9bdb561ea85e9d",
+   "deezerUrl": "https://www.deezer.com/track/845508392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc61987eb5c3861b86033f579d3a52d0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilindie",
+   "why": "related"
+  },
+  {
+   "title": "Asalayavale (From \"Khalifa\")",
+   "artist": "Jakes Bejoy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/a/0/e1ab9974907f53c6769088d0931a3abc.mp3?hdnea=exp=1787252471~acl=/api/1/1/e/1/a/0/e1ab9974907f53c6769088d0931a3abc.mp3*~data=user_id=0,application_id=42~hmac=78b968db8094370661a96ca51e81c1218991355b5f8e8642bb2e7c466aa19a2e",
+   "deezerUrl": "https://www.deezer.com/track/4165368052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bfb52067bb0db8b3af1a093b1a8081c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilindie",
+   "why": "related"
+  },
+  {
+   "title": "The Hard Way",
+   "artist": "Sid Sriram",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/d/0/20deeb9b1a7b4951d8280744c01893a0.mp3?hdnea=exp=1787252471~acl=/api/1/1/2/0/d/0/20deeb9b1a7b4951d8280744c01893a0.mp3*~data=user_id=0,application_id=42~hmac=920efec5da3085ce5cec459ab5746feb3b6f897cb440fecd347e9bb4785840ea",
+   "deezerUrl": "https://www.deezer.com/track/2416832035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87eb6e81450e20edf383a40179f18127/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tamilindie",
+   "why": "related"
+  },
+  {
+   "title": "Innam En Manam - Charukesi - Adi",
+   "artist": "Lalgudi G. Jayaraman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/d/0/50d0ff91b7bc7b21fb876e58db80565e.mp3?hdnea=exp=1787252473~acl=/api/1/1/5/0/d/0/50d0ff91b7bc7b21fb876e58db80565e.mp3*~data=user_id=0,application_id=42~hmac=662cb757df2ee64b123c679879174ddf095296d4b37d1403c5f4772438c0eb1c",
+   "deezerUrl": "https://www.deezer.com/track/549545672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0c1889a5eebffc085a833dd140f56be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnatic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Carnatic (Tokah Remix)",
+   "artist": "Sonic Massala",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/1/0/cf1ee602cf8edd925b1d69394544022e.mp3?hdnea=exp=1787252473~acl=/api/1/1/c/f/1/0/cf1ee602cf8edd925b1d69394544022e.mp3*~data=user_id=0,application_id=42~hmac=d4e3c090c8ce8c999f33ed599f6a8db4b7f5332e7e376b4976b2024c0eed4082",
+   "deezerUrl": "https://www.deezer.com/track/2554709532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2ca849e6147d210c17a294da9f72742/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnatic",
+   "why": "search"
+  },
+  {
+   "title": "Tic, tic, tac",
+   "artist": "Carrapicho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/3/0/5130ff0a566e467dff8ee013f502aea1.mp3?hdnea=exp=1787252473~acl=/api/1/1/5/1/3/0/5130ff0a566e467dff8ee013f502aea1.mp3*~data=user_id=0,application_id=42~hmac=bdeb47fb95a1d4c2be44a090b5b7c35a071865dcdc3ac995fc78ddaac618ce45",
+   "deezerUrl": "https://www.deezer.com/track/3030263841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f595247b592603b9f466172123dfbc0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnatic",
+   "why": "search"
+  },
+  {
+   "title": "Arutperum Jothi",
+   "artist": "Sanjay Subrahmanyan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/3/0/4d3712324c53a786e7a49a77a3a1f1c1.mp3?hdnea=exp=1787252474~acl=/api/1/1/4/d/3/0/4d3712324c53a786e7a49a77a3a1f1c1.mp3*~data=user_id=0,application_id=42~hmac=23e3563e5e6da3d6c0f07fce27eda3a809c2ff69a2f28a65bc82bdecd6ae092e",
+   "deezerUrl": "https://www.deezer.com/track/2634986192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd943043b2024605f6471ddf42f6fd1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticvocal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Manasula (From \"Viduthalai 2\")",
+   "artist": "Ilaiyaraaja",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/0/0/ad0acb0122d2c1427d6d5de5854d442e.mp3?hdnea=exp=1787252474~acl=/api/1/1/a/d/0/0/ad0acb0122d2c1427d6d5de5854d442e.mp3*~data=user_id=0,application_id=42~hmac=edb19978d6be3864f7a881698cbada2ca7733dca15fb71fe933dcf72872c371f",
+   "deezerUrl": "https://www.deezer.com/track/3129968131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b1b6f5bd1e8023de361e18425cd0c15/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticvocal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kallarkkum",
+   "artist": "Sanjay Subrahmanyan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/d/0/69dd925641d5426fc3b09f9cda31e7e6.mp3?hdnea=exp=1787252474~acl=/api/1/1/6/9/d/0/69dd925641d5426fc3b09f9cda31e7e6.mp3*~data=user_id=0,application_id=42~hmac=71db43641cce53d2b1e275996fe108f6ba9c96c0effc3cf49955710a34aeb919",
+   "deezerUrl": "https://www.deezer.com/track/2634986202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd943043b2024605f6471ddf42f6fd1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "carnaticvocal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Beau Soir",
+   "artist": "Claude Debussy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/3/0/13367459c23f172a1f8da57bc500b8ea.mp3?hdnea=exp=1787252475~acl=/api/1/1/1/3/3/0/13367459c23f172a1f8da57bc500b8ea.mp3*~data=user_id=0,application_id=42~hmac=f63c0941f2a77f936775fe798960e912c415cf8d15fff211abf03eb86f642ae1",
+   "deezerUrl": "https://www.deezer.com/track/63684707",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b18e70eb4aee43ebad6f7c9e1c9d1107/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianviolin",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer",
+   "artist": "Violent Joy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/5/0/27512ba6176525629b08286c34e248ab.mp3?hdnea=exp=1787252475~acl=/api/1/1/2/7/5/0/27512ba6176525629b08286c34e248ab.mp3*~data=user_id=0,application_id=42~hmac=92b22a07aaa2f05edc5e2bf9fbcb68a90c7b59c224a73bdcd39a10f4e660568d",
+   "deezerUrl": "https://www.deezer.com/track/692812782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/021e2353993d3c99cd96ab6c035fbd16/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indianviolin",
+   "why": "search"
+  }
+ ]
+}

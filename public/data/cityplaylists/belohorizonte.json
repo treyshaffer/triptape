@@ -1,0 +1,159 @@
+{
+ "citySlug": "belohorizonte",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Children Sacrifice",
+   "artist": "Chakal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/b/0/05bf6fd564424269b5e4875bde40b90c.mp3?hdnea=exp=1787253226~acl=/api/1/1/0/5/b/0/05bf6fd564424269b5e4875bde40b90c.mp3*~data=user_id=0,application_id=42~hmac=22e753f2edb0bc029fe78b785e5234872fd662d8bc532b5d19555cb9ac8ae70c",
+   "deezerUrl": "https://www.deezer.com/track/97757316",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7ab9592a453e27595c515efa7f8f2c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "exemplar"
+  },
+  {
+   "title": "Demon King",
+   "artist": "Chakal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/b/0/1abfc9c8625224d95d8a5d1770393f45.mp3?hdnea=exp=1787253226~acl=/api/1/1/1/a/b/0/1abfc9c8625224d95d8a5d1770393f45.mp3*~data=user_id=0,application_id=42~hmac=9da9f8d2de1060a23884023bb70debe170163d06b232a7176b93ab98cbbb37be",
+   "deezerUrl": "https://www.deezer.com/track/962578952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73462f8d2ce16b3763be68e88c34107f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "exemplar"
+  },
+  {
+   "title": "Decomposed",
+   "artist": "Headhunter D.C.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/1/0/4d1b1335c22eb1558a79a8c084742e92.mp3?hdnea=exp=1787253227~acl=/api/1/1/4/d/1/0/4d1b1335c22eb1558a79a8c084742e92.mp3*~data=user_id=0,application_id=42~hmac=af71072ed49ae6d2f2bbc0a580cf84fdc89409c976c283d870736037abe70d03",
+   "deezerUrl": "https://www.deezer.com/track/358709391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f603e09fc7baffc140d98e27b7ed45c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "related"
+  },
+  {
+   "title": "One Thousand Apocalypses",
+   "artist": "Headhunter D.C.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/b/0/f8b45a4ce4bff86a3bea57ebd93a6bce.mp3?hdnea=exp=1787253227~acl=/api/1/1/f/8/b/0/f8b45a4ce4bff86a3bea57ebd93a6bce.mp3*~data=user_id=0,application_id=42~hmac=dc8723f29384a0d0b03b96fe295b2d53a60cf0527ab0789b8af5fdbbfa97d142",
+   "deezerUrl": "https://www.deezer.com/track/4014487731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5cb6b7140fbf4c2b4a427cafe11ebb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "related"
+  },
+  {
+   "title": "Marschieren",
+   "artist": "Totenmond",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/4/0/b24aa0b7f4674c470e4a0f62a64a224e.mp3?hdnea=exp=1787253227~acl=/api/1/1/b/2/4/0/b24aa0b7f4674c470e4a0f62a64a224e.mp3*~data=user_id=0,application_id=42~hmac=ce9d216c683eeeb14008daab3771b96d12c7b43a8a686658771363dd32b8b8f4",
+   "deezerUrl": "https://www.deezer.com/track/145562714",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15f93d29dd81aa867d595085d012593e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "related"
+  },
+  {
+   "title": "Perseguir e Exterminar",
+   "artist": "Flageladör",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/8/0/e7875cb86ba984793c7c70e305d9f590.mp3?hdnea=exp=1787253227~acl=/api/1/1/e/7/8/0/e7875cb86ba984793c7c70e305d9f590.mp3*~data=user_id=0,application_id=42~hmac=cf6e3d6dbc601cc7b8ddd76911b039be464c28007bd42083bce75eb2e83ebeb5",
+   "deezerUrl": "https://www.deezer.com/track/478973682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d62642863dc4a845f78d1838ceba8bcc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "related"
+  },
+  {
+   "title": "Polizei SA SS",
+   "artist": "Totenmond",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/7/0/097151646f516efec545d101c65735dd.mp3?hdnea=exp=1787253227~acl=/api/1/1/0/9/7/0/097151646f516efec545d101c65735dd.mp3*~data=user_id=0,application_id=42~hmac=181c8e9edd10451baa3f6327873830ee1b332a05febeb9baca7bae56fb6c0e82",
+   "deezerUrl": "https://www.deezer.com/track/145562712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15f93d29dd81aa867d595085d012593e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "related"
+  },
+  {
+   "title": "Poesia Brega Funk #1",
+   "artist": "Leozinho O General",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/f/0/46f1edc069f1526f67cd944e68c5e5d7.mp3?hdnea=exp=1787253227~acl=/api/1/1/4/6/f/0/46f1edc069f1526f67cd944e68c5e5d7.mp3*~data=user_id=0,application_id=42~hmac=4d12698f3f1018871747d7d59ecdd3454390b830c244918d33f8e552efe9447e",
+   "deezerUrl": "https://www.deezer.com/track/1391290382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6056135862e1590c86d1fe6903459c92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Na Metade da Vida",
+   "artist": "Joao Mineiro E Marciano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/d/0/5bd939536e5ca107826d5f4a85d40a9f.mp3?hdnea=exp=1787253227~acl=/api/1/1/5/b/d/0/5bd939536e5ca107826d5f4a85d40a9f.mp3*~data=user_id=0,application_id=42~hmac=764f86e32ccd5c34271ea51a9633e8f4cccf990143a68f84dbfa64407cbca6c4",
+   "deezerUrl": "https://www.deezer.com/track/1614892072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/501f45ad4e310be2df6f98ebb990ca1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Steve's Lava Chicken (From \"A Minecraft Movie\") (Metal Version)",
+   "artist": "Michael Mac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/0/0/4600317f1f494b7084cd02ce67b2a167.mp3?hdnea=exp=1787253227~acl=/api/1/1/4/6/0/0/4600317f1f494b7084cd02ce67b2a167.mp3*~data=user_id=0,application_id=42~hmac=e0b133c16ae1f49d6f0f7c6e94f81257b2fa61bb689e1378ecd024f468526031",
+   "deezerUrl": "https://www.deezer.com/track/3340005651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/637c46e96c93be7ef3ea087833733f41/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Não Seja Besta",
+   "artist": "Mc Tocha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/6/0/ca6a69e6a2f1712e8f5a171bb17cbf44.mp3?hdnea=exp=1787253227~acl=/api/1/1/c/a/6/0/ca6a69e6a2f1712e8f5a171bb17cbf44.mp3*~data=user_id=0,application_id=42~hmac=fb4961fd963ba2be80428743ad5315b39bc3431e0ca62c3c7e7a50445d08260b",
+   "deezerUrl": "https://www.deezer.com/track/2192661427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49d7f831fe112ac8c3411ecacd37d7c1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Metal Maneiro",
+   "artist": "Detonator",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/7/0/fa7fe588c89492ab2e45acc59399ccbf.mp3?hdnea=exp=1787253227~acl=/api/1/1/f/a/7/0/fa7fe588c89492ab2e45acc59399ccbf.mp3*~data=user_id=0,application_id=42~hmac=fd21a9aba0cbb8c8accd20393f24b46ace80678d5c360b69dc5704b5799a7dab",
+   "deezerUrl": "https://www.deezer.com/track/885901092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d425210e6ac850c3ed8ab632328623ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Piseiro dos Hashiras - Rodeio dos Pilares",
+   "artist": "VitchBeats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/d/0/d6d49b1f206bb81d337743e5c4517c0c.mp3?hdnea=exp=1787253227~acl=/api/1/1/d/6/d/0/d6d49b1f206bb81d337743e5c4517c0c.mp3*~data=user_id=0,application_id=42~hmac=28e2000950a58a92e74c056c50cf1bf30374144406fdf292051b7ea9cb7ef3be",
+   "deezerUrl": "https://www.deezer.com/track/2891021622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dab27d10c23f9c1052e5136af8422df5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Herói Sem Medalha - Moda De Viola",
+   "artist": "Pedro Bento & Zé Da Estrada",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/c/0/b9c01342c4158e1129d6c5c19705c9a7.mp3?hdnea=exp=1787253227~acl=/api/1/1/b/9/c/0/b9c01342c4158e1129d6c5c19705c9a7.mp3*~data=user_id=0,application_id=42~hmac=dee3f5a4a55bf1ed4634b0cc694538e833eb35f22c68ece4a6df3f4343ba4845",
+   "deezerUrl": "https://www.deezer.com/track/1986956",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4660f6af44066fbd6d0ed09ae4c626fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Japan Mental (Bonus Instrumental)",
+   "artist": "Mr. J. Medeiros",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/f/0/73f1033065bbfdafc6f21023ca886e01.mp3?hdnea=exp=1787253227~acl=/api/1/1/7/3/f/0/73f1033065bbfdafc6f21023ca886e01.mp3*~data=user_id=0,application_id=42~hmac=ed5aec88fd3e5a3f08564b91b3f7c00937c7b7a04fccda77b1c375d41bfd93ee",
+   "deezerUrl": "https://www.deezer.com/track/811082702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0a2408e73269918396fb051ddc02016/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "A Vida Vai Trazer",
+   "artist": "Mc Metal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/2/0/7d21d1ba06da71e82a347d2ea5f37574.mp3?hdnea=exp=1787253227~acl=/api/1/1/7/d/2/0/7d21d1ba06da71e82a347d2ea5f37574.mp3*~data=user_id=0,application_id=42~hmac=93ad9d9181a357dc2924b9e078ed77104c20359f46c58dc8356769d393c93daa",
+   "deezerUrl": "https://www.deezer.com/track/1418607822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cc2d327308df654c69055e5af733e37/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  },
+  {
+   "title": "Mineirinha",
+   "artist": "Mc GP",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/c/0/fec8e5d7f84499d264c3908b54ae710e.mp3?hdnea=exp=1787253227~acl=/api/1/1/f/e/c/0/fec8e5d7f84499d264c3908b54ae710e.mp3*~data=user_id=0,application_id=42~hmac=3791df238018b1d74f38aa18f5316384841ff0a4cbc2c7b457231d11491f6323",
+   "deezerUrl": "https://www.deezer.com/track/4036983891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5595f0b7c8683fe7fcf46b124ac0fb93/250x250-000000-80-0-0.jpg",
+   "genreSlug": "metalmineiro",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "citySlug": "duluth",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Can You Run",
+   "artist": "The SteelDrivers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/b/0/3ab36ed84667fa7e0beb42e49b7267fe.mp3?hdnea=exp=1787253131~acl=/api/1/1/3/a/b/0/3ab36ed84667fa7e0beb42e49b7267fe.mp3*~data=user_id=0,application_id=42~hmac=72d30c52d09dcc0de47504416d9a8cf08c53e732d8bd4f15cc3bbdd02c7419af",
+   "deezerUrl": "https://www.deezer.com/track/6994074",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63c01154f3799d012073014b0784abc8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  },
+  {
+   "title": "Blue Side Of The Mountain",
+   "artist": "The SteelDrivers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/1/0/b81244e2aa92de13ce836e3969b04cd9.mp3?hdnea=exp=1787253131~acl=/api/1/1/b/8/1/0/b81244e2aa92de13ce836e3969b04cd9.mp3*~data=user_id=0,application_id=42~hmac=f43e17d52dee79fabd280c3150605acc982627dd5a3511b54cb62bf2129bcc40",
+   "deezerUrl": "https://www.deezer.com/track/727540312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9324bc9ac846157b2e48eecc31eff18f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  },
+  {
+   "title": "Contra - Indications",
+   "artist": "The Durutti Column",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/4/0/434cf6c38c6fda306a9f81001ee02e86.mp3?hdnea=exp=1787253131~acl=/api/1/1/4/3/4/0/434cf6c38c6fda306a9f81001ee02e86.mp3*~data=user_id=0,application_id=42~hmac=0eb412484d4769d03c127f31cc1a0010137163cdcaa7be265e5b716c64908c53",
+   "deezerUrl": "https://www.deezer.com/track/436141932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8bb496588dec0a8bb8d140cc02edaef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "search"
+  },
+  {
+   "title": "Waca Waca Traditional",
+   "artist": "Delithium",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/d/0/0ade1537361113d40a99c19460fd2016.mp3?hdnea=exp=1787253131~acl=/api/1/1/0/a/d/0/0ade1537361113d40a99c19460fd2016.mp3*~data=user_id=0,application_id=42~hmac=f676fb544e31d3e8ec541bc6d9b2073aa663e72c12f64b6682e4f1be7cc1e1b5",
+   "deezerUrl": "https://www.deezer.com/track/1404883762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32e6d4de9547462be9caa0dc674b5bf1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "search"
+  },
+  {
+   "title": "Wildflowers",
+   "artist": "Trampled By Turtles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/3/0/f03cded4b72900a0876160281b9949c6.mp3?hdnea=exp=1787253131~acl=/api/1/1/f/0/3/0/f03cded4b72900a0876160281b9949c6.mp3*~data=user_id=0,application_id=42~hmac=a13e2b944b7b1bcdff337731079fd7baf1f2dcfac1c8b4f382caaad55a271ebd",
+   "deezerUrl": "https://www.deezer.com/track/507378632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/955a8781e31f7c367326d99de883fbd7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ain't No Use in Tryin'",
+   "artist": "Trampled By Turtles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/1/0/d71b8aa3e39bae74bac3274535775d77.mp3?hdnea=exp=1787253131~acl=/api/1/1/d/7/1/0/d71b8aa3e39bae74bac3274535775d77.mp3*~data=user_id=0,application_id=42~hmac=fb1457b4829dd514fc88addf1bfc21f31ea15480f79d83c04111cbe4e7a9358d",
+   "deezerUrl": "https://www.deezer.com/track/74528316",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cfaa2d760e0b4702ec74436d4412f008/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "This Train is Bound for Glory",
+   "artist": "Old Crow Medicine Show",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/b/0/efbfec1f19ac84cd039840359c03f692.mp3?hdnea=exp=1787252435~acl=/api/1/1/e/f/b/0/efbfec1f19ac84cd039840359c03f692.mp3*~data=user_id=0,application_id=42~hmac=7b8cd42dba3cd21191624b3ed9211b3acaba894612a706a8e71f537b3098c0de",
+   "deezerUrl": "https://www.deezer.com/track/67551322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ca83ab86cad2842ca5908734c647973/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  },
+  {
+   "title": "Wagon Wheel",
+   "artist": "Old Crow Medicine Show",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/f/0/37f7b332cdd6fc0eb1a4e4df759b35f2.mp3?hdnea=exp=1787252435~acl=/api/1/1/3/7/f/0/37f7b332cdd6fc0eb1a4e4df759b35f2.mp3*~data=user_id=0,application_id=42~hmac=12a7ca862c32a56620a10c94d90f6b52233bb038703092cad08634ae09c0f3d9",
+   "deezerUrl": "https://www.deezer.com/track/3020136781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92d1414337aabababf400b7d39dd9eed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  },
+  {
+   "title": "La Sangre Llama",
+   "artist": "Los Hermanos Zuleta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/7/0/a67db447ab3fb34601e4087d5d5008da.mp3?hdnea=exp=1787253131~acl=/api/1/1/a/6/7/0/a67db447ab3fb34601e4087d5d5008da.mp3*~data=user_id=0,application_id=42~hmac=b8c7b378548f663e6a6a80331fd65c6f5e850c7bd07c91a67c645a9ce2ad1926",
+   "deezerUrl": "https://www.deezer.com/track/16438833",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1f8c6cfb34c9533c2855edcaace1464/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "search"
+  },
+  {
+   "title": "The Bullet",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/8/0/858132e65ff8d21af7106bf9c0c77fe8.mp3?hdnea=exp=1787252860~acl=/api/1/1/8/5/8/0/858132e65ff8d21af7106bf9c0c77fe8.mp3*~data=user_id=0,application_id=42~hmac=a3b40ade531da615f31a7a24815a16dbfa15428889082b4cb70bb75beac08f23",
+   "deezerUrl": "https://www.deezer.com/track/62435624",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  },
+  {
+   "title": "The Plank",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3?hdnea=exp=1787252860~acl=/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3*~data=user_id=0,application_id=42~hmac=149ba6b48e35e87cd66f5783258c5720ae883da7685ba8e7b8d23038158e62dd",
+   "deezerUrl": "https://www.deezer.com/track/62435616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "duluthindie",
+   "why": "related"
+  }
+ ]
+}

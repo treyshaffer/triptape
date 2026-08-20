@@ -1,0 +1,186 @@
+{
+ "citySlug": "oslo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Jackie Kennedy",
+   "artist": "Ingrid Olava",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/7/0/0073ddd23c90cc991e27b9130cfe7693.mp3?hdnea=exp=1787252250~acl=/api/1/1/0/0/7/0/0073ddd23c90cc991e27b9130cfe7693.mp3*~data=user_id=0,application_id=42~hmac=3786de167c620a8084e147f7d32b884c89b464574111027fa818342fee2b5c0a",
+   "deezerUrl": "https://www.deezer.com/track/1667212572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ccd5c522398d41e02f07dceddbc3ce3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegiansingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "From up Here",
+   "artist": "Ingrid Olava",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/1/0/801704fd7e1b3b82d8211e60141f9d21.mp3?hdnea=exp=1787252250~acl=/api/1/1/8/0/1/0/801704fd7e1b3b82d8211e60141f9d21.mp3*~data=user_id=0,application_id=42~hmac=34c54dec5d5cb50968acd3b909a9ec0ed7497f1e90d699a551d98923d69bca92",
+   "deezerUrl": "https://www.deezer.com/track/579993802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/150db32cf82f4d11852a5accdf58e046/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegiansingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "After The Call",
+   "artist": "Pieter Nooten",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/4/0/db41b5766fd0bef86f0a6e468c4287a7.mp3?hdnea=exp=1787252251~acl=/api/1/1/d/b/4/0/db41b5766fd0bef86f0a6e468c4287a7.mp3*~data=user_id=0,application_id=42~hmac=a1034e669dabe6cd4c26deaae98199eaaa108f580e17a138da3c0708ba7348a3",
+   "deezerUrl": "https://www.deezer.com/track/951824",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ab87fb6170a50dc411389d0084d3f99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegiansingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "Lille Peter Edderkop",
+   "artist": "Børnemusik Dyrene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/0/0/500b2dce816d7878e88678c9f0001c5e.mp3?hdnea=exp=1787252252~acl=/api/1/1/5/0/0/0/500b2dce816d7878e88678c9f0001c5e.mp3*~data=user_id=0,application_id=42~hmac=f39ecda662716cafbdf18d233c6abf311f761c9014d25115da105ef7c35b7154",
+   "deezerUrl": "https://www.deezer.com/track/891167602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df01f1271e7a3b7aec7f63fdb06f2f2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barnemusikk",
+   "why": "search"
+  },
+  {
+   "title": "Godnatta Sang",
+   "artist": "Artister av barnesanger og barnemusikk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/d/0/deded79334e668c81f705da3d0fc1331.mp3?hdnea=exp=1787252252~acl=/api/1/1/d/e/d/0/deded79334e668c81f705da3d0fc1331.mp3*~data=user_id=0,application_id=42~hmac=f6c4573c6f6557342ef79acf47956b46ae991294035a8146ce16e1be4f373838",
+   "deezerUrl": "https://www.deezer.com/track/580037952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3aebce5518c79d6afa2dec3db3a4763/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barnemusikk",
+   "why": "search"
+  },
+  {
+   "title": "Skovsangen – Vil Du Med En Tur I Skoven?",
+   "artist": "Børnemusik Dyrene",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/1/0/4b16255f7b14a6c232daec7cb440e589.mp3?hdnea=exp=1787252252~acl=/api/1/1/4/b/1/0/4b16255f7b14a6c232daec7cb440e589.mp3*~data=user_id=0,application_id=42~hmac=19a3afaccc51c9a11cf3c949552f1b518d80183c5e0d972d112ce8b5ef5767b2",
+   "deezerUrl": "https://www.deezer.com/track/891167842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df01f1271e7a3b7aec7f63fdb06f2f2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barnemusikk",
+   "why": "search"
+  },
+  {
+   "title": "Tida vi bare va - Live fra Oslo Spektrum",
+   "artist": "Sondre Justad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/e/0/7be6950e39b3c173707275a21391dbae.mp3?hdnea=exp=1787252252~acl=/api/1/1/7/b/e/0/7be6950e39b3c173707275a21391dbae.mp3*~data=user_id=0,application_id=42~hmac=178d07720523439ee96d04fc53c2b139f39d556afd50cb8e5c16c421f517559d",
+   "deezerUrl": "https://www.deezer.com/track/3603820882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2bb8e5d686edf9915a97036b3eaa8d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tett inntil mæ",
+   "artist": "Sondre Justad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/f/0/0ef737766cf9d4368de42b6b9b8b5030.mp3?hdnea=exp=1787252252~acl=/api/1/1/0/e/f/0/0ef737766cf9d4368de42b6b9b8b5030.mp3*~data=user_id=0,application_id=42~hmac=703f1ece61df4fc4dbef7a87a0fb3db414fe6ea45c3f17bed1fbb149073c1306",
+   "deezerUrl": "https://www.deezer.com/track/2675346342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffde7c51ca3ca924191e8396c842da57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "E du her",
+   "artist": "Kristian Kristensen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/a/0/93a2250a3f78629892c14523694ce8bd.mp3?hdnea=exp=1787252253~acl=/api/1/1/9/3/a/0/93a2250a3f78629892c14523694ce8bd.mp3*~data=user_id=0,application_id=42~hmac=386527fb9ed4d39a1b28a1aaa668b746bfc318276080cc4f3e32b2a71a059771",
+   "deezerUrl": "https://www.deezer.com/track/415452762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f95e3ac6ae597890c415d7cc48c9a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpop",
+   "why": "related"
+  },
+  {
+   "title": "Oliver (Album Version)",
+   "artist": "Anita Skorgan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/d/0/bad0f4403f0b7cddc503aa6a8b9268b5.mp3?hdnea=exp=1787252253~acl=/api/1/1/b/a/d/0/bad0f4403f0b7cddc503aa6a8b9268b5.mp3*~data=user_id=0,application_id=42~hmac=b6bd6d143297c6fe9ffbd78e6650c7c8e395757aaea6f56bf56216b471832bb5",
+   "deezerUrl": "https://www.deezer.com/track/3578165",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b4ecf0350523c9b08999c81cbde3493/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnorwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Om Du Var Her (Album Version)",
+   "artist": "Anita Skorgan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/1/0/b31ba45f6c63c819ae27149c88f0167b.mp3?hdnea=exp=1787252253~acl=/api/1/1/b/3/1/0/b31ba45f6c63c819ae27149c88f0167b.mp3*~data=user_id=0,application_id=42~hmac=96ce5a475766b2a2863f99f41b92bc097f04557ea8022eb8f0109f35be486ce2",
+   "deezerUrl": "https://www.deezer.com/track/3578179",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b4ecf0350523c9b08999c81cbde3493/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnorwegianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Norwegian Wood (The Fool On The Hill)",
+   "artist": "Symphonic Rock Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/d/0/15da80de393115c5b44f94b10b4d9c54.mp3?hdnea=exp=1787252254~acl=/api/1/1/1/5/d/0/15da80de393115c5b44f94b10b4d9c54.mp3*~data=user_id=0,application_id=42~hmac=5aafe31c9541b0601cf2f79907dc852e92680a53ce7f63b51da4bf5e62ed20ca",
+   "deezerUrl": "https://www.deezer.com/track/4378404",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2dbb3c27b506dfcc8185a11bb8d9394/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicnorwegianpop",
+   "why": "search"
+  },
+  {
+   "title": "Hun er fri",
+   "artist": "Raga Rockers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/a/0/24a42e5d0f7483f24b8bdef01cc177c7.mp3?hdnea=exp=1787252254~acl=/api/1/1/2/4/a/0/24a42e5d0f7483f24b8bdef01cc177c7.mp3*~data=user_id=0,application_id=42~hmac=776ecb31153a7770596168266a4fb2bea66071ea9c93a9b1e00a1badc04f30fe",
+   "deezerUrl": "https://www.deezer.com/track/2318058315",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8cf44b25fa88ec26140a06b5a0dd93af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dancing In The Moonlight (It's Caught Me In It's Spotlight)",
+   "artist": "Thin Lizzy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/a/0/82a81ed3059a709f2faf94f9ba776423.mp3?hdnea=exp=1787252254~acl=/api/1/1/8/2/a/0/82a81ed3059a709f2faf94f9ba776423.mp3*~data=user_id=0,application_id=42~hmac=63cbeffba431be759b434c6f60769d7451a8e3b412d30747f23b90c24da11f20",
+   "deezerUrl": "https://www.deezer.com/track/12452380",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ff5ab1c2121fd82e6ebd4de6a55324a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianrock",
+   "why": "related"
+  },
+  {
+   "title": "Ruby",
+   "artist": "Cold Mailman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/2/0/0c21e71bbd0a74791181d436c2c043f8.mp3?hdnea=exp=1787252255~acl=/api/1/1/0/c/2/0/0c21e71bbd0a74791181d436c2c043f8.mp3*~data=user_id=0,application_id=42~hmac=bebf1cd5832456ea894490f9c9cf021970c69610e6ee01e457014928a5b160c2",
+   "deezerUrl": "https://www.deezer.com/track/2011838407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78f17dba245f85690f3f233c7230908c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "osloindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Time Is of the Essence",
+   "artist": "Cold Mailman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/9/0/9591d69e3177381b5eee92ca804a66d2.mp3?hdnea=exp=1787252255~acl=/api/1/1/9/5/9/0/9591d69e3177381b5eee92ca804a66d2.mp3*~data=user_id=0,application_id=42~hmac=1316973b1a4c4bf34ddaf57167558210ac2230102905c90ddbf44ba1b794f5fb",
+   "deezerUrl": "https://www.deezer.com/track/2011838157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c925f2f7a164540582f3612f8b299ba2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "osloindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Still Water (live in studio)",
+   "artist": "Rendezvous Point",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/7/0/c27f54bcc3f2247cd64fbfdc9f925a40.mp3?hdnea=exp=1787252257~acl=/api/1/1/c/2/7/0/c27f54bcc3f2247cd64fbfdc9f925a40.mp3*~data=user_id=0,application_id=42~hmac=98cc5e3f3d4378fc5814212024fcca7f157a7d75115ba652d22be430459feb44",
+   "deezerUrl": "https://www.deezer.com/track/3175580211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b8565dac8deaab0379166c4a1de683c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianpoprap",
+   "why": "search"
+  },
+  {
+   "title": "Indie Rock Is Emo for Twenty Somethings",
+   "artist": "Filthy Earth Boy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/5/0/875e5fefcb65d927f99a27146bf5e0aa.mp3?hdnea=exp=1787252257~acl=/api/1/1/8/7/5/0/875e5fefcb65d927f99a27146bf5e0aa.mp3*~data=user_id=0,application_id=42~hmac=2507ec5fc72df986c180e900ee7c67a5ca77d3082765670f5c1e636bab2eeb2c",
+   "deezerUrl": "https://www.deezer.com/track/1164720152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fbf59c1087172ef790d2a27bbfd75fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianindie",
+   "why": "search"
+  },
+  {
+   "title": "Norwegian Sun",
+   "artist": "Vasco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/8/0/ca8eb566fb86a2b75f490a188f59657e.mp3?hdnea=exp=1787252257~acl=/api/1/1/c/a/8/0/ca8eb566fb86a2b75f490a188f59657e.mp3*~data=user_id=0,application_id=42~hmac=d4699fc5973aef66a3cf7b5fe825ee8269677ff059bfcd689d2c65d61b2d73d0",
+   "deezerUrl": "https://www.deezer.com/track/132901700",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59af1afd8470864ce1a1aa5666cd35ea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegianindie",
+   "why": "search"
+  },
+  {
+   "title": "The Noisy Days Are Over",
+   "artist": "Field Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/f/0/fbf60245e7021e10d98d98ecea1871a1.mp3?hdnea=exp=1787252251~acl=/api/1/1/f/b/f/0/fbf60245e7021e10d98d98ecea1871a1.mp3*~data=user_id=0,application_id=42~hmac=b68a300035096fad82a46c2774db086925796c361905087e719f485a99768983",
+   "deezerUrl": "https://www.deezer.com/track/109563864",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0d019993d72b81a63479e5369d9c9eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "norwegiansingersongwriter",
+   "why": "related"
+  }
+ ]
+}

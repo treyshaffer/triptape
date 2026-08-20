@@ -1,0 +1,186 @@
+{
+ "citySlug": "newyorkcity",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "2 Perks",
+   "artist": "Don Q",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/b/0/1bb41adf711ecd7c7efb2fbc385c473e.mp3?hdnea=exp=1787252130~acl=/api/1/1/1/b/b/0/1bb41adf711ecd7c7efb2fbc385c473e.mp3*~data=user_id=0,application_id=42~hmac=57b4a39c2f98af499b05513b6a6f65956fe8401f7c81ce48d2e86092736be967",
+   "deezerUrl": "https://www.deezer.com/track/391633132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d365ccdafbced40b5a4b7d066d33cf8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Flood My Wrist (feat. Lil Uzi Vert)",
+   "artist": "A Boogie wit da Hoodie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/0/0/4505805b940a431c4aa9b1598cfa533a.mp3?hdnea=exp=1787252130~acl=/api/1/1/4/5/0/0/4505805b940a431c4aa9b1598cfa533a.mp3*~data=user_id=0,application_id=42~hmac=f40143dacc656dc71f8544972fa5d980aff4f8804af8d904ef264f9326afd011",
+   "deezerUrl": "https://www.deezer.com/track/1008362122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c72d715b997c7efdf01fd177283b637a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Words of Wisdom (feat. Pusha T)",
+   "artist": "Don Q",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/7/0/6e73bf91b56de00212a2fd8937de3a35.mp3?hdnea=exp=1787252130~acl=/api/1/1/6/e/7/0/6e73bf91b56de00212a2fd8937de3a35.mp3*~data=user_id=0,application_id=42~hmac=44b515e2ba054589ef3bd19cd983d04e1b633c8406acd48836fe1cf1e5cff3c6",
+   "deezerUrl": "https://www.deezer.com/track/474067312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5bb5a37616829ec33b49537bdac5493/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Above the Salt",
+   "artist": "Portair",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/1/0/01154ba8b2c3a4670cab645bd55a827b.mp3?hdnea=exp=1787252132~acl=/api/1/1/0/1/1/0/01154ba8b2c3a4670cab645bd55a827b.mp3*~data=user_id=0,application_id=42~hmac=bbac19d2a8573e03493e923d9d9643fb1d48049a48ea381e0562ff8c4428ce71",
+   "deezerUrl": "https://www.deezer.com/track/1937554257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b2fa2dfbdcaf7fb10efa083879ccaff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Labyrinth",
+   "artist": "LEXXE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/a/0/5dae158d2f2b8f66d3d9af94ae5bc7a5.mp3?hdnea=exp=1787252132~acl=/api/1/1/5/d/a/0/5dae158d2f2b8f66d3d9af94ae5bc7a5.mp3*~data=user_id=0,application_id=42~hmac=ed55fac46986052eda73c6dd3d7a0d9bb9dcaabe3df241ed12459f645458aca5",
+   "deezerUrl": "https://www.deezer.com/track/3927182261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9bcfa5deda04840b4116c894ca895014/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Estamos de Pé (Ao Vivo)",
+   "artist": "Marcus Salles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/8/0/89849a60a837b2ba5c8a99490460ad55.mp3?hdnea=exp=1787252133~acl=/api/1/1/8/9/8/0/89849a60a837b2ba5c8a99490460ad55.mp3*~data=user_id=0,application_id=42~hmac=a0f14549d2e19846403c990fde53822a7d414aa7ece344a8683d3dbe042b8b38",
+   "deezerUrl": "https://www.deezer.com/track/1145634452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3af14066a3b5191aa035c0a0fb972c70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nycpop",
+   "why": "search"
+  },
+  {
+   "title": "Your Mother's Son in Law",
+   "artist": "Honky Crew",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/d/0/2ed3425956a686a469601cfb8e39ab87.mp3?hdnea=exp=1787252134~acl=/api/1/1/2/e/d/0/2ed3425956a686a469601cfb8e39ab87.mp3*~data=user_id=0,application_id=42~hmac=e9894dd60be1887b07d00f7c25778f0d0abfad6962fccc4f99cd78153cc27a4d",
+   "deezerUrl": "https://www.deezer.com/track/2199673267",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a7be47743ebef97438eec50e079849e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "harlemhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Represent the Real Hip Hop",
+   "artist": "Harleckinz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/c/0/6fcc624d5c6b34ec9fca1cba4a18d647.mp3?hdnea=exp=1787252134~acl=/api/1/1/6/f/c/0/6fcc624d5c6b34ec9fca1cba4a18d647.mp3*~data=user_id=0,application_id=42~hmac=852da19fa42d709baba4734dbf767135d3c722e7e515d783159aa478d84970f7",
+   "deezerUrl": "https://www.deezer.com/track/1759099327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/844104ed186fa5bdc266f0824e83222c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "harlemhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Xmas (War Is Over)",
+   "artist": "John Lennon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/7/0/e17f0f885bc84f2825febd5c95bb529c.mp3?hdnea=exp=1787252134~acl=/api/1/1/e/1/7/0/e17f0f885bc84f2825febd5c95bb529c.mp3*~data=user_id=0,application_id=42~hmac=ee6ee85297758dd80b577a45e61783d4471c93214643f182d1a1a09e6293334c",
+   "deezerUrl": "https://www.deezer.com/track/114388194",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/636530214e508149a6c150ccaafd5307/250x250-000000-80-0-0.jpg",
+   "genreSlug": "harlemhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Rivers of Blood",
+   "artist": "The Wu-Tang Clan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/0/0/7207ea7cf76544202146eb71477ec45a.mp3?hdnea=exp=1787252134~acl=/api/1/1/7/2/0/0/7207ea7cf76544202146eb71477ec45a.mp3*~data=user_id=0,application_id=42~hmac=ce31475648743b6ef215ef84c4d69151bb338295f6bb9b7845bb6e897a3101fd",
+   "deezerUrl": "https://www.deezer.com/track/96007438",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4760ef5b741ef7c48fca315243358f02/250x250-000000-80-0-0.jpg",
+   "genreSlug": "eastcoasthiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "East Coast Hip Hop Beats",
+   "artist": "Hip Hop Instrumentals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/2/0/ea2fdce0da95b9fb6749c0e75d23b1c5.mp3?hdnea=exp=1787252135~acl=/api/1/1/e/a/2/0/ea2fdce0da95b9fb6749c0e75d23b1c5.mp3*~data=user_id=0,application_id=42~hmac=30357c52952a52d164010019b3383aa24083f6f3eecea6db749763723479685e",
+   "deezerUrl": "https://www.deezer.com/track/3082506701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b5165c882226b71cc786f6e641b4f1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "eastcoasthiphop",
+   "why": "search"
+  },
+  {
+   "title": "East Coast Hip Hop",
+   "artist": "Ghost Cassette",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/e/0/6bee85f3a9be1d87037db7c97705786a.mp3?hdnea=exp=1787252135~acl=/api/1/1/6/b/e/0/6bee85f3a9be1d87037db7c97705786a.mp3*~data=user_id=0,application_id=42~hmac=96c6d9f9f101b6aa6b483805986747c9ffbf62ce0b9b1281a318370531f8a1e1",
+   "deezerUrl": "https://www.deezer.com/track/4156649602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fbd0a43e039ed17b2c629e30f7648f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "eastcoasthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Real",
+   "artist": "Tragedy Khadafi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/9/0/00938dc5ee146cdb17bff818ade3f0d8.mp3?hdnea=exp=1787252137~acl=/api/1/1/0/0/9/0/00938dc5ee146cdb17bff818ade3f0d8.mp3*~data=user_id=0,application_id=42~hmac=f6cf8ff518141d89f7a37e745027d0b19f5965553504f42cc3688713f12f9afd",
+   "deezerUrl": "https://www.deezer.com/track/649860622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39f2572cf85ac13c35f9612578f9b44f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "queenshiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "True Confessions",
+   "artist": "Tragedy Khadafi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/0/0/d901365e1b8c47d02778dadea4215266.mp3?hdnea=exp=1787252137~acl=/api/1/1/d/9/0/0/d901365e1b8c47d02778dadea4215266.mp3*~data=user_id=0,application_id=42~hmac=493f705498b536eb368aea3530fffcd0ca26cf9e8b35050c5bf62c3f0e917344",
+   "deezerUrl": "https://www.deezer.com/track/626860872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0efa0b748713a5322207732e2be6a6a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "queenshiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Two Three Shots (Structure Freestyle)",
+   "artist": "Leeky G Bando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/9/0/b595283c5481a6a96968fed657905c05.mp3?hdnea=exp=1787252139~acl=/api/1/1/b/5/9/0/b595283c5481a6a96968fed657905c05.mp3*~data=user_id=0,application_id=42~hmac=b67ca023abebd76ed47a19a42e89e28769cc4005db40d04afb2f06744f6bc28b",
+   "deezerUrl": "https://www.deezer.com/track/1970508947",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b58c6e8437a33f05378f664e0115356/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklyndrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "Anger Issues",
+   "artist": "Leeky G Bando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/6/0/ee6fe216cb565cf738a85e82be2a968d.mp3?hdnea=exp=1787252139~acl=/api/1/1/e/e/6/0/ee6fe216cb565cf738a85e82be2a968d.mp3*~data=user_id=0,application_id=42~hmac=4f507840a86353fb49face516062c5d05a295a7dddaffb37c1fa5ace14832607",
+   "deezerUrl": "https://www.deezer.com/track/1963733337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93d477b2cd8506240c6594588eae80a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklyndrill",
+   "why": "exemplar"
+  },
+  {
+   "title": "More Than One Way Out Of The Ghetto",
+   "artist": "Showbiz & A.G.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/0/0/6500e6aaf3d81fc627d01cf3ab193d9d.mp3?hdnea=exp=1787252140~acl=/api/1/1/6/5/0/0/6500e6aaf3d81fc627d01cf3ab193d9d.mp3*~data=user_id=0,application_id=42~hmac=0cb09ebb66c330231d8c5df4f2811c631fb6bf350d17fe2a53ae5531728c8fe2",
+   "deezerUrl": "https://www.deezer.com/track/83944891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2582d304c33041bdbef159f0bdf6dbc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bronxhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Soul Clap",
+   "artist": "Showbiz & A.G.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/9/0/fe94d4a690ae18065734354137c063a5.mp3?hdnea=exp=1787252140~acl=/api/1/1/f/e/9/0/fe94d4a690ae18065734354137c063a5.mp3*~data=user_id=0,application_id=42~hmac=a97804aecb548dc0904c2b7355f0eaa3a881f214373902b8aab062307d6187d2",
+   "deezerUrl": "https://www.deezer.com/track/83944911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2582d304c33041bdbef159f0bdf6dbc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bronxhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Frog In Boiling Water",
+   "artist": "DIIV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/5/0/7852d82ff0b0d1b681290e7f9f2a77d3.mp3?hdnea=exp=1787252142~acl=/api/1/1/7/8/5/0/7852d82ff0b0d1b681290e7f9f2a77d3.mp3*~data=user_id=0,application_id=42~hmac=9f2f68e063179a1aa77550c976986917c04cc4aeb0f535c39f92c188b5b570f0",
+   "deezerUrl": "https://www.deezer.com/track/2752466821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64dcc2977802858aa569bc7d001cb8ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Under the Sun",
+   "artist": "DIIV",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/b/0/edb002891f98d39517678054d167abe9.mp3?hdnea=exp=1787252142~acl=/api/1/1/e/d/b/0/edb002891f98d39517678054d167abe9.mp3*~data=user_id=0,application_id=42~hmac=0bf9f3f2dcbca88a951812faadfd81e881e06cd627782c07b0aa347b6b5bdeac",
+   "deezerUrl": "https://www.deezer.com/track/4157732402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bcbb4b54551bcf4f2e5ebd0602d3d59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brooklynindie",
+   "why": "exemplar"
+  }
+ ]
+}

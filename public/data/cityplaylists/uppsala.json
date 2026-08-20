@@ -1,0 +1,105 @@
+{
+ "citySlug": "uppsala",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dom glada rymdemännen",
+   "artist": "Doktor Kosmos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/7/0/0879731aa282af49fa83880117895e1c.mp3?hdnea=exp=1787253146~acl=/api/1/1/0/8/7/0/0879731aa282af49fa83880117895e1c.mp3*~data=user_id=0,application_id=42~hmac=cf79b8d9a56f5e35a476ec0e371a477902ce6aa9536f0029de0e867e0ba2467f",
+   "deezerUrl": "https://www.deezer.com/track/7521022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f608b418ec47bb6ac17eaf6033e3c7b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Holiday",
+   "artist": "Doktor Kosmos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/4/0/ec4e324364ca374b2d99e3614b2f857f.mp3?hdnea=exp=1787253146~acl=/api/1/1/e/c/4/0/ec4e324364ca374b2d99e3614b2f857f.mp3*~data=user_id=0,application_id=42~hmac=439c25ce8bcc2299269e9e8fd917fe54e51a57743c60a6964fdf5bea3f4af76f",
+   "deezerUrl": "https://www.deezer.com/track/499806332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eaee504305a74de9d95319607b1db0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Your Love Is Strong",
+   "artist": "Robbie Seay Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/a/0/7ea442534977f57c4aca936b9b9acc31.mp3?hdnea=exp=1787253146~acl=/api/1/1/7/e/a/0/7ea442534977f57c4aca936b9b9acc31.mp3*~data=user_id=0,application_id=42~hmac=bc16a0b4fa0a19e7f672d3b48a4596130b8b7c74872bf4436d0ae5b5bd408c1b",
+   "deezerUrl": "https://www.deezer.com/track/5522372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cbba0ee4ed39727c829fbbddf4e6789/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "When It Don't Come Easy",
+   "artist": "Patty Griffin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/0/0/da0d8cc9fb81abc5005bdfd4e22d1979.mp3?hdnea=exp=1787253147~acl=/api/1/1/d/a/0/0/da0d8cc9fb81abc5005bdfd4e22d1979.mp3*~data=user_id=0,application_id=42~hmac=95dc4474bc8ae91c8a13efc39063c395ee42cbe370425b72c8eed5a6183f3e07",
+   "deezerUrl": "https://www.deezer.com/track/82152708",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e508d9520fd93ad1165a072641406e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "I Saw The Light (Live)",
+   "artist": "David Crowder Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/d/0/82d3cdd0c2e393ace1a41f0f2e007b83.mp3?hdnea=exp=1787253146~acl=/api/1/1/8/2/d/0/82d3cdd0c2e393ace1a41f0f2e007b83.mp3*~data=user_id=0,application_id=42~hmac=0bdc295ea293e9d76d2b1394ecd48c0a1768997e54c809f9e6105dc6f6796fd2",
+   "deezerUrl": "https://www.deezer.com/track/3432204",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96794c039a7d0d63ecdc123540457d39/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "Icicles",
+   "artist": "Patty Griffin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/f/0/24fd2a31adcf1aef79c1f936eeb57aec.mp3?hdnea=exp=1787253147~acl=/api/1/1/2/4/f/0/24fd2a31adcf1aef79c1f936eeb57aec.mp3*~data=user_id=0,application_id=42~hmac=43b5453bdbe4c5787845bee88f28fbab74a4701847e7a45d0dac776b545dbd28",
+   "deezerUrl": "https://www.deezer.com/track/82152714",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e508d9520fd93ad1165a072641406e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "Psalm 18 (I Love You O Lord)",
+   "artist": "Robbie Seay Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/c/0/5ec7df6eec2f8eb17ce9c0b0c953f648.mp3?hdnea=exp=1787253146~acl=/api/1/1/5/e/c/0/5ec7df6eec2f8eb17ce9c0b0c953f648.mp3*~data=user_id=0,application_id=42~hmac=90f3067ad7b45b1e4620c26d4b2e904786381ba562da1e1fa5cad2c23d2b89e1",
+   "deezerUrl": "https://www.deezer.com/track/93037616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29a1e680a144fafb648c97e97d7f4a01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "The Weight (Live)",
+   "artist": "Mavis Staples",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/3/0/df349bdd88b5b36a9df19cc3e4283108.mp3?hdnea=exp=1787253147~acl=/api/1/1/d/f/3/0/df349bdd88b5b36a9df19cc3e4283108.mp3*~data=user_id=0,application_id=42~hmac=aab7b16aec14cd8a8aee2e7814f8014555be5d7f4835f75f5e7e40c2f8687678",
+   "deezerUrl": "https://www.deezer.com/track/366466791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d2e22b7790383cbb8f9cba51bc8fa31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "Laid",
+   "artist": "Matt Nathanson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/a/0/60ada16e67617db57de3987eb467683d.mp3?hdnea=exp=1787253146~acl=/api/1/1/6/0/a/0/60ada16e67617db57de3987eb467683d.mp3*~data=user_id=0,application_id=42~hmac=d4c7520edb507c43365b85bb5164cf043e42a515b8cbeac3903a35f49a244f85",
+   "deezerUrl": "https://www.deezer.com/track/7376125",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2543d6e46ba399713312aedb838cec55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "Come On Get Higher",
+   "artist": "Matt Nathanson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/4/0/9e4939c206bcc0d1c969282afb951eaa.mp3?hdnea=exp=1787253146~acl=/api/1/1/9/e/4/0/9e4939c206bcc0d1c969282afb951eaa.mp3*~data=user_id=0,application_id=42~hmac=b20b75344364262f2366c29614d93f0495197661d950b78ffda2a05ba97c4175",
+   "deezerUrl": "https://www.deezer.com/track/3128478",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5e1d552c7da32fba1e72283ff48e8f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "related"
+  },
+  {
+   "title": "Upaljac",
+   "artist": "Indira Radic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/f/0/05f15b9878de01a08d6196908d44ea11.mp3?hdnea=exp=1787253147~acl=/api/1/1/0/5/f/0/05f15b9878de01a08d6196908d44ea11.mp3*~data=user_id=0,application_id=42~hmac=e91d2e571b3edab0d7262b3d73485901646a5d27b8a8931fd466769468521cba",
+   "deezerUrl": "https://www.deezer.com/track/1761166887",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78b23e218ff960101fe23888be6ccdc8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "uppsalaindie",
+   "why": "search"
+  }
+ ]
+}

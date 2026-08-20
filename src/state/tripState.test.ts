@@ -60,6 +60,10 @@ describe('url round-trip', () => {
     expect(tripReducer(clean, { type: 'sanitize-legs', known })).toBe(clean); // referential no-op
   });
 
+  it('drops unknown lens ids from crafted links', () => {
+    expect(readUrlState('?lens=bogus,world,rock,').lens).toEqual(['world', 'rock']);
+  });
+
   it('dedupes legs smuggled in via a crafted link', () => {
     expect(readUrlState('?trip=paris,paris,berlin').legs).toEqual(['paris', 'berlin']);
   });

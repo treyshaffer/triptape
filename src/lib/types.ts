@@ -66,3 +66,22 @@ export interface ComboOptions {
   /** RNG seed; same seed + same trip => identical playlist. */
   seed?: number;
 }
+
+/** One track on a generated City Tape, with provenance. */
+export interface TapeTrack {
+  title: string;
+  artist: string;
+  previewUrl: string;
+  deezerUrl: string | null;
+  cover: string | null;
+  genreSlug: string;
+  /** Which sourcing channel found it — every track can answer "why me?". */
+  why: 'exemplar' | 'related' | 'search';
+}
+
+/** A generated per-city playlist (see src/lib/cityTape.ts + scripts/build-city-tapes.ts). */
+export interface CityTape {
+  citySlug: string;
+  seed: number;
+  tracks: TapeTrack[];
+}

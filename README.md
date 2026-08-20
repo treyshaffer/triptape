@@ -27,8 +27,11 @@ Three layers, dependencies pointing down only:
 - `src/components/` — presentational React. Props in, callbacks out; no data access.
 - `src/App.tsx` — wiring and state.
 - `src/lib/` — the engine: pure TypeScript, React-free, tested. Data loading and city
-  search (`data.ts`), the Trip Mix generator (`comboPlaylist.ts`), a singleton preview
-  player (`audio.ts`), and the provider layer (`providers/`).
+  search (`data.ts`), the Trip Mix generator (`comboPlaylist.ts`), per-city playlist
+  assembly (`cityTape.ts`), the whole-trip tape (`tripTape.ts`), seam interpolation
+  (`journey.ts`), the super-genre classifier and Taste Lens (`superGenres.ts`), seeded
+  randomness (`random.ts`), a singleton preview player (`audio.ts`), and the provider
+  layer (`providers/`).
 - `public/data/` — static JSON is the backend at this scale (314 cities). At real scale
   this becomes a database and server-side search behind the same interfaces.
 
@@ -44,6 +47,17 @@ shared by two cities plays only where it scores highest; each chapter opens with
 nearest in the everynoise embedding to the previous chapter's close (marked as a bridge);
 and a seeded RNG draws from a score-weighted pool, so a remix is a fresh-but-honest
 variation and the same seed always rebuilds the same mix.
+
+Layered on top of the same embedding and seeds: **City Tapes** (per-city playlists of
+real tracks generated from genre tags via three Deezer sourcing channels, with cross-city
+artist-IDF so 96% of songs appear on exactly one city's tape); the **Trip Tape** (one
+playlist for the whole journey, composed client-side from the city tapes,
+artist-unique across the trip); the **Journey view** (the mix with its seams made
+audible — transit stops walk the embedding between cities, waypoint count scaled to seam
+distance); and the **Taste Lens** (8 super-genres bootstrapped by keyword-seeded kNN label
+propagation over the embedding — filtering bends every generator toward your taste, and
+cities with no native match get taste-translated to their closest genres instead of
+filtered out).
 
 ## AI workflow
 

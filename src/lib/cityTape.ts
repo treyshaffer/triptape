@@ -49,7 +49,9 @@ export function allocateBudget(
   if (top.length === 0) return [];
   if (top.length >= total) return top.slice(0, total).map(g => ({ slug: g.slug, count: 1 }));
 
-  const sum = top.reduce((s, g) => s + g.score, 0);
+  // `|| 1` keeps a city whose top genres all score 0 from producing NaN counts
+  // (which would silently blow past `total` in assembleTape). No effect otherwise.
+  const sum = top.reduce((s, g) => s + g.score, 0) || 1;
   const raw = top.map(g => ({ slug: g.slug, exact: (g.score / sum) * total }));
   const counts = raw.map(r => ({ slug: r.slug, count: Math.max(1, Math.floor(r.exact)), rem: r.exact % 1 }));
   let assigned = counts.reduce((s, c) => s + c.count, 0);

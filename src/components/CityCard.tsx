@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { City } from '../lib/types';
+import type { City, TripStop } from '../lib/types';
 import GenreChip from './GenreChip';
 import SpotifyEmbed from './SpotifyEmbed';
 import { alpha, lift } from './tint';
@@ -19,6 +19,13 @@ export interface CityCardProps {
    * `slug => appData.playlists[slug] ?? null`.
    */
   playlistIdFor(slug: string): string | null;
+  /**
+   * "The Sound of <city>" sampler: a weighted draw over the city's genres
+   * (engine-generated — a city card is just a one-leg trip). Ordered as it plays.
+   */
+  cityMix?: TripStop[];
+  /** Start the sampler radio (auto-advances through cityMix previews). */
+  onPlayCityMix?(): void;
 }
 
 /**
@@ -29,7 +36,7 @@ export interface CityCardProps {
  * collapses past 8 and the column scrolls rather than pushing the embed off
  * screen.
  */
-export default function CityCard({ city, playingUrl, onPlay, playlistIdFor }: CityCardProps) {
+export default function CityCard({ city, playingUrl, onPlay, playlistIdFor, cityMix = [], onPlayCityMix }: CityCardProps) {
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [showAll, setShowAll] = useState(false);
 
@@ -38,6 +45,8 @@ export default function CityCard({ city, playingUrl, onPlay, playlistIdFor }: Ci
   const selected = city.genres.find(g => g.slug === selectedSlug) ?? city.genres[0];
   const hidden = city.genres.length - COLLAPSED_COUNT;
   const visible = showAll ? city.genres : city.genres.slice(0, COLLAPSED_COUNT);
+  const mixPlaying = cityMix.some(s => s.genre.previewUrl && s.genre.previewUrl === playingUrl);
+  const playableMix = cityMix.filter(s => s.genre.previewUrl).length;
 
   if (!selected) {
     return (
@@ -65,9 +74,26 @@ export default function CityCard({ city, playingUrl, onPlay, playlistIdFor }: Ci
             {city.country}
           </p>
         </div>
-        <span className="rounded-full border border-slate-700/70 bg-slate-950/50 px-3 py-1 font-mono text-[11px] tracking-wide text-slate-400 tabular-nums">
-          {city.genres.length} {city.genres.length === 1 ? 'genre' : 'genres'}
-        </span>
+        <div className="flex shrink-0 items-center gap-3">
+          <button
+            type="button"
+            onClick={() => (mixPlaying ? onPlay(null) : onPlayCityMix?.())}
+            disabled={playableMix === 0 || !onPlayCityMix}
+            className="cursor-pointer rounded-full px-4 py-2 text-sm font-semibold transition duration-200 disabled:cursor-not-allowed disabled:opacity-40"
+            style={{
+              background: alpha(selected.color, mixPlaying ? 0.35 : 0.18),
+              border: `1px solid ${alpha(selected.color, 0.5)}`,
+              color: lift(selected.color),
+            }}
+            title={`A weighted ${playableMix}-track sampler across ${city.name}'s genres`}
+          >
+            <span aria-hidden="true">{mixPlaying ? '⏹' : '▶'}</span>{' '}
+            {mixPlaying ? 'Stop sampler' : `Play the Sound of ${city.name}`}
+          </button>
+          <span className="rounded-full border border-slate-700/70 bg-slate-950/50 px-3 py-1 font-mono text-[11px] tracking-wide text-slate-400 tabular-nums">
+            {city.genres.length} {city.genres.length === 1 ? 'genre' : 'genres'}
+          </span>
+        </div>
       </header>
 
       <div className="grid gap-6 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,380px)]">

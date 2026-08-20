@@ -203,3 +203,38 @@ test('the genre drawer opens and closes with Escape', async ({ page }) => {
   // Escaping the drawer must leave you back on the city, not on a blank page.
   await expect(page.getByRole('heading', { name: /the sound of/i }).first()).toBeVisible();
 });
+
+/**
+ * Demo insurance: walk the itinerary that will actually be shown and assert
+ * every leg has something to play. A city whose mix comes back empty renders a
+ * polite "No playlist for X yet" — correct behaviour, terrible on stage.
+ */
+test('every leg of the demo trip has a playable mix', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  for (const q of ['paris', 'amsterdam', 'berlin']) await addCity(page, q);
+  await startTrip(page);
+
+  const legs = page.getByRole('region', { name: /^Leg \d+/ });
+  await expect(legs).toHaveCount(3);
+
+  for (let i = 0; i < 3; i++) {
+    const leg = legs.nth(i);
+    const label = (await leg.getAttribute('aria-label')) ?? `leg ${i + 1}`;
+
+    await expect(leg.getByRole('heading', { name: /the sound of/i }).first()).toBeVisible();
+    expect(
+      await leg.getByText(/no playlist for/i).count(),
+      `${label} has an empty mix`,
+    ).toBe(0);
+
+    const rows = leg.getByRole('listitem');
+    expect(await rows.count(), `${label} has no mix rows`).toBeGreaterThan(0);
+
+    // At least one row must actually be playable, or the leg is silent.
+    const playable = leg.getByRole('button', { name: /^Play / }).filter({ hasNot: page.locator('[disabled]') });
+    expect(await playable.count(), `${label} has no playable preview`).toBeGreaterThan(0);
+  }
+
+  expect(errors, `errors walking the demo trip:\n${errors.join('\n')}`).toEqual([]);
+});

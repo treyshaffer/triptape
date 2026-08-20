@@ -7,6 +7,11 @@ export interface GenreChipProps {
   selected: boolean;
   /** This genre's preview is the audio currently playing. */
   playing: boolean;
+  /**
+   * Outside the active Taste Lens. Opacity only, and still clickable — a lens
+   * narrows what the mix draws on, it does not take genres away from you.
+   */
+  dimmed?: boolean;
   onSelect(): void;
 }
 
@@ -18,7 +23,7 @@ export interface GenreChipProps {
  * of waiting for the embed to load. `selected` and `playing` are separate
  * because the sampler can walk on to another genre while this one stays chosen.
  */
-export default function GenreChip({ genre, selected, playing, onSelect }: GenreChipProps) {
+export default function GenreChip({ genre, selected, playing, dimmed, onSelect }: GenreChipProps) {
   const color = ink(genre.color);
   const active = selected || playing;
 
@@ -28,7 +33,9 @@ export default function GenreChip({ genre, selected, playing, onSelect }: GenreC
       onClick={onSelect}
       aria-pressed={selected}
       title={genre.example ?? undefined}
-      className="group inline-flex max-w-full cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition duration-200 hover:shadow-sm"
+      className={`group inline-flex max-w-full cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition duration-200 hover:shadow-sm ${
+        dimmed ? 'opacity-40' : ''
+      }`}
       style={{
         color,
         borderColor: alpha(genre.color, active ? 0.55 : 0.28),

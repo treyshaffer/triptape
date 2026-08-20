@@ -7,11 +7,19 @@
  * rewrites the tape to point at a static file under public/, so playback needs
  * no network and no token at runtime.
  *
- *   node scripts/localize-tape-previews.mjs [--force]
+ *   node scripts/localize-tape-previews.mjs [--force] [--max-mb=N]
  *
  * Idempotent: a track whose mp3 is already on disk is skipped unless --force.
  * A track whose baked url has expired is re-resolved from its deezerUrl id via
  * the public Deezer API before downloading.
+ *
+ * SCALE NOTE: a preview is ~480 KB, so a tape is ~10 MB. That is right for the
+ * handful of cities you actually demo, but `build:tapes --all` writes 314 of
+ * them — localizing that would be ~3.2 GB of binaries in git. The script
+ * refuses to download past --max-mb (default 250) for exactly that reason.
+ * If you do want tapes for all 314 cities, do not localize them: store the
+ * Deezer track id and mint a fresh preview url at play time through the
+ * existing /api/deezer proxy, the way DeezerProvider already does.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync, readdirSync } from 'node:fs';
 
@@ -22,6 +30,8 @@ const COVERS = TAPES + 'covers/';
 const PUBLIC_PREFIX = '/data/cityplaylists/audio/';
 const COVER_PREFIX = '/data/cityplaylists/covers/';
 const FORCE = process.argv.includes('--force');
+const MAX_MB = Number(process.argv.find(a => a.startsWith('--max-mb='))?.split('=')[1] ?? 250);
+const AVG_TRACK_BYTES = 500_000; // ~480 KB preview + ~37 KB cover
 
 mkdirSync(AUDIO, { recursive: true });
 mkdirSync(COVERS, { recursive: true });
@@ -62,9 +72,29 @@ async function localizeCover(track, id) {
   return n;
 }
 
+const tapeFiles = readdirSync(TAPES).filter(f => f.endsWith('.json'));
+const pending = tapeFiles.reduce((n, f) => {
+  const tape = JSON.parse(readFileSync(TAPES + f, 'utf8'));
+  return n + tape.tracks.filter(t => {
+    const id = /\/track\/(\d+)/.exec(t.deezerUrl ?? '')?.[1];
+    return id && (FORCE || !existsSync(AUDIO + id + '.mp3'));
+  }).length;
+}, 0);
+const projectedMb = (pending * AVG_TRACK_BYTES) / 1e6;
+if (projectedMb > MAX_MB) {
+  console.error(
+    `Refusing to download ~${projectedMb.toFixed(0)} MB (${pending} tracks across ${tapeFiles.length} tapes) — ` +
+    `over the ${MAX_MB} MB cap.\n` +
+    `Localizing every city does not scale (314 tapes is ~3.2 GB of binaries in git).\n` +
+    `Localize only the cities you demo, or re-raise the cap with --max-mb=<N> if you are sure.`,
+  );
+  process.exit(1);
+}
+if (pending > 0) console.log(`localizing ~${projectedMb.toFixed(0)} MB across ${pending} tracks…`);
+
 let localized = 0, skipped = 0, refreshed = 0, failed = 0, bytes = 0;
 
-for (const file of readdirSync(TAPES).filter(f => f.endsWith('.json'))) {
+for (const file of tapeFiles) {
   const path = TAPES + file;
   const tape = JSON.parse(readFileSync(path, 'utf8'));
   let changed = false;

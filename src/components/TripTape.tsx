@@ -1,9 +1,10 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { City, CityGenre, TripStop } from '../lib/types';
 import type { PlaylistTarget } from './CityCard';
 import ItineraryBuilder from './ItineraryBuilder';
 import TripCarousel from './TripCarousel';
 import CityCard from './CityCard';
+import GenrePanel from './GenrePanel';
 import WorldMap from './WorldMap';
 import Drawer from './Drawer';
 import NowPlayingBar from './NowPlayingBar';
@@ -12,13 +13,12 @@ export interface TripTapeProps {
   cities: City[];
   /** slug -> lat/lon, from the geo pipeline. Cities missing here skip the map. */
   geo: Record<string, { lat: number; lon: number }>;
-  /** The city's own playlist. Engine-owned seam. */
-  cityPlaylist(city: City): PlaylistTarget;
-  /** One genre's playlist, for when a tag is selected. */
+  /** "The Sound of <city>" — the engine's weighted walk across its genres. */
+  cityMixFor(city: City): TripStop[];
+  /** Play that mix from the top, auto-advancing. */
+  onPlayCityMix(city: City): void;
+  /** One genre's Spotify playlist, for the tag drawer. */
   genrePlaylist(genre: CityGenre): PlaylistTarget;
-  /** "The Sound of <city>" sampler for a city, if the engine has one. */
-  cityMixFor?(city: City): TripStop[];
-  onPlayCityMix?(city: City): void;
   playingUrl: string | null;
   onPlay(url: string | null): void;
   /** Lifted so the map can add cities without leaving the map. */
@@ -28,18 +28,28 @@ export interface TripTapeProps {
 
 type View = 'list' | 'map';
 
+/** The drawer shows one genre, pulled out from a city card. */
+interface DrawerState {
+  citySlug: string;
+  genreSlug: string;
+}
+
 /**
  * The app. Two screens, nothing preloaded:
  *   plan — one search box, add cities, press Listen
  *   trip — the cities you picked, as a list or on the map
+ *
+ * Audio is single-channel by construction: every preview goes through the one
+ * `playingUrl` the parent owns, so starting anything stops everything else.
+ * Spotify's own embed is the exception — it is an iframe we cannot pause, so
+ * starting a preview remounts it (see `embedReset`).
  */
 export default function TripTape({
   cities,
   geo,
-  cityPlaylist,
-  genrePlaylist,
   cityMixFor,
   onPlayCityMix,
+  genrePlaylist,
   playingUrl,
   onPlay,
   legs,
@@ -47,9 +57,23 @@ export default function TripTape({
 }: TripTapeProps) {
   const [started, setStarted] = useState(false);
   const [view, setView] = useState<View>('list');
-  const [openSlug, setOpenSlug] = useState<string | null>(null);
+  const [drawer, setDrawer] = useState<DrawerState | null>(null);
+  /** Which stop the map has open. Its card renders below the map, not over it. */
+  const [mapCity, setMapCity] = useState<string | null>(null);
+  const mapCardRef = useRef<HTMLDivElement>(null);
 
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
+
+  // Bumped whenever a preview *starts*, to silence a playing Spotify embed.
+  // Only on a null -> url transition: the sampler advancing track to track
+  // must not remount the iframe, or it would reload every 30 seconds.
+  const [embedReset, setEmbedReset] = useState(0);
+  const prevPlaying = useRef<string | null>(null);
+  useEffect(() => {
+    const was = prevPlaying.current;
+    prevPlaying.current = playingUrl;
+    if (!was && playingUrl) setEmbedReset(n => n + 1);
+  }, [playingUrl]);
 
   const options = useMemo(
     () =>
@@ -67,7 +91,18 @@ export default function TripTape({
     [legs, bySlug],
   );
 
-  const openCity = openSlug ? (bySlug.get(openSlug) ?? null) : null;
+  const drawerCity = drawer ? (bySlug.get(drawer.citySlug) ?? null) : null;
+  const drawerGenre =
+    drawerCity && drawer
+      ? (drawerCity.genres.find(g => g.slug === drawer.genreSlug) ?? null)
+      : null;
+  const openMapCity = mapCity ? (bySlug.get(mapCity) ?? null) : null;
+
+  // The card lands below the fold on short viewports — bring it to the user
+  // rather than making them wonder whether the click did anything.
+  useEffect(() => {
+    if (openMapCity) mapCardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }, [openMapCity]);
 
   const nowPlaying = useMemo(() => {
     if (!playingUrl) return null;
@@ -80,16 +115,27 @@ export default function TripTape({
     return 'preview';
   }, [playingUrl, cities]);
 
-  function card(city: City) {
+  /** Tag click: open the genre on its own and start its preview. */
+  function openGenre(city: City, genre: CityGenre) {
+    setDrawer({ citySlug: city.slug, genreSlug: genre.slug });
+    onPlay(genre.previewUrl);
+  }
+
+  function closeDrawer() {
+    setDrawer(null);
+    onPlay(null);
+  }
+
+  function cityCard(city: City) {
     return (
       <CityCard
         city={city}
-        cityPlaylist={cityPlaylist(city)}
-        genrePlaylist={genrePlaylist}
+        cityMix={cityMixFor(city)}
+        onPlayCityMix={() => onPlayCityMix(city)}
         playingUrl={playingUrl}
         onPlay={onPlay}
-        cityMix={cityMixFor?.(city)}
-        onPlayCityMix={onPlayCityMix ? () => onPlayCityMix(city) : undefined}
+        onOpenGenre={genre => openGenre(city, genre)}
+        openGenreSlug={drawer?.citySlug === city.slug ? drawer.genreSlug : null}
       />
     );
   }
@@ -150,7 +196,8 @@ export default function TripTape({
             type="button"
             onClick={() => {
               setStarted(false);
-              setOpenSlug(null);
+              setDrawer(null);
+              setMapCity(null);
               onPlay(null);
             }}
             className="shrink-0 cursor-pointer text-sm text-slate-400 transition duration-200 hover:text-slate-900"
@@ -165,43 +212,52 @@ export default function TripTape({
           <div className="mx-auto max-w-3xl">
             <TripCarousel legLabels={stops.map(c => ({ city: c.name, country: c.country }))}>
               {stops.map(city => (
-                <div key={city.slug}>{card(city)}</div>
+                <div key={city.slug}>{cityCard(city)}</div>
               ))}
             </TripCarousel>
           </div>
         ) : (
-          <WorldMap
-            cities={cities}
-            geo={geo}
-            tripSlugs={legs}
-            playingUrl={playingUrl}
-            selectedSlug={openSlug}
-            onSelect={c => setOpenSlug(c.slug)}
-            onAddToTrip={slug => {
-              if (!legs.includes(slug)) onLegsChange([...legs, slug]);
-            }}
-          />
+          <>
+            <WorldMap
+              cities={cities}
+              geo={geo}
+              tripSlugs={legs}
+              playingUrl={playingUrl}
+              selectedSlug={mapCity}
+              onSelect={c => {
+                // A new stop replaces whatever the drawer was showing —
+                // otherwise you are looking at two cities at once.
+                setDrawer(null);
+                setMapCity(c.slug);
+              }}
+              onAddToTrip={slug => {
+                if (!legs.includes(slug)) onLegsChange([...legs, slug]);
+              }}
+            />
+
+            <div ref={mapCardRef} className="mx-auto mt-8 max-w-3xl scroll-mt-8">
+              {openMapCity ? (
+                cityCard(openMapCity)
+              ) : (
+                <p className="py-10 text-center text-sm text-slate-400">
+                  Pick a stop on the map to hear it.
+                </p>
+              )}
+            </div>
+          </>
         )}
       </main>
 
-      <Drawer
-        open={Boolean(openCity)}
-        title={openCity?.name}
-        onClose={() => setOpenSlug(null)}
-      >
-        {openCity && (
-          <>
-            {card(openCity)}
-            {!legs.includes(openCity.slug) && (
-              <button
-                type="button"
-                onClick={() => onLegsChange([...legs, openCity.slug])}
-                className="mt-6 w-full cursor-pointer rounded-full border border-slate-200 py-2.5 text-sm text-slate-600 transition duration-200 hover:border-slate-900 hover:text-slate-900"
-              >
-                Add {openCity.name} to the trip
-              </button>
-            )}
-          </>
+      <Drawer open={Boolean(drawerGenre)} title={drawerGenre?.name} onClose={closeDrawer}>
+        {drawerCity && drawerGenre && (
+          <GenrePanel
+            genre={drawerGenre}
+            cityName={drawerCity.name}
+            playlist={genrePlaylist(drawerGenre)}
+            playingUrl={playingUrl}
+            onPlay={onPlay}
+            resetToken={embedReset}
+          />
         )}
       </Drawer>
 

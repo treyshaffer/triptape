@@ -1,9 +1,9 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
-import type { City, CityGenre } from './lib/types';
+import type { City, CityGenre, TripStop } from './lib/types';
 import TripTape from './components/TripTape';
 
 /**
@@ -30,18 +30,30 @@ export default function App() {
     [data, providerKind],
   );
 
-  /** "The Sound of <city>" — a city card is just a one-leg trip mix. */
-  const cityMixFor = useMemo(() => {
-    if (!data) return undefined;
-    const cache = new Map<string, ReturnType<typeof buildTripMix>>();
-    return (city: City) => {
+  /**
+   * "The Sound of <city>" — a city card is just a one-leg trip mix.
+   * Cached so the list keeps a stable running order between renders (the
+   * sampler is seeded, but re-deriving it on every render would still churn
+   * the array identity and restart the playlist rows).
+   */
+  const cacheRef = useRef(new Map<string, TripStop[]>());
+  const cityMixFor = useCallback(
+    (city: City): TripStop[] => {
+      if (!data) return [];
+      const cache = cacheRef.current;
       let mix = cache.get(city.slug);
       if (!mix) {
         mix = buildTripMix([city], data.genres, data.playlists, { seed: 1, perLegLimit: 8 });
         cache.set(city.slug, mix);
       }
       return mix;
-    };
+    },
+    [data],
+  );
+
+  // A new dataset invalidates every cached sampler.
+  useEffect(() => {
+    cacheRef.current = new Map();
   }, [data]);
 
   if (!data) {
@@ -66,18 +78,9 @@ export default function App() {
       playingUrl={playingUrl}
       onPlay={url => player.toggle(url)}
       genrePlaylist={genrePlaylist}
-      // A city's own playlist is the Sound of its most distinctive genre that
-      // actually has one — see components/cityPlaylist.ts for the rule.
-      cityPlaylist={city => {
-        for (const g of city.genres) {
-          const id = provider?.playlistForGenre(g.slug);
-          if (id) return { playlistId: id, label: `the sound of ${g.name}` };
-        }
-        return { playlistId: null, label: `the sound of ${city.name}` };
-      }}
       cityMixFor={cityMixFor}
-      onPlayCityMix={city =>
-        player.playAll((cityMixFor?.(city) ?? []).map(s => s.genre.previewUrl))
+      onPlayCityMix={(city: City) =>
+        player.playAll(cityMixFor(city).map(s => s.genre.previewUrl))
       }
     />
   );

@@ -24,7 +24,7 @@ const gi = (over: Partial<GenreInfo> = {}): GenreInfo => ({
 });
 
 const fixture = (genres: Record<string, GenreInfo>, playlists: Record<string, string> = {}): AppData => ({
-  cities: [], cityBySlug: new Map(), genres, playlists,
+  cities: [], cityBySlug: new Map(), genres, playlists, geo: {},
 });
 
 describe('LocalProvider', () => {

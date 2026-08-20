@@ -1,4 +1,6 @@
-import type { TripStop } from '../lib/types';
+import { useState } from 'react';
+import type { Track, TripStop } from '../lib/types';
+import StopTracks from './StopTracks';
 import { alpha, lift } from './tint';
 
 /** Per-leg identity colors for the city badges. Cycles past 6 legs. */
@@ -13,6 +15,8 @@ export interface ComboPlaylistViewProps {
   onPlay(url: string | null): void;
   onRemix(): void;
   onPlayAll(): void;
+  /** When provided, stops can expand into provider-resolved track lists. */
+  loadTracks?(slug: string): Promise<Track[]>;
 }
 
 /**
@@ -27,8 +31,10 @@ export default function ComboPlaylistView({
   onPlay,
   onRemix,
   onPlayAll,
+  loadTracks,
 }: ComboPlaylistViewProps) {
   const playable = stops.filter(s => s.genre.previewUrl).length;
+  const [expandedSlug, setExpandedSlug] = useState<string | null>(null);
 
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
@@ -82,9 +88,10 @@ export default function ComboPlaylistView({
             return (
               <li
                 key={`${stop.citySlug}-${genre.slug}-${i}`}
-                className="flex items-center gap-3 px-4 py-3 transition duration-200 hover:bg-slate-800/40 sm:gap-4 sm:px-6"
+                className="px-4 py-3 transition duration-200 hover:bg-slate-800/40 sm:px-6"
                 style={playing ? { background: alpha(genre.color, 0.08) } : undefined}
               >
+                <div className="flex items-center gap-3 sm:gap-4">
                 <span className="w-6 shrink-0 text-right font-mono text-xs tabular-nums text-slate-600">
                   {String(i + 1).padStart(2, '0')}
                 </span>
@@ -157,6 +164,28 @@ export default function ComboPlaylistView({
                 <span className="hidden shrink-0 font-mono text-[11px] tabular-nums text-slate-500 sm:block">
                   {genre.score.toFixed(2)}
                 </span>
+
+                {loadTracks && (
+                  <button
+                    type="button"
+                    onClick={() => setExpandedSlug(e => (e === genre.slug ? null : genre.slug))}
+                    aria-expanded={expandedSlug === genre.slug}
+                    className="shrink-0 cursor-pointer rounded-full border border-slate-700 px-2 py-1 text-[10px] tracking-wide text-slate-400 transition duration-200 hover:border-slate-500 hover:text-slate-200"
+                  >
+                    tracks {expandedSlug === genre.slug ? '▴' : '▾'}
+                  </button>
+                )}
+                </div>
+
+                {loadTracks && expandedSlug === genre.slug && (
+                  <StopTracks
+                    genreSlug={genre.slug}
+                    genreColor={genre.color}
+                    loadTracks={loadTracks}
+                    playingUrl={playingUrl}
+                    onPlay={onPlay}
+                  />
+                )}
               </li>
             );
           })}

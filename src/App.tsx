@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
@@ -23,6 +23,10 @@ export default function App() {
   const providerKind: ProviderKind =
     new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
   const provider = useMemo(() => (data ? getProvider(data, providerKind) : null), [data, providerKind]);
+  const loadTracks = useCallback(
+    (slug: string) => provider!.tracksForGenre(slug, 5),
+    [provider],
+  );
 
   const itineraryCities = useMemo(
     () => data?.cities.map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length })) ?? [],
@@ -90,6 +94,7 @@ export default function App() {
             onPlay={url => player.toggle(url)}
             onRemix={() => setSeed(s => s + 1)}
             onPlayAll={() => player.playAll(stops.map(s => s.genre.previewUrl))}
+            loadTracks={provider ? loadTracks : undefined}
           />
         )}
       </main>

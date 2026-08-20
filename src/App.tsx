@@ -3,7 +3,7 @@ import { loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { player, useNowPlaying } from './lib/audio';
-import type { City } from './lib/types';
+import type { City, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
@@ -41,6 +41,12 @@ export default function App() {
     () => (data && legCities.length ? buildTripMix(legCities, data.genres, data.playlists, { seed }) : []),
     [data, legCities, seed],
   );
+  /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
+  const cityMixes = useMemo(() => {
+    const m = new Map<string, TripStop[]>();
+    if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
+    return m;
+  }, [data, legCities, seed]);
   /** previewUrl -> "genre — Artist "Track"" for the transport bar. */
   const nowPlayingLabel = useMemo(() => {
     if (!playingUrl || !data) return null;
@@ -82,6 +88,10 @@ export default function App() {
                 playingUrl={playingUrl}
                 onPlay={url => player.toggle(url)}
                 playlistIdFor={slug => provider?.playlistForGenre(slug) ?? null}
+                cityMix={cityMixes.get(c.slug) ?? []}
+                onPlayCityMix={() =>
+                  player.playAll((cityMixes.get(c.slug) ?? []).map(s => s.genre.previewUrl))
+                }
               />
             ))}
           </TripCarousel>

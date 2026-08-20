@@ -1,11 +1,8 @@
 import { useState } from 'react';
 import type { Track, TripStop } from '../lib/types';
 import StopTracks from './StopTracks';
-import { alpha, lift } from './tint';
+import { alpha, lift, legColor } from './tint';
 
-/** Per-leg identity colors for the city badges. Cycles past 6 legs. */
-const LEG_COLORS = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24', '#fb7185', '#2dd4bf'];
-const legColor = (i: number) => LEG_COLORS[((i % LEG_COLORS.length) + LEG_COLORS.length) % LEG_COLORS.length];
 
 export interface ComboPlaylistViewProps {
   stops: TripStop[];

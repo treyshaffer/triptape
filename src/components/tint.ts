@@ -46,3 +46,8 @@ export function lift(hex: string, min = 0.62): string {
   const mix = (c: number) => Math.round(c + (255 - c) * t);
   return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
 }
+
+/** Per-leg identity colors for city badges/borders across all trip views. */
+export const LEG_COLORS = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24', '#fb7185', '#2dd4bf'];
+export const legColor = (i: number) =>
+  LEG_COLORS[((i % LEG_COLORS.length) + LEG_COLORS.length) % LEG_COLORS.length];

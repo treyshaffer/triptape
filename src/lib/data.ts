@@ -1,4 +1,6 @@
-import { classifySuperGenres } from './superGenres';
+import { feature } from 'topojson-client';
+import type { Topology } from 'topojson-specification';
+import { classifySuperGenres } from './superGenres.ts';
 import type { City, CityTape, GenreInfo } from './types';
 
 /** Everything the app needs, loaded once at startup. */
@@ -75,4 +77,12 @@ export async function loadCityTape(slug: string): Promise<CityTape | null> {
   } catch {
     return null;
   }
+}
+
+export type LandOutline = GeoJSON.FeatureCollection | GeoJSON.Feature;
+
+/** World land silhouette (world-atlas 110m) for the WorldMap backdrop. */
+export async function loadLandOutline(): Promise<LandOutline> {
+  const topo: Topology = await fetch('/data/land-110m.json').then(r => r.json());
+  return feature(topo, topo.objects.land);
 }

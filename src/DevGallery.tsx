@@ -918,9 +918,10 @@ export default function DevGallery() {
       </main>
 
       <NowPlayingBar
-        label={playingUrl ? (LABEL_BY_URL.get(playingUrl) ?? 'Unknown track') : null}
-        onStop={() => setPlayingUrl(null)}
-      />
+          state={{ url: 'https://example/preview.mp3', meta: { title: 'drill francais', subtitle: 'Norsacce Berlusconi "Phoenix"', cover: null, color: '#989303' }, paused: false, time: 12, duration: 30 }}
+          onPauseResume={() => {}}
+          onStop={() => {}}
+        />
     </div>
   );
 }

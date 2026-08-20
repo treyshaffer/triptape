@@ -1,49 +1,84 @@
+import type { PlayerState } from '../lib/audio';
+import { alpha, lift } from './tint';
+
 export interface NowPlayingBarProps {
-  /** e.g. `london rap — Yung Fume "Secrets"`. Null hides the bar entirely. */
-  label: string | null;
+  state: PlayerState;
+  onPauseResume(): void;
   onStop(): void;
 }
 
 /**
- * Fixed transport bar. Stays mounted so it can animate in/out, but is fully
- * hidden (and removed from the a11y tree + pointer events) when nothing plays.
+ * SoundCloud-style fixed transport bar: the ONE place playback shows up,
+ * whatever component started it (chip, tape, map dot, trip radio). Cover,
+ * marquee title, progress line, pause/stop. Hidden when nothing is loaded.
  */
-export default function NowPlayingBar({ label, onStop }: NowPlayingBarProps) {
-  const open = Boolean(label);
+export default function NowPlayingBar({ state, onPauseResume, onStop }: NowPlayingBarProps) {
+  const { url, meta, paused, time, duration } = state;
+  const active = !!url;
+  const accent = meta?.color ?? '#34d399';
+  const progress = duration > 0 ? Math.min(100, (time / duration) * 100) : 0;
+  const label = meta ? `${meta.title}${meta.subtitle ? ` — ${meta.subtitle}` : ''}` : 'Preview';
 
   return (
     <div
-      aria-hidden={!open}
-      className={`fixed inset-x-0 bottom-0 z-50 transition duration-200 ${
-        open ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-full opacity-0'
+      aria-hidden={!active}
+      className={`fixed inset-x-0 bottom-0 z-20 border-t border-slate-800 bg-slate-950/95 backdrop-blur transition-transform duration-300 ${
+        active ? 'translate-y-0' : 'pointer-events-none translate-y-full'
       }`}
     >
-      <div className="border-t border-slate-800 bg-slate-900/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
-          <span className="flex items-end gap-[3px]" aria-hidden="true">
-            <i className="h-3 w-[3px] animate-pulse rounded-full bg-emerald-400 [animation-delay:0ms]" />
-            <i className="h-5 w-[3px] animate-pulse rounded-full bg-emerald-400 [animation-delay:150ms]" />
-            <i className="h-2 w-[3px] animate-pulse rounded-full bg-emerald-400 [animation-delay:300ms]" />
-          </span>
-
-          <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-semibold tracking-[0.2em] text-slate-500 uppercase">
-              Now playing
-            </p>
-            <p className="truncate text-sm font-medium text-slate-100" aria-live="polite">
-              {label}
-            </p>
-          </div>
-
-          <button
-            type="button"
-            onClick={onStop}
-            className="shrink-0 cursor-pointer rounded-full border border-slate-700 px-4 py-1.5 text-sm font-medium text-slate-300 transition duration-200 hover:border-slate-500 hover:bg-slate-800 hover:text-slate-100"
-          >
-            <span aria-hidden="true">⏹</span> Stop
-          </button>
+      <div className="h-0.5 w-full bg-slate-800">
+        <div
+          className="h-full transition-[width] duration-300 ease-linear"
+          style={{ width: `${progress}%`, background: lift(accent) }}
+        />
+      </div>
+      <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-2 sm:px-6">
+        <div
+          className="relative size-9 shrink-0 overflow-hidden rounded-md border"
+          style={{ borderColor: alpha(accent, 0.5), background: alpha(accent, 0.15) }}
+        >
+          {meta?.cover ? (
+            <img src={meta.cover} alt="" className="size-full object-cover" />
+          ) : (
+            <span className="grid size-full place-items-center text-xs" style={{ color: lift(accent) }} aria-hidden="true">
+              ♫
+            </span>
+          )}
         </div>
+
+        <div className="min-w-0 flex-1 overflow-hidden" title={label}>
+          <div className="marquee-window">
+            <span className="marquee-text text-sm text-slate-200">
+              <span className="font-semibold" style={{ color: lift(accent) }}>{meta?.title ?? 'Preview'}</span>
+              {meta?.subtitle && <span className="text-slate-400"> — {meta.subtitle}</span>}
+            </span>
+          </div>
+        </div>
+
+        <span className="hidden shrink-0 font-mono text-[11px] tabular-nums text-slate-500 sm:block">
+          {fmt(time)} / {fmt(duration)}
+        </span>
+
+        <button
+          type="button"
+          onClick={onPauseResume}
+          aria-label={paused ? 'Resume' : 'Pause'}
+          className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border text-xs transition duration-200"
+          style={{ borderColor: alpha(accent, 0.6), background: alpha(accent, 0.18), color: lift(accent) }}
+        >
+          <span aria-hidden="true">{paused ? '▶' : '⏸'}</span>
+        </button>
+        <button
+          type="button"
+          onClick={onStop}
+          aria-label="Stop playback"
+          className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-700 text-xs text-slate-400 transition duration-200 hover:border-slate-500 hover:text-slate-200"
+        >
+          <span aria-hidden="true">✕</span>
+        </button>
       </div>
     </div>
   );
 }
+
+const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;

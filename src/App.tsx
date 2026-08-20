@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadCityTape, loadData, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
-import { player, useNowPlaying } from './lib/audio';
+import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
 import TripCarousel from './components/TripCarousel';
@@ -26,6 +26,7 @@ export default function App() {
   const [seed, setSeed] = useState(() => readUrlState().seed);
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
   const playingUrl = useNowPlaying();
+  const playerState = usePlayerState();
 
   useEffect(() => {
     loadData().then(setData).catch(err => console.error('data load failed', err));
@@ -73,15 +74,29 @@ export default function App() {
     if (data) for (const c of legCities) m.set(c.slug, buildTripMix([c], data.genres, data.playlists, { seed, perLegLimit: 8 }));
     return m;
   }, [data, legCities, seed]);
-  /** previewUrl -> "genre — Artist "Track"" for the transport bar. */
-  const nowPlayingLabel = useMemo(() => {
-    if (!playingUrl || !data) return null;
-    for (const c of legCities) {
-      const g = c.genres.find(g => g.previewUrl === playingUrl);
-      if (g) return `${g.name}${g.example ? ` — ${g.example}` : ''}`;
-    }
-    return 'preview';
-  }, [playingUrl, data, legCities]);
+  useEffect(() => {
+    if (!data) return;
+    const genreByUrl = new Map(
+      Object.values(data.genres).filter(g => g.previewUrl).map(g => [g.previewUrl, g]),
+    );
+    const tapeTrackByUrl = new Map(
+      [...tapes.values()].flatMap(t => t?.tracks ?? []).map(t => [t.previewUrl, t]),
+    );
+    player.setResolver(url => {
+      const track = tapeTrackByUrl.get(url);
+      if (track) {
+        return {
+          title: track.title,
+          subtitle: track.artist,
+          cover: track.cover,
+          color: data.genres[track.genreSlug]?.color,
+        };
+      }
+      const g = genreByUrl.get(url);
+      if (g) return { title: g.name, subtitle: g.example ?? undefined, color: g.color };
+      return null;
+    });
+  }, [data, tapes]);
 
   if (!data) {
     return (
@@ -163,7 +178,11 @@ export default function App() {
         )}
       </main>
 
-      <NowPlayingBar label={nowPlayingLabel} onStop={() => player.stop()} />
+      <NowPlayingBar
+        state={playerState}
+        onPauseResume={() => player.pauseResume()}
+        onStop={() => player.stop()}
+      />
     </div>
   );
 }

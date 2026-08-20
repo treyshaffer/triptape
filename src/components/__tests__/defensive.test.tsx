@@ -11,7 +11,7 @@ import CityCard from '../CityCard';
 import ComboPlaylistView from '../ComboPlaylistView';
 import GenreChip from '../GenreChip';
 import ItineraryBuilder from '../ItineraryBuilder';
-import { cardProps, city, cityPlaylistFor, itineraryCities, stop } from './fixtures';
+import { cardProps, city, itineraryCities, stop } from './fixtures';
 import type { City, CityGenre } from '../../lib/types';
 
 afterEach(cleanup);
@@ -81,8 +81,11 @@ describe('long names', () => {
       />,
     );
     const chip = screen.getByText(ABSURD);
-    expect(chip.className).toContain('truncate');
-    expect(chip.className).toContain('max-w-44');
+    // The name sits inside the row's truncating, min-w-0 flex cell — that is what
+    // keeps a 300-char city from blowing the itinerary row open.
+    const cell = chip.closest('.truncate')!;
+    expect(cell).toBeTruthy();
+    expect(cell.className).toContain('min-w-0');
   });
 });
 
@@ -181,20 +184,16 @@ describe('trip shapes the engine can emit', () => {
 });
 
 describe('CityCard prop churn', () => {
-  test('swapping the city prop swaps the tags and the playlist', () => {
+  test('swapping the city prop swaps the tags and the mix', () => {
     const paris = city('paris');
     const berlin = city('berlin');
-    const b = cityPlaylistFor(berlin);
 
     const { rerender } = render(<CityCard {...cardProps(paris, noop)} />);
-    expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'The Sound of Paris' })).toBeTruthy();
 
     rerender(<CityCard {...cardProps(berlin, noop)} />);
-    expect(screen.getByRole('heading', { name: 'Berlin' })).toBeTruthy();
-    expect(screen.queryByText(paris.genres[0].name)).toBeNull();
-    expect((screen.getByTitle(`Spotify playlist — ${b.label}`) as HTMLIFrameElement).src).toBe(
-      `https://open.spotify.com/embed/playlist/${b.playlistId}`,
-    );
+    expect(screen.getByRole('heading', { name: 'The Sound of Berlin' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: paris.genres[0].name })).toBeNull();
   });
 });
 

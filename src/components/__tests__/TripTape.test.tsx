@@ -12,7 +12,7 @@ import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { useState } from 'react';
 import TripTape from '../TripTape';
-import { cities, city, cityPlaylistFor, genrePlaylistFor, geo } from './fixtures';
+import { cities, city, cityMixFor, genrePlaylistFor, geo } from './fixtures';
 
 afterEach(cleanup);
 
@@ -46,7 +46,8 @@ function Harness({ initialLegs = [] as string[] }) {
     <TripTape
       cities={cities}
       geo={geo}
-      cityPlaylist={cityPlaylistFor}
+      cityMixFor={cityMixFor}
+      onPlayCityMix={() => {}}
       genrePlaylist={genrePlaylistFor}
       playingUrl={playingUrl}
       onPlay={url => {
@@ -89,35 +90,43 @@ describe('TripTape', () => {
     }
   });
 
-  test('each card gets its own playlist from the cityPlaylist prop', async () => {
+  test('each card leads with that city\'s own mix', async () => {
     const user = userEvent.setup();
     await planAndGo(user, ['paris', 'berlin']);
-
-    for (const slug of ['paris', 'berlin']) {
-      const { playlistId, label } = cityPlaylistFor(city(slug));
-      const frame = screen.getByTitle(`Spotify playlist — ${label}`) as HTMLIFrameElement;
-      expect(frame.src).toBe(`https://open.spotify.com/embed/playlist/${playlistId}`);
-    }
+    expect(screen.getByRole('heading', { name: 'The Sound of Paris' })).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'The Sound of Berlin' })).toBeTruthy();
   });
 
-  test('selecting a genre tag raises onPlay and shows it in the now-playing bar', async () => {
+  test('playing a mix row raises onPlay and shows it in the now-playing bar', async () => {
     const user = userEvent.setup();
     const genre = city('paris').genres[0];
     onPlaySpy.mockClear();
     await planAndGo(user, ['paris']);
 
-    await user.click(screen.getAllByRole('button', { name: genre.name })[0]);
+    await user.click(screen.getAllByRole('button', { name: `Play ${genre.name}` })[0]);
     expect(onPlaySpy).toHaveBeenCalledWith(genre.previewUrl);
     expect(screen.getByText(`${genre.name} — ${genre.example}`)).toBeTruthy();
+  });
+
+  test('clicking a genre tag opens it in a drawer without losing the city', async () => {
+    const user = userEvent.setup();
+    const genre = city('paris').genres[1];
+    await planAndGo(user, ['paris']);
+
+    await user.click(screen.getAllByRole('button', { name: genre.name })[0]);
+    expect(screen.getByRole('heading', { name: 'The Sound of Paris' })).toBeTruthy();
+    expect(
+      screen.getAllByRole('button', { name: genre.name })[0].getAttribute('aria-pressed'),
+    ).toBe('true');
   });
 
   test('Stop clears the now-playing bar', async () => {
     const user = userEvent.setup();
     const genre = city('paris').genres[0];
     await planAndGo(user, ['paris']);
-    await user.click(screen.getAllByRole('button', { name: genre.name })[0]);
+    await user.click(screen.getAllByRole('button', { name: `Play ${genre.name}` })[0]);
 
-    await user.click(screen.getByRole('button', { name: /^Stop$/ }));
+    await user.click(screen.getAllByRole('button', { name: /^Stop$/ })[0]);
     expect(screen.queryByText(`${genre.name} — ${genre.example}`)).toBeNull();
   });
 

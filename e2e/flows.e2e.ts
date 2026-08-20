@@ -87,17 +87,23 @@ test('building Paris → Amsterdam → Berlin renders a trip', async ({ page }) 
   expect(errors, `errors while building a trip:\n${errors.join('\n')}`).toEqual([]);
 });
 
-test('a built trip exposes at least one playlist embed', async ({ page }) => {
+test('a city leads with its own mix, and a genre opens a Spotify embed', async ({ page }) => {
   await page.goto('/');
   await addCity(page, 'paris');
   await startTrip(page);
 
-  // The iframe is blocked from loading on purpose — we assert the app asked for
-  // the right thing, not that Spotify rendered it.
+  // The city's own playlist is the main event; no per-genre embed up front.
+  await expect(page.getByRole('heading', { name: /the sound of/i }).first()).toBeVisible();
+
+  // Opening a genre is what surfaces an embed. The iframe is blocked from
+  // loading on purpose — assert the app asked for the right URL, not that
+  // Spotify rendered it.
+  await genreTags(page).first().click();
   const frame = page.locator('iframe[src*="open.spotify.com/embed/playlist/"]').first();
-  await expect(frame).toHaveCount(1);
-  const src = await frame.getAttribute('src');
-  expect(src).toMatch(/^https:\/\/open\.spotify\.com\/embed\/playlist\/[A-Za-z0-9]+$/);
+  await expect(frame).toBeAttached();
+  expect(await frame.getAttribute('src')).toMatch(
+    /^https:\/\/open\.spotify\.com\/embed\/playlist\/[A-Za-z0-9]+$/,
+  );
 });
 
 test('genre tags are interactive and clicking one changes something', async ({ page }) => {

@@ -81,18 +81,28 @@ export const itineraryCities = cities.map(c => ({
 }));
 
 /**
- * CityCard's props as of `ui@8c35716` (cityPlaylist + genrePlaylist). Kept in one
- * place because this contract has moved twice in an hour — when it moves again,
- * this is the only thing that has to change.
+ * CityCard's props as of `ui@36c2cae` (cityMix + drawer). This contract has moved
+ * four times in an hour, so every test builds its props from here — when it moves
+ * again, this is the only thing that has to change.
  */
 export function cardProps(c: City, onPlay: (url: string | null) => void, playingUrl: string | null = null) {
   return {
     city: c,
-    cityPlaylist: cityPlaylistFor(c),
-    genrePlaylist: genrePlaylistFor,
+    cityMix: cityMixFor(c),
+    onPlayCityMix: () => {},
     playingUrl,
     onPlay,
+    onOpenGenre: () => {},
   };
+}
+
+/**
+ * Stand-in for the engine's "Sound of <city>" walk: the city's top genres in
+ * order, as TripStops on one leg. Real genres, real preview urls — only the
+ * weighting is not the engine's.
+ */
+export function cityMixFor(c: City, count = 8): TripStop[] {
+  return c.genres.slice(0, count).map((_, i) => stop(c, 0, i));
 }
 
 /** A genre-level playlist resolver, wired the way the app wires it. */

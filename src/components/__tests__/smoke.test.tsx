@@ -14,7 +14,7 @@ import {
   cardProps,
   cities,
   city,
-  cityPlaylistFor,
+  cityMixFor,
   genrePlaylistFor,
   geo,
   itineraryCities,
@@ -39,17 +39,16 @@ const noop = () => {};
 describe('render smoke', () => {
   test('CityCard renders a real city with its one playlist', () => {
     const paris = city('paris');
-    const { label } = cityPlaylistFor(paris);
     render(<CityCard {...cardProps(paris, noop)} />);
     expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
     expect(screen.getByText('France')).toBeTruthy();
-    expect(screen.getAllByText(label)).not.toHaveLength(0);
+    expect(screen.getByRole('heading', { name: 'The Sound of Paris' })).toBeTruthy();
   });
 
   test('GenreChip renders a real CityGenre', () => {
     const genre = city('paris').genres[0];
     render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} />);
-    expect(screen.getByText(genre.name)).toBeTruthy();
+    expect(screen.getByRole('button', { name: genre.name })).toBeTruthy();
   });
 
   test('ComboPlaylistView renders a real trip', () => {
@@ -111,7 +110,8 @@ describe('render smoke', () => {
       <TripTape
         cities={cities}
         geo={geo}
-        cityPlaylist={cityPlaylistFor}
+        cityMixFor={cityMixFor}
+        onPlayCityMix={noop}
         genrePlaylist={genrePlaylistFor}
         playingUrl={null}
         onPlay={noop}

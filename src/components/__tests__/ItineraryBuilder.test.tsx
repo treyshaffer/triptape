@@ -87,12 +87,10 @@ describe('ItineraryBuilder', () => {
     ).toBe(true);
   });
 
-  test('empty itinerary offers the Paris → Amsterdam → Berlin suggestion', async () => {
-    const user = userEvent.setup();
-    const { onChange } = renderBuilder([]);
-    const suggest = screen.getByRole('button', { name: 'Paris → Amsterdam → Berlin' });
-    await user.click(suggest);
-    expect(onChange).toHaveBeenCalledWith(['paris', 'amsterdam', 'berlin']);
+  test('an empty itinerary shows no legs at all — nothing is preloaded', () => {
+    renderBuilder([]);
+    expect(screen.getByRole('combobox')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /^Remove / })).toBeNull();
   });
 
   test('a leg whose slug is not in the city list still renders (falls back to the slug)', () => {

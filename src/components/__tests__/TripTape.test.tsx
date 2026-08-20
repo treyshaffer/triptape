@@ -38,10 +38,16 @@ beforeAll(() => {
 
 const onPlaySpy = vi.fn();
 
+const LENSES = [
+  { id: 'electronic', label: 'Electronic' },
+  { id: 'hiphop', label: 'Hip-hop' },
+];
+
 /** Stands in for App.tsx: owns the state TripTape no longer owns. */
 function Harness({ initialLegs = [] as string[] }) {
   const [legs, setLegs] = useState<string[]>(initialLegs);
   const [playingUrl, setPlayingUrl] = useState<string | null>(null);
+  const [lens, setLens] = useState<string[]>([]);
   return (
     <TripTape
       cities={cities}
@@ -56,6 +62,9 @@ function Harness({ initialLegs = [] as string[] }) {
       }}
       legs={legs}
       onLegsChange={setLegs}
+      lenses={LENSES}
+      lens={lens}
+      onLensChange={setLens}
     />
   );
 }
@@ -148,6 +157,26 @@ describe('TripTape', () => {
     await user.click(screen.getByRole('button', { name: 'Listen' }));
     expect(screen.getAllByRole('region')).toHaveLength(1);
     expect(screen.getByRole('region', { name: 'Leg 1: Paris' })).toBeTruthy();
+  });
+
+  test('the taste lens is offered and toggles without disturbing the trip', async () => {
+    const user = userEvent.setup();
+    await planAndGo(user, ['paris']);
+
+    const electronic = screen.getByRole('button', { name: 'Electronic' });
+    expect(electronic.getAttribute('aria-pressed')).toBe('false');
+
+    await user.click(electronic);
+    expect(screen.getByRole('button', { name: 'Electronic' }).getAttribute('aria-pressed')).toBe(
+      'true',
+    );
+    // Narrowing the lens must not drop the city you are looking at.
+    expect(screen.getByRole('heading', { name: 'The Sound of Paris' })).toBeTruthy();
+
+    await user.click(screen.getByRole('button', { name: 'Electronic' }));
+    expect(screen.getByRole('button', { name: 'Electronic' }).getAttribute('aria-pressed')).toBe(
+      'false',
+    );
   });
 
   test('the trip header reads back the itinerary', async () => {

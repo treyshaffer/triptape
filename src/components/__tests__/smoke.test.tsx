@@ -117,6 +117,9 @@ describe('render smoke', () => {
         onPlay={noop}
         legs={[]}
         onLegsChange={noop}
+        lenses={[{ id: 'electronic', label: 'Electronic' }]}
+        lens={[]}
+        onLensChange={noop}
       />,
     );
     expect(screen.getByRole('heading', { name: 'TripTape' })).toBeTruthy();

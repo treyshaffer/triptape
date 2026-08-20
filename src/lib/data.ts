@@ -7,12 +7,15 @@ export interface AppData {
   genres: Record<string, GenreInfo>;
   /** genre slug -> "The Sound of X" Spotify playlist id */
   playlists: Record<string, string>;
+  /** city slug -> lat/lon (GeoNames join, see scripts/build-geo.mjs) */
+  geo: Record<string, { lat: number; lon: number }>;
 }
 
 export function indexData(
   cities: City[],
   genres: Record<string, GenreInfo>,
   rawPlaylists: Record<string, { sound: string }>,
+  geo: Record<string, { lat: number; lon: number }> = {},
 ): AppData {
   const playlists: Record<string, string> = {};
   for (const [slug, p] of Object.entries(rawPlaylists)) playlists[slug] = p.sound;
@@ -21,16 +24,18 @@ export function indexData(
     cityBySlug: new Map(cities.map(c => [c.slug, c])),
     genres,
     playlists,
+    geo,
   };
 }
 
 export async function loadData(): Promise<AppData> {
-  const [cities, genres, playlists] = await Promise.all([
+  const [cities, genres, playlists, geo] = await Promise.all([
     fetch('/data/cities.json').then(r => r.json()),
     fetch('/data/genres.json').then(r => r.json()),
     fetch('/data/playlists.json').then(r => r.json()),
+    fetch('/data/citygeo.json').then(r => r.json()),
   ]);
-  return indexData(cities, genres, playlists);
+  return indexData(cities, genres, playlists, geo);
 }
 
 /**

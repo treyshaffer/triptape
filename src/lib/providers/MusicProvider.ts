@@ -1,6 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
 import { LocalProvider } from './LocalProvider';
+import { DeezerProvider } from './DeezerProvider';
 
 /**
  * Abstraction over "where do tracks and playlists come from".
@@ -18,7 +19,12 @@ export interface MusicProvider {
   playlistForGenre(slug: string): string | null;
 }
 
-export function getProvider(data: AppData): MusicProvider {
-  // Future: read a ?provider= flag and return DeezerProvider / SpotifyProvider.
-  return new LocalProvider(data);
+export type ProviderKind = 'local' | 'deezer';
+
+/**
+ * `?provider=deezer` opts into the live API; default is the bundled dataset.
+ * An OAuth'd Spotify Web API provider would be the third branch here.
+ */
+export function getProvider(data: AppData, kind: ProviderKind = 'local'): MusicProvider {
+  return kind === 'deezer' ? new DeezerProvider(data) : new LocalProvider(data);
 }

@@ -67,3 +67,21 @@ describe('buildTripMix', () => {
     expect(stops.every(s => s.playlistId === null)).toBe(true);
   });
 });
+
+// mapper for the live-API provider (pure, no network)
+import { mapDeezerTracks } from './providers/DeezerProvider';
+describe('mapDeezerTracks', () => {
+  it('maps and filters deezer search results', () => {
+    const json = { data: [
+      { title: 'Song A', preview: 'https://cdn/x.mp3', artist: { name: 'Artist A' } },
+      { title: 'No preview', preview: '', artist: { name: 'B' } },
+    ] };
+    const t = mapDeezerTracks(json, 'frenchtechno');
+    expect(t).toHaveLength(1);
+    expect(t[0]).toMatchObject({ title: 'Song A', artist: 'Artist A', source: 'deezer', genreSlug: 'frenchtechno' });
+  });
+  it('tolerates garbage responses', () => {
+    expect(mapDeezerTracks(null, 'x')).toEqual([]);
+    expect(mapDeezerTracks({ error: true }, 'x')).toEqual([]);
+  });
+});

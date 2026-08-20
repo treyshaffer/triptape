@@ -2,45 +2,101 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { feature } from 'topojson-client';
 import type { Topology } from 'topojson-specification';
 import type { City } from '../lib/types';
-import { alpha, ink } from './tint';
+import { cityColor, ink } from './tint';
 
 export interface WorldMapProps {
   cities: City[];
   geo: Record<string, { lat: number; lon: number }>;
-  /** Cities on the trip, in order — drawn as a numbered, connected route. */
+  /** Cities on the trip, in order — the only dots the map draws. */
   tripSlugs: string[];
   playingUrl: string | null;
   selectedSlug: string | null;
   /** Click a dot: open the city. */
   onSelect(city: City): void;
-  /** Cmd/Ctrl-click a dot: add the city to the itinerary. */
+  /** Shrink to make room for a city card below, without moving the page. */
+  compact?: boolean;
+  /**
+   * Reserved. The map used to plot all 314 cities so you could ⌘-click an
+   * unvisited one onto the trip. That is a browse-the-world feature, not a
+   * read-your-trip one, so it is parked until there is a mode for it — the
+   * prop stays so the caller does not have to change when it comes back.
+   */
   onAddToTrip(slug: string): void;
 }
 
-// Equirectangular, clipped to inhabited latitudes (Antarctica wastes a third
-// of the canvas otherwise). 1° of lon == 1° of lat in px.
 const W = 960;
-const LAT_TOP = 84;
-const LAT_BOT = -58;
-const H = Math.round((W / 360) * (LAT_TOP - LAT_BOT));
-const project = (lon: number, lat: number) => ({
-  x: ((lon + 180) / 360) * W,
-  y: ((LAT_TOP - lat) / (LAT_TOP - LAT_BOT)) * H,
-});
+/**
+ * Logical canvas heights. The map gives up a band of its height when a city
+ * card opens underneath it, so the card arrives in space the map vacated
+ * rather than by shoving the page around. Framing recomputes from whichever
+ * height is live, so the trip stays fitted at both sizes.
+ */
+const H_FULL = 540;
+const H_OPEN = 400;
+/** Fraction of the trip's own span left as breathing room on every side. */
+const PAD = 0.28;
+/** Degrees. A one-city trip still gets a region rather than infinite zoom. */
+const MIN_SPAN = 12;
+const DOT_R = 6.5;
+
+/*
+ * Stop colour comes from `cityColor(slug)` — the same identity colour the city
+ * wears in the itinerary, the search results and its card. This used to be a
+ * per-leg palette indexed by position, which kept stops distinct but meant a
+ * city changed colour when you reordered the trip, and disagreed with every
+ * other surface. The genre keeps its own colour in the tooltip, where it is
+ * the thing being named.
+ */
+
+/**
+ * The smallest longitude window containing every point.
+ *
+ * Naive min/max breaks across the antimeridian — Tokyo (139) and Los Angeles
+ * (-118) are 103° apart the short way but read as 257° apart by subtraction.
+ * The widest empty gap between sorted longitudes is the part of the globe the
+ * trip does NOT touch; the window is its complement.
+ */
+function lonWindow(lons: number[]): { center: number; span: number } {
+  if (lons.length === 0) return { center: 0, span: 360 };
+  if (lons.length === 1) return { center: lons[0], span: 0 };
+  const s = [...lons].sort((a, b) => a - b);
+  let gapAt = s.length - 1;
+  let gap = s[0] + 360 - s[s.length - 1]; // the wrap-around gap
+  for (let i = 1; i < s.length; i++) {
+    if (s[i] - s[i - 1] > gap) {
+      gap = s[i] - s[i - 1];
+      gapAt = i - 1;
+    }
+  }
+  const span = 360 - gap;
+  const start = s[(gapAt + 1) % s.length]; // window opens where the gap closes
+  return { center: start + span / 2, span };
+}
+
+/** Signed shortest offset from `center` to `lon`, in -180..180. */
+const offset = (lon: number, center: number) => ((lon - center + 540) % 360) - 180;
+
+interface View {
+  lon0: number;
+  lat0: number;
+  /** Degrees of longitude across the full canvas width. */
+  spanLon: number;
+}
 
 interface Dot {
   x: number;
   y: number;
-  r: number;
   city: City;
+  color: string;
 }
 
 /**
- * Every city in the dataset as a dot, with the current trip drawn through it.
+ * The trip, drawn on the world.
  *
- * Deliberately abstract: a flat land silhouette, no borders or labels. The
- * geography is only there so the dots have somewhere to sit — the thing you
- * are actually reading is where the sound is.
+ * Framed on the itinerary rather than on the planet: the view fits the cities
+ * you picked, so a Europe trip is a map of Europe and only a genuinely global
+ * one zooms out. Deliberately abstract — a flat land silhouette, no borders,
+ * no graticule. Dots are all one size; a city is a place, not a quantity.
  */
 export default function WorldMap({
   cities,
@@ -48,9 +104,10 @@ export default function WorldMap({
   tripSlugs,
   playingUrl,
   selectedSlug,
+  compact = false,
   onSelect,
-  onAddToTrip,
 }: WorldMapProps) {
+  const H = compact ? H_OPEN : H_FULL;
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [land, setLand] = useState<GeoJSON.FeatureCollection | GeoJSON.Feature | null>(null);
   const [hover, setHover] = useState<Dot | null>(null);
@@ -62,25 +119,53 @@ export default function WorldMap({
       .catch(err => console.error('land outline failed to load', err));
   }, []);
 
-  const dots = useMemo<Dot[]>(
-    () =>
-      cities
-        .filter(c => geo[c.slug] && c.genres.length > 0)
-        .map(c => {
-          const { x, y } = project(geo[c.slug].lon, geo[c.slug].lat);
-          return { x, y, r: 2 + Math.log2(1 + c.genres.length), city: c };
-        })
-        // Big hubs draw last (on top) so London isn't buried under its suburbs.
-        .sort((a, b) => a.r - b.r),
-    [cities, geo],
-  );
+  const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
 
-  const route = useMemo(
+  /** The trip's cities, in order, that we can actually place. */
+  const stops = useMemo(
     () =>
       tripSlugs
-        .filter(s => geo[s])
-        .map(s => ({ slug: s, ...project(geo[s].lon, geo[s].lat) })),
-    [tripSlugs, geo],
+        .map(slug => ({ city: bySlug.get(slug), at: geo[slug] }))
+        .filter((s): s is { city: City; at: { lat: number; lon: number } } =>
+          Boolean(s.city && s.at),
+        ),
+    [tripSlugs, bySlug, geo],
+  );
+
+  // Fit the view to the stops. Equal degrees-per-pixel on both axes, so the
+  // silhouette keeps its shape at every zoom level.
+  const view = useMemo<View>(() => {
+    if (stops.length === 0) return { lon0: 10, lat0: 25, spanLon: 340 };
+
+    const { center: lon0, span: rawLon } = lonWindow(stops.map(s => s.at.lon));
+    const lats = stops.map(s => s.at.lat);
+    const latMin = Math.min(...lats);
+    const latMax = Math.max(...lats);
+    const lat0 = (latMin + latMax) / 2;
+
+    const needLon = Math.max(rawLon, MIN_SPAN) * (1 + 2 * PAD);
+    const needLat = Math.max(latMax - latMin, MIN_SPAN) * (1 + 2 * PAD);
+    // Whichever axis is tighter decides the zoom; the other gets the slack.
+    const spanLon = Math.min(360, Math.max(needLon, (needLat * W) / H));
+    return { lon0, lat0, spanLon };
+  }, [stops, H]);
+
+  const project = useMemo(() => {
+    const spanLat = (view.spanLon * H) / W;
+    return (lon: number, lat: number) => ({
+      x: W / 2 + (offset(lon, view.lon0) / view.spanLon) * W,
+      y: H / 2 - ((lat - view.lat0) / spanLat) * H,
+    });
+  }, [view, H]);
+
+  const dots = useMemo<Dot[]>(
+    () =>
+      stops.map(({ city, at }) => ({
+        ...project(at.lon, at.lat),
+        city,
+        color: cityColor(city.slug),
+      })),
+    [stops, project],
   );
 
   useEffect(() => {
@@ -103,71 +188,91 @@ export default function WorldMap({
         const polys = g.type === 'MultiPolygon' ? g.coordinates : [g.coordinates];
         for (const poly of polys)
           for (const ring of poly) {
-            // Rings entirely outside the clipped latitude band (Antarctica)
-            // would fill as horizontal streaks — skip them; clamp the rest.
-            if (ring.every(([, lat]) => lat < LAT_BOT || lat > LAT_TOP)) continue;
-            let prevLon = ring[0][0];
+            let prevX = 0;
             ring.forEach(([lon, lat], i) => {
-              const { x, y } = project(lon, Math.max(LAT_BOT, Math.min(LAT_TOP, lat)));
-              // Rings crossing the antimeridian (Chukotka, Fiji) would otherwise
-              // draw a horizontal chord across the whole map — break the path.
-              if (i === 0 || Math.abs(lon - prevLon) > 180) ctx.moveTo(x, y);
+              const { x, y } = project(lon, lat);
+              // A ring crossing the edge of the window wraps to the far side;
+              // drawn straight through it would chord across the whole map.
+              if (i === 0 || Math.abs(x - prevX) > W / 2) ctx.moveTo(x, y);
               else ctx.lineTo(x, y);
-              prevLon = lon;
+              prevX = x;
             });
           }
       }
       ctx.fill();
     }
 
-    // Cities not on the trip: quiet, so the route reads first.
-    const onTrip = new Set(tripSlugs);
+    // The route: one solid line through the stops, in order. Each segment
+    // fades from the colour of the city it leaves to the one it arrives at.
+    for (let i = 1; i < dots.length; i++) {
+      const a = dots[i - 1];
+      const b = dots[i];
+      const grad = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+      grad.addColorStop(0, a.color);
+      grad.addColorStop(1, b.color);
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = 2.5;
+      ctx.lineCap = 'round';
+      ctx.globalAlpha = 0.75;
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(b.x, b.y);
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
+
+    // Stops: same size every time — a city is a place, not a quantity.
     for (const d of dots) {
-      if (onTrip.has(d.city.slug)) continue;
-      const playing = d.city.genres.some(g => g.previewUrl && g.previewUrl === playingUrl);
-      const color = d.city.genres[0].color;
-      if (playing || hover?.city.slug === d.city.slug) {
-        ctx.fillStyle = alpha(color, 0.25);
+      const isPlaying = d.city.genres.some(g => g.previewUrl && g.previewUrl === playingUrl);
+      const isActive = d.city.slug === selectedSlug || d.city.slug === hover?.city.slug;
+
+      if (isPlaying || isActive) {
         ctx.beginPath();
-        ctx.arc(d.x, d.y, d.r + 6, 0, Math.PI * 2);
+        ctx.arc(d.x, d.y, DOT_R + 7, 0, Math.PI * 2);
+        ctx.fillStyle = d.color;
+        ctx.globalAlpha = 0.18;
         ctx.fill();
+        ctx.globalAlpha = 1;
       }
+
+      // White ring keeps the dot legible where the route passes under it.
       ctx.beginPath();
-      ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-      ctx.fillStyle = alpha(ink(color), playing || hover?.city.slug === d.city.slug ? 0.95 : 0.4);
+      ctx.arc(d.x, d.y, DOT_R + 2, 0, Math.PI * 2);
+      ctx.fillStyle = '#ffffff';
       ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(d.x, d.y, DOT_R, 0, Math.PI * 2);
+      ctx.fillStyle = d.color;
+      ctx.fill();
+
+      if (isActive) {
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, DOT_R + 3.5, 0, Math.PI * 2);
+        ctx.strokeStyle = d.color;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
     }
 
-    // The trip: a dashed line through the stops, in order.
-    if (route.length > 1) {
-      ctx.save();
-      ctx.setLineDash([5, 5]);
-      ctx.strokeStyle = 'rgba(15, 23, 42, 0.35)';
-      ctx.lineWidth = 1.5;
-      ctx.beginPath();
-      route.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
-      ctx.stroke();
-      ctx.restore();
+    // Labels last, so no dot lands on top of a name.
+    ctx.font = '600 13px ui-sans-serif, system-ui, -apple-system, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'alphabetic';
+    for (const d of dots) {
+      // Keep the name on canvas when a stop sits near the edge.
+      const half = ctx.measureText(d.city.name).width / 2 + 4;
+      const x = Math.min(W - half, Math.max(half, d.x));
+      const y = d.y - DOT_R - 9;
+      // Halo, so the name survives crossing a coastline or the route line.
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
+      ctx.lineWidth = 3.5;
+      ctx.lineJoin = 'round';
+      ctx.strokeText(d.city.name, x, y);
+      ctx.fillStyle = d.color;
+      ctx.fillText(d.city.name, x, y);
     }
-
-    // Trip stops on top, numbered.
-    route.forEach((p, i) => {
-      const isSelected = p.slug === selectedSlug;
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, isSelected ? 13 : 10, 0, Math.PI * 2);
-      ctx.fillStyle = isSelected ? '#0f172a' : '#ffffff';
-      ctx.fill();
-      ctx.lineWidth = 1.5;
-      ctx.strokeStyle = '#0f172a';
-      ctx.stroke();
-
-      ctx.fillStyle = isSelected ? '#ffffff' : '#0f172a';
-      ctx.font = '600 11px ui-sans-serif, system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(String(i + 1), p.x, p.y + 0.5);
-    });
-  }, [land, dots, route, playingUrl, hover, selectedSlug, tripSlugs]);
+  }, [land, dots, project, playingUrl, hover, selectedSlug, H]);
 
   const findHit = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -175,12 +280,9 @@ export default function WorldMap({
     const my = ((e.clientY - rect.top) / rect.height) * H;
     let best: Dot | null = null;
     let bestD = Infinity;
-    const onTrip = new Set(tripSlugs);
     for (const d of dots) {
-      // Trip stops are drawn bigger, so give them a bigger hit target too.
-      const radius = onTrip.has(d.city.slug) ? 13 : Math.max(8, d.r + 3);
       const dist = Math.hypot(d.x - mx, d.y - my);
-      if (dist < radius && dist < bestD) {
+      if (dist < DOT_R + 8 && dist < bestD) {
         best = d;
         bestD = dist;
       }
@@ -190,26 +292,32 @@ export default function WorldMap({
 
   return (
     <div className="overflow-hidden rounded-2xl border border-slate-100 bg-white">
-      <div className="relative">
+      <div
+        className="relative transition-[aspect-ratio] duration-500 ease-out"
+        style={{ aspectRatio: `${W} / ${H}` }}
+      >
         <canvas
           ref={canvasRef}
-          style={{ width: '100%', height: 'auto', cursor: hover ? 'pointer' : 'default' }}
+          style={{ width: '100%', height: '100%', cursor: hover ? 'pointer' : 'default' }}
           onMouseMove={e => setHover(findHit(e))}
           onMouseLeave={() => setHover(null)}
           onClick={e => {
             const d = findHit(e);
-            if (!d) return;
-            if (e.metaKey || e.ctrlKey) onAddToTrip(d.city.slug);
-            else onSelect(d.city);
+            if (d) onSelect(d.city);
           }}
         />
+        {dots.length === 0 && (
+          <p className="absolute inset-0 flex items-center justify-center text-sm text-slate-400">
+            Add a city and it appears here.
+          </p>
+        )}
         {hover && (
           <div
             className="pointer-events-none absolute z-10 rounded-xl border border-slate-100 bg-white/95 px-3 py-2 text-xs shadow-lg shadow-slate-900/5"
             style={{
               left: `${(hover.x / W) * 100}%`,
               top: `${(hover.y / H) * 100}%`,
-              transform: 'translate(-50%, -130%)',
+              transform: 'translate(-50%, -175%)',
             }}
           >
             <div>
@@ -218,15 +326,15 @@ export default function WorldMap({
             </div>
             <div className="mt-0.5 text-slate-400">
               sounds like{' '}
-              <span style={{ color: ink(hover.city.genres[0].color) }}>
-                {hover.city.genres[0].name}
+              <span style={{ color: ink(hover.city.genres[0]?.color ?? '#94a3b8') }}>
+                {hover.city.genres[0]?.name}
               </span>
             </div>
           </div>
         )}
       </div>
       <p className="border-t border-slate-50 px-5 py-2.5 text-xs text-slate-400">
-        Click a dot to open it · ⌘-click to add it to the trip
+        Click a stop to open it
       </p>
     </div>
   );

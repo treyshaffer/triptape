@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { City, CityGenre, TripStop } from '../lib/types';
 import GenreChip from './GenreChip';
 import CityMix from './CityMix';
-import { alpha, spectrum } from './tint';
+import { alpha, cityColor, spectrum } from './tint';
 
 const VISIBLE_TAGS = 6;
 
@@ -59,7 +59,7 @@ export default function CityCard({
   const tags = showAll ? city.genres : city.genres.slice(0, VISIBLE_TAGS);
 
   const palette = city.genres.map(g => g.color);
-  const top = city.genres[0]?.color;
+  const top = cityColor(city.slug);
 
   return (
     <section className="relative">
@@ -69,7 +69,7 @@ export default function CityCard({
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-10 -left-10 h-40 w-80 rounded-full blur-3xl"
-          style={{ background: alpha(top, 0.1) }}
+          style={{ background: alpha(top, 0.13) }}
         />
       )}
 

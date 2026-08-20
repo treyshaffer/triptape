@@ -2,6 +2,7 @@ import type { CityGenre } from '../lib/types';
 import type { PlaylistTarget } from './CityCard';
 import SpotifyEmbed from './SpotifyEmbed';
 import { alpha, ink } from './tint';
+import { focusRing } from './styles';
 
 export interface GenrePanelProps {
   genre: CityGenre;
@@ -45,7 +46,7 @@ export default function GenrePanel({
           type="button"
           onClick={() => onPlay(playing ? null : genre.previewUrl)}
           disabled={!genre.previewUrl}
-          className="cursor-pointer rounded-full border px-4 py-1.5 text-sm transition duration-200 disabled:cursor-not-allowed disabled:opacity-40"
+          className={`cursor-pointer rounded-full border px-4 py-1.5 text-sm transition duration-200 disabled:cursor-not-allowed disabled:opacity-40 ${focusRing}`}
           style={{
             color,
             borderColor: alpha(genre.color, playing ? 0.6 : 0.3),

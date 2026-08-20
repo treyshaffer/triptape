@@ -149,7 +149,7 @@ function srgbToLinear(c: number): number {
 }
 
 /** Hue angle of a colour in OKLCH, in radians. */
-function oklchHue(hex: string): { h: number } {
+export function oklchHue(hex: string): { h: number } {
   const [r8, g8, b8] = hexToRgb(hex);
   const r = srgbToLinear(r8 / 255);
   const g = srgbToLinear(g8 / 255);
@@ -212,4 +212,24 @@ export function cityWash(hexes: string[]): string {
       return `radial-gradient(${b.size} at ${b.at}, rgba(${r}, ${g}, ${bl}, ${b.a}) 0%, transparent 70%)`;
     })
     .join(', ');
+}
+
+/**
+ * The palette colour whose hue is closest to `h` (radians).
+ *
+ * Lets a colour be *derived* from real genre colours while still coming out of
+ * the curated set — the hue carries the meaning, the palette guarantees it is
+ * legible and sits well beside the others.
+ */
+export function paletteForHue(h: number): string {
+  let best = CITY_PALETTE[0];
+  let bestD = Infinity;
+  for (const hex of CITY_PALETTE) {
+    const d = Math.abs(Math.atan2(Math.sin(h - oklchHue(hex).h), Math.cos(h - oklchHue(hex).h)));
+    if (d < bestD) {
+      bestD = d;
+      best = hex;
+    }
+  }
+  return best;
 }

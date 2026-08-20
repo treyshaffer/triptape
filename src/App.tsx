@@ -6,7 +6,7 @@ import { player, useNowPlaying } from './lib/audio';
 import type { City, CityGenre, TripStop } from './lib/types';
 import TripTape from './components/TripTape';
 import { SUPER_GENRES } from './lib/superGenres';
-import { lensColor } from './components/lens';
+import { lensColor, lensColors } from './components/lens';
 
 /**
  * Wiring only: load the data, hand the engine's seams to the UI.
@@ -20,10 +20,16 @@ export default function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [legs, setLegs] = useState<string[]>([]);
   /** Each family plus its colour — the rail is scannable by hue. */
-  const lensOptions = useMemo(
-    () => SUPER_GENRES.map(g => ({ id: g.id, label: g.label, color: lensColor(g.id) })),
-    [],
-  );
+  const lensOptions = useMemo(() => {
+    // Derived from the genres in each family, so the rail's colours agree with
+    // the tags on the cards. Falls back to the fixed set before data loads.
+    const derived = data ? lensColors(data.genres, data.supers) : {};
+    return SUPER_GENRES.map(g => ({
+      id: g.id,
+      label: g.label,
+      color: derived[g.id] ?? lensColor(g.id),
+    }));
+  }, [data]);
 
   /** Filter by genre: super-genre ids. Empty means no filter, i.e. unfiltered. */
   const [lens, setLens] = useState<string[]>([]);

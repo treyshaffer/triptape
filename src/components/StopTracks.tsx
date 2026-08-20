@@ -20,9 +20,13 @@ export interface StopTracksProps {
 export default function StopTracks({ genreSlug, genreColor, loadTracks, playingUrl, onPlay }: StopTracksProps) {
   const [tracks, setTracks] = useState<Track[] | null>(null);
 
+  // The caller keys this component on `genreSlug`, so a different genre is a
+  // different instance and the "still loading" state falls out of remounting —
+  // there is no synchronous setTracks(null) walking the state back.
+  // `loadTracks` must be stable at the call site; an inline arrow refetches on
+  // every parent render.
   useEffect(() => {
     let alive = true;
-    setTracks(null);
     loadTracks(genreSlug).then(t => alive && setTracks(t));
     return () => {
       alive = false;

@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+/**
+ * Swapping one city card for another. Opacity only: the card is already a
+ * large coloured block, and moving it as well read as a zoom rather than a
+ * transition. The playlist rows underneath still deal in, which is where the
+ * sense of motion should come from.
+ */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/**
+ * The city card entering below the map. Deliberately short and small-travel:
+ * the map shrinking is the main motion, this only softens the arrival.
+ */
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

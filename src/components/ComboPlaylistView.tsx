@@ -61,7 +61,7 @@ export default function ComboPlaylistView({
             type="button"
             onClick={onPlayAll}
             disabled={playable === 0}
-            className="cursor-pointer rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-200"
+            className="cursor-pointer rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
           >
             Play all
           </button>
@@ -95,7 +95,7 @@ export default function ComboPlaylistView({
                   disabled={!genre.previewUrl}
                   aria-label={`${playing ? 'Stop' : 'Play'} ${genre.name} from ${stop.cityName}`}
                   title={genre.previewUrl ? undefined : 'No preview available'}
-                  className="flex size-8 shrink-0 items-center justify-center rounded-full border text-[10px] transition duration-200 disabled:cursor-not-allowed disabled:opacity-25"
+                  className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border text-[10px] transition duration-200 disabled:cursor-not-allowed disabled:opacity-25"
                   style={{
                     color,
                     borderColor: alpha(genre.color, playing ? 0.6 : 0.25),
@@ -141,6 +141,7 @@ export default function ComboPlaylistView({
 
                 {loadTracks && expandedSlug === genre.slug && (
                   <StopTracks
+                    key={stop.genre.slug}
                     genreSlug={genre.slug}
                     genreColor={genre.color}
                     loadTracks={loadTracks}

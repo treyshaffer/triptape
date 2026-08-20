@@ -1,4 +1,5 @@
 import { Children, useCallback, useEffect, useRef, useState } from 'react';
+import { btnIcon, focusRing } from './styles';
 import type { ReactNode } from 'react';
 
 export interface TripCarouselProps {
@@ -63,8 +64,7 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
 
   if (items.length === 0) return null;
 
-  const arrow =
-    'flex size-9 cursor-pointer items-center justify-center rounded-full border border-slate-200 text-slate-500 transition duration-200 hover:border-slate-900 hover:text-slate-900 disabled:cursor-not-allowed disabled:border-slate-100 disabled:text-slate-300';
+  const arrow = `${btnIcon(9)} border border-slate-200 text-slate-500 hover:border-slate-900 hover:text-slate-900 disabled:border-slate-100 disabled:text-slate-300`;
 
   return (
     <div>
@@ -133,7 +133,7 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
           }
         }}
         style={{ scrollbarWidth: 'none' }}
-        className="flex snap-x snap-mandatory overflow-x-auto outline-none [&::-webkit-scrollbar]:hidden focus-visible:ring-2 focus-visible:ring-slate-900/10"
+        className={`flex snap-x snap-mandatory overflow-x-auto [&::-webkit-scrollbar]:hidden ${focusRing}`}
       >
         {items.map((child, i) => (
           <section

@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import type { ReactNode } from 'react';
+import { focusRing } from './styles';
 
 export interface DrawerProps {
   open: boolean;
@@ -48,7 +49,7 @@ export default function Drawer({
       <div
         onClick={onClose}
         aria-hidden="true"
-        className={`fixed inset-0 z-40 bg-slate-900/10 transition duration-200 ${
+        className={`fixed inset-0 z-40 cursor-pointer bg-slate-900/10 transition duration-200 ${
           open ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
       />
@@ -81,7 +82,7 @@ export default function Drawer({
             type="button"
             onClick={onClose}
             aria-label="Close"
-            className="flex size-8 cursor-pointer items-center justify-center rounded-full text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900"
+            className={`flex size-8 cursor-pointer items-center justify-center rounded-full text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900 ${focusRing}`}
           >
             <span aria-hidden="true">✕</span>
           </button>

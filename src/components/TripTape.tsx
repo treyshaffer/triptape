@@ -61,10 +61,21 @@ interface DrawerState {
  * the content keeps its own max width so a playlist is the same measure in
  * both views.
  */
-function Beside({ rail, children }: { rail: ReactNode; children: ReactNode }) {
+function Beside({
+  rail,
+  wide = false,
+  children,
+}: {
+  rail: ReactNode;
+  /** Widens the column when the mini-map shares it with the filter. */
+  wide?: boolean;
+  children: ReactNode;
+}) {
   return (
     <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-10">
-      <aside className="md:sticky md:top-8 md:w-40 md:shrink-0">{rail}</aside>
+      <aside className={`md:sticky md:top-8 md:shrink-0 ${wide ? 'md:w-60' : 'md:w-40'}`}>
+        {rail}
+      </aside>
       <div className="min-w-0 flex-1">
         <div className="mx-auto max-w-3xl">{children}</div>
       </div>
@@ -195,6 +206,27 @@ export default function TripTape({
     onPlay(null);
   }
 
+  const worldMap = (
+    <WorldMap
+      cities={cities}
+      geo={geo}
+      tripSlugs={legs}
+      playingUrl={playingUrl}
+      selectedSlug={mapCity}
+      compact={Boolean(mapCity)}
+      onSelect={c => {
+        // A new stop replaces whatever the drawer was showing — otherwise you
+        // are looking at two cities at once.
+        setDrawer(null);
+        // Re-clicking the open stop closes it and gives the map back.
+        setMapCity(prev => (prev === c.slug ? null : c.slug));
+      }}
+      onAddToTrip={slug => {
+        if (!legs.includes(slug)) onLegsChange([...legs, slug]);
+      }}
+    />
+  );
+
   const railEl = (
     <LensPicker
       layout="rail"
@@ -310,45 +342,55 @@ export default function TripTape({
           </Beside>
         ) : (
           <>
-            {/* The map spans the full width: it is the whole trip at once, and
-                a filter for one city's playlist has nothing to say about it. */}
-            <WorldMap
-              cities={cities}
-              geo={geo}
-              tripSlugs={legs}
-              playingUrl={playingUrl}
-              selectedSlug={mapCity}
-              compact={Boolean(openMapCity)}
-              onSelect={c => {
-                // A new stop replaces whatever the drawer was showing —
-                // otherwise you are looking at two cities at once.
-                setDrawer(null);
-                setMapCity(c.slug);
-              }}
-              onAddToTrip={slug => {
-                if (!legs.includes(slug)) onLegsChange([...legs, slug]);
-              }}
-            />
-
-            {/* The filter belongs to the playlist, so it joins it down here. */}
-            <div className="mt-8">
-              <Beside rail={railEl}>
-                {openMapCity ? (
-                  // Keyed on the slug so switching stops re-runs the fade rather
-                  // than swapping the text under you.
-                  <div
-                    key={openMapCity.slug}
-                    className="motion-safe:animate-[fade-rise_320ms_ease-out]"
-                  >
-                    {cityCard(openMapCity)}
+            {/*
+             * Two states, and the selection itself decides which.
+             *
+             * Nothing open: the map is the page — full width, because looking
+             * at the whole trip is the only thing to do here.
+             *
+             * A stop open: the map folds into the left column above the filter,
+             * where it becomes a place marker rather than the subject, and the
+             * playlist takes the main column. Re-clicking the open stop, or
+             * "Show whole trip", unfolds it again.
+             */}
+            {openMapCity ? (
+              <Beside
+                wide
+                rail={
+                  <div className="space-y-4">
+                    {worldMap}
+                    <button
+                      type="button"
+                      onClick={() => setMapCity(null)}
+                      className={`cursor-pointer rounded-full px-2 py-1 text-xs text-slate-500 transition duration-200 hover:text-slate-900 ${focusRing}`}
+                    >
+                      ← Show whole trip
+                    </button>
+                    {railEl}
                   </div>
-                ) : (
-                  <p className="py-10 text-center text-sm text-slate-400">
-                    Pick a stop on the map to hear it.
-                  </p>
-                )}
+                }
+              >
+                {/* Keyed on the slug so switching stops re-runs the fade rather
+                    than swapping the text under you. */}
+                <div
+                  key={openMapCity.slug}
+                  className="motion-safe:animate-[fade-in_180ms_ease-out]"
+                >
+                  {cityCard(openMapCity)}
+                </div>
               </Beside>
-            </div>
+            ) : (
+              <>
+                {worldMap}
+                <div className="mt-8">
+                  <Beside rail={railEl}>
+                    <p className="py-10 text-center text-sm text-slate-400">
+                      Pick a stop on the map to hear it.
+                    </p>
+                  </Beside>
+                </div>
+              </>
+            )}
           </>
         )}
       </main>

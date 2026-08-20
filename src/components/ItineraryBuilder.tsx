@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { btnIcon, btnPrimary, focusRing } from './styles';
 
 /** Slim projection of `City` — the builder never needs the full genre arrays. */
 export interface ItineraryCity {
@@ -24,11 +25,14 @@ export interface ItineraryBuilderProps {
 const MAX_RESULTS = 7;
 
 /**
- * PROP-CONTRACT NOTE (integrator): filtering lives here rather than in the
- * parent, so the ranking is duplicated from `lib/data.ts#searchCities`
- * (name-prefix > word-prefix > substring > country-prefix, ties broken by
- * genre richness). If you would rather have one implementation, change the prop
- * to accept `search(query): ItineraryCity[]` and delete `rank()` below.
+ * Filtering lives here rather than in the parent, which means this is a SECOND
+ * implementation alongside `lib/data.ts#searchCities` — and the two have
+ * drifted. This one ranks name-prefix > word-prefix > name-substring >
+ * country-prefix > country-substring, ties broken by genre richness;
+ * `searchCities` lacks that last tier, so it returns nothing for "kingdom"
+ * where this returns London. This copy is the one that ships, and the one
+ * without tests. Worth collapsing into `lib/data.ts` (keeping five tiers) so
+ * the tested copy and the shipped copy are the same code.
  */
 function rank(cities: ItineraryCity[], query: string): ItineraryCity[] {
   const q = query.trim().toLowerCase();
@@ -143,7 +147,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                     onClick={() => move(i, -1)}
                     disabled={i === 0}
                     aria-label={`Move ${c?.name ?? slug} earlier`}
-                    className="flex size-7 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-0"
+                    className={`${btnIcon(7)} text-xs text-slate-400 hover:bg-slate-100 hover:text-slate-900 disabled:opacity-0`}
                   >
                     <span aria-hidden="true">↑</span>
                   </button>
@@ -152,7 +156,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                     onClick={() => move(i, 1)}
                     disabled={i === legs.length - 1}
                     aria-label={`Move ${c?.name ?? slug} later`}
-                    className="flex size-7 cursor-pointer items-center justify-center rounded-full text-xs text-slate-400 transition duration-200 hover:bg-slate-100 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-0"
+                    className={`${btnIcon(7)} text-xs text-slate-400 hover:bg-slate-100 hover:text-slate-900 disabled:opacity-0`}
                   >
                     <span aria-hidden="true">↓</span>
                   </button>
@@ -163,7 +167,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                   type="button"
                   onClick={() => removeAt(i)}
                   aria-label={`Remove ${c?.name ?? slug}`}
-                  className="flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-200 text-slate-400 transition duration-200 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900"
+                  className={`${btnIcon(7)} border border-slate-200 text-slate-400 hover:border-slate-900 hover:bg-slate-100 hover:text-slate-900`}
                 >
                   <span aria-hidden="true">−</span>
                 </button>
@@ -222,7 +226,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                 removeAt(legs.length - 1);
               }
             }}
-            className="min-w-0 flex-1 bg-transparent py-1 text-slate-900 outline-none placeholder:text-slate-400"
+            className={`min-w-0 flex-1 rounded-lg bg-transparent px-1 py-1 text-slate-900 outline-none placeholder:text-slate-400 ${focusRing}`}
           />
 
           <button
@@ -231,7 +235,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
             // Keep focus in the input so onBlur does not close the list first.
             onMouseDown={e => e.preventDefault()}
             onClick={() => pick && add(pick.slug)}
-            className="shrink-0 cursor-pointer rounded-full bg-slate-900 px-4 py-1.5 text-sm font-medium text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+            className={`${btnPrimary} shrink-0 py-1.5`}
           >
             Add
           </button>
@@ -261,7 +265,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                     onMouseEnter={() => setHighlight(i)}
                     onClick={() => add(c.slug)}
                     className={`flex w-full cursor-pointer items-center gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
-                      i === highlight ? 'bg-slate-50' : ''
+                      i === highlight ? 'bg-slate-100' : ''
                     }`}
                   >
                     {/* Same colour the city will wear once added, so the search

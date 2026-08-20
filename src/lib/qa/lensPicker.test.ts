@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { toggleLens } from '../../components/LensPicker';
+import { toggleLens } from '../../components/lens';
 
 describe('toggleLens', () => {
   it('adds an unselected lens', () => {

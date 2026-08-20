@@ -18,14 +18,6 @@ export interface LensPickerProps {
 }
 
 /**
- * Pure toggle logic, exported so the owner of the state can apply it without
- * reimplementing it (and so it can be tested without a DOM).
- */
-export function toggleLens(selected: string[], id: string): string[] {
-  return selected.includes(id) ? selected.filter(x => x !== id) : [...selected, id];
-}
-
-/**
  * Taste Lens: narrow the mix to a few families of sound.
  *
  * Multi-select, and an empty selection deliberately means "no lens" rather than

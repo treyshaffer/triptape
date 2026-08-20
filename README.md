@@ -17,6 +17,21 @@ npm run dev     # then build a trip — or click "Demo trip" for Paris → Amste
 npm test        # 12 tests: engine behavior + a contract gate over the bundled dataset
 ```
 
+## Feature tour
+
+- **World listening map** — all 314 cities on a real map (GeoNames join, see
+  `scripts/build-geo.mjs`), dots colored by top genre and sized by sonic richness.
+  Click a dot to hear that city; ⌘-click adds it to the trip.
+- **Itinerary builder** — typeahead over the dataset, ordered, reorderable legs.
+- **City cards** — each leg's ranked genres with previews and Spotify embeds, plus
+  **"Play the Sound of ‹city›"**: a weighted sampler across the city's genres.
+  Under the hood a city sampler is literally a one-leg Trip Mix — same engine call.
+- **Trip Mix** — the generated cross-city playlist (algorithm below), with 🎲 remix,
+  play-all radio, and per-stop "tracks ▾" expansion resolved through the provider
+  interface (live Deezer with `?provider=deezer`, bundled data otherwise).
+- **Route through music-space** — the mix drawn as a path across the actual
+  everynoise 2D genre embedding, bridges emphasized where two cities' sounds meet.
+
 ## Architecture
 
 Three layers, dependency arrows pointing down only:
@@ -32,7 +47,9 @@ src/lib/                 Core: pure TypeScript, React-free (audio.ts's hook exce
 public/data/*.json       The dataset. Static JSON *is* the backend at this scale
                          (314 cities / 2,157 city-genre pairs). At real scale this becomes
                          a DB + server-side search; the interfaces wouldn't change.
-scripts/                 Data pipeline (ran BEFORE the build window — see scripts/README.md).
+scripts/                 Data pipeline. Everynoise parsing ran BEFORE the build window
+                         (see scripts/README.md); build-geo.mjs (GeoNames lat/lon join,
+                         280/314 matched + 34 curated overrides) was written live.
 ```
 
 **The Spotify-API-never-blocks rule.** Everything musical resolves through the

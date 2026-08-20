@@ -80,9 +80,14 @@ export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTri
             // Rings entirely outside the clipped latitude band (Antarctica)
             // would fill as horizontal streaks — skip them; clamp the rest.
             if (ring.every(([, lat]) => lat < LAT_BOT || lat > LAT_TOP)) continue;
+            let prevLon = ring[0][0];
             ring.forEach(([lon, lat], i) => {
               const { x, y } = project(lon, Math.max(LAT_BOT, Math.min(LAT_TOP, lat)));
-              i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+              // Rings crossing the antimeridian (Chukotka, Fiji) would otherwise
+              // draw a horizontal chord across the whole map — break the path.
+              if (i === 0 || Math.abs(lon - prevLon) > 180) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+              prevLon = lon;
             });
           }
       }

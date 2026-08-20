@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { loadCityTape, loadData, type AppData } from './lib/data';
+import { loadCityTape, loadData, searchCities, type AppData } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { buildJourney } from './lib/journey';
@@ -68,6 +68,13 @@ export default function App() {
     [provider],
   );
 
+  const searchItinerary = useCallback(
+    (q: string) =>
+      data
+        ? searchCities(data.cities, q).map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length }))
+        : [],
+    [data],
+  );
   const itineraryCities = useMemo(
     () => data?.cities.map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length })) ?? [],
     [data],
@@ -152,7 +159,7 @@ export default function App() {
       </header>
 
       <main className="mx-auto max-w-5xl space-y-8 px-6">
-        <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={setLegs} />
+        <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={setLegs} />
 
         <LensPicker supers={SUPER_GENRES} selected={lens} onChange={setLens} />
 

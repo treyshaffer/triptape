@@ -44,8 +44,9 @@ export async function loadData(): Promise<AppData> {
 
 /**
  * Rank cities for the itinerary typeahead.
- * name-prefix beats word-prefix beats substring; country matches rank last.
- * Ties break by genre richness so the interesting cities surface first.
+ * name-prefix > name-word-prefix > name-substring > country-prefix >
+ * country-substring; ties break by genre richness so the interesting cities
+ * surface first. This is THE search — ItineraryBuilder consumes it via a prop.
  */
 export function searchCities(cities: City[], query: string, limit = 8): City[] {
   const q = query.trim().toLowerCase();
@@ -59,6 +60,7 @@ export function searchCities(cities: City[], query: string, limit = 8): City[] {
     else if (name.split(/\s+/).some(w => w.startsWith(q))) rank = 1;
     else if (name.includes(q)) rank = 2;
     else if (country.startsWith(q)) rank = 3;
+    else if (country.includes(q)) rank = 4;
     if (rank !== null) scored.push([rank * 1000 - c.genres.length, c]);
   }
   return scored.sort((a, b) => a[0] - b[0]).slice(0, limit).map(([, c]) => c);

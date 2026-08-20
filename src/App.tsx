@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTripState } from './state/tripState';
-import { loadCityTape, loadData, type AppData } from './lib/data';
+import { loadCityTape, loadData, loadLandOutline, searchCities, type AppData, type LandOutline } from './lib/data';
 import { getProvider, type ProviderKind } from './lib/providers/MusicProvider';
 import { buildTripMix } from './lib/comboPlaylist';
 import { buildJourney } from './lib/journey';
@@ -9,6 +9,7 @@ import { buildTripTape, type TripTapeEntry } from './lib/tripTape';
 import { player, useNowPlaying, usePlayerState } from './lib/audio';
 import type { City, CityTape, TripStop } from './lib/types';
 import ItineraryBuilder from './components/ItineraryBuilder';
+import LensPicker from './components/LensPicker';
 import TripCarousel from './components/TripCarousel';
 import CityCard from './components/CityCard';
 import ComboPlaylistView from './components/ComboPlaylistView';
@@ -25,11 +26,13 @@ export default function App() {
   const { state: trip, dispatch } = useTripState();
   const { legs, seed, lens, view: tripView } = trip;
   const [tapes, setTapes] = useState<Map<string, CityTape | null>>(new Map());
+  const [land, setLand] = useState<LandOutline | null>(null);
   const playingUrl = useNowPlaying();
   const playerState = usePlayerState();
 
   useEffect(() => {
     loadData().then(setData).catch(err => console.error('data load failed', err));
+    loadLandOutline().then(setLand).catch(err => console.error('land outline failed to load', err));
   }, []);
 
   useEffect(() => {
@@ -40,14 +43,23 @@ export default function App() {
     return () => { alive = false; };
   }, [legs]);
 
-  const providerKind: ProviderKind =
-    new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local';
+  const providerKind: ProviderKind = useMemo(
+    () => (new URLSearchParams(window.location.search).get('provider') === 'deezer' ? 'deezer' : 'local'),
+    [],
+  );
   const provider = useMemo(() => (data ? getProvider(data, providerKind) : null), [data, providerKind]);
   const loadTracks = useCallback(
     (slug: string) => provider!.tracksForGenre(slug, 5),
     [provider],
   );
 
+  const searchItinerary = useCallback(
+    (q: string) =>
+      data
+        ? searchCities(data.cities, q).map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length }))
+        : [],
+    [data],
+  );
   const itineraryCities = useMemo(
     () => data?.cities.map(c => ({ slug: c.slug, name: c.name, country: c.country, genreCount: c.genres.length })) ?? [],
     [data],
@@ -75,12 +87,23 @@ export default function App() {
     () => (data && legCities.length ? buildTripTape(legCities, tapes, data.genres, { seed }) : []),
     [data, legCities, tapes, seed],
   );
-  const entryMeta = (e: TripTapeEntry) => ({
+  const entryMeta = useCallback((e: TripTapeEntry) => ({
     title: e.track.title,
     subtitle: `${e.track.artist} · ${e.cityName}`,
     cover: e.track.cover,
     color: data?.genres[e.track.genreSlug]?.color,
-  });
+  }), [data]);
+
+  /** "The Sound of <city>" sampler radio — a city is just a one-leg trip mix. */
+  const playCitySampler = useCallback(
+    (city: City) => {
+      if (!data) return;
+      player.playAll(
+        buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(s => s.genre.previewUrl),
+      );
+    },
+    [data, seed],
+  );
 
   /** "The Sound of <city>" samplers — each city card is a one-leg trip mix. */
   const cityMixes = useMemo(() => {
@@ -132,19 +155,16 @@ export default function App() {
       </header>
 
       <main className="mx-auto max-w-5xl space-y-8 px-6">
-        <ItineraryBuilder cities={itineraryCities} legs={legs} onChange={legs => dispatch({ type: 'set-legs', legs })} />
+        <ItineraryBuilder cities={itineraryCities} search={searchItinerary} legs={legs} onChange={legs => dispatch({ type: 'set-legs', legs })} />
+
+        <LensPicker supers={SUPER_GENRES} selected={lens} onChange={lens => dispatch({ type: 'set-lens', lens })} />
 
         <WorldMap
           cities={data.cities}
           geo={data.geo}
+          land={land}
           playingUrl={playingUrl}
-          onListen={city =>
-            player.playAll(
-              buildTripMix([city], data.genres, data.playlists, { seed, perLegLimit: 8 }).map(
-                s => s.genre.previewUrl,
-              ),
-            )
-          }
+          onListen={playCitySampler}
           onAddToTrip={slug => dispatch({ type: 'add-city', slug })}
         />
 

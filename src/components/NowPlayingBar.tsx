@@ -1,5 +1,5 @@
 import type { PlayerState } from '../lib/audio';
-import { alpha, lift } from './tint';
+import { LEG_COLORS, alpha, lift } from './tint';
 
 export interface NowPlayingBarProps {
   state: PlayerState;
@@ -15,7 +15,7 @@ export interface NowPlayingBarProps {
 export default function NowPlayingBar({ state, onPauseResume, onStop }: NowPlayingBarProps) {
   const { url, meta, paused, time, duration } = state;
   const active = !!url;
-  const accent = meta?.color ?? '#34d399';
+  const accent = meta?.color ?? LEG_COLORS[0];
   const progress = duration > 0 ? Math.min(100, (time / duration) * 100) : 0;
   const label = meta ? `${meta.title}${meta.subtitle ? ` — ${meta.subtitle}` : ''}` : 'Preview';
 

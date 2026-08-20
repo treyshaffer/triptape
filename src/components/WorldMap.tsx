@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { feature } from 'topojson-client';
-import type { Topology } from 'topojson-specification';
+import type { LandOutline } from '../lib/data';
 import type { City } from '../lib/types';
 import { alpha, lift } from './tint';
 
 export interface WorldMapProps {
   cities: City[];
   geo: Record<string, { lat: number; lon: number }>;
+  /** Loaded by the data layer (components do not fetch). */
+  land: LandOutline | null;
   playingUrl: string | null;
   /** Click a dot: hear the city (its weighted sampler). */
   onListen(city: City): void;
@@ -32,17 +33,9 @@ interface Dot { x: number; y: number; r: number; city: City }
  * genre's everynoise color and sized by how many distinctive genres it has.
  * Click = hear the city. Cmd/Ctrl-click = add it to the trip.
  */
-export default function WorldMap({ cities, geo, playingUrl, onListen, onAddToTrip }: WorldMapProps) {
+export default function WorldMap({ cities, geo, land, playingUrl, onListen, onAddToTrip }: WorldMapProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [land, setLand] = useState<GeoJSON.FeatureCollection | GeoJSON.Feature | null>(null);
   const [hover, setHover] = useState<Dot | null>(null);
-
-  useEffect(() => {
-    fetch('/data/land-110m.json')
-      .then(r => r.json())
-      .then((topo: Topology) => setLand(feature(topo, topo.objects.land)))
-      .catch(err => console.error('land outline failed to load', err));
-  }, []);
 
   const dots = useMemo<Dot[]>(
     () =>

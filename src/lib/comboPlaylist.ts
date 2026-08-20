@@ -1,5 +1,5 @@
 import { mulberry32, weightedPick } from './random.ts';
-import { lensDistance, lensMembers } from './superGenres';
+import { lensDistance, lensMembers } from './superGenres.ts';
 import type { City, CityGenre, ComboOptions, GenreInfo, TripStop } from './types';
 
 /**

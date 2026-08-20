@@ -1,7 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
 import type { MusicProvider } from './MusicProvider';
-import { parseExample } from '../cityTape';
+import { parseExample } from '../cityTape.ts';
 
 /** Resolves tracks/playlists instantly from the bundled everynoise dataset. */
 export class LocalProvider implements MusicProvider {
@@ -11,9 +11,11 @@ export class LocalProvider implements MusicProvider {
     this.data = data;
   }
 
-  async tracksForGenre(slug: string): Promise<Track[]> {
+  // Local data carries exactly ONE exemplar track per genre, so `limit` only
+  // caps (a limit of 0 is honored); richer pools come from the live providers.
+  async tracksForGenre(slug: string, limit = 1): Promise<Track[]> {
     const g = this.data.genres[slug];
-    if (!g?.previewUrl) return [];
+    if (!g?.previewUrl || limit < 1) return [];
     const ex = parseExample(g.example);
     return [
       {

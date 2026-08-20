@@ -3,6 +3,8 @@ import { btnGhost, focusRing } from './styles';
 export interface Lens {
   id: string;
   label: string;
+  /** The family's colour. Falls back to neutral when absent. */
+  color?: string;
 }
 
 export interface LensPickerProps {
@@ -87,10 +89,13 @@ export default function LensPicker({
                 onClick={() => onToggle(lens.id)}
                 aria-pressed={on}
                 className={`cursor-pointer rounded-full border px-2.5 py-1 text-xs transition duration-200 ${focusRing} ${
-                  on
-                    ? 'border-slate-900 bg-slate-900 text-white'
-                    : 'border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900'
+                  on ? 'text-white' : 'border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900'
                 }`}
+                style={
+                  on
+                    ? { background: lens.color ?? '#0f172a', borderColor: lens.color ?? '#0f172a' }
+                    : undefined
+                }
               >
                 {lens.label}
               </button>
@@ -108,15 +113,23 @@ export default function LensPicker({
               // weight instead.
               className={`flex cursor-pointer items-center gap-2 rounded-full border px-2.5 py-1 text-xs transition duration-200 md:w-full md:rounded-lg md:border-0 md:px-2 md:py-1.5 md:text-left md:text-sm ${focusRing} ${
                 on
-                  ? 'border-slate-900 bg-slate-900 text-white md:bg-slate-100 md:font-medium md:text-slate-900'
+                  ? 'border-slate-900 bg-slate-900 text-white md:border-0 md:bg-slate-100 md:font-medium'
                   : 'border-slate-200 text-slate-500 hover:border-slate-400 hover:text-slate-900 md:hover:bg-slate-50'
               }`}
+              style={on ? { color: lens.color } : undefined}
             >
+              {/* The family's colour, so the rail is scannable by hue and
+                  matches the colour language used everywhere else. Off state
+                  keeps the hue but drops to a ring, so eight saturated dots do
+                  not compete with the playlist. */}
               <span
                 aria-hidden="true"
-                className={`hidden size-1.5 shrink-0 rounded-full transition duration-200 md:block ${
-                  on ? 'bg-slate-900' : 'bg-slate-300'
-                }`}
+                className="hidden size-2 shrink-0 rounded-full transition duration-200 md:block"
+                style={{
+                  background: on ? (lens.color ?? '#475569') : 'transparent',
+                  boxShadow: on ? undefined : `inset 0 0 0 1.5px ${lens.color ?? '#cbd5e1'}`,
+                  opacity: on ? 1 : 0.55,
+                }}
               />
               <span className="truncate">{lens.label}</span>
             </button>

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { City, CityGenre, TripStop } from '../lib/types';
 import GenreChip from './GenreChip';
 import CityMix from './CityMix';
-import { cityColor, cityWash } from './tint';
+import { alpha, cityColor, cityWash } from './tint';
 import { focusRing } from './styles';
 
 const VISIBLE_TAGS = 6;
@@ -84,9 +84,25 @@ export default function CityCard({
         style={{ background: wash }}
       />
 
-      <header className="text-center">
-        <h2 className="text-5xl font-semibold tracking-tight text-slate-900">{city.name}</h2>
-        <p className="mt-2 flex items-center justify-center gap-2 text-[11px] tracking-[0.22em] text-slate-500 uppercase">
+      <header className="pt-10 text-center">
+        {/*
+         * Near-black at a large size still sat flat against a coloured wash —
+         * same value, no separation. Two things lift it without resorting to a
+         * decorative face: a white halo pushes the wash away from the glyph
+         * edges, and a short drop in the city's own colour gives the letters
+         * depth and ties the name to the colour language used everywhere else.
+         * Both are shadows, so the text itself stays near-black and keeps its
+         * contrast — nothing here trades legibility for effect.
+         */}
+        <h2
+          className="text-6xl font-bold tracking-tighter text-slate-900"
+          style={{
+            textShadow: `0 0 32px rgba(255,255,255,0.9), 0 0 8px rgba(255,255,255,0.7), 0 2px 0 ${alpha(dot, 0.22)}`,
+          }}
+        >
+          {city.name}
+        </h2>
+        <p className="mt-3 flex items-center justify-center gap-2 text-[11px] font-medium tracking-[0.22em] text-slate-600 uppercase">
           <span
             aria-hidden="true"
             className="inline-block size-1.5 rounded-full"
@@ -112,7 +128,7 @@ export default function CityCard({
           <button
             type="button"
             onClick={() => setShowAll(v => !v)}
-            className={`cursor-pointer rounded-full px-2 py-1 text-xs text-slate-400 transition duration-200 hover:text-slate-900 ${focusRing}`}
+            className={`cursor-pointer rounded-full px-2 py-1 text-xs text-slate-600 transition duration-200 hover:text-slate-900 ${focusRing}`}
           >
             {showAll ? 'show fewer' : `+${hidden} more`}
           </button>

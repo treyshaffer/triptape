@@ -1,5 +1,5 @@
 import type { TripStop } from '../lib/types';
-import { alpha, ink } from './tint';
+import { alpha, ink, spectrum } from './tint';
 
 export interface CityMixProps {
   cityName: string;
@@ -32,6 +32,12 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
 
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-100">
+      {/* Same palette as the city header, tying the playlist to its city. */}
+      <div
+        aria-hidden="true"
+        className="h-[3px] w-full"
+        style={{ background: spectrum(stops.map(s => s.genre.color)) }}
+      />
       <header className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-slate-50 px-5 py-4">
         <div className="min-w-0">
           <h3 className="font-medium text-slate-900">The Sound of {cityName}</h3>
@@ -43,11 +49,7 @@ export default function CityMix({ cityName, stops, playingUrl, onPlay, onPlayAll
           type="button"
           onClick={() => (anyPlaying ? onPlay(null) : onPlayAll())}
           disabled={playable === 0}
-          className={`shrink-0 cursor-pointer rounded-full px-5 py-2 text-sm transition duration-200 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400 ${
-            anyPlaying
-              ? 'bg-slate-900 text-white hover:bg-slate-700'
-              : 'bg-slate-900 text-white hover:bg-slate-700'
-          }`}
+          className="shrink-0 cursor-pointer rounded-full bg-slate-900 px-5 py-2 text-sm text-white transition duration-200 hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
         >
           <span aria-hidden="true">{anyPlaying ? '⏹' : '▶'}</span>{' '}
           {anyPlaying ? 'Stop' : 'Play'}

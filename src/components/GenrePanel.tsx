@@ -60,7 +60,13 @@ export default function GenrePanel({
         )}
       </div>
 
-      <p className="mt-6 mb-2 text-xs text-slate-400">{playlist.label}</p>
+      <div
+        aria-hidden="true"
+        className="mt-6 h-px w-full"
+        style={{ background: `linear-gradient(90deg, ${alpha(genre.color, 0.5)}, transparent)` }}
+      />
+
+      <p className="mt-5 mb-2 text-xs text-slate-400">{playlist.label}</p>
       <SpotifyEmbed
         key={resetToken}
         playlistId={playlist.playlistId}

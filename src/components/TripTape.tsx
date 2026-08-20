@@ -8,6 +8,8 @@ import GenrePanel from './GenrePanel';
 import WorldMap from './WorldMap';
 import Drawer from './Drawer';
 import NowPlayingBar from './NowPlayingBar';
+import { player } from '../lib/audio';
+import { ink, spectrum } from './tint';
 
 export interface TripTapeProps {
   cities: City[];
@@ -27,6 +29,13 @@ export interface TripTapeProps {
 }
 
 type View = 'list' | 'map';
+
+/**
+ * Height reserved for the transport bar, in rem. A constant rather than a
+ * measurement: the bar is a single fixed-padding row, and over-reserving by a
+ * few pixels is invisible while under-reserving hides drawer content.
+ */
+const TRANSPORT_REM = 4.5;
 
 /** The drawer shows one genre, pulled out from a city card. */
 interface DrawerState {
@@ -60,7 +69,6 @@ export default function TripTape({
   const [drawer, setDrawer] = useState<DrawerState | null>(null);
   /** Which stop the map has open. Its card renders below the map, not over it. */
   const [mapCity, setMapCity] = useState<string | null>(null);
-  const mapCardRef = useRef<HTMLDivElement>(null);
 
   const bySlug = useMemo(() => new Map(cities.map(c => [c.slug, c])), [cities]);
 
@@ -98,22 +106,24 @@ export default function TripTape({
       : null;
   const openMapCity = mapCity ? (bySlug.get(mapCity) ?? null) : null;
 
-  // The card lands below the fold on short viewports — bring it to the user
-  // rather than making them wonder whether the click did anything.
-  useEffect(() => {
-    if (openMapCity) mapCardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }, [openMapCity]);
-
   const nowPlaying = useMemo(() => {
     if (!playingUrl) return null;
     // Search every city, not just the trip: the map can play a city you have
     // not added yet.
     for (const city of cities) {
       const g = city.genres.find(x => x.previewUrl === playingUrl);
-      if (g) return `${g.name}${g.example ? ` — ${g.example}` : ''}`;
+      if (g)
+        return {
+          label: `${g.name}${g.example ? ` — ${g.example}` : ''}`,
+          sublabel: `${city.name} · ${city.country}`,
+          color: ink(g.color),
+        };
     }
-    return 'preview';
+    return { label: 'preview', sublabel: null, color: undefined };
   }, [playingUrl, cities]);
+
+  /** Nothing playing means nothing to reserve space for. */
+  const inset = playingUrl ? TRANSPORT_REM : 0;
 
   /** Tag click: open the genre on its own and start its preview. */
   function openGenre(city: City, genre: CityGenre) {
@@ -207,7 +217,13 @@ export default function TripTape({
         </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-6 pt-10 pb-32">
+      {/* The panel overlays the right edge on desktop, so the page steps aside
+          rather than letting the drawer sit on top of the city you opened. */}
+      <main
+        className={`mx-auto max-w-5xl px-6 pt-10 pb-32 transition-[padding] duration-200 ${
+          drawerGenre ? 'md:pr-[27rem]' : ''
+        }`}
+      >
         {view === 'list' ? (
           <div className="mx-auto max-w-3xl">
             <TripCarousel legLabels={stops.map(c => ({ city: c.name, country: c.country }))}>
@@ -224,6 +240,7 @@ export default function TripTape({
               tripSlugs={legs}
               playingUrl={playingUrl}
               selectedSlug={mapCity}
+              compact={Boolean(openMapCity)}
               onSelect={c => {
                 // A new stop replaces whatever the drawer was showing —
                 // otherwise you are looking at two cities at once.
@@ -235,9 +252,13 @@ export default function TripTape({
               }}
             />
 
-            <div ref={mapCardRef} className="mx-auto mt-8 max-w-3xl scroll-mt-8">
+            <div className="mx-auto mt-8 max-w-3xl">
               {openMapCity ? (
-                cityCard(openMapCity)
+                // Keyed on the slug so switching stops re-runs the fade rather
+                // than swapping the text under you.
+                <div key={openMapCity.slug} className="motion-safe:animate-[fade-rise_320ms_ease-out]">
+                  {cityCard(openMapCity)}
+                </div>
               ) : (
                 <p className="py-10 text-center text-sm text-slate-400">
                   Pick a stop on the map to hear it.
@@ -248,7 +269,13 @@ export default function TripTape({
         )}
       </main>
 
-      <Drawer open={Boolean(drawerGenre)} title={drawerGenre?.name} onClose={closeDrawer}>
+      <Drawer
+        open={Boolean(drawerGenre)}
+        title={drawerGenre?.name}
+        onClose={closeDrawer}
+        bottomInset={inset}
+        accent={drawerGenre ? spectrum([drawerGenre.color]) : undefined}
+      >
         {drawerCity && drawerGenre && (
           <GenrePanel
             genre={drawerGenre}
@@ -261,7 +288,15 @@ export default function TripTape({
         )}
       </Drawer>
 
-      <NowPlayingBar label={nowPlaying} onStop={() => onPlay(null)} />
+      <NowPlayingBar
+        label={nowPlaying?.label ?? null}
+        sublabel={nowPlaying?.sublabel}
+        color={nowPlaying?.color}
+        // The singleton element, so the bar scrubs the audio that is actually
+        // playing instead of keeping a second copy of the transport state.
+        audio={player.element}
+        onStop={() => onPlay(null)}
+      />
     </div>
   );
 }

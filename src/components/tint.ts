@@ -63,3 +63,27 @@ export function lift(hex: string, min = 0.62): string {
   const mix = (c: number) => Math.round(c + (255 - c) * t);
   return `rgb(${mix(r)}, ${mix(g)}, ${mix(b)})`;
 }
+
+/**
+ * A city's palette as one horizontal gradient — its top genres' everynoise
+ * colors, in rank order. Used as a hairline accent so a city reads as coloured
+ * before you have read a single genre name.
+ *
+ * Hard stops rather than smooth blending: the genres are distinct things, and
+ * blending them muddies into brown surprisingly fast.
+ */
+export function spectrum(hexes: string[], softness = 0.35): string {
+  const colors = hexes.slice(0, 6);
+  if (colors.length === 0) return 'transparent';
+  if (colors.length === 1) return ink(colors[0], 0.62);
+
+  const step = 100 / colors.length;
+  const blend = (step * softness) / 2;
+  const stops = colors.flatMap((hex, i) => {
+    const c = ink(hex, 0.62);
+    const from = i * step;
+    const to = (i + 1) * step;
+    return [`${c} ${(from + blend).toFixed(2)}%`, `${c} ${(to - blend).toFixed(2)}%`];
+  });
+  return `linear-gradient(90deg, ${stops.join(', ')})`;
+}

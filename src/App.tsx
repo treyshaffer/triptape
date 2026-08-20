@@ -6,19 +6,26 @@ import { player, useNowPlaying } from './lib/audio';
 import type { City, CityGenre, TripStop } from './lib/types';
 import TripTape from './components/TripTape';
 import { SUPER_GENRES } from './lib/superGenres';
+import { lensColor } from './components/lens';
 
 /**
  * Wiring only: load the data, hand the engine's seams to the UI.
  *
- * NOTE for the integrator — this replaced the earlier all-sections layout. The
- * product is now the landing page (search → Go → the cities), so App just
- * mounts TripTape. TripMap / ComboPlaylistView / StopTracks are still built and
- * exercised in DevGallery; they are off the main flow, not deleted.
+ * This replaced the earlier all-sections layout: the product is the landing
+ * page (search → Listen → the cities), so App just mounts TripTape.
+ * TripMap / ComboPlaylistView / StopTracks are not on this path — they render
+ * only in the component sandbox (`sandbox.html`), kept rather than deleted.
  */
 export default function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [legs, setLegs] = useState<string[]>([]);
-  /** Taste Lens: super-genre ids. Empty means no lens, i.e. unfiltered. */
+  /** Each family plus its colour — the rail is scannable by hue. */
+  const lensOptions = useMemo(
+    () => SUPER_GENRES.map(g => ({ id: g.id, label: g.label, color: lensColor(g.id) })),
+    [],
+  );
+
+  /** Filter by genre: super-genre ids. Empty means no filter, i.e. unfiltered. */
   const [lens, setLens] = useState<string[]>([]);
   const playingUrl = useNowPlaying();
 
@@ -39,12 +46,21 @@ export default function App() {
    * sampler is seeded, but re-deriving it on every render would still churn
    * the array identity and restart the playlist rows).
    */
-  const cacheRef = useRef(new Map<string, TripStop[]>());
+  // Invalidation lives inside cityMixFor rather than in an effect. Children call
+  // it DURING render, so an effect would clear entries that same render had just
+  // computed, and every one would be rebuilt with a fresh array identity — the
+  // exact churn the cache exists to prevent. Checking on use instead means the
+  // two can never run out of order.
+  const cacheRef = useRef<{ data: AppData | null; map: Map<string, TripStop[]> }>({
+    data: null,
+    map: new Map(),
+  });
   const lensKey = lens.join(',');
   const cityMixFor = useCallback(
     (city: City): TripStop[] => {
       if (!data) return [];
-      const cache = cacheRef.current;
+      if (cacheRef.current.data !== data) cacheRef.current = { data, map: new Map() };
+      const cache = cacheRef.current.map;
       // Keyed by lens too: the same city under a different lens is a different
       // mix, and reusing the cached one is how a lens silently does nothing.
       const key = `${city.slug}|${lensKey}`;
@@ -62,11 +78,6 @@ export default function App() {
     },
     [data, lens, lensKey],
   );
-
-  // A new dataset invalidates every cached sampler.
-  useEffect(() => {
-    cacheRef.current = new Map();
-  }, [data]);
 
   /**
    * A genre is dimmed when a lens is active and it falls outside it. Computed
@@ -99,7 +110,7 @@ export default function App() {
       playingUrl={playingUrl}
       onPlay={url => player.toggle(url)}
       genrePlaylist={genrePlaylist}
-      lenses={SUPER_GENRES}
+      lenses={lensOptions}
       lens={lens}
       onLensChange={setLens}
       isDimmed={isDimmed}

@@ -1,5 +1,6 @@
 import type { CityGenre } from '../lib/types';
 import { alpha, ink } from './tint';
+import { focusRing } from './styles';
 
 export interface GenreChipProps {
   genre: CityGenre;
@@ -27,19 +28,33 @@ export default function GenreChip({ genre, selected, playing, dimmed, onSelect }
   const color = ink(genre.color);
   const active = selected || playing;
 
+  /*
+   * Tags carry their own white surface rather than sitting transparent on the
+   * card. Transparent was the bug: a city's wash is built from these very same
+   * hues, so an olive tag on Paris's olive wash had almost no separation and
+   * the whole header read as mud. Giving each tag a surface puts the genre
+   * colour back on white, where it was designed to be legible.
+   *
+   * Active tags layer a tint OVER that white (two backgrounds, not one) so
+   * they stay opaque instead of letting the wash bleed through again.
+   */
+  const surface = active
+    ? `linear-gradient(${alpha(genre.color, 0.16)}, ${alpha(genre.color, 0.16)}), #ffffff`
+    : 'rgba(255, 255, 255, 0.92)';
+
   return (
     <button
       type="button"
       onClick={onSelect}
       aria-pressed={selected}
       title={genre.example ?? undefined}
-      className={`group inline-flex max-w-full cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition duration-200 hover:shadow-sm ${
+      className={`group inline-flex max-w-full cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs shadow-sm transition duration-200 hover:shadow ${focusRing} ${
         dimmed ? 'opacity-40' : ''
       }`}
       style={{
         color,
-        borderColor: alpha(genre.color, active ? 0.55 : 0.28),
-        background: active ? alpha(genre.color, 0.12) : 'transparent',
+        borderColor: alpha(genre.color, active ? 0.6 : 0.35),
+        background: surface,
         fontWeight: selected ? 500 : 400,
       }}
     >

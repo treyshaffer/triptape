@@ -3,14 +3,15 @@
  *
  * everynoise hexes span the full brightness range, so a raw hex is unreadable
  * on one background or the other. Both directions are kept because the app
- * mixes surfaces: `ink()` darkens for the white UI, `lift()` brightens for the
- * dark canvases (WorldMap, TripMap). Either way the hue survives, so the color
- * still identifies the genre.
+ * mixes surfaces: `ink()` darkens for the white UI, `lift()` brightens for a
+ * dark one. Either way the hue survives, so the color still identifies the
+ * genre. Today every rendered surface is white — `lift()`'s only caller is
+ * TripMap, which is sandbox-only.
  */
 
 const FALLBACK: [number, number, number] = [148, 163, 184]; // slate-400
 // Neutral enough for both surfaces: ink() darkens it for the white UI,
-// lift() leaves it alone on the dark canvases.
+// lift() leaves it alone on a dark one.
 
 export function hexToRgb(hex: string): [number, number, number] {
   const m = /^#?([0-9a-f]{6}|[0-9a-f]{3})$/i.exec(hex?.trim() ?? '');
@@ -53,7 +54,8 @@ export function ink(hex: string, max = 0.5): string {
 /**
  * Same hue, brightened until it is readable on a dark background.
  * Blends toward white just enough to clear `min` perceived brightness.
- * Used by the canvas maps, which stay dark so the dots can glow.
+ * Only TripMap (sandbox-only) is dark enough to need this; WorldMap went white
+ * and uses ink(). Kept for whenever a dark surface comes back.
  */
 export function lift(hex: string, min = 0.62): string {
   const [r, g, b] = hexToRgb(hex);
@@ -133,4 +135,81 @@ export function cityColor(slug: string | undefined): string {
     hash = Math.imul(hash, 0x01000193) >>> 0;
   }
   return CITY_PALETTE[hash % CITY_PALETTE.length];
+}
+
+/* ── Vivid ───────────────────────────────────────────────────────────────
+ * everynoise hexes are frequently desaturated, and a wash built from them
+ * straight looks like dust rather than colour. `vivid()` keeps the hue and
+ * pushes chroma up while holding lightness high, so the result reads as light
+ * with a colour in it — which is what a wash behind text needs to be.
+ */
+
+function srgbToLinear(c: number): number {
+  return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+}
+
+/** Hue angle of a colour in OKLCH, in radians. */
+function oklchHue(hex: string): { h: number } {
+  const [r8, g8, b8] = hexToRgb(hex);
+  const r = srgbToLinear(r8 / 255);
+  const g = srgbToLinear(g8 / 255);
+  const b = srgbToLinear(b8 / 255);
+  const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+  const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+  const s2 = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  const a = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s2;
+  const bb = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s2;
+  return { h: Math.atan2(bb, a) };
+}
+
+function linearToSrgb(c: number): number {
+  const v = c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055;
+  return Math.max(0, Math.min(255, Math.round(v * 255)));
+}
+
+/** Same hue, forced saturated and light. Returns `r, g, b` for rgba() splicing. */
+function vividChannels(hex: string, L = 0.72, C = 0.15): [number, number, number] {
+  const { h } = oklchHue(hex);
+  const a = C * Math.cos(h);
+  const b = C * Math.sin(h);
+  const l3 = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m3 = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const s3 = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+  return [
+    linearToSrgb(4.0767416621 * l3 - 3.3077115913 * m3 + 0.2309699292 * s3),
+    linearToSrgb(-1.2684380046 * l3 + 2.6097574011 * m3 - 0.3413193965 * s3),
+    linearToSrgb(-0.0041960863 * l3 - 0.7034186147 * m3 + 1.707614701 * s3),
+  ];
+}
+
+/**
+ * A city's palette as ambient light: overlapping soft blobs of its top genres,
+ * positioned so they read as one atmosphere without merging into one colour.
+ *
+ * Deliberately NOT a single blended gradient across the whole palette. That was
+ * the first attempt, and averaging six unrelated hues lands on grey-brown —
+ * over a playlist it looked like a rendering fault rather than colour. Keeping
+ * the top few hues in their own regions preserves the blending where they
+ * overlap while leaving each one recognisable.
+ *
+ * Every stop reaches transparent well inside the box, so this needs no mask and
+ * no blur: it cannot spill onto whatever is rendered next to it.
+ */
+export function cityWash(hexes: string[]): string {
+  const top = hexes.slice(0, 3);
+  if (top.length === 0) return 'transparent';
+
+  // Arranged around the centre, because the city name sits centred above them.
+  const blobs = [
+    { at: '28% 16%', size: '48% 52%', a: 0.5 },
+    { at: '72% 20%', size: '46% 50%', a: 0.42 },
+    { at: '50% 46%', size: '54% 50%', a: 0.3 },
+  ];
+
+  return blobs
+    .map((b, i) => {
+      const [r, g, bl] = vividChannels(top[i % top.length]);
+      return `radial-gradient(${b.size} at ${b.at}, rgba(${r}, ${g}, ${bl}, ${b.a}) 0%, transparent 70%)`;
+    })
+    .join(', ');
 }

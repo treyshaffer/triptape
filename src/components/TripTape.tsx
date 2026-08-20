@@ -12,6 +12,7 @@ import LensPicker, { type Lens } from './LensPicker';
 import { toggleLens } from './lens';
 import { player } from '../lib/audio';
 import { cityColor, ink, spectrum } from './tint';
+import { focusRing } from './styles';
 
 export interface TripTapeProps {
   cities: City[];
@@ -183,7 +184,7 @@ export default function TripTape({
               <button
                 type="button"
                 onClick={() => setStarted(true)}
-                className="cursor-pointer rounded-full bg-slate-900 px-10 py-3 text-base font-medium text-white transition duration-200 hover:bg-slate-700"
+                className={`cursor-pointer rounded-full bg-slate-900 px-10 py-3 text-base font-medium text-white transition duration-200 hover:bg-slate-700 ${focusRing}`}
               >
                 Listen
               </button>
@@ -225,7 +226,7 @@ export default function TripTape({
               setMapCity(null);
               onPlay(null);
             }}
-            className="shrink-0 cursor-pointer text-sm text-slate-400 transition duration-200 hover:text-slate-900"
+            className={`shrink-0 cursor-pointer rounded-full px-2 py-1 text-sm text-slate-400 transition duration-200 hover:text-slate-900 ${focusRing}`}
           >
             Edit trip
           </button>
@@ -235,21 +236,25 @@ export default function TripTape({
       {/* The panel overlays the right edge on desktop, so the page steps aside
           rather than letting the drawer sit on top of the city you opened. */}
       <main
-        className={`mx-auto max-w-5xl px-6 pt-10 pb-32 transition-[padding] duration-200 ${
+        className={`mx-auto max-w-6xl px-6 pt-10 pb-32 transition-[padding] duration-200 ${
           drawerGenre ? 'md:pr-[27rem]' : ''
         }`}
       >
-        {/* Trip-wide, so it sits above the mixes rather than inside any one
-            city — every city's playlist is rebuilt through the same lens. */}
-        <div className="mx-auto mb-8 max-w-3xl">
-          <LensPicker
-            lenses={lenses}
-            selected={lens}
-            onToggle={id => onLensChange(toggleLens(lens, id))}
-            onClear={() => onLensChange([])}
-          />
-        </div>
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-10">
+          {/* Trip-wide filter, so it stands beside the whole view rather than
+              inside any one city — every city's playlist is rebuilt through it.
+              Sticky so it stays put while a long playlist scrolls past. */}
+          <aside className="md:sticky md:top-8 md:w-40 md:shrink-0">
+            <LensPicker
+              layout="rail"
+              lenses={lenses}
+              selected={lens}
+              onToggle={id => onLensChange(toggleLens(lens, id))}
+              onClear={() => onLensChange([])}
+            />
+          </aside>
 
+          <div className="min-w-0 flex-1">
         {view === 'list' ? (
           <div className="mx-auto max-w-3xl">
             <TripCarousel
@@ -299,6 +304,8 @@ export default function TripTape({
             </div>
           </>
         )}
+          </div>
+        </div>
       </main>
 
       <Drawer

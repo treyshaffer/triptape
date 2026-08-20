@@ -11,6 +11,7 @@ import SpotifyEmbed from '../SpotifyEmbed';
 import TripCarousel from '../TripCarousel';
 import TripTape from '../TripTape';
 import {
+  cardProps,
   cities,
   city,
   cityPlaylistFor,
@@ -36,16 +37,8 @@ const noop = () => {};
 describe('render smoke', () => {
   test('CityCard renders a real city with its one playlist', () => {
     const paris = city('paris');
-    const { playlistId, label } = cityPlaylistFor(paris);
-    render(
-      <CityCard
-        city={paris}
-        playlistId={playlistId}
-        playlistLabel={label}
-        playingUrl={null}
-        onPlay={noop}
-      />,
-    );
+    const { label } = cityPlaylistFor(paris);
+    render(<CityCard {...cardProps(paris, noop)} />);
     expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
     expect(screen.getByText('France')).toBeTruthy();
     expect(screen.getAllByText(label)).not.toHaveLength(0);

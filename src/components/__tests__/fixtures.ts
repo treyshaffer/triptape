@@ -75,6 +75,24 @@ export const itineraryCities = cities.map(c => ({
   genreCount: c.genres.length,
 }));
 
+/**
+ * CityCard's props as of `ui@8c35716` (cityPlaylist + genrePlaylist). Kept in one
+ * place because this contract has moved twice in an hour — when it moves again,
+ * this is the only thing that has to change.
+ */
+export function cardProps(c: City, onPlay: (url: string | null) => void, playingUrl: string | null = null) {
+  return {
+    city: c,
+    cityPlaylist: cityPlaylistFor(c),
+    genrePlaylist: (g: CityGenre) => ({
+      playlistId: soundOf[g.slug] ?? null,
+      label: `the sound of ${g.name}`,
+    }),
+    playingUrl,
+    onPlay,
+  };
+}
+
 /** The `cityPlaylist` prop TripTape takes, wired the way the app wires it. */
 export function cityPlaylistFor(c: City): { playlistId: string | null; label: string } {
   const hit = c.genres.find(g => soundOf[g.slug]);

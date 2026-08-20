@@ -4,7 +4,7 @@ import { cleanup, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import CityCard from '../CityCard';
 import GenreChip from '../GenreChip';
-import { city, cityPlaylistFor, withoutPreview } from './fixtures';
+import { cardProps, city, cityPlaylistFor, soundOf, withoutPreview } from './fixtures';
 import type { City } from '../../lib/types';
 
 afterEach(cleanup);
@@ -13,28 +13,19 @@ const noop = () => {};
 
 function renderCard(c: City, playingUrl: string | null = null) {
   const onPlay = vi.fn();
-  const { playlistId, label } = cityPlaylistFor(c);
-  render(
-    <CityCard
-      city={c}
-      playlistId={playlistId}
-      playlistLabel={label}
-      playingUrl={playingUrl}
-      onPlay={onPlay}
-    />,
-  );
-  return { onPlay, label, playlistId };
+  render(<CityCard {...cardProps(c, onPlay, playingUrl)} />);
+  return { onPlay, cityTarget: cityPlaylistFor(c) };
 }
 
-describe('GenreChip', () => {
-  test('the pill is the play toggle and fires onPlay', async () => {
-    const user = userEvent.setup();
-    const genre = city('paris').genres[0];
-    const onPlay = vi.fn();
-    render(<GenreChip genre={genre} playing={false} onPlay={onPlay} />);
+const tagFor = (name: string) => screen.getByText(name).closest('button')!;
 
-    await user.click(screen.getByRole('button', { name: `Play a preview of ${genre.name}` }));
-    expect(onPlay).toHaveBeenCalledTimes(1);
+describe('GenreChip', () => {
+  test('renders the genre and surfaces its example as the tooltip', () => {
+    const genre = city('paris').genres[0];
+    expect(genre.example).toBeTruthy();
+    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    expect(screen.getByText(genre.name)).toBeTruthy();
+    expect(screen.getByRole('button').getAttribute('title')).toBe(genre.example);
   });
 
   test('playing=true relabels the pill as a stop control', () => {
@@ -55,48 +46,15 @@ describe('GenreChip', () => {
     await user.click(pill);
     expect(onPlay).not.toHaveBeenCalled();
   });
-
-  test('the example track is surfaced as the pill tooltip', () => {
-    const genre = city('paris').genres[0];
-    expect(genre.example).toBeTruthy();
-    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
-    expect(screen.getByRole('button').getAttribute('title')).toBe(genre.example);
-  });
 });
 
 describe('CityCard', () => {
-  test('clicking a genre tag calls onPlay with THAT genre previewUrl', async () => {
-    const user = userEvent.setup();
+  test('defaults to the city playlist, before anything is touched', () => {
     const paris = city('paris');
-    const target = paris.genres[2];
-    const { onPlay } = renderCard(paris);
-
-    await user.click(screen.getByRole('button', { name: `Play a preview of ${target.name}` }));
-    expect(onPlay).toHaveBeenCalledWith(target.previewUrl);
-  });
-
-  test('clicking the currently playing genre calls onPlay(null) to stop', async () => {
-    const user = userEvent.setup();
-    const paris = city('paris');
-    const target = paris.genres[1];
-    const { onPlay } = renderCard(paris, target.previewUrl);
-
-    await user.click(screen.getByRole('button', { name: `Stop a preview of ${target.name}` }));
-    expect(onPlay).toHaveBeenCalledWith(null);
-  });
-
-  test('a genre tag never swaps the playlist — that is the point of one-per-city', async () => {
-    const user = userEvent.setup();
-    const paris = city('paris');
-    const { label, playlistId } = renderCard(paris);
-    const frame = () => screen.getByTitle(`Spotify playlist — ${label}`) as HTMLIFrameElement;
-    const before = frame().src;
-
-    await user.click(
-      screen.getByRole('button', { name: `Play a preview of ${paris.genres[3].name}` }),
-    );
-    expect(frame().src).toBe(before);
-    expect(before).toBe(`https://open.spotify.com/embed/playlist/${playlistId}`);
+    const { cityTarget } = renderCard(paris);
+    expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
+    const frame = screen.getByTitle(`Spotify playlist — ${cityTarget.label}`) as HTMLIFrameElement;
+    expect(frame.src).toBe(`https://open.spotify.com/embed/playlist/${cityTarget.playlistId}`);
   });
 
   test('shows 6 genre tags and expands to all of them on demand', async () => {
@@ -105,7 +63,8 @@ describe('CityCard', () => {
     expect(london.genres.length).toBe(165);
     renderCard(london);
 
-    const tags = () => screen.getAllByRole('button').filter(b => b.className.includes('rounded-full') && b.className.includes('border'));
+    const tags = () =>
+      screen.getAllByRole('button').filter(b => b.className.includes('inline-flex'));
     expect(tags()).toHaveLength(6);
 
     await user.click(screen.getByRole('button', { name: `+${london.genres.length - 6} more` }));
@@ -135,17 +94,62 @@ describe('CityCard', () => {
     const paris = city('paris');
     render(
       <CityCard
-        city={paris}
-        playlistId={null}
-        playlistLabel="the sound of Paris"
-        playingUrl={null}
-        onPlay={noop}
+        {...cardProps(paris, noop)}
+        cityPlaylist={{ playlistId: null, label: 'the sound of Paris' }}
       />,
     );
     expect(screen.queryByTitle(/Spotify playlist/)).toBeNull();
-    const link = screen.getByRole('link', { name: /Find it on Spotify/ });
-    expect(link.getAttribute('href')).toBe(
-      'https://open.spotify.com/search/the%20sound%20of%20Paris',
+    expect(
+      screen.getByRole('link', { name: /Find it on Spotify/ }).getAttribute('href'),
+    ).toBe('https://open.spotify.com/search/the%20sound%20of%20Paris');
+  });
+
+  test('swapping the city prop swaps the tags and the playlist', () => {
+    const paris = city('paris');
+    const berlin = city('berlin');
+    const b = cityPlaylistFor(berlin);
+    const { rerender } = render(<CityCard {...cardProps(paris, noop)} />);
+    expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
+
+    rerender(<CityCard {...cardProps(berlin, noop)} />);
+    expect(screen.getByRole('heading', { name: 'Berlin' })).toBeTruthy();
+    expect(screen.queryByText(paris.genres[0].name)).toBeNull();
+    expect((screen.getByTitle(`Spotify playlist — ${b.label}`) as HTMLIFrameElement).src).toBe(
+      `https://open.spotify.com/embed/playlist/${b.playlistId}`,
     );
+  });
+
+  // --- the feature ui@8c35716 just landed -----------------------------------
+  // See QA-BUGS 14:41: CityCard passes `selected`/`onSelect` to GenreChip, which
+  // still declares only `{genre, playing, onPlay}` — so the tag's onClick is
+  // undefined and this is a no-op at runtime. Kept asserting the INTENDED
+  // behaviour so it goes green the moment GenreChip catches up.
+  test('clicking a genre tag narrows the playlist to that genre and previews it', async () => {
+    const user = userEvent.setup();
+    const paris = city('paris');
+    const target = paris.genres[2];
+    const { onPlay } = renderCard(paris);
+
+    await user.click(tagFor(target.name));
+
+    expect(onPlay).toHaveBeenCalledWith(target.previewUrl);
+    const frame = screen.getByTitle(
+      `Spotify playlist — the sound of ${target.name}`,
+    ) as HTMLIFrameElement;
+    expect(frame.src).toBe(`https://open.spotify.com/embed/playlist/${soundOf[target.slug]}`);
+    expect(screen.getByRole('button', { name: `← all of ${paris.name}` })).toBeTruthy();
+  });
+
+  test('clicking the selected tag again returns to the whole city and stops', async () => {
+    const user = userEvent.setup();
+    const paris = city('paris');
+    const target = paris.genres[2];
+    const { onPlay, cityTarget } = renderCard(paris);
+
+    await user.click(tagFor(target.name));
+    await user.click(tagFor(target.name));
+
+    expect(onPlay).toHaveBeenLastCalledWith(null);
+    expect(screen.getByTitle(`Spotify playlist — ${cityTarget.label}`)).toBeTruthy();
   });
 });

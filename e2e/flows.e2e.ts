@@ -1,0 +1,138 @@
+import { test, expect } from '@playwright/test';
+import {
+  addCity,
+  blockThirdParty,
+  collectConsoleErrors,
+  previewToggles,
+  searchBox,
+  startTrip,
+  typeQuery,
+} from './helpers';
+
+/**
+ * The three things the demo actually does:
+ *   1. the app loads clean
+ *   2. you can search cities and build an itinerary
+ *   3. the trip renders, one playlist per city, and the genre tags respond
+ *
+ * Assertions are behavioural, never visual — no screenshots, no embed contents,
+ * no audio. See helpers.ts for why.
+ */
+
+test.beforeEach(async ({ page }) => {
+  await blockThirdParty(page);
+});
+
+test('the app boots without a runtime error', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await expect(searchBox(page)).toBeVisible();
+  expect(errors, `console/page errors on load:\n${errors.join('\n')}`).toEqual([]);
+});
+
+test('typing filters cities and the suggestions match the query', async ({ page }) => {
+  await page.goto('/');
+  await typeQuery(page, 'amst');
+
+  const options = page.getByRole('option');
+  await expect(options.first()).toBeVisible();
+  const count = await options.count();
+  expect(count).toBeGreaterThan(0);
+  for (let i = 0; i < count; i++) {
+    expect((await options.nth(i).innerText()).toLowerCase()).toContain('amst');
+  }
+});
+
+test('a nonsense query offers nothing to pick, and does not crash', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await typeQuery(page, 'zzzznotacity');
+
+  await expect(page.getByRole('option')).toHaveCount(0);
+  await expect(searchBox(page)).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+/**
+ * The regression net for QA-BUGS 14:56 (CRITICAL): adding a city currently
+ * throws in CityCard and React unmounts the whole tree. Asserted as "the app is
+ * still there", which is the weakest thing that would have caught it.
+ */
+test('adding a city does not blank the app', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await page.waitForTimeout(400);
+
+  expect(errors, `uncaught error after adding a city:\n${errors.join('\n')}`).toEqual([]);
+  await expect(searchBox(page)).toBeVisible();
+  expect(
+    (await page.locator('body').innerText()).trim().length,
+    'the page went blank after adding a city — React unmounted on a render error',
+  ).toBeGreaterThan(0);
+});
+
+test('building Paris → Amsterdam → Berlin renders a trip', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+
+  for (const q of ['paris', 'amsterdam', 'berlin']) await addCity(page, q);
+  await startTrip(page);
+
+  // Whatever the trip surface is called, all three cities must be on the page.
+  const body = page.locator('body');
+  for (const name of ['Paris', 'Amsterdam', 'Berlin']) {
+    await expect(body).toContainText(name);
+  }
+  expect(errors, `errors while building a trip:\n${errors.join('\n')}`).toEqual([]);
+});
+
+test('a built trip exposes at least one playlist embed', async ({ page }) => {
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await startTrip(page);
+
+  // The iframe is blocked from loading on purpose — we assert the app asked for
+  // the right thing, not that Spotify rendered it.
+  const frame = page.locator('iframe[src*="open.spotify.com/embed/playlist/"]').first();
+  await expect(frame).toHaveCount(1);
+  const src = await frame.getAttribute('src');
+  expect(src).toMatch(/^https:\/\/open\.spotify\.com\/embed\/playlist\/[A-Za-z0-9]+$/);
+});
+
+test('genre tags are interactive and clicking one changes something', async ({ page }) => {
+  const errors = collectConsoleErrors(page);
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await startTrip(page);
+
+  const tags = previewToggles(page);
+  await expect(tags.first()).toBeVisible();
+
+  const before = await page.locator('body').innerText();
+  await tags.first().click();
+  await page.waitForTimeout(250);
+  const after = await page.locator('body').innerText();
+
+  // Not asserting WHICH change (preview label, now-playing bar, playlist swap) —
+  // the builds disagree on that. Asserting the click is not a dead end.
+  expect(
+    after !== before,
+    'clicking a genre tag changed nothing on the page — the tag is inert',
+  ).toBe(true);
+  expect(errors, `errors after clicking a genre tag:\n${errors.join('\n')}`).toEqual([]);
+});
+
+test('an itinerary can be reordered and emptied again', async ({ page }) => {
+  await page.goto('/');
+  await addCity(page, 'paris');
+  await addCity(page, 'berlin');
+
+  const remove = page.getByRole('button', { name: /^remove /i });
+  await expect(remove.first()).toBeAttached();
+  const startCount = await remove.count();
+  expect(startCount).toBe(2);
+
+  await remove.first().click({ force: true });
+  await expect(page.getByRole('button', { name: /^remove /i })).toHaveCount(1);
+});

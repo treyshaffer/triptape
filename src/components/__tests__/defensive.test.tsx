@@ -11,7 +11,7 @@ import CityCard from '../CityCard';
 import ComboPlaylistView from '../ComboPlaylistView';
 import GenreChip from '../GenreChip';
 import ItineraryBuilder from '../ItineraryBuilder';
-import { city, cityPlaylistFor, itineraryCities, stop } from './fixtures';
+import { cardProps, city, cityPlaylistFor, itineraryCities, stop } from './fixtures';
 import type { City, CityGenre } from '../../lib/types';
 
 afterEach(cleanup);
@@ -66,16 +66,7 @@ describe('long names', () => {
 
   test('the longest real city name renders in the card header', () => {
     const c: City = { ...city('paris'), name: LONGEST_REAL_CITY };
-    const { playlistId, label } = cityPlaylistFor(c);
-    render(
-      <CityCard
-        city={c}
-        playlistId={playlistId}
-        playlistLabel={label}
-        playingUrl={null}
-        onPlay={noop}
-      />,
-    );
+    render(<CityCard {...cardProps(c, noop)} />);
     // The redesigned header wraps rather than truncates; 19 chars is the real
     // ceiling in cities.json, so this is about it not throwing or clipping.
     expect(screen.getByRole('heading', { name: LONGEST_REAL_CITY })).toBeTruthy();
@@ -193,30 +184,12 @@ describe('CityCard prop churn', () => {
   test('swapping the city prop swaps the tags and the playlist', () => {
     const paris = city('paris');
     const berlin = city('berlin');
-    const p = cityPlaylistFor(paris);
     const b = cityPlaylistFor(berlin);
-    expect(p.playlistId).not.toBe(b.playlistId);
 
-    const { rerender } = render(
-      <CityCard
-        city={paris}
-        playlistId={p.playlistId}
-        playlistLabel={p.label}
-        playingUrl={null}
-        onPlay={noop}
-      />,
-    );
+    const { rerender } = render(<CityCard {...cardProps(paris, noop)} />);
     expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
 
-    rerender(
-      <CityCard
-        city={berlin}
-        playlistId={b.playlistId}
-        playlistLabel={b.label}
-        playingUrl={null}
-        onPlay={noop}
-      />,
-    );
+    rerender(<CityCard {...cardProps(berlin, noop)} />);
     expect(screen.getByRole('heading', { name: 'Berlin' })).toBeTruthy();
     expect(screen.queryByText(paris.genres[0].name)).toBeNull();
     expect((screen.getByTitle(`Spotify playlist — ${b.label}`) as HTMLIFrameElement).src).toBe(

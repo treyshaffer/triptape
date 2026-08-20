@@ -20,7 +20,10 @@ function referencedDataPaths(): { fixed: string[]; dynamic: string[] } {
       const p = join(dir, entry);
       if (statSync(p).isDirectory()) { walk(p); continue; }
       if (!/\.(ts|tsx)$/.test(entry) || /\.test\.tsx?$/.test(entry)) continue;
-      const src = readFileSync(p, 'utf8');
+      // Strip comments first — a doc comment mentioning a /data/ path is not a fetch.
+      const src = readFileSync(p, 'utf8')
+        .replace(/\/\*[\s\S]*?\*\//g, '')
+        .replace(/(^|[^:])\/\/.*$/gm, '$1');
       for (const m of src.matchAll(/['"`](\/data\/[^'"`]*)['"`]/g)) {
         (m[1].includes('${') ? dynamic : fixed).add(m[1]);
       }
@@ -64,12 +67,18 @@ describe('loadCityTape', () => {
       return { ok: true, status: 200, json: async () => body } as unknown as Response;
     });
 
+  const playable = {
+    title: 'Song', artist: 'Artist', previewUrl: '/data/cityplaylists/audio/1.mp3',
+    deezerUrl: null, cover: null, genreSlug: 'g', why: 'exemplar' as const,
+  };
+
   it('fetches the tape for the requested slug', async () => {
-    const fetchMock = ok({ citySlug: 'paris', seed: 1, tracks: [] });
+    const body = { citySlug: 'paris', seed: 1, tracks: [playable] };
+    const fetchMock = ok(body);
     vi.stubGlobal('fetch', fetchMock);
     const tape = await loadCityTape('paris');
     expect(String(fetchMock.mock.calls[0][0])).toBe('/data/cityplaylists/paris.json');
-    expect(tape).toEqual({ citySlug: 'paris', seed: 1, tracks: [] });
+    expect(tape).toEqual(body);
   });
 
   it('returns null for a city with no generated tape', async () => {
@@ -148,5 +157,66 @@ describe('loadData', () => {
       return { ok: true, status: 200, json: async () => JSON.parse(readFileSync(path, 'utf8')) } as unknown as Response;
     }));
     await expect(loadData()).rejects.toBeTruthy();
+  });
+});
+
+describe('loadCityTape — expired previews', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  const signed = (secondsFromNow: number) =>
+    `https://cdnt-preview.dzcdn.net/api/1/1/a/b.mp3?hdnea=exp=${Math.floor(Date.now() / 1000) + secondsFromNow}~acl=/x~hmac=deadbeef`;
+  const track = (previewUrl: string, title = 'Song') => ({
+    title, artist: `Artist ${title}`, previewUrl,
+    deezerUrl: 'https://www.deezer.com/track/1', cover: null, genreSlug: 'g', why: 'exemplar' as const,
+  });
+  const serve = (body: unknown) =>
+    vi.fn(async (url: string) => {
+      void url;
+      return { ok: true, status: 200, json: async () => body } as unknown as Response;
+    });
+
+  it('drops tracks whose Deezer signature has lapsed', async () => {
+    vi.stubGlobal('fetch', serve({
+      citySlug: 'x', seed: 1,
+      tracks: [track(signed(-60), 'dead'), track(signed(3600), 'alive'), track('/data/cityplaylists/audio/1.mp3', 'local')],
+    }));
+    const tape = await loadCityTape('x');
+    expect(tape?.tracks.map(t => t.title)).toEqual(['alive', 'local']);
+  });
+
+  it('returns null when every preview has expired, so the caller can fall back', async () => {
+    // An all-dead tape is worse than no tape: no tape falls back to unsigned
+    // genre previews, which always play.
+    vi.stubGlobal('fetch', serve({
+      citySlug: 'x', seed: 1, tracks: [track(signed(-1), 'a'), track(signed(-999), 'b')],
+    }));
+    expect(await loadCityTape('x')).toBeNull();
+  });
+
+  it('keeps localized previews forever — they carry no signature', async () => {
+    vi.stubGlobal('fetch', serve({
+      citySlug: 'x', seed: 1,
+      tracks: [track('/data/cityplaylists/audio/1.mp3'), track('/data/cityplaylists/audio/2.mp3', 'b')],
+    }));
+    expect((await loadCityTape('x'))?.tracks).toHaveLength(2);
+  });
+
+  it('keeps unsigned remote previews, such as Spotify', async () => {
+    vi.stubGlobal('fetch', serve({
+      citySlug: 'x', seed: 1, tracks: [track('https://p.scdn.co/mp3-preview/abc')],
+    }));
+    expect((await loadCityTape('x'))?.tracks).toHaveLength(1);
+  });
+
+  it('every tape actually bundled survives the load path', async () => {
+    // Guards the demo: if the committed tapes ever go stale, this goes red.
+    const dir = 'public/data/cityplaylists';
+    for (const file of readdirSync(dir).filter(f => f.endsWith('.json'))) {
+      const body = JSON.parse(readFileSync(join(dir, file), 'utf8'));
+      vi.stubGlobal('fetch', serve(body));
+      const tape = await loadCityTape(file.replace(/\.json$/, ''));
+      expect(tape, `${file} loads as an empty/expired tape`).not.toBeNull();
+      expect(tape!.tracks.length, `${file} lost tracks to expiry`).toBe(body.tracks.length);
+    }
   });
 });

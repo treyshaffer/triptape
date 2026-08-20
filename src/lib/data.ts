@@ -67,12 +67,30 @@ export function searchCities(cities: City[], query: string, limit = 8): City[] {
   return scored.sort((a, b) => a[0] - b[0]).slice(0, limit).map(([, c]) => c);
 }
 
+/**
+ * Is this preview url still playable?
+ *
+ * Deezer CDN previews are Akamai-signed (`?hdnea=exp=<unix>`) and lapse within
+ * minutes of being built. Once lapsed the file 403s, so the row plays nothing
+ * and shows no error. Localized previews (`/data/...`) and any unsigned url
+ * have no expiry and are always playable.
+ */
+export function isPreviewPlayable(url: string | null | undefined, now = Date.now()): boolean {
+  const m = /[?&]hdnea=exp=(\d+)/.exec(url ?? '');
+  return m ? Number(m[1]) * 1000 > now : Boolean(url);
+}
+
 /** Generated City Tape, if one has been built for this city (404 -> null). */
 export async function loadCityTape(slug: string): Promise<CityTape | null> {
   try {
     const res = await fetch(`/data/cityplaylists/${slug}.json`);
     if (!res.ok) return null;
-    return await res.json();
+    const tape: CityTape = await res.json();
+    const tracks = tape.tracks.filter(t => isPreviewPlayable(t.previewUrl));
+    // A tape whose previews have all expired is worse than no tape at all:
+    // returning null lets the caller fall back to the unsigned genre previews,
+    // which never expire. Half-expired tapes just lose the dead rows.
+    return tracks.length > 0 ? { ...tape, tracks } : null;
   } catch {
     return null;
   }

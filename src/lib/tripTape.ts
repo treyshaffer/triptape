@@ -50,9 +50,10 @@ export function buildTripTape(
   const seenArtists = new Set<string>();
   const seenSongs = new Set<string>();
   const chapters: TapeTrack[][] = legs.map((city, i) => {
-    const source: TapeTrack[] =
-      tapes.get(city.slug)?.tracks ??
-      city.genres
+    const tapeTracks = tapes.get(city.slug)?.tracks;
+    const source: TapeTrack[] = tapeTracks?.length
+      ? tapeTracks
+      : city.genres
         .filter(g => g.previewUrl)
         .map(g => {
           // `example` is the everynoise `Artist "Title"` string — split it the

@@ -156,3 +156,28 @@ describe('buildTripTape — edge cases', () => {
     expect(entries.every(e => e.track.why === 'preview')).toBe(true);
   });
 });
+
+describe('buildTripTape — an empty tape is not a tape', () => {
+  it('falls back to genre previews when a tape has no usable tracks', () => {
+    // loadCityTape prunes expired previews, so a leg can arrive with an empty
+    // track list. `?? ` would have accepted that and produced a silent chapter.
+    const emptied = new Map<string, CityTape | null>([
+      ['paris', { citySlug: 'paris', seed: 1, tracks: [] }],
+    ]);
+    const entries = buildTripTape([by('paris')], emptied, genreMap, { total: 6, seed: 1 });
+    expect(entries).toHaveLength(6);
+    expect(entries.every(e => e.track.why === 'preview')).toBe(true);
+    expect(entries.every(e => e.track.previewUrl.startsWith('https://'))).toBe(true);
+  });
+
+  it('mixes an emptied leg with a healthy one', () => {
+    const mixed = new Map<string, CityTape | null>([
+      ['paris', realTapes.get('paris')!],
+      ['amsterdam', { citySlug: 'amsterdam', seed: 1, tracks: [] }],
+    ]);
+    const entries = buildTripTape([by('paris'), by('amsterdam')], mixed, genreMap, { total: 8, seed: 1 });
+    expect(entries.filter(e => e.legIndex === 0)).toHaveLength(4);
+    expect(entries.filter(e => e.legIndex === 1)).toHaveLength(4);
+    expect(entries.filter(e => e.legIndex === 1).every(e => e.track.why === 'preview')).toBe(true);
+  });
+});

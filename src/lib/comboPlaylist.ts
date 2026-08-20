@@ -27,26 +27,22 @@ export function buildTripMix(
   const rng = mulberry32(opts.seed ?? 1);
 
   // (4) Resolve cross-leg duplicates: the highest-scoring leg keeps the genre.
-  const owner = new Map<string, number>(); // genre slug -> leg index
-  legs.forEach((city, i) => {
+  const owner = new Map<string, { leg: number; score: number }>();
+  legs.forEach((city, leg) => {
     for (const g of city.genres) {
       const cur = owner.get(g.slug);
-      if (cur === undefined || score(legs[cur], g.slug) < g.score) owner.set(g.slug, i);
+      if (!cur || cur.score < g.score) owner.set(g.slug, { leg, score: g.score });
     }
   });
 
   const chapters: CityGenre[][] = legs.map((city, i) => {
-    const candidates = city.genres.filter(g => owner.get(g.slug) === i);
+    const candidates = city.genres.filter(g => owner.get(g.slug)!.leg === i);
     // (2) Normalize within the leg so selection weights are comparable city-to-city.
     const max = candidates[0]?.score ?? 1;
     // (5) Weighted sample without replacement from the top 2×perLeg candidates.
-    const pool = candidates.slice(0, perLeg * 2).map(g => ({ g, w: (g.score / max) ** 2 }));
+    const pool = candidates.slice(0, perLeg * 2).map(g => ({ item: g, w: (g.score / max) ** SCORE_SHARPEN }));
     const picked: CityGenre[] = [];
-    while (picked.length < perLeg && pool.length > 0) {
-      let r = rng() * pool.reduce((s, p) => s + p.w, 0);
-      const idx = pool.findIndex(p => (r -= p.w) <= 0);
-      picked.push(pool.splice(idx === -1 ? pool.length - 1 : idx, 1)[0].g);
-    }
+    while (picked.length < perLeg && pool.length > 0) picked.push(weightedPick(pool, rng));
     picked.sort((a, b) => b.score - a.score); // chapters read strongest-first
     return picked;
   });
@@ -66,7 +62,8 @@ export function buildTripMix(
         return d < best.d ? { d, g } : best;
       }, { d: Infinity, g: chapter[0] });
       bridgeSlug = nearest.g.slug;
-      chapter.sort((a, b) => Number(b.slug === bridgeSlug) - Number(a.slug === bridgeSlug));
+      const at = chapter.findIndex(g => g.slug === bridgeSlug);
+      chapter.unshift(chapter.splice(at, 1)[0]); // bridge opens the chapter; rest keep score order
     }
     for (const g of chapter) {
       stops.push({
@@ -82,8 +79,15 @@ export function buildTripMix(
   return stops;
 }
 
-function score(city: City, slug: string): number {
-  return city.genres.find(g => g.slug === slug)?.score ?? 0;
+/** Squaring favors a leg's strongest genres in the draw while leaving remix variety. */
+const SCORE_SHARPEN = 2;
+
+/** Roulette-wheel draw: pick (and remove) one item with probability ∝ weight. */
+function weightedPick<T>(pool: Array<{ item: T; w: number }>, rng: () => number): T {
+  let r = rng() * pool.reduce((sum, p) => sum + p.w, 0);
+  let idx = pool.findIndex(p => (r -= p.w) <= 0);
+  if (idx === -1) idx = pool.length - 1; // float-rounding edge
+  return pool.splice(idx, 1)[0].item;
 }
 
 /** Tiny deterministic PRNG — good enough for remix variety, trivially seedable. */

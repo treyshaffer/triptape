@@ -1,6 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
 import type { MusicProvider } from './MusicProvider';
+import { LocalProvider } from './LocalProvider';
 
 /**
  * Live-API provider: resolves multiple real tracks per genre from Deezer's
@@ -13,9 +14,11 @@ import type { MusicProvider } from './MusicProvider';
  */
 export class DeezerProvider implements MusicProvider {
   private data: AppData;
+  private local: LocalProvider;
 
   constructor(data: AppData) {
     this.data = data;
+    this.local = new LocalProvider(data);
   }
 
   async tracksForGenre(slug: string, limit = 5): Promise<Track[]> {
@@ -31,19 +34,13 @@ export class DeezerProvider implements MusicProvider {
     } catch {
       // fall through to local
     }
-    return this.localFallback(slug);
+    return this.local.tracksForGenre(slug);
   }
 
   playlistForGenre(slug: string): string | null {
     return this.data.playlists[slug] ?? null;
   }
 
-  private localFallback(slug: string): Track[] {
-    const g = this.data.genres[slug];
-    if (!g?.previewUrl) return [];
-    const m = g.example?.match(/^(.*?) "(.*)"$/);
-    return [{ title: m?.[2] ?? g.name, artist: m?.[1] ?? 'Unknown artist', previewUrl: g.previewUrl, genreSlug: slug, source: 'local' }];
-  }
 }
 
 /** Pure response mapper, unit-tested without network. */

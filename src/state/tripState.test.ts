@@ -52,6 +52,18 @@ describe('url round-trip', () => {
     expect(readUrlState('')).toEqual({ legs: [], seed: 1, lens: [] });
   });
 
+  it('sanitize-legs drops unknown slugs once the dataset is known, no-op when clean', () => {
+    const dirty: TripState = { ...base, legs: ['paris', 'NOTACITY', 'berlin'] };
+    const known = new Set(['paris', 'berlin']);
+    expect(tripReducer(dirty, { type: 'sanitize-legs', known }).legs).toEqual(['paris', 'berlin']);
+    const clean: TripState = { ...base, legs: ['paris', 'berlin'] };
+    expect(tripReducer(clean, { type: 'sanitize-legs', known })).toBe(clean); // referential no-op
+  });
+
+  it('drops unknown lens ids from crafted links', () => {
+    expect(readUrlState('?lens=bogus,world,rock,').lens).toEqual(['world', 'rock']);
+  });
+
   it('dedupes legs smuggled in via a crafted link', () => {
     expect(readUrlState('?trip=paris,paris,berlin').legs).toEqual(['paris', 'berlin']);
   });

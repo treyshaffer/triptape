@@ -27,6 +27,7 @@ const tapes: Array<{ file: string; slug: string; tape: CityTape }> = files.map(f
 
 const MAX_PER_ARTIST = 2;
 const LOCAL_PREFIX = '/data/cityplaylists/audio/';
+const COVER_PREFIX = '/data/cityplaylists/covers/';
 const normArtist = (s: string) => s.trim().toLowerCase();
 const songKey = (t: { artist: string; title: string }) => `${normArtist(t.artist)}|${t.title.trim().toLowerCase()}`;
 
@@ -55,8 +56,10 @@ describe('generated city tapes', () => {
         expect(t.title.trim().length, `${file} :: empty title`).toBeGreaterThan(0);
         expect(t.artist.trim().length, `${file} :: empty artist`).toBeGreaterThan(0);
         expect(['exemplar', 'related', 'search'], `${file} :: ${t.title} why`).toContain(t.why);
+        // deezerUrl is an attribution link the user clicks — it stays remote.
         expect(t.deezerUrl === null || t.deezerUrl.startsWith('https://'), `${file} :: deezerUrl`).toBe(true);
-        expect(t.cover === null || t.cover.startsWith('https://'), `${file} :: cover`).toBe(true);
+        // Cover art is a resource the page loads, so it is localized too.
+        expect(t.cover === null || t.cover.startsWith(COVER_PREFIX), `${file} :: ${t.title} cover is not localized`).toBe(true);
       }
     }
   });
@@ -109,6 +112,27 @@ describe('generated city tapes', () => {
         expect(existsSync(path), `${file} :: ${t.title} points at missing ${path}`).toBe(true);
         // A 30s 128kbps preview is ~450KB; anything tiny is a truncated download.
         expect(statSync(path).size, `${file} :: ${t.title} audio looks truncated`).toBeGreaterThan(50_000);
+      }
+    }
+  });
+
+  it('back every cover with a real image on disk', () => {
+    for (const { file, tape } of tapes) {
+      for (const t of tape.tracks) {
+        if (!t.cover) continue;
+        const path = join('public', t.cover);
+        expect(existsSync(path), `${file} :: ${t.title} cover missing at ${path}`).toBe(true);
+        expect(statSync(path).size, `${file} :: ${t.title} cover looks truncated`).toBeGreaterThan(1_000);
+      }
+    }
+  });
+
+  it('loads no third-party resource at runtime — the tape is fully offline', () => {
+    for (const { file, tape } of tapes) {
+      for (const t of tape.tracks) {
+        for (const [field, value] of [['previewUrl', t.previewUrl], ['cover', t.cover]] as const) {
+          expect(value === null || value.startsWith('/data/'), `${file} :: ${t.title} ${field} is remote: ${value}`).toBe(true);
+        }
       }
     }
   });

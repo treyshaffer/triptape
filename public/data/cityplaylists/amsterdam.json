@@ -7,7 +7,7 @@
    "artist": "Mesto",
    "previewUrl": "/data/cityplaylists/audio/697923012.mp3",
    "deezerUrl": "https://www.deezer.com/track/697923012",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/bee77e4897f9d9b4a762caa700b29e30/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/697923012.jpg",
    "genreSlug": "dutchedm",
    "why": "exemplar"
   },
@@ -16,7 +16,7 @@
    "artist": "Mesto",
    "previewUrl": "/data/cityplaylists/audio/819453162.mp3",
    "deezerUrl": "https://www.deezer.com/track/819453162",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/5c5223372cd133c95c33591e3e725134/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/819453162.jpg",
    "genreSlug": "dutchedm",
    "why": "exemplar"
   },
@@ -25,7 +25,7 @@
    "artist": "Zedd",
    "previewUrl": "/data/cityplaylists/audio/2960935411.mp3",
    "deezerUrl": "https://www.deezer.com/track/2960935411",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/329748078b69e60d32f9e31416031610/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2960935411.jpg",
    "genreSlug": "dutchedm",
    "why": "exemplar"
   },
@@ -34,7 +34,7 @@
    "artist": "Equalz",
    "previewUrl": "/data/cityplaylists/audio/2316952955.mp3",
    "deezerUrl": "https://www.deezer.com/track/2316952955",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3c0a379a9933893abc8bc942ed224c1f/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2316952955.jpg",
    "genreSlug": "dutchrappop",
    "why": "exemplar"
   },
@@ -43,7 +43,7 @@
    "artist": "Equalz",
    "previewUrl": "/data/cityplaylists/audio/734471192.mp3",
    "deezerUrl": "https://www.deezer.com/track/734471192",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b230f1a71f08c2e2e51c9aeb42a161f3/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/734471192.jpg",
    "genreSlug": "dutchrappop",
    "why": "exemplar"
   },
@@ -52,7 +52,7 @@
    "artist": "Architrackz",
    "previewUrl": "/data/cityplaylists/audio/3066924611.mp3",
    "deezerUrl": "https://www.deezer.com/track/3066924611",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7a02f11c8d77beb9d79d439abcc7c040/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3066924611.jpg",
    "genreSlug": "dutchrappop",
    "why": "related"
   },
@@ -61,7 +61,7 @@
    "artist": "D-Double",
    "previewUrl": "/data/cityplaylists/audio/3420349001.mp3",
    "deezerUrl": "https://www.deezer.com/track/3420349001",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f0e02090fc2ce90478939404948877f2/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3420349001.jpg",
    "genreSlug": "dutchhiphop",
    "why": "exemplar"
   },
@@ -70,7 +70,7 @@
    "artist": "D-Double",
    "previewUrl": "/data/cityplaylists/audio/4079901481.mp3",
    "deezerUrl": "https://www.deezer.com/track/4079901481",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/b72ff0acb44cb777519df6a0ec99e2a4/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4079901481.jpg",
    "genreSlug": "dutchhiphop",
    "why": "exemplar"
   },
@@ -79,7 +79,7 @@
    "artist": "Sevn Alias",
    "previewUrl": "/data/cityplaylists/audio/2043946157.mp3",
    "deezerUrl": "https://www.deezer.com/track/2043946157",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c28628bd4e73853375d0a5396c838eeb/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2043946157.jpg",
    "genreSlug": "dutchhiphop",
    "why": "exemplar"
   },
@@ -88,7 +88,7 @@
    "artist": "Judy Blank",
    "previewUrl": "/data/cityplaylists/audio/3509470361.mp3",
    "deezerUrl": "https://www.deezer.com/track/3509470361",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/3dbba71eb7b67711a0a3195b8ddeb1fa/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3509470361.jpg",
    "genreSlug": "dutchsingersongwriter",
    "why": "exemplar"
   },
@@ -97,7 +97,7 @@
    "artist": "Judy Blank",
    "previewUrl": "/data/cityplaylists/audio/1000371512.mp3",
    "deezerUrl": "https://www.deezer.com/track/1000371512",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/070bdf717362051cbb265b5c8a897cac/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1000371512.jpg",
    "genreSlug": "dutchsingersongwriter",
    "why": "exemplar"
   },
@@ -106,7 +106,7 @@
    "artist": "Villagers",
    "previewUrl": "/data/cityplaylists/audio/98094986.mp3",
    "deezerUrl": "https://www.deezer.com/track/98094986",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6be2feec636d2b683ee3c619ed607220/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/98094986.jpg",
    "genreSlug": "dutchsingersongwriter",
    "why": "related"
   },
@@ -115,7 +115,7 @@
    "artist": "Full Crate",
    "previewUrl": "/data/cityplaylists/audio/3025853661.mp3",
    "deezerUrl": "https://www.deezer.com/track/3025853661",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/1d2b663de94b3df87ac32c6579013bd8/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3025853661.jpg",
    "genreSlug": "dutchrb",
    "why": "exemplar"
   },
@@ -124,7 +124,7 @@
    "artist": "Marten Lou",
    "previewUrl": "/data/cityplaylists/audio/4007767241.mp3",
    "deezerUrl": "https://www.deezer.com/track/4007767241",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/747ba5f8e94f6635b2c6bf26ca2a09e4/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4007767241.jpg",
    "genreSlug": "dutchrb",
    "why": "exemplar"
   },
@@ -133,7 +133,7 @@
    "artist": "Spinvis",
    "previewUrl": "/data/cityplaylists/audio/1005443662.mp3",
    "deezerUrl": "https://www.deezer.com/track/1005443662",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/56bcd8b7d7b72e65da9989df22c20188/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1005443662.jpg",
    "genreSlug": "dutchindie",
    "why": "exemplar"
   },
@@ -142,7 +142,7 @@
    "artist": "Spinvis",
    "previewUrl": "/data/cityplaylists/audio/1005443682.mp3",
    "deezerUrl": "https://www.deezer.com/track/1005443682",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/56bcd8b7d7b72e65da9989df22c20188/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1005443682.jpg",
    "genreSlug": "dutchindie",
    "why": "exemplar"
   },
@@ -151,7 +151,7 @@
    "artist": "PRUNK",
    "previewUrl": "/data/cityplaylists/audio/2782376772.mp3",
    "deezerUrl": "https://www.deezer.com/track/2782376772",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f66382f92e14bcb466aa7238c89edc31/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2782376772.jpg",
    "genreSlug": "dutchtechhouse",
    "why": "exemplar"
   },
@@ -160,7 +160,7 @@
    "artist": "Dale Howard",
    "previewUrl": "/data/cityplaylists/audio/1238159462.mp3",
    "deezerUrl": "https://www.deezer.com/track/1238159462",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/df39ad4149bc2e3f2d705048ab9d6455/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1238159462.jpg",
    "genreSlug": "dutchtechhouse",
    "why": "exemplar"
   },
@@ -169,7 +169,7 @@
    "artist": "VERSANO",
    "previewUrl": "/data/cityplaylists/audio/4060957261.mp3",
    "deezerUrl": "https://www.deezer.com/track/4060957261",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a983298aed7b4183eed039b0021c713f/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4060957261.jpg",
    "genreSlug": "dutchmoombahton",
    "why": "exemplar"
   },
@@ -178,7 +178,7 @@
    "artist": "VERSANO",
    "previewUrl": "/data/cityplaylists/audio/4060957701.mp3",
    "deezerUrl": "https://www.deezer.com/track/4060957701",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/af74de3a3d23f3a4b3fde5680621994e/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4060957701.jpg",
    "genreSlug": "dutchmoombahton",
    "why": "exemplar"
   }

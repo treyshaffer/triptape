@@ -7,7 +7,7 @@
    "artist": "GIMS",
    "previewUrl": "/data/cityplaylists/audio/3313936131.mp3",
    "deezerUrl": "https://www.deezer.com/track/3313936131",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d914d8ce9ac91739230ef533b4f0348d/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3313936131.jpg",
    "genreSlug": "rbfrancais",
    "why": "exemplar"
   },
@@ -16,7 +16,7 @@
    "artist": "KeBlack",
    "previewUrl": "/data/cityplaylists/audio/3250035161.mp3",
    "deezerUrl": "https://www.deezer.com/track/3250035161",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/86e39453eccc691ad9f0fc09785ed533/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3250035161.jpg",
    "genreSlug": "rbfrancais",
    "why": "exemplar"
   },
@@ -25,7 +25,7 @@
    "artist": "Franglish",
    "previewUrl": "/data/cityplaylists/audio/4087945201.mp3",
    "deezerUrl": "https://www.deezer.com/track/4087945201",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/32258a9800388dd5bb7aca88d798674d/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4087945201.jpg",
    "genreSlug": "rbfrancais",
    "why": "exemplar"
   },
@@ -34,7 +34,7 @@
    "artist": "Roshi",
    "previewUrl": "/data/cityplaylists/audio/1529147102.mp3",
    "deezerUrl": "https://www.deezer.com/track/1529147102",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/069908336161d36537574b78ab02c236/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1529147102.jpg",
    "genreSlug": "cloudrapfrancais",
    "why": "exemplar"
   },
@@ -43,7 +43,7 @@
    "artist": "Roshi",
    "previewUrl": "/data/cityplaylists/audio/2144378167.mp3",
    "deezerUrl": "https://www.deezer.com/track/2144378167",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/ddb4114d049821100051432202350cda/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2144378167.jpg",
    "genreSlug": "cloudrapfrancais",
    "why": "exemplar"
   },
@@ -52,7 +52,7 @@
    "artist": "Bekar",
    "previewUrl": "/data/cityplaylists/audio/1678810537.mp3",
    "deezerUrl": "https://www.deezer.com/track/1678810537",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a22c564da7202bd5a9be1d6a72306be5/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1678810537.jpg",
    "genreSlug": "cloudrapfrancais",
    "why": "exemplar"
   },
@@ -61,7 +61,7 @@
    "artist": "Norsacce Berlusconi",
    "previewUrl": "/data/cityplaylists/audio/1253253832.mp3",
    "deezerUrl": "https://www.deezer.com/track/1253253832",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/9bed1b9db9c2a80d721cb515ad0a4c0b/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1253253832.jpg",
    "genreSlug": "drillfrancais",
    "why": "exemplar"
   },
@@ -70,7 +70,7 @@
    "artist": "Norsacce Berlusconi",
    "previewUrl": "/data/cityplaylists/audio/2934362781.mp3",
    "deezerUrl": "https://www.deezer.com/track/2934362781",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8dfeafe9ea6ca601fe98be81d3a238ab/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2934362781.jpg",
    "genreSlug": "drillfrancais",
    "why": "exemplar"
   },
@@ -79,7 +79,7 @@
    "artist": "Alkpote",
    "previewUrl": "/data/cityplaylists/audio/3827096041.mp3",
    "deezerUrl": "https://www.deezer.com/track/3827096041",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/cd0633c4c8337e87e71b3300ac48543e/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3827096041.jpg",
    "genreSlug": "drillfrancais",
    "why": "exemplar"
   },
@@ -88,7 +88,7 @@
    "artist": "Shotas",
    "previewUrl": "/data/cityplaylists/audio/910125182.mp3",
    "deezerUrl": "https://www.deezer.com/track/910125182",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4a62f2f563801809a359e95f61cb46a4/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/910125182.jpg",
    "genreSlug": "rapfrancais",
    "why": "exemplar"
   },
@@ -97,7 +97,7 @@
    "artist": "Shotas",
    "previewUrl": "/data/cityplaylists/audio/2389843645.mp3",
    "deezerUrl": "https://www.deezer.com/track/2389843645",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/8068137145b2cd512bf0f67bb0f60874/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2389843645.jpg",
    "genreSlug": "rapfrancais",
    "why": "exemplar"
   },
@@ -106,7 +106,7 @@
    "artist": "Seven Binks",
    "previewUrl": "/data/cityplaylists/audio/1440712352.mp3",
    "deezerUrl": "https://www.deezer.com/track/1440712352",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d7f913d6abd161f5c890c78495a41b8a/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1440712352.jpg",
    "genreSlug": "rapfrancais",
    "why": "exemplar"
   },
@@ -115,7 +115,7 @@
    "artist": "The Pirouettes",
    "previewUrl": "/data/cityplaylists/audio/3468005131.mp3",
    "deezerUrl": "https://www.deezer.com/track/3468005131",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/bc06b61786137b20aaa05e7ee3ce254d/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/3468005131.jpg",
    "genreSlug": "electropopfrancais",
    "why": "exemplar"
   },
@@ -124,7 +124,7 @@
    "artist": "River Marlowe",
    "previewUrl": "/data/cityplaylists/audio/4061379681.mp3",
    "deezerUrl": "https://www.deezer.com/track/4061379681",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/9a1623f8aa3b049fe5c9e2266d32b15e/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4061379681.jpg",
    "genreSlug": "electropopfrancais",
    "why": "search"
   },
@@ -133,7 +133,7 @@
    "artist": "The Rocketman",
    "previewUrl": "/data/cityplaylists/audio/4038786741.mp3",
    "deezerUrl": "https://www.deezer.com/track/4038786741",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/6d8a9667eaf4264f4921e7e9292c093b/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/4038786741.jpg",
    "genreSlug": "frenchtechno",
    "why": "exemplar"
   },
@@ -142,7 +142,7 @@
    "artist": "AIROD",
    "previewUrl": "/data/cityplaylists/audio/1331164482.mp3",
    "deezerUrl": "https://www.deezer.com/track/1331164482",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/d012b74c30bbceb590c62155029fb0c7/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/1331164482.jpg",
    "genreSlug": "frenchtechno",
    "why": "exemplar"
   },
@@ -151,7 +151,7 @@
    "artist": "Michal Urbaniak",
    "previewUrl": "/data/cityplaylists/audio/2171815677.mp3",
    "deezerUrl": "https://www.deezer.com/track/2171815677",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/a2fbe4763c3d946778d07df1dfa76faf/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/2171815677.jpg",
    "genreSlug": "popurbaine",
    "why": "search"
   },
@@ -160,7 +160,7 @@
    "artist": "Poder Urbano",
    "previewUrl": "/data/cityplaylists/audio/64082188.mp3",
    "deezerUrl": "https://www.deezer.com/track/64082188",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4e57d9f1b7a8bf0bb7707078175701f3/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/64082188.jpg",
    "genreSlug": "popurbaine",
    "why": "search"
   },
@@ -169,7 +169,7 @@
    "artist": "Itzhak Perlman",
    "previewUrl": "/data/cityplaylists/audio/74624105.mp3",
    "deezerUrl": "https://www.deezer.com/track/74624105",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/f3514b0866bcc9a285dd5bdd202a3576/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/74624105.jpg",
    "genreSlug": "frenchorchestra",
    "why": "exemplar"
   },
@@ -178,7 +178,7 @@
    "artist": "Nuccia Focile",
    "previewUrl": "/data/cityplaylists/audio/66745759.mp3",
    "deezerUrl": "https://www.deezer.com/track/66745759",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/7c5ef06c6f248aa27d381c6b82445008/250x250-000000-80-0-0.jpg",
+   "cover": "/data/cityplaylists/covers/66745759.jpg",
    "genreSlug": "frenchorchestra",
    "why": "exemplar"
   }

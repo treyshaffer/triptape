@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import type { City, CityGenre, TripStop } from '../lib/types';
 import type { PlaylistTarget } from './CityCard';
 import ItineraryBuilder from './ItineraryBuilder';
@@ -10,7 +11,7 @@ import Drawer from './Drawer';
 import NowPlayingBar from './NowPlayingBar';
 import LensPicker, { type Lens } from './LensPicker';
 import { toggleLens } from './lens';
-import { player } from '../lib/audio';
+import { player, usePlayerState } from '../lib/audio';
 import { cityColor, ink, spectrum } from './tint';
 import { focusRing } from './styles';
 
@@ -51,6 +52,24 @@ const TRANSPORT_REM = 4.5;
 interface DrawerState {
   citySlug: string;
   genreSlug: string;
+}
+
+/**
+ * Content with the genre filter standing beside it.
+ *
+ * The rail is sticky so it stays put while a long playlist scrolls past, and
+ * the content keeps its own max width so a playlist is the same measure in
+ * both views.
+ */
+function Beside({ rail, children }: { rail: ReactNode; children: ReactNode }) {
+  return (
+    <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-10">
+      <aside className="md:sticky md:top-8 md:w-40 md:shrink-0">{rail}</aside>
+      <div className="min-w-0 flex-1">
+        <div className="mx-auto max-w-3xl">{children}</div>
+      </div>
+    </div>
+  );
 }
 
 /**
@@ -121,21 +140,46 @@ export default function TripTape({
       : null;
   const openMapCity = mapCity ? (bySlug.get(mapCity) ?? null) : null;
 
-  const nowPlaying = useMemo(() => {
-    if (!playingUrl) return null;
-    // Search every city, not just the trip: the map can play a city you have
-    // not added yet.
+  // playlist / cursor / volume. `playingUrl` still arrives as a prop because the
+  // parent owns the seam; this is the rest of the transport the parent does not
+  // model.
+  const transport = usePlayerState();
+
+  /**
+   * previewUrl -> how to name it. Built over every city, not just the trip: the
+   * map can play a city you have not added yet, and the queue has to be able to
+   * label whatever the radio is holding.
+   */
+  const describe = useMemo(() => {
+    const byUrl = new Map<string, { label: string; sublabel: string; color: string }>();
     for (const city of cities) {
-      const g = city.genres.find(x => x.previewUrl === playingUrl);
-      if (g)
-        return {
+      for (const g of city.genres) {
+        if (!g.previewUrl || byUrl.has(g.previewUrl)) continue;
+        byUrl.set(g.previewUrl, {
           label: `${g.name}${g.example ? ` — ${g.example}` : ''}`,
           sublabel: `${city.name} · ${city.country}`,
           color: ink(g.color),
-        };
+        });
+      }
     }
-    return { label: 'preview', sublabel: null, color: undefined };
-  }, [playingUrl, cities]);
+    return byUrl;
+  }, [cities]);
+
+  const nowPlaying = playingUrl
+    ? (describe.get(playingUrl) ?? { label: 'preview', sublabel: undefined, color: undefined })
+    : null;
+
+  // The radio playlist, named for the queue view.
+  const queue = useMemo(
+    () =>
+      transport.playlist.map(url => ({
+        url,
+        label: describe.get(url)?.label ?? 'preview',
+        sublabel: describe.get(url)?.sublabel,
+        color: describe.get(url)?.color,
+      })),
+    [transport.playlist, describe],
+  );
 
   /** Nothing playing means nothing to reserve space for. */
   const inset = playingUrl ? TRANSPORT_REM : 0;
@@ -150,6 +194,16 @@ export default function TripTape({
     setDrawer(null);
     onPlay(null);
   }
+
+  const railEl = (
+    <LensPicker
+      layout="rail"
+      lenses={lenses}
+      selected={lens}
+      onToggle={id => onLensChange(toggleLens(lens, id))}
+      onClear={() => onLensChange([])}
+    />
+  );
 
   function cityCard(city: City) {
     return (
@@ -240,23 +294,8 @@ export default function TripTape({
           drawerGenre ? 'md:pr-[27rem]' : ''
         }`}
       >
-        <div className="flex flex-col gap-8 md:flex-row md:items-start md:gap-10">
-          {/* Trip-wide filter, so it stands beside the whole view rather than
-              inside any one city — every city's playlist is rebuilt through it.
-              Sticky so it stays put while a long playlist scrolls past. */}
-          <aside className="md:sticky md:top-8 md:w-40 md:shrink-0">
-            <LensPicker
-              layout="rail"
-              lenses={lenses}
-              selected={lens}
-              onToggle={id => onLensChange(toggleLens(lens, id))}
-              onClear={() => onLensChange([])}
-            />
-          </aside>
-
-          <div className="min-w-0 flex-1">
         {view === 'list' ? (
-          <div className="mx-auto max-w-3xl">
+          <Beside rail={railEl}>
             <TripCarousel
               legLabels={stops.map(c => ({
                 city: c.name,
@@ -268,9 +307,11 @@ export default function TripTape({
                 <div key={city.slug}>{cityCard(city)}</div>
               ))}
             </TripCarousel>
-          </div>
+          </Beside>
         ) : (
           <>
+            {/* The map spans the full width: it is the whole trip at once, and
+                a filter for one city's playlist has nothing to say about it. */}
             <WorldMap
               cities={cities}
               geo={geo}
@@ -289,23 +330,27 @@ export default function TripTape({
               }}
             />
 
-            <div className="mx-auto mt-8 max-w-3xl">
-              {openMapCity ? (
-                // Keyed on the slug so switching stops re-runs the fade rather
-                // than swapping the text under you.
-                <div key={openMapCity.slug} className="motion-safe:animate-[fade-rise_320ms_ease-out]">
-                  {cityCard(openMapCity)}
-                </div>
-              ) : (
-                <p className="py-10 text-center text-sm text-slate-400">
-                  Pick a stop on the map to hear it.
-                </p>
-              )}
+            {/* The filter belongs to the playlist, so it joins it down here. */}
+            <div className="mt-8">
+              <Beside rail={railEl}>
+                {openMapCity ? (
+                  // Keyed on the slug so switching stops re-runs the fade rather
+                  // than swapping the text under you.
+                  <div
+                    key={openMapCity.slug}
+                    className="motion-safe:animate-[fade-rise_320ms_ease-out]"
+                  >
+                    {cityCard(openMapCity)}
+                  </div>
+                ) : (
+                  <p className="py-10 text-center text-sm text-slate-400">
+                    Pick a stop on the map to hear it.
+                  </p>
+                )}
+              </Beside>
             </div>
           </>
         )}
-          </div>
-        </div>
       </main>
 
       <Drawer
@@ -335,6 +380,17 @@ export default function TripTape({
         // playing instead of keeping a second copy of the transport state.
         audio={player.element}
         onStop={() => onPlay(null)}
+        onPrevious={() => player.previous()}
+        onNext={() => player.next()}
+        canPrevious={transport.index > 0}
+        canNext={player.hasNext}
+        queue={queue}
+        queueIndex={transport.index}
+        onPlayQueueItem={i => player.playAt(i)}
+        volume={transport.volume}
+        muted={transport.muted}
+        onVolumeChange={v => player.setVolume(v)}
+        onToggleMuted={() => player.toggleMuted()}
       />
     </div>
   );

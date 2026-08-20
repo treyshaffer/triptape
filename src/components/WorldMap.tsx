@@ -110,7 +110,14 @@ export default function WorldMap({
   const H = compact ? H_OPEN : H_FULL;
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [land, setLand] = useState<GeoJSON.FeatureCollection | GeoJSON.Feature | null>(null);
-  const [hover, setHover] = useState<Dot | null>(null);
+  /**
+   * The hovered stop by slug, not the Dot itself. A Dot carries x/y from the
+   * `dots` memo, and those move whenever the view does — clicking a stop flips
+   * `compact`, H goes 540 -> 400 and every y changes, so a stored Dot would
+   * position the tooltip from coordinates that no longer exist. A slug survives
+   * the reframe; the Dot is looked up fresh below.
+   */
+  const [hoverSlug, setHoverSlug] = useState<string | null>(null);
 
   useEffect(() => {
     fetch('/data/land-110m.json')
@@ -166,6 +173,11 @@ export default function WorldMap({
         color: cityColor(city.slug),
       })),
     [stops, project],
+  );
+
+  const hover = useMemo(
+    () => (hoverSlug ? (dots.find(d => d.city.slug === hoverSlug) ?? null) : null),
+    [dots, hoverSlug],
   );
 
   useEffect(() => {
@@ -224,7 +236,7 @@ export default function WorldMap({
     // Stops: same size every time — a city is a place, not a quantity.
     for (const d of dots) {
       const isPlaying = d.city.genres.some(g => g.previewUrl && g.previewUrl === playingUrl);
-      const isActive = d.city.slug === selectedSlug || d.city.slug === hover?.city.slug;
+      const isActive = d.city.slug === selectedSlug || d.city.slug === hoverSlug;
 
       if (isPlaying || isActive) {
         ctx.beginPath();
@@ -272,7 +284,7 @@ export default function WorldMap({
       ctx.fillStyle = d.color;
       ctx.fillText(d.city.name, x, y);
     }
-  }, [land, dots, project, playingUrl, hover, selectedSlug, H]);
+  }, [land, dots, project, playingUrl, hoverSlug, selectedSlug, H]);
 
   const findHit = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -299,8 +311,8 @@ export default function WorldMap({
         <canvas
           ref={canvasRef}
           style={{ width: '100%', height: '100%', cursor: hover ? 'pointer' : 'default' }}
-          onMouseMove={e => setHover(findHit(e))}
-          onMouseLeave={() => setHover(null)}
+          onMouseMove={e => setHoverSlug(findHit(e)?.city.slug ?? null)}
+          onMouseLeave={() => setHoverSlug(null)}
           onClick={e => {
             const d = findHit(e);
             if (d) onSelect(d.city);
@@ -333,9 +345,16 @@ export default function WorldMap({
           </div>
         )}
       </div>
-      <p className="border-t border-slate-50 px-5 py-2.5 text-xs text-slate-400">
-        Click a stop to open it
-      </p>
+      {/* Instructions for something you have already done are just noise, so
+          the hint retires once a stop is open. Removed from flow rather than
+          faded: opening a stop reveals a whole card below, so the layout is
+          visibly changing at that moment anyway, and an empty bordered strip
+          would read as a glitch. */}
+      {!selectedSlug && (
+        <p className="border-t border-slate-50 px-5 py-2.5 text-xs text-slate-400">
+          Click a stop to open it
+        </p>
+      )}
     </div>
   );
 }

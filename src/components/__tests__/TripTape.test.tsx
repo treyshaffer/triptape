@@ -22,11 +22,19 @@ beforeAll(() => {
   // jsdom implements no canvas at all, so WorldMap's `getContext('2d')!` is null
   // and every draw call throws. A no-op context lets the map mount so the view
   // toggle can be tested; what it paints is a human check, not a jsdom one.
+  const gradient = { addColorStop: () => undefined };
   const noopCtx = new Proxy(
     {},
     {
-      get: (_t, prop) =>
-        prop === 'canvas' ? undefined : typeof prop === 'string' ? () => undefined : undefined,
+      get: (_t, prop) => {
+        if (prop === 'canvas') return undefined;
+        if (typeof prop !== 'string') return undefined;
+        // The few calls whose return value the caller actually uses.
+        if (/Gradient|Pattern$/.test(prop)) return () => gradient;
+        if (prop === 'measureText') return () => ({ width: 0 });
+        if (prop === 'getImageData') return () => ({ data: new Uint8ClampedArray(4) });
+        return () => undefined;
+      },
       set: () => true,
     },
   );

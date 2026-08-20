@@ -1,0 +1,186 @@
+{
+ "citySlug": "auckland",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Stop, Drop and Roll",
+   "artist": "Mareko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/0/0/490bcdae78d11992ac0f04829a9efd13.mp3?hdnea=exp=1787252293~acl=/api/1/1/4/9/0/0/490bcdae78d11992ac0f04829a9efd13.mp3*~data=user_id=0,application_id=42~hmac=2e3f75f252cc6bc34eb6d8f6bac2312aacd91d822e99534c656e92c29c1c2ab0",
+   "deezerUrl": "https://www.deezer.com/track/121476686",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/097b7b3a4fe85d514fefa99f375d02be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Horchata",
+   "artist": "The Slores",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/7/0/d773533a43c11d58299821788c3191f4.mp3?hdnea=exp=1787252293~acl=/api/1/1/d/7/7/0/d773533a43c11d58299821788c3191f4.mp3*~data=user_id=0,application_id=42~hmac=96d99a6c37143ee559ff82cfa09c2410c5beb2ea8e9fc5098d931ce780fdacb1",
+   "deezerUrl": "https://www.deezer.com/track/3318018031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8936624f65c3526a9d58832a493891a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "NZ Hip Hop",
+   "artist": "SMB93",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/7/0/997f73db682a5448649639081c6fc7e4.mp3?hdnea=exp=1787252294~acl=/api/1/1/9/9/7/0/997f73db682a5448649639081c6fc7e4.mp3*~data=user_id=0,application_id=42~hmac=51ae387d41daa6788fec31300e77478899731592193d3f7fb7323c784e2893fa",
+   "deezerUrl": "https://www.deezer.com/track/1873748507",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/496ad7085dff25003b2f126a15f9d3be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Fish",
+   "artist": "Ha The Unclear",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/d/0/ffd8864083e865f5fe102a9cbc356f28.mp3?hdnea=exp=1787252294~acl=/api/1/1/f/f/d/0/ffd8864083e865f5fe102a9cbc356f28.mp3*~data=user_id=0,application_id=42~hmac=43483ae8bb4231728d9134e80df6831d45a1a172162a9209ad996b373ea8cdce",
+   "deezerUrl": "https://www.deezer.com/track/2473249741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e7ba19bd6f22cedaae2af2f909ea07d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aucklandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kosmonavt",
+   "artist": "Ha The Unclear",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/9/0/8c9f8a8daaa9269e29bdc01bb6c42c5f.mp3?hdnea=exp=1787252294~acl=/api/1/1/8/c/9/0/8c9f8a8daaa9269e29bdc01bb6c42c5f.mp3*~data=user_id=0,application_id=42~hmac=686231dd0ec931f2b6d9ec9ed99ea012458f0697993113232e47c6c6f2c4c410",
+   "deezerUrl": "https://www.deezer.com/track/2255617497",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/123e8350893c745d77da2122634cb726/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aucklandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back To Life",
+   "artist": "Chiiild",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/4/0/864a88b7c96661e346134f80e5ffcf87.mp3?hdnea=exp=1787252295~acl=/api/1/1/8/6/4/0/864a88b7c96661e346134f80e5ffcf87.mp3*~data=user_id=0,application_id=42~hmac=9ce5f21bd2ec7ae985785a164160516ebdba8e5f7dfc8d842cf26aaa5bd26040",
+   "deezerUrl": "https://www.deezer.com/track/2321213645",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7040041be4c2d4ebb3d6a429e81bd3a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aucklandindie",
+   "why": "related"
+  },
+  {
+   "title": "My Mind's Sedate (Remastered)",
+   "artist": "Shihad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/7/0/0b7f86f79de58bd9bca9a3f732ef590f.mp3?hdnea=exp=1787252295~acl=/api/1/1/0/b/7/0/0b7f86f79de58bd9bca9a3f732ef590f.mp3*~data=user_id=0,application_id=42~hmac=8f86b11b3040b2baa61d2b02dc6274459e5667eccd208d0faf9313b160068c08",
+   "deezerUrl": "https://www.deezer.com/track/1195559072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dce9f3c8a189980cc9f75001cbbe24e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kiwirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Home Again (Remastered)",
+   "artist": "Shihad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/9/0/c798fcb55b918978ffbb8d91e5f3444a.mp3?hdnea=exp=1787252295~acl=/api/1/1/c/7/9/0/c798fcb55b918978ffbb8d91e5f3444a.mp3*~data=user_id=0,application_id=42~hmac=97b4b164d4339dcadd154373504b69bfb767c90838819202160017301da62da2",
+   "deezerUrl": "https://www.deezer.com/track/1195532832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23a994c0f80036380952313cb8eaf5ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kiwirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Run",
+   "artist": "Pacifier",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/6/0/d16ff0cc5cf2b21ac56a5a694c98830e.mp3?hdnea=exp=1787252295~acl=/api/1/1/d/1/6/0/d16ff0cc5cf2b21ac56a5a694c98830e.mp3*~data=user_id=0,application_id=42~hmac=d525ff63b14b60c08e4ec0d67843d1b963b65f8f1fcb7600963b2add0250f8c4",
+   "deezerUrl": "https://www.deezer.com/track/15801950",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9aa38b2d29ede902af780d5e131ca3ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kiwirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Opium of the People",
+   "artist": "The Mint Chicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/5/0/b35fde6787447f09a81100e15f8d2fa9.mp3?hdnea=exp=1787252297~acl=/api/1/1/b/3/5/0/b35fde6787447f09a81100e15f8d2fa9.mp3*~data=user_id=0,application_id=42~hmac=1375c882431371d2a1d89c7ce2af64b1bbee77edd49ab58c17d8278b84ffb25f",
+   "deezerUrl": "https://www.deezer.com/track/672075",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad11b9455b138495d93761210f234602/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crazy? Yes! Dumb? No!",
+   "artist": "The Mint Chicks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/7/0/7275340580af691d0c0fc2236ce0b272.mp3?hdnea=exp=1787252297~acl=/api/1/1/7/2/7/0/7275340580af691d0c0fc2236ce0b272.mp3*~data=user_id=0,application_id=42~hmac=6b58216ebd9635796a3476a79307d8b7fa114f8f680ac9bb9725e293e86b7f82",
+   "deezerUrl": "https://www.deezer.com/track/119968268",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13ad0ecde187aa18d292f062aba8a974/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Supersystem (2015 Remaster)",
+   "artist": "the feelers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/1/0/c314ea9f2a56b98a6bcaf72757fcf14c.mp3?hdnea=exp=1787252297~acl=/api/1/1/c/3/1/0/c314ea9f2a56b98a6bcaf72757fcf14c.mp3*~data=user_id=0,application_id=42~hmac=0fc87f46588d1a0462fcd1817b218a0f8bb77e61f7dad73c9f850b35113a0f69",
+   "deezerUrl": "https://www.deezer.com/track/109873844",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d50bfa70f29ddc1a38539ca50eef1280/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzalternativerock",
+   "why": "related"
+  },
+  {
+   "title": "Punk",
+   "artist": "Amir Nazari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/9/0/5f932c3c9554f9356786451a916fd060.mp3?hdnea=exp=1787252298~acl=/api/1/1/5/f/9/0/5f932c3c9554f9356786451a916fd060.mp3*~data=user_id=0,application_id=42~hmac=10072b459f4e8310512808d8b0e0cc44e8a6f2b181b24cd8b4b18e9c01643c86",
+   "deezerUrl": "https://www.deezer.com/track/3404991861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c1a1a90b77d65aafce90a05f77110bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpunk",
+   "why": "search"
+  },
+  {
+   "title": "MASETALA MASETALA PINKU FUNK (Extreme Slowed)",
+   "artist": "NZXT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/5/0/775db734a7255fa3bd329b9155688d9d.mp3?hdnea=exp=1787252298~acl=/api/1/1/7/7/5/0/775db734a7255fa3bd329b9155688d9d.mp3*~data=user_id=0,application_id=42~hmac=8339bee40a894519e4758329e6172679159abec5977833530fa224a827eb7a88",
+   "deezerUrl": "https://www.deezer.com/track/3779285862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a96ec83c1b1dcbb1400d45e27f3041c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpunk",
+   "why": "search"
+  },
+  {
+   "title": "Lunae Veritatis (Stay)",
+   "artist": "The Avener",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3?hdnea=exp=1787252299~acl=/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3*~data=user_id=0,application_id=42~hmac=50f64206c612f96010169a019bdcacbaeb98ac19f0d90b5c0affcb202d87a60d",
+   "deezerUrl": "https://www.deezer.com/track/3309660181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e4b548dc2c099d37689b059c30dd339/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Prefer",
+   "artist": "Drax Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/7/0/707e3c658a04bf38957518abaf31b6f4.mp3?hdnea=exp=1787252299~acl=/api/1/1/7/0/7/0/707e3c658a04bf38957518abaf31b6f4.mp3*~data=user_id=0,application_id=42~hmac=31a82dc43398ab382280a64e5ba5c1dac15097e62e92de81691a16f85879d641",
+   "deezerUrl": "https://www.deezer.com/track/761972692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2db356cc410eaf55aa0c626d87c15ee2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pokeya Wimbo",
+   "artist": "José Nzita",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/b/0/6dbd4e1455a004f67249084aa17e0dab.mp3?hdnea=exp=1787252300~acl=/api/1/1/6/d/b/0/6dbd4e1455a004f67249084aa17e0dab.mp3*~data=user_id=0,application_id=42~hmac=f16c7c720938e0900aec14fbd00cdb875d1d2ba103ca699d296327480ca7c56c",
+   "deezerUrl": "https://www.deezer.com/track/2324208605",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49b596130e2167055a9d891e7de274d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzchristian",
+   "why": "search"
+  },
+  {
+   "title": "Thinking Of Nina",
+   "artist": "Marlon Williams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/f/0/9bff8cc41618f05d20ba5abb1252ec48.mp3?hdnea=exp=1787252301~acl=/api/1/1/9/b/f/0/9bff8cc41618f05d20ba5abb1252ec48.mp3*~data=user_id=0,application_id=42~hmac=45832afda5307fd3a73bf1e51656432b086f578ee91759ab0cfbf3c2a6c45eac",
+   "deezerUrl": "https://www.deezer.com/track/1756908367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/435e0613125a76963f9b499b14aeb5fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Light of Love",
+   "artist": "Kacy & Clayton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/4/0/fc40e995aad4befa8ce3a97059c15221.mp3?hdnea=exp=1787252301~acl=/api/1/1/f/c/4/0/fc40e995aad4befa8ce3a97059c15221.mp3*~data=user_id=0,application_id=42~hmac=df0b900a2e1b30c145bad2bb05ed267787c42c9071f08752910dafcb9e4879d7",
+   "deezerUrl": "https://www.deezer.com/track/1106772022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e34bc882b1ce81c3ca95f3208ad5f8ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Reason",
+   "artist": "Phd Hip Hop Nz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/b/0/30b4f094d57990a9a6009163f177b9c0.mp3?hdnea=exp=1787252294~acl=/api/1/1/3/0/b/0/30b4f094d57990a9a6009163f177b9c0.mp3*~data=user_id=0,application_id=42~hmac=a7de15ef56d65aadae9617f0987383c5021a64b76783d70483074cdfb6f2dfc9",
+   "deezerUrl": "https://www.deezer.com/track/543346212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0831fcedfa5a60bc7b2a1479d1d76d78/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzhiphop",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "tampere",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Finnish Hymn",
+   "artist": "Pretty Pleased",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/5/0/415ce7efa10b58160f63a4f32c75e430.mp3?hdnea=exp=1787252835~acl=/api/1/1/4/1/5/0/415ce7efa10b58160f63a4f32c75e430.mp3*~data=user_id=0,application_id=42~hmac=dbcd8823ed4afc882883cba3bac70c3e81e415ecc4f01e9fd99bf4578d7bfcc8",
+   "deezerUrl": "https://www.deezer.com/track/2327490535",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f287f30bf855dc9a96018964177c100/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicfinnishrock",
+   "why": "search"
+  },
+  {
+   "title": "The Fiendish Blue",
+   "artist": "Shanghai Treason",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/b/0/aab68251108dc84172bd3be43264ba59.mp3?hdnea=exp=1787252836~acl=/api/1/1/a/a/b/0/aab68251108dc84172bd3be43264ba59.mp3*~data=user_id=0,application_id=42~hmac=a984f41f12abbe56b4f065f14bc4fb582f4e230a7e674132e1c9d7822ffff621",
+   "deezerUrl": "https://www.deezer.com/track/1609117862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b70efa06a9c6881b1ef9effa779cec79/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "What My Cutie Mark is Telling Me (Finnish)",
+   "artist": "Applejack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/a/0/a8a54e3d03c6f95634c9ec378a128c0f.mp3?hdnea=exp=1787252836~acl=/api/1/1/a/8/a/0/a8a54e3d03c6f95634c9ec378a128c0f.mp3*~data=user_id=0,application_id=42~hmac=0f6830a8332733d67efbc109800ba5e8973fed8525078b35b3e0096c347052be",
+   "deezerUrl": "https://www.deezer.com/track/1960322127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99434147770f9767c4794a3d86100a5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Finnish Airforce",
+   "artist": "Orange bombes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/8/0/ce87f5d3c0d3b80124130c1556c18d72.mp3?hdnea=exp=1787252836~acl=/api/1/1/c/e/8/0/ce87f5d3c0d3b80124130c1556c18d72.mp3*~data=user_id=0,application_id=42~hmac=6f7c02cc80d5b7909c466762e6c90f018cb25f7df5175cb826dbc850d1c27c74",
+   "deezerUrl": "https://www.deezer.com/track/4143969932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87b796ef36114557ae5083b46155cd33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Junker Twist",
+   "artist": "The Finnish Radio Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/c/0/b1c89fb77915e404791c5a03c7ff9c84.mp3?hdnea=exp=1787252836~acl=/api/1/1/b/1/c/0/b1c89fb77915e404791c5a03c7ff9c84.mp3*~data=user_id=0,application_id=42~hmac=47cda3c63194e04962ffde0cac4e65053eff1d730cc6bcd473a80ea957246f3e",
+   "deezerUrl": "https://www.deezer.com/track/2770925261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef6cebaef60b550c7995caf9292f07ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Rakkaus on ruma sana",
+   "artist": "Ismo Alanko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/8/0/e58fe36d0b57c68fe02d4e6b4b0802ae.mp3?hdnea=exp=1787252230~acl=/api/1/1/e/5/8/0/e58fe36d0b57c68fe02d4e6b4b0802ae.mp3*~data=user_id=0,application_id=42~hmac=af9a492fc8ed443b46a29cedc587dda16b5a5666c42562f64647f9c386632bd7",
+   "deezerUrl": "https://www.deezer.com/track/71704058",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc7b9937cffe7067475cdd5af927c7c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Taru on totta",
+   "artist": "Ismo Alanko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/c/0/ccc832fecb3f6cd17f15749f4393c100.mp3?hdnea=exp=1787252230~acl=/api/1/1/c/c/c/0/ccc832fecb3f6cd17f15749f4393c100.mp3*~data=user_id=0,application_id=42~hmac=f18f036f3756a6a5ee516b89481e2cffa9b6bd675f9553e0227a387cff392761",
+   "deezerUrl": "https://www.deezer.com/track/4070919561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ec3ad38c226b9134a566a8ebfd63dff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Riisinjyvä",
+   "artist": "J. Karjalainen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/f/0/47f925ece31a3a1608fca6b49c073dc5.mp3?hdnea=exp=1787252230~acl=/api/1/1/4/7/f/0/47f925ece31a3a1608fca6b49c073dc5.mp3*~data=user_id=0,application_id=42~hmac=88c4b1ef84f4056c473ab1ab0498662f08c8237b756eef7d8e136e9e759ac368",
+   "deezerUrl": "https://www.deezer.com/track/541152372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b1cdb2ea3183d5087ab0c972d76b4f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "suomirock",
+   "why": "related"
+  },
+  {
+   "title": "Asfalttiviidakko",
+   "artist": "Anne Mattila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/e/0/44eb5777759b4d1c94c4c4ca2f89b6b4.mp3?hdnea=exp=1787252836~acl=/api/1/1/4/4/e/0/44eb5777759b4d1c94c4c4ca2f89b6b4.mp3*~data=user_id=0,application_id=42~hmac=018e277b1f9ee8433201ecd9993477f4b9b417e3a22071232263830ef5ea4b8d",
+   "deezerUrl": "https://www.deezer.com/track/541560",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fb2ec4c50bfde38259b0b764d8e429e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iskelma",
+   "why": "exemplar"
+  },
+  {
+   "title": "Perutaan häät",
+   "artist": "Anne Mattila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/f/0/7bf5a8556249a9876a8a2262e56a2555.mp3?hdnea=exp=1787252836~acl=/api/1/1/7/b/f/0/7bf5a8556249a9876a8a2262e56a2555.mp3*~data=user_id=0,application_id=42~hmac=540c536c292e07e01a846e570e48c2504eebbc25f2d2ef078ac312599d09833e",
+   "deezerUrl": "https://www.deezer.com/track/576771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0b535fe57653cc17d5248fb59dab413/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iskelma",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jos me oltais järkevii",
+   "artist": "Samuli Edelmann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/6/0/ab6c078473a4d232542e37fc8c7782df.mp3?hdnea=exp=1787252837~acl=/api/1/1/a/b/6/0/ab6c078473a4d232542e37fc8c7782df.mp3*~data=user_id=0,application_id=42~hmac=cc54606a16abc0b026827347001fa76d9503516b2278b0f2c0b567b06de3d617",
+   "deezerUrl": "https://www.deezer.com/track/2843769642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eadd34ab1b2ee5109150c1b2f3d0ebb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iskelma",
+   "why": "related"
+  },
+  {
+   "title": "Hyva Suomi",
+   "artist": "Rattus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/5/0/705700bc2fcc5c55c1b9136884146cac.mp3?hdnea=exp=1787252838~acl=/api/1/1/7/0/5/0/705700bc2fcc5c55c1b9136884146cac.mp3*~data=user_id=0,application_id=42~hmac=15e5bdd273afb8a4d72a6387770b2f3b49c0cf4639eb11a5ada5a5a0f28d9ccd",
+   "deezerUrl": "https://www.deezer.com/track/3752059692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa1afb02ab95ed9d4c19220651f4a817/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishhardcore",
+   "why": "search"
+  },
+  {
+   "title": "Muotinatsit",
+   "artist": "Rattus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/6/0/4d6edf3c1fb71bfe75777d4da42e53df.mp3?hdnea=exp=1787252838~acl=/api/1/1/4/d/6/0/4d6edf3c1fb71bfe75777d4da42e53df.mp3*~data=user_id=0,application_id=42~hmac=898ecdf4322655fcfdbbe2ddf0002e2c5522fdc94a9401bcda3fa491163b43d5",
+   "deezerUrl": "https://www.deezer.com/track/3752059812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa1afb02ab95ed9d4c19220651f4a817/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishhardcore",
+   "why": "search"
+  },
+  {
+   "title": "Jukeboksin valot",
+   "artist": "Kynnet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/2/0/112fa69b651283dae0c4415bb6c610d5.mp3?hdnea=exp=1787252838~acl=/api/1/1/1/1/2/0/112fa69b651283dae0c4415bb6c610d5.mp3*~data=user_id=0,application_id=42~hmac=caf6943b3c4154ecbab308b8ab1258721eb04a4954c1e1b9036744997488d689",
+   "deezerUrl": "https://www.deezer.com/track/394818432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3d1cff78b2e7db1cf154d9ede18f71c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jalokahvihuulet",
+   "artist": "Kynnet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/c/0/95cc389bcf476fa8f98d51a9252a375b.mp3?hdnea=exp=1787252838~acl=/api/1/1/9/5/c/0/95cc389bcf476fa8f98d51a9252a375b.mp3*~data=user_id=0,application_id=42~hmac=3ae9e7e95f918207d25fbb1e8b8bf14c49827b81cc6c69380b578061e44b9276",
+   "deezerUrl": "https://www.deezer.com/track/394818472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3d1cff78b2e7db1cf154d9ede18f71c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "A True, True Friend (Finnish)",
+   "artist": "Twilight Sparkle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/b/0/ccb1cae07061c081caac2a00437fbe9e.mp3?hdnea=exp=1787252836~acl=/api/1/1/c/c/b/0/ccb1cae07061c081caac2a00437fbe9e.mp3*~data=user_id=0,application_id=42~hmac=af4cc9e95e0e9d5cbad62aff8cf2e14da7e6c8389fa2b0971e50123d3b6ec090",
+   "deezerUrl": "https://www.deezer.com/track/1960322137",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99434147770f9767c4794a3d86100a5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Turbo Aria",
+   "artist": "The Finnish Radio Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/0/0/790c083d50d70e9e7c4fdf0b60645be1.mp3?hdnea=exp=1787252836~acl=/api/1/1/7/9/0/0/790c083d50d70e9e7c4fdf0b60645be1.mp3*~data=user_id=0,application_id=42~hmac=533ed90153b7188a175341a53d54a53c1537249b8de48f123a4b03fb92fae969",
+   "deezerUrl": "https://www.deezer.com/track/2770925281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef6cebaef60b550c7995caf9292f07ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Finish It",
+   "artist": "Digital Punk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/6/0/5c6fe3f2af784edb1fd5d3cb79b82124.mp3?hdnea=exp=1787252836~acl=/api/1/1/5/c/6/0/5c6fe3f2af784edb1fd5d3cb79b82124.mp3*~data=user_id=0,application_id=42~hmac=41b38ffffef70c9ef497e6de66ed4c15c80439fc5301eed8c81892e3acd8ff28",
+   "deezerUrl": "https://www.deezer.com/track/4076811291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07e93f243ff7fb593da6b7d3ed615686/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Sept arrangements sur des mélodies populaires finnoises: No. 1, Instrumental",
+   "artist": "Vladimir Ponkin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/b/0/28b4d2e77b35353adf4374af3c2839e7.mp3?hdnea=exp=1787252836~acl=/api/1/1/2/8/b/0/28b4d2e77b35353adf4374af3c2839e7.mp3*~data=user_id=0,application_id=42~hmac=917ff573d7d416ff8ebc3329014ac7ef9f3af579696778ac46704db7eeee6e10",
+   "deezerUrl": "https://www.deezer.com/track/98678428",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/364700637d6a09cf44cdc7f8cb390a94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  },
+  {
+   "title": "Pink Finish",
+   "artist": "Helvetia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/7/0/de72541be1f60f76490cadb33e8f3334.mp3?hdnea=exp=1787252836~acl=/api/1/1/d/e/7/0/de72541be1f60f76490cadb33e8f3334.mp3*~data=user_id=0,application_id=42~hmac=9d884ebc29cbf09daed178179809fde0774c25f3fedd1b8fe0e0cc85ad8a2255",
+   "deezerUrl": "https://www.deezer.com/track/3775308322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1deb433532a0269136f3d871de0dd6e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "finnishpunk",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "citySlug": "cambridge",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Remembering",
+   "artist": "Nick Mulvey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e2de8cfdfff293c775804580aec60a.mp3?hdnea=exp=1787253221~acl=/api/1/1/a/7/e/0/a7e2de8cfdfff293c775804580aec60a.mp3*~data=user_id=0,application_id=42~hmac=891c91298b3f7b3f213bd7436d581ef7bc61ddb1a096adb162bfba9b71ad52c8",
+   "deezerUrl": "https://www.deezer.com/track/414883202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/046058e9fda77263d309394c05268c7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Imogen",
+   "artist": "Nick Mulvey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/f/0/50f01058c1873698691992629629dafb.mp3?hdnea=exp=1787253221~acl=/api/1/1/5/0/f/0/50f01058c1873698691992629629dafb.mp3*~data=user_id=0,application_id=42~hmac=08cc91c2dad4629affb2f7fafd7d9512c00a6fedf0cdb69e3c65080c973361b9",
+   "deezerUrl": "https://www.deezer.com/track/401447812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a22a7a0d895a17fed5b7f241dfbdaf5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Colder Heavens (Acoustic Version)",
+   "artist": "Blanco White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/e/0/8fe5c302c2f1a134ef49ca6ef28d3323.mp3?hdnea=exp=1787253222~acl=/api/1/1/8/f/e/0/8fe5c302c2f1a134ef49ca6ef28d3323.mp3*~data=user_id=0,application_id=42~hmac=972e23fabde6954d3189306894ce6b1c24fcfa0d92f059ecb93d9dc2b632b349",
+   "deezerUrl": "https://www.deezer.com/track/2540578051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/654b76f37334ad7098eb42667d5c11fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  },
+  {
+   "title": "Heart Beats Slow",
+   "artist": "Angus & Julia Stone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/3/0/5f3fc3e3aa635f6f4530ca682f0ecfa4.mp3?hdnea=exp=1787253222~acl=/api/1/1/5/f/3/0/5f3fc3e3aa635f6f4530ca682f0ecfa4.mp3*~data=user_id=0,application_id=42~hmac=dcf0e1f3319637cb771a2c13fe214c967ad793811f3665314af1ad24a8d5912d",
+   "deezerUrl": "https://www.deezer.com/track/81363984",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e7822f058ce5a612e36d09b17e892ca5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  },
+  {
+   "title": "Colder Heavens",
+   "artist": "Blanco White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/b/0/3eb881b8efa7cdfb143e853af502a3d4.mp3?hdnea=exp=1787253222~acl=/api/1/1/3/e/b/0/3eb881b8efa7cdfb143e853af502a3d4.mp3*~data=user_id=0,application_id=42~hmac=7db01e61fa3e404fc264cf6fff49e7d0c55e91efbc5bd063a4237f1aeaa3627d",
+   "deezerUrl": "https://www.deezer.com/track/2541964641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9b5e6bab98d0d9217d813bc1b40af2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  },
+  {
+   "title": "Big Jet Plane (Radio Edit)",
+   "artist": "Angus & Julia Stone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/4/0/7d48e267862dcb5d263370d9b15ca70e.mp3?hdnea=exp=1787253222~acl=/api/1/1/7/d/4/0/7d48e267862dcb5d263370d9b15ca70e.mp3*~data=user_id=0,application_id=42~hmac=e01101b441d744ad98e827d8a0a88da680e734d031d550362700244c3803b676",
+   "deezerUrl": "https://www.deezer.com/track/3936989681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a981335e82ffbeede0b38a0469cc55e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  },
+  {
+   "title": "With The Ink Of A Ghost",
+   "artist": "José González",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/1/0/3c1e70b0557a233d7601765cd610fa6d.mp3?hdnea=exp=1787252697~acl=/api/1/1/3/c/1/0/3c1e70b0557a233d7601765cd610fa6d.mp3*~data=user_id=0,application_id=42~hmac=20ffbe221896b92ff9dcab6fa8f11dc9da302a83826232f3b982477cbca891b4",
+   "deezerUrl": "https://www.deezer.com/track/94462952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1bf2958f777b26e51095201f2a3679f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  },
+  {
+   "title": "Stay Alive (From \"The Secret Life of Walter Mitty\" Soundtrack)",
+   "artist": "José González",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/9/0/7f9fea3d3abda2443a6c22037c004fd7.mp3?hdnea=exp=1787252697~acl=/api/1/1/7/f/9/0/7f9fea3d3abda2443a6c22037c004fd7.mp3*~data=user_id=0,application_id=42~hmac=f899d7c819e31dfd134cf09f21f953c47731684941ba97c16abd23d323c651e6",
+   "deezerUrl": "https://www.deezer.com/track/72688336",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e8f8b9ff3d770fd4a87a06b6b4736d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cambridgeshireindie",
+   "why": "related"
+  }
+ ]
+}

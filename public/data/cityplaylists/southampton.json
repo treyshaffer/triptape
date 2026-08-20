@@ -1,0 +1,78 @@
+{
+ "citySlug": "southampton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cyanide",
+   "artist": "Creeper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/2/0/9f250a75511f33d088099fecfa75a114.mp3?hdnea=exp=1787253181~acl=/api/1/1/9/f/2/0/9f250a75511f33d088099fecfa75a114.mp3*~data=user_id=0,application_id=42~hmac=62e6e8db956234522f06ab94e1e88748d30ed8d21478f14ab4180e3688b22cd3",
+   "deezerUrl": "https://www.deezer.com/track/886886602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9daeea103871476ee1d04d76783e0cdc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Crimson Bride",
+   "artist": "Creeper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/d/0/34da3a595a32ec3431e6b29e6048ca1a.mp3?hdnea=exp=1787253181~acl=/api/1/1/3/4/d/0/34da3a595a32ec3431e6b29e6048ca1a.mp3*~data=user_id=0,application_id=42~hmac=a321126d3b231a347fa021a72e971f0cb28b0f5a6636f7588179869fc29bab30",
+   "deezerUrl": "https://www.deezer.com/track/3453752941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99506052518c6b58974a9ac2597742f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shinrin-Yoku",
+   "artist": "Enter Shikari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/b/0/c0becbd72f411c8242049887922280ee.mp3?hdnea=exp=1787253182~acl=/api/1/1/c/0/b/0/c0becbd72f411c8242049887922280ee.mp3*~data=user_id=0,application_id=42~hmac=66e31879ee57d1609963f28f61559431a45535659ac43bb6fa1cf6ddba19139b",
+   "deezerUrl": "https://www.deezer.com/track/4018141021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a11339ef89c2dbc07a864a397a249b47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  },
+  {
+   "title": "OK Time for Plan B",
+   "artist": "Enter Shikari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/d/0/20def8d85d0b1a83e2d2e05730057afe.mp3?hdnea=exp=1787253182~acl=/api/1/1/2/0/d/0/20def8d85d0b1a83e2d2e05730057afe.mp3*~data=user_id=0,application_id=42~hmac=08abc9718887bdb02ad7c80cbc0bd05ab247ba025359d1abab35782f59fe9f1c",
+   "deezerUrl": "https://www.deezer.com/track/4058827841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c34f86e4c0e3255aebc721d6dcf8ef77/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  },
+  {
+   "title": "Astronaut In The Ocean",
+   "artist": "Our Last Night",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/c/0/4bcfb71ea89384dedd00c22e3255aa58.mp3?hdnea=exp=1787253181~acl=/api/1/1/4/b/c/0/4bcfb71ea89384dedd00c22e3255aa58.mp3*~data=user_id=0,application_id=42~hmac=d1856de2746ae651903d632d5f2da75ad43dd495a786562c483603ba32b4f367",
+   "deezerUrl": "https://www.deezer.com/track/3623356802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6eec987908add38a63ebb431232bef19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  },
+  {
+   "title": "All The Things She Said",
+   "artist": "Our Last Night",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/c/0/5dc12e18c069bef50d5a37d06d765202.mp3?hdnea=exp=1787253181~acl=/api/1/1/5/d/c/0/5dc12e18c069bef50d5a37d06d765202.mp3*~data=user_id=0,application_id=42~hmac=94c37c1c2d067c1f81d6a6a4c8af974c2a31e9b7181903b6f0caaafd30e7eb10",
+   "deezerUrl": "https://www.deezer.com/track/4175971602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74e6198b8a16a86d2f37b163fb865e86/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  },
+  {
+   "title": "Death By Rock And Roll",
+   "artist": "The Pretty Reckless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/8/0/118b2a3fda96ebb52d6576cabd1ca18f.mp3?hdnea=exp=1787253182~acl=/api/1/1/1/1/8/0/118b2a3fda96ebb52d6576cabd1ca18f.mp3*~data=user_id=0,application_id=42~hmac=860bcb4df7d91498fd1d8dc05c799d80e3a7bebe9398da8d53fa3950a3ca5d60",
+   "deezerUrl": "https://www.deezer.com/track/956231742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d96e17f9a3f5b6ef844dcfa455f953ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  },
+  {
+   "title": "About You",
+   "artist": "The Pretty Reckless",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/1/0/1f120ad72b408a29f5be4491bd37d275.mp3?hdnea=exp=1787253182~acl=/api/1/1/1/f/1/0/1f120ad72b408a29f5be4491bd37d275.mp3*~data=user_id=0,application_id=42~hmac=190fd3817fe8b0c47e8e639e3bd04e93dacc3acdd8518ad5fdc790998b2c8eb7",
+   "deezerUrl": "https://www.deezer.com/track/4098249251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63a00f385e4dffce9e940a3597b8f5f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "southamptonindie",
+   "why": "related"
+  }
+ ]
+}

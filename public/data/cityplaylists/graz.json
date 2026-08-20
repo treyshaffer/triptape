@@ -1,0 +1,186 @@
+{
+ "citySlug": "graz",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "absätze > hauptsätze",
+   "artist": "Pizzera & Jaus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/d/0/63deb098f8800641fc1ac56b28a351f7.mp3?hdnea=exp=1787253151~acl=/api/1/1/6/3/d/0/63deb098f8800641fc1ac56b28a351f7.mp3*~data=user_id=0,application_id=42~hmac=588e9fba5e2b8c546b6dd14d92ade054d1ab0310b64a18f3a73212839b6a5aa4",
+   "deezerUrl": "https://www.deezer.com/track/3112582961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/335c16a65ddd87794f03453552019848/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "dialekt's mi",
+   "artist": "Pizzera & Jaus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/2/0/9426786e4490b0525aef09d3c47b5a86.mp3?hdnea=exp=1787253151~acl=/api/1/1/9/4/2/0/9426786e4490b0525aef09d3c47b5a86.mp3*~data=user_id=0,application_id=42~hmac=00e8ab38b812ded62decec18833625a24ca2eb5504af2ed412e149d6b50bd118",
+   "deezerUrl": "https://www.deezer.com/track/3114654861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b9d595f4cac4976a99a53d7f422de54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ala bin",
+   "artist": "SEILER UND SPEER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/9/0/e09108eb5904238e0cc18e9f40189d35.mp3?hdnea=exp=1787253151~acl=/api/1/1/e/0/9/0/e09108eb5904238e0cc18e9f40189d35.mp3*~data=user_id=0,application_id=42~hmac=1bf5e084e3b7c9c5aecd8148cd1789fb92aafd6c73023ffe524f2e6e424e23a3",
+   "deezerUrl": "https://www.deezer.com/track/3134279811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27c3965d793882adbc73c6ed60c3793c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Ois Freind wirst bleibm",
+   "artist": "Edmund",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/8/0/7c84965f95b4eb18ef1a15f8977c9fe2.mp3?hdnea=exp=1787253151~acl=/api/1/1/7/c/8/0/7c84965f95b4eb18ef1a15f8977c9fe2.mp3*~data=user_id=0,application_id=42~hmac=3df464e92fda58beac367060411a46fe59579e6c60231f2f3c2007885442c60c",
+   "deezerUrl": "https://www.deezer.com/track/3291554141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/889de0d3ed46b7e758cc48048ca41c6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Bonnie und Clyde",
+   "artist": "SEILER UND SPEER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/3/0/4c30ffb92b6917a3e834404a9ff0f676.mp3?hdnea=exp=1787253151~acl=/api/1/1/4/c/3/0/4c30ffb92b6917a3e834404a9ff0f676.mp3*~data=user_id=0,application_id=42~hmac=aa907e8f3b3395c71a5bcdd1f781bf0f13722cf1579c562049263e1cce823941",
+   "deezerUrl": "https://www.deezer.com/track/3130198201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50ae1791b1f7c7be5313ad095e64c87b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Steh auf di",
+   "artist": "Edmund",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/3/0/1537de594a2d2bd89241ce171e0bac1c.mp3?hdnea=exp=1787253151~acl=/api/1/1/1/5/3/0/1537de594a2d2bd89241ce171e0bac1c.mp3*~data=user_id=0,application_id=42~hmac=42b9deb19b58665326081df014f70601fdf8ca91ac9f1e999ae4eb640033b58a",
+   "deezerUrl": "https://www.deezer.com/track/3291554171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/889de0d3ed46b7e758cc48048ca41c6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Indiferença",
+   "artist": "Samba 90 Graus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/5/0/57594787a963cee9f0e23c89700193a5.mp3?hdnea=exp=1787253152~acl=/api/1/1/5/7/5/0/57594787a963cee9f0e23c89700193a5.mp3*~data=user_id=0,application_id=42~hmac=57ca6d2f166e598db8450577eb91768a4295f6e2d56843234a220eba6c2c3696",
+   "deezerUrl": "https://www.deezer.com/track/3481795381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1197d36ebebcd5e9638785b20e6ab7bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Sugarland",
+   "artist": "Papa Mali",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/6/0/a3605d2baba824358c64658db6616e41.mp3?hdnea=exp=1787253152~acl=/api/1/1/a/3/6/0/a3605d2baba824358c64658db6616e41.mp3*~data=user_id=0,application_id=42~hmac=4349a6fb304145031be9d624f555d9472e941e9a548aaaa45240e39332176cc8",
+   "deezerUrl": "https://www.deezer.com/track/3157010191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b768bde87a4f41b92cd64bfa4780d150/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Therapy remix (feat. India Arie)",
+   "artist": "Gramps Morgan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/b/0/d4b67afb9631cc6ca41a71e583e94f22.mp3?hdnea=exp=1787253152~acl=/api/1/1/d/4/b/0/d4b67afb9631cc6ca41a71e583e94f22.mp3*~data=user_id=0,application_id=42~hmac=481a4fcd810673dc2dd13292ae159f48e14045f4d5631356c0c4c0265d7765f0",
+   "deezerUrl": "https://www.deezer.com/track/2323263285",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/213d0854bf73d955615b7a6c3fe09c6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Amazing Grace",
+   "artist": "Joe Flip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/9/0/8799f9f4ad76b9d1a98393164f2f04ef.mp3?hdnea=exp=1787253152~acl=/api/1/1/8/7/9/0/8799f9f4ad76b9d1a98393164f2f04ef.mp3*~data=user_id=0,application_id=42~hmac=b8359de0125ea014ccea39e90ef184490c62801627aa762ef2661f1b346afe3f",
+   "deezerUrl": "https://www.deezer.com/track/539781912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb8f2b25751a14962514e7507baa2fd9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "GRANDE TRACE DANS LES NASEAUX",
+   "artist": "Jeune Indigène",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/e/0/7aed06461f7c77e5f4be554aae545c86.mp3?hdnea=exp=1787253152~acl=/api/1/1/7/a/e/0/7aed06461f7c77e5f4be554aae545c86.mp3*~data=user_id=0,application_id=42~hmac=4d7959789315fab4b8002011bd809895a1e6e1b0883a0fe2c6384641d72ba9dd",
+   "deezerUrl": "https://www.deezer.com/track/4213450982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bcc71f78414a0ee9d5ec85cf510391d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiferente (Ao Vivo)",
+   "artist": "André Valadão",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/9/0/6891eacfc54f8c26c57ddb4e7e826c02.mp3?hdnea=exp=1787253152~acl=/api/1/1/6/8/9/0/6891eacfc54f8c26c57ddb4e7e826c02.mp3*~data=user_id=0,application_id=42~hmac=91ca4b0222746e5ffbad6a1c4f3eb3d66db565e431fb597dc378c5e7accb51d8",
+   "deezerUrl": "https://www.deezer.com/track/388631961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/39eb7c332b84f3084b4e3cab8cb83f0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "CONSUELA (feat. Lola Indigo)",
+   "artist": "ElGrandeToto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/b/0/f0b2ec1a1ff2a55e367e6f9cbc7bcd5c.mp3?hdnea=exp=1787253152~acl=/api/1/1/f/0/b/0/f0b2ec1a1ff2a55e367e6f9cbc7bcd5c.mp3*~data=user_id=0,application_id=42~hmac=932a640fe3a139e2210563a5ad29c8ee50eb226283b141f7ba2a943454492585",
+   "deezerUrl": "https://www.deezer.com/track/4093549481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bdeb6f7d55d31259912c6d01a4cf800/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Blues",
+   "artist": "Llorca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/9/0/ee9df3568cdaf19b7fbd2ea0536f2aa2.mp3?hdnea=exp=1787253152~acl=/api/1/1/e/e/9/0/ee9df3568cdaf19b7fbd2ea0536f2aa2.mp3*~data=user_id=0,application_id=42~hmac=015f79ed7daffead2d9e718e7a0f5551aedfdb6eaccf38af4902a94d7917bb97",
+   "deezerUrl": "https://www.deezer.com/track/57845991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8503db815bfcfd9f9bdd9a50fa56bf1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Karl und Resi",
+   "artist": "folkshilfe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/4/0/f742d19b30d34899527306dd94a9cb2a.mp3?hdnea=exp=1787253151~acl=/api/1/1/f/7/4/0/f742d19b30d34899527306dd94a9cb2a.mp3*~data=user_id=0,application_id=42~hmac=2c227f6d6a566a5346c333ae5280ec389f98eb69f5950241920bdb16545d3923",
+   "deezerUrl": "https://www.deezer.com/track/104811398",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4f9400d300fc7e27190c87f62389b83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Mir laungts",
+   "artist": "folkshilfe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/b/0/45b41acd3055229270093f7cc16352bd.mp3?hdnea=exp=1787253151~acl=/api/1/1/4/5/b/0/45b41acd3055229270093f7cc16352bd.mp3*~data=user_id=0,application_id=42~hmac=96dcea9619eb35f83a329951bb12773b2e66806068c126f29d209bf7699c5164",
+   "deezerUrl": "https://www.deezer.com/track/379007591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b8c36ee43cfb2b7e817bdc6f7d8b282/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "related"
+  },
+  {
+   "title": "Indian Poem",
+   "artist": "Grand Soleil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/4/0/0849709571fa3934d66db249c3472557.mp3?hdnea=exp=1787253152~acl=/api/1/1/0/8/4/0/0849709571fa3934d66db249c3472557.mp3*~data=user_id=0,application_id=42~hmac=8ab528d0db7a4bb9fde6eb509ad9dbb2a27980d6476a8018d7c614cbe6a75d6c",
+   "deezerUrl": "https://www.deezer.com/track/1324501962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cded2729c6d1e0547720d60fce3aeacc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Child",
+   "artist": "Gramatik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/a/0/96a09d91aeb7fc733807c1c726eff341.mp3?hdnea=exp=1787253152~acl=/api/1/1/9/6/a/0/96a09d91aeb7fc733807c1c726eff341.mp3*~data=user_id=0,application_id=42~hmac=a931189fb639c899a7086dfa9b313c0e4657c79f72111323dba886788dd90643",
+   "deezerUrl": "https://www.deezer.com/track/2594899452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c0a6668f0147782e14516094d3860c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "Écoute ton cœur I (De \"Pocahontas - Une Légende Indienne\"/Bande Originale Française du Film)",
+   "artist": "Annie Cordy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/6/0/97636fcb3a2085d0d3f72a97dd2f531a.mp3?hdnea=exp=1787253152~acl=/api/1/1/9/7/6/0/97636fcb3a2085d0d3f72a97dd2f531a.mp3*~data=user_id=0,application_id=42~hmac=5727cf22a0fce350c40a1433ded83ed3e57153efffc78061813dec6a8e104785",
+   "deezerUrl": "https://www.deezer.com/track/714372172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/087a7368f6a6c8877ed58ce3c2b6da04/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  },
+  {
+   "title": "TELL THE TRUTH (Uptown Remix)",
+   "artist": "Jon Batiste",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/f/0/28fd6009b905c1468ed030f3c8594993.mp3?hdnea=exp=1787253152~acl=/api/1/1/2/8/f/0/28fd6009b905c1468ed030f3c8594993.mp3*~data=user_id=0,application_id=42~hmac=b9c5b973446b5bbf9025fb15cd322d32c300d7d0b78fc8cd2fd489b7797ff6e1",
+   "deezerUrl": "https://www.deezer.com/track/1516333392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fec0b406e3aafe399710cd64a30f1d60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grazindie",
+   "why": "search"
+  }
+ ]
+}

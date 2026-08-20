@@ -1,0 +1,78 @@
+{
+ "citySlug": "friesland",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Broken Perfect Love",
+   "artist": "Jessica Sweetman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/2/0/9623e31e8fa294169a2a78a0c8ae6d95.mp3?hdnea=exp=1787253166~acl=/api/1/1/9/6/2/0/9623e31e8fa294169a2a78a0c8ae6d95.mp3*~data=user_id=0,application_id=42~hmac=b1915a75fcaf44382ab271301e01c12fdcfd8cefc7af20b7c36c3cb3def15b78",
+   "deezerUrl": "https://www.deezer.com/track/3558528591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50301566ab04b50adec9f01be6a62ee3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Wake Up",
+   "artist": "The Tazers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/5/0/9e5b8038303ec359dbbfe253c2b97dda.mp3?hdnea=exp=1787253166~acl=/api/1/1/9/e/5/0/9e5b8038303ec359dbbfe253c2b97dda.mp3*~data=user_id=0,application_id=42~hmac=1e68470a0ee2de99834562de2ef2f9315be814ad55af3cbd1f54e10760ada47a",
+   "deezerUrl": "https://www.deezer.com/track/142611194",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/003c5174a2cdec46163738a29271dcbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Borrowed Phrases",
+   "artist": "The Tazers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/9/0/e597fd3fc9d9b4c4d7ad9a42cf1479f1.mp3?hdnea=exp=1787253166~acl=/api/1/1/e/5/9/0/e597fd3fc9d9b4c4d7ad9a42cf1479f1.mp3*~data=user_id=0,application_id=42~hmac=2090b97f29e9682feb39e27af43d2164fd97683a8dad470dd299070c5a625d77",
+   "deezerUrl": "https://www.deezer.com/track/1272146742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a0c20cdd36fdcb2e4f3346ae5847108/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Jazz Lovers",
+   "artist": "Love Jazz Playlist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/a/0/d4a8bf835f2554942b282d2952f2c6b8.mp3?hdnea=exp=1787253166~acl=/api/1/1/d/4/a/0/d4a8bf835f2554942b282d2952f2c6b8.mp3*~data=user_id=0,application_id=42~hmac=5db787985498022e2fae27bfa72c29d0003cad6198bf614413c9a54366aa0d1c",
+   "deezerUrl": "https://www.deezer.com/track/619668012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eddc492ec545e21d4032025c98d1b58e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Her",
+   "artist": "Jessica Sweetman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/9/0/8c9fce2d7afa4615d864ea4164d52213.mp3?hdnea=exp=1787253166~acl=/api/1/1/8/c/9/0/8c9fce2d7afa4615d864ea4164d52213.mp3*~data=user_id=0,application_id=42~hmac=303b09958b9cc8ca2a1cebc0527a97021091f36c7d028b0a4dd0b0bdf4e1b872",
+   "deezerUrl": "https://www.deezer.com/track/3772052052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1db1ad401b737ceba73589d702d58732/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Instrumental Romantic Jazz",
+   "artist": "Love Jazz Playlist",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/7/0/2a7f726a4d33e3f63486e91d4c9395e5.mp3?hdnea=exp=1787253166~acl=/api/1/1/2/a/7/0/2a7f726a4d33e3f63486e91d4c9395e5.mp3*~data=user_id=0,application_id=42~hmac=75ac56a180d923fa79718900f961237a8dfbe307b4bd3216b2acaf3843666a89",
+   "deezerUrl": "https://www.deezer.com/track/693640962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/186f4540ca9d79baa140d1969a67968d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "related"
+  },
+  {
+   "title": "Mantra des Friedens",
+   "artist": "Rustgevende Muziek Dream Masters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/b/0/0ab59ec5f19bb4e30d00bdc183302189.mp3?hdnea=exp=1787253166~acl=/api/1/1/0/a/b/0/0ab59ec5f19bb4e30d00bdc183302189.mp3*~data=user_id=0,application_id=42~hmac=ca51af0324d2af26f540fd95beefa60bd874a8d9c7eece18fb38a5bd1f4e1bbb",
+   "deezerUrl": "https://www.deezer.com/track/748698912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b738ff60549dc93c084a4a894015c089/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "search"
+  },
+  {
+   "title": "Friese Flag",
+   "artist": "Heerenveen FanChants",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/9/0/1c95736084b947be0d44d3dfb5fcfb10.mp3?hdnea=exp=1787253166~acl=/api/1/1/1/c/9/0/1c95736084b947be0d44d3dfb5fcfb10.mp3*~data=user_id=0,application_id=42~hmac=e33b1c1bb080a7fb0695b0277a64333ed6486a7f814db1b44cf4857b2f8e8137",
+   "deezerUrl": "https://www.deezer.com/track/126164545",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/157ea5f5d31b4519e8af6fe21546dd38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "friesemuziek",
+   "why": "search"
+  }
+ ]
+}

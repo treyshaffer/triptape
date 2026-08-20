@@ -1,0 +1,186 @@
+{
+ "citySlug": "adelaide",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ain't No Easy Way",
+   "artist": "Black Rebel Motorcycle Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/4/0/034ffd1b75409bd0e975b6d398af459a.mp3?hdnea=exp=1787252975~acl=/api/1/1/0/3/4/0/034ffd1b75409bd0e975b6d398af459a.mp3*~data=user_id=0,application_id=42~hmac=42f1c5da0d98eef242dec56d6943fb34c70fcbb696254cf03118b74d1c94e3cf",
+   "deezerUrl": "https://www.deezer.com/track/1902446847",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df1393120941198e27811cef1f5fcd5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "related"
+  },
+  {
+   "title": "Lonely Boy",
+   "artist": "The Black Keys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/3/0/3031da4126a0dc1cb75571f31010248f.mp3?hdnea=exp=1787252975~acl=/api/1/1/3/0/3/0/3031da4126a0dc1cb75571f31010248f.mp3*~data=user_id=0,application_id=42~hmac=c01cfd18f55038d2d10235b22b7718f17f675e226ef5f0c262f208ee5c401053",
+   "deezerUrl": "https://www.deezer.com/track/14932098",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1e189eb93b8508d102931bcd9293ce8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "related"
+  },
+  {
+   "title": "Gold on the Ceiling",
+   "artist": "The Black Keys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/0/0/240259059c3bb6457e734e9e25e32ebf.mp3?hdnea=exp=1787252975~acl=/api/1/1/2/4/0/0/240259059c3bb6457e734e9e25e32ebf.mp3*~data=user_id=0,application_id=42~hmac=bb88c18e911acdae512f3fc90aad8a24cd2f502c551e341cf5c47aab326c365a",
+   "deezerUrl": "https://www.deezer.com/track/14932100",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1e189eb93b8508d102931bcd9293ce8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "related"
+  },
+  {
+   "title": "Berlin",
+   "artist": "Black Rebel Motorcycle Club",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/7/0/cf7b81a3a107468cba862448913b7baa.mp3?hdnea=exp=1787252975~acl=/api/1/1/c/f/7/0/cf7b81a3a107468cba862448913b7baa.mp3*~data=user_id=0,application_id=42~hmac=9e81d3b0017cd9dee8edeca1a9dece3d361689245131db44ff20d90c9b0b1491",
+   "deezerUrl": "https://www.deezer.com/track/15437623",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ac34ca958737eb3f26604fe8a87d585/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "related"
+  },
+  {
+   "title": "The Ghost of Adelaide",
+   "artist": "The Code Composer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/3/0/6230216c028ca47370ea07454f6975f7.mp3?hdnea=exp=1787252975~acl=/api/1/1/6/2/3/0/6230216c028ca47370ea07454f6975f7.mp3*~data=user_id=0,application_id=42~hmac=249f00b05722485476f3546fc6fc1100501314f06e97aad276b78fcab8b1f52c",
+   "deezerUrl": "https://www.deezer.com/track/3758818942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31cbd54d41d223a60a5748b51a90f518/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo",
+   "artist": "Brasstracks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/1/0/511733e58b0f9f40dc8bea98b52fff7b.mp3?hdnea=exp=1787252975~acl=/api/1/1/5/1/1/0/511733e58b0f9f40dc8bea98b52fff7b.mp3*~data=user_id=0,application_id=42~hmac=b3b615966faddfdde5a97f390605493a8aa646a19de1e7e2195939e5178ae881",
+   "deezerUrl": "https://www.deezer.com/track/2262542517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0969565652318900883acceca025ec5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "What Do I Know (Indie Rock Version)",
+   "artist": "Meredith adelaide",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/f/0/c7f2fc739f33e5455909b62254722cc9.mp3?hdnea=exp=1787252975~acl=/api/1/1/c/7/f/0/c7f2fc739f33e5455909b62254722cc9.mp3*~data=user_id=0,application_id=42~hmac=b1b488f98ad8944ec33198655ef1c97584de0792fc0e653538d912c733d032b9",
+   "deezerUrl": "https://www.deezer.com/track/3981309561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea5429abf3855f55b6530b39ab7290b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "Pushing Out (Indie Rock Version)",
+   "artist": "Meredith adelaide",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/c/0/bfc0cb7c10386335b328881b5dd8917a.mp3?hdnea=exp=1787252975~acl=/api/1/1/b/f/c/0/bfc0cb7c10386335b328881b5dd8917a.mp3*~data=user_id=0,application_id=42~hmac=e8463199dbaa004c521d80c1e835f2fce0fba512a1aae44910cf4a31e0dabc67",
+   "deezerUrl": "https://www.deezer.com/track/3981309531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea5429abf3855f55b6530b39ab7290b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo",
+   "artist": "Richard Clayderman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/2/0/4e292a2526d90fdf2eb6ebdd76529de5.mp3?hdnea=exp=1787252975~acl=/api/1/1/4/e/2/0/4e292a2526d90fdf2eb6ebdd76529de5.mp3*~data=user_id=0,application_id=42~hmac=f17117144428dc6b5e2778105c7981f5d2ce8ecbb7c81b43a2f59db44594272e",
+   "deezerUrl": "https://www.deezer.com/track/3808856642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/151512c37d51fa667069fff4e35e27a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "Adelante",
+   "artist": "Jean Cayre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/8/0/3886c15964365df76bb150e4d502afde.mp3?hdnea=exp=1787252975~acl=/api/1/1/3/8/8/0/3886c15964365df76bb150e4d502afde.mp3*~data=user_id=0,application_id=42~hmac=98343b29e695ff08409f27f4b28051935157e5b27818f8c1bbe48eb11b1d2a9d",
+   "deezerUrl": "https://www.deezer.com/track/1352700782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eacfd2a09f8f6f66fe194255be49332d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaideindie",
+   "why": "search"
+  },
+  {
+   "title": "Certificate",
+   "artist": "West Thebarton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/1/0/0a1b72f92314d910c92d8be1d3799a34.mp3?hdnea=exp=1787252975~acl=/api/1/1/0/a/1/0/0a1b72f92314d910c92d8be1d3799a34.mp3*~data=user_id=0,application_id=42~hmac=55ed5b6e384f9e81e08d996a55bfcaf76f12698a3259e0a1c2721a3e6b07051f",
+   "deezerUrl": "https://www.deezer.com/track/2915933211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f81349f4a95f0bbe5d01897516a3d32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hypersensitivity",
+   "artist": "West Thebarton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/3/0/98346bbf349f230a90d34c94e37026bd.mp3?hdnea=exp=1787252975~acl=/api/1/1/9/8/3/0/98346bbf349f230a90d34c94e37026bd.mp3*~data=user_id=0,application_id=42~hmac=b7be5e40fab7ccf7282259fcdaa31408b0de98b685eb7bb8a1f2c569909463a6",
+   "deezerUrl": "https://www.deezer.com/track/2915933271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f81349f4a95f0bbe5d01897516a3d32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Take A Picture",
+   "artist": "Filter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/1/0/b91e67fce7065a4e90a6279ebc89f477.mp3?hdnea=exp=1787252976~acl=/api/1/1/b/9/1/0/b91e67fce7065a4e90a6279ebc89f477.mp3*~data=user_id=0,application_id=42~hmac=93dc695b28d25ea3c36acc98336e8cf5431de61b3664c4b50588a710756f46da",
+   "deezerUrl": "https://www.deezer.com/track/1444388582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff7265eeee56649e3086260b9b156bcb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Alive",
+   "artist": "Sons Of Apollo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/f/0/bafc177b07305089c2aeb1e298c7feeb.mp3?hdnea=exp=1787252976~acl=/api/1/1/b/a/f/0/bafc177b07305089c2aeb1e298c7feeb.mp3*~data=user_id=0,application_id=42~hmac=7e5c605c1d333ae19ec86514341b3dc4650a927eeca721bdd053cbb6705f0a0f",
+   "deezerUrl": "https://www.deezer.com/track/413315722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/382f17f1e40edcb4a3362debf98c4440/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Coming Home",
+   "artist": "Sons Of Apollo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/2/0/3c22978ee32258d4a333345746e773a9.mp3?hdnea=exp=1787252976~acl=/api/1/1/3/c/2/0/3c22978ee32258d4a333345746e773a9.mp3*~data=user_id=0,application_id=42~hmac=6db25e4f1e9f38b97ae432d0f56208d6d68fad3f7635a404387839f102864ebf",
+   "deezerUrl": "https://www.deezer.com/track/403519162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32f5084118b9f1051fd76e0996fb83ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Cause and Effect",
+   "artist": "Shy Child",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/a/0/0aa494b26b48e12029faed76313c57ee.mp3?hdnea=exp=1787252976~acl=/api/1/1/0/a/a/0/0aa494b26b48e12029faed76313c57ee.mp3*~data=user_id=0,application_id=42~hmac=e1bef95863ae930382560370dc04c0717bb193683b2a78d728e7123b851d1dfc",
+   "deezerUrl": "https://www.deezer.com/track/30523111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32f5b07ddba803938e6248febcd941c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Hey Man, Nice Shot (Remastered Version 2025)",
+   "artist": "Filter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/d/0/0ed31ada63d66ac3639c93223b16f719.mp3?hdnea=exp=1787252976~acl=/api/1/1/0/e/d/0/0ed31ada63d66ac3639c93223b16f719.mp3*~data=user_id=0,application_id=42~hmac=14d71be167db744dfb1b1e68b3144b915c9ea2df07a3a4bc9d0c3ff66561ff26",
+   "deezerUrl": "https://www.deezer.com/track/1444367122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/578cba517c5dbc1cb90ca7aa154e5e27/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Summer",
+   "artist": "Shy Child",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/3/0/7131348928610b66a8c0ae1c54e589d6.mp3?hdnea=exp=1787252976~acl=/api/1/1/7/1/3/0/7131348928610b66a8c0ae1c54e589d6.mp3*~data=user_id=0,application_id=42~hmac=f0dbef9ba52e668b57dd2ef1f95c1c61b92ecb9ae4ea610540817bdc3cb93c2c",
+   "deezerUrl": "https://www.deezer.com/track/30523091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32f5b07ddba803938e6248febcd941c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "FREE TO DIE",
+   "artist": "HEALTH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/4/0/0844dded622a835490ee581d1d338ae6.mp3?hdnea=exp=1787252976~acl=/api/1/1/0/8/4/0/0844dded622a835490ee581d1d338ae6.mp3*~data=user_id=0,application_id=42~hmac=0719dd10f85cdf2aefef9a3e8ace666f143c30c6d324103aadf949dac2de5f41",
+   "deezerUrl": "https://www.deezer.com/track/3979149321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8946855bddb847a6ede172c787d8d97a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "adelaidepunk",
+   "why": "related"
+  },
+  {
+   "title": "Folly",
+   "artist": "Spit Syndicate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/f/0/abfa93c3e69403e98e4ec591cc00b1fb.mp3?hdnea=exp=1787252977~acl=/api/1/1/a/b/f/0/abfa93c3e69403e98e4ec591cc00b1fb.mp3*~data=user_id=0,application_id=42~hmac=d8e86f43841e0a2944e0dab829b018ecf0a67f62b40ad68f03cb452651ca879a",
+   "deezerUrl": "https://www.deezer.com/track/935580982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36c9258404d0455179d4695e822f3740/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianhiphop",
+   "why": "exemplar"
+  }
+ ]
+}

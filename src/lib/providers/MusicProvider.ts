@@ -1,7 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
-import { LocalProvider } from './LocalProvider';
-import { DeezerProvider } from './DeezerProvider';
+import { LocalProvider } from './LocalProvider.ts';
+import { DeezerProvider } from './DeezerProvider.ts';
 
 /**
  * Abstraction over "where do tracks and playlists come from".

@@ -1,0 +1,78 @@
+{
+ "citySlug": "kingston-ontario",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Gimme Shelter",
+   "artist": "The Glorious Sons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/e/0/b6e01b782892f257b6836f1ac38dc6d4.mp3?hdnea=exp=1787253216~acl=/api/1/1/b/6/e/0/b6e01b782892f257b6836f1ac38dc6d4.mp3*~data=user_id=0,application_id=42~hmac=bfddb232f6c54e03da3b175bbb8990a0edfaa996412b57909b106e74012ca6bb",
+   "deezerUrl": "https://www.deezer.com/track/585263832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a8fbf0f25cbbebc1bb1b6eef02406cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Panic Attack",
+   "artist": "The Glorious Sons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/a/0/93afe1523fdfffed9ba139402602ec75.mp3?hdnea=exp=1787253216~acl=/api/1/1/9/3/a/0/93afe1523fdfffed9ba139402602ec75.mp3*~data=user_id=0,application_id=42~hmac=548e1799b2ebf8bfb565a59ae3a914551217c9de90e72979bff60366991acde5",
+   "deezerUrl": "https://www.deezer.com/track/3785904972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1437c49403d7c6a122b488570aacf4b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wait for Me",
+   "artist": "Kings Of Leon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/b/0/bdb94fe56ab50a28a798e86a02564b12.mp3?hdnea=exp=1787253217~acl=/api/1/1/b/d/b/0/bdb94fe56ab50a28a798e86a02564b12.mp3*~data=user_id=0,application_id=42~hmac=34c458491149d54de8047c5b6569a72937bc0b193472df763884aa14c960f44f",
+   "deezerUrl": "https://www.deezer.com/track/70584823",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d920a12b8cf6cafa57a1bbf4791bc02c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  },
+  {
+   "title": "Walk",
+   "artist": "Foo Fighters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/8/0/c982ec5edbe3b0a353ded6db5ec80449.mp3?hdnea=exp=1787253217~acl=/api/1/1/c/9/8/0/c982ec5edbe3b0a353ded6db5ec80449.mp3*~data=user_id=0,application_id=42~hmac=f465cd03955ceed73a69dd13fdc5eb6cc6fe05713ed0bad5cef216c26c661c04",
+   "deezerUrl": "https://www.deezer.com/track/10287076",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48da15ed620fda47423c3638bf6f39b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  },
+  {
+   "title": "Use Somebody",
+   "artist": "Kings Of Leon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/b/0/84bfbc6c14bb869f92ab2a84f9d5bac8.mp3?hdnea=exp=1787253217~acl=/api/1/1/8/4/b/0/84bfbc6c14bb869f92ab2a84f9d5bac8.mp3*~data=user_id=0,application_id=42~hmac=41f30876845241f88f41ceaaf303bb8bda6af9665f12572523d09e7b5ad4abf8",
+   "deezerUrl": "https://www.deezer.com/track/2924841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34c0ff08b56fbc210b81f4163173ab51/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  },
+  {
+   "title": "My Hero",
+   "artist": "Foo Fighters",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/d/0/3cdaf44b7e538d0c2daa3b7656850764.mp3?hdnea=exp=1787253217~acl=/api/1/1/3/c/d/0/3cdaf44b7e538d0c2daa3b7656850764.mp3*~data=user_id=0,application_id=42~hmac=a2330ed838716a2921bb139dc01795366353af5fa252c080d34a679a14f91e1d",
+   "deezerUrl": "https://www.deezer.com/track/4311598",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/266f01f1c7a04843d11cd08f9c07d11f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  },
+  {
+   "title": "Mountains",
+   "artist": "Biffy Clyro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/3/0/c83bfa2b703166a9cdcd4a3092c6987b.mp3?hdnea=exp=1787253183~acl=/api/1/1/c/8/3/0/c83bfa2b703166a9cdcd4a3092c6987b.mp3*~data=user_id=0,application_id=42~hmac=570810f8015c072dafe0062c59eb516e8f85c846ac0cce4bee715c40befa434a",
+   "deezerUrl": "https://www.deezer.com/track/4640030",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfcdaddeb211281d220364f83783c7be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  },
+  {
+   "title": "Biblical",
+   "artist": "Biffy Clyro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/b/0/32b0b5f656c2bf085899747085bd8320.mp3?hdnea=exp=1787253183~acl=/api/1/1/3/2/b/0/32b0b5f656c2bf085899747085bd8320.mp3*~data=user_id=0,application_id=42~hmac=f2e5c65476c23e95f570d276f1c5d0d6abf1e9209632f012caf671bef624dbdd",
+   "deezerUrl": "https://www.deezer.com/track/65533542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b07efaa03dd2bfef61d5d24d92f8210/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kingstononindie",
+   "why": "related"
+  }
+ ]
+}

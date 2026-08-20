@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buildTripTape } from '../tripTape';
-import { indexData } from '../data';
+import { indexData, isPreviewPlayable } from '../data.ts';
 import type { City, CityTape, GenreInfo } from '../types';
 
 /**
@@ -17,15 +17,30 @@ const data = indexData(cities, genreMap, rawPlaylists);
 const by = (slug: string) => data.cityBySlug.get(slug)!;
 
 const TAPE_DIR = 'public/data/cityplaylists';
+/** Mirrors loadCityTape: expired previews are dropped, an empty tape is null. */
 const realTapes = new Map<string, CityTape | null>(
   readdirSync(TAPE_DIR)
     .filter(f => f.endsWith('.json'))
-    .map(f => [f.replace(/\.json$/, ''), JSON.parse(readFileSync(`${TAPE_DIR}/${f}`, 'utf8')) as CityTape]),
+    .map(f => {
+      const tape = JSON.parse(readFileSync(`${TAPE_DIR}/${f}`, 'utf8')) as CityTape;
+      const tracks = tape.tracks.filter(t => isPreviewPlayable(t.previewUrl));
+      return [f.replace(/\.json$/, ''), tracks.length ? { ...tape, tracks } : null];
+    }),
 );
 
 const DEMO = [by('paris'), by('amsterdam'), by('berlin')];
-/** Cities with no generated tape — the fallback path. */
-const TAPELESS = [by('tokyo'), by('saopaulo'), by('london-england'), by('mexicocity')];
+/**
+ * Cities with no usable tape — the fallback path. Every city has a tape file
+ * now that `build:tapes --all` has run, so this is derived rather than fixed:
+ * a tape whose previews have all expired is pruned to nothing at load.
+ */
+const hasUsableTape = (slug: string) => {
+  const tracks = realTapes.get(slug)?.tracks ?? [];
+  return tracks.some(t => isPreviewPlayable(t.previewUrl));
+};
+const TAPELESS = ['tokyo', 'saopaulo', 'london-england', 'mexicocity']
+  .map(by)
+  .filter(c => !hasUsableTape(c.slug));
 
 describe('buildTripTape — journey shape', () => {
   it('splits the budget evenly and keeps legs in order', () => {
@@ -115,7 +130,8 @@ describe('buildTripTape — tape-less legs read like real tracks', () => {
   });
 
   it('mixes tape-backed and fallback legs in one trip without collision', () => {
-    const entries = buildTripTape([by('paris'), by('tokyo')], realTapes, genreMap, { total: 12, seed: 1 });
+    const fallbackCity = TAPELESS[0] ?? by('tokyo');
+    const entries = buildTripTape([by('paris'), fallbackCity], realTapes, genreMap, { total: 12, seed: 1 });
     const whys = new Set(entries.map(e => e.track.why));
     expect(whys.has('preview'), 'no fallback leg present').toBe(true);
     expect([...whys].some(w => w !== 'preview'), 'no tape-backed leg present').toBe(true);

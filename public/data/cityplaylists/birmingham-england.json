@@ -1,0 +1,186 @@
+{
+ "citySlug": "birmingham-england",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Body Language",
+   "artist": "Youngs Teflon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/1/0/8a1b78cf3e39672c2333490565c8845a.mp3?hdnea=exp=1787252594~acl=/api/1/1/8/a/1/0/8a1b78cf3e39672c2333490565c8845a.mp3*~data=user_id=0,application_id=42~hmac=e9d76e93e784ed7b6dc848053948a61d6f4c8ce2dce4efab3e48b3fb541a710f",
+   "deezerUrl": "https://www.deezer.com/track/1670021102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b46b05fe9c5bcaf0ccbb60c2b6a8b14/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Used 2 Be Ma Darg",
+   "artist": "Stardom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/f/0/83fadb9595f30bb70ee81c9297dc5ea8.mp3?hdnea=exp=1787252594~acl=/api/1/1/8/3/f/0/83fadb9595f30bb70ee81c9297dc5ea8.mp3*~data=user_id=0,application_id=42~hmac=955e6d3038b026c87feaa1379b679fbe300f0b869abe3e277fa5cbf7cb852c8c",
+   "deezerUrl": "https://www.deezer.com/track/77909160",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79794c35df07a1867e201492956600c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Different",
+   "artist": "Pak-Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/c/0/bdc4474922699900cebb753015d8ca05.mp3?hdnea=exp=1787252595~acl=/api/1/1/b/d/c/0/bdc4474922699900cebb753015d8ca05.mp3*~data=user_id=0,application_id=42~hmac=beafffa4e1c93dd705079754a34db0b261cce90930cb3211de094f27bdd63003",
+   "deezerUrl": "https://www.deezer.com/track/1771033567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2256994da7f3998f2b892c85f55e8c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamhiphop",
+   "why": "related"
+  },
+  {
+   "title": "California",
+   "artist": "Pak-Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/1/0/c815780abaef76d6c74cc45a067303c5.mp3?hdnea=exp=1787252595~acl=/api/1/1/c/8/1/0/c815780abaef76d6c74cc45a067303c5.mp3*~data=user_id=0,application_id=42~hmac=d1e339ba2efe1306c44340294e7dfd85b3c01f53f56274cc535051f1ba3349c1",
+   "deezerUrl": "https://www.deezer.com/track/2756066661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37fd734149cb51d81b39ea8291e6936f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Drive On My Own",
+   "artist": "Slim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/7/0/757a64b6f636f8901f534165d10c24ab.mp3?hdnea=exp=1787252595~acl=/api/1/1/7/5/7/0/757a64b6f636f8901f534165d10c24ab.mp3*~data=user_id=0,application_id=42~hmac=eb8a03c29a01014e2c2f14209296ece18f7118f4825f686d0654a80a979e6686",
+   "deezerUrl": "https://www.deezer.com/track/647318472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f8133c4fb36e387e47c9356a097edf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Bleed the Same",
+   "artist": "Memoriam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/e/0/8fe33ae32db922c24061fc1b3af3874d.mp3?hdnea=exp=1787252595~acl=/api/1/1/8/f/e/0/8fe33ae32db922c24061fc1b3af3874d.mp3*~data=user_id=0,application_id=42~hmac=11dc45c62269d63c0551cfc7dd10c98d8a65d1573084328f44510b7245881a76",
+   "deezerUrl": "https://www.deezer.com/track/651523962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/81a4eb29d820a79780946d834d3ac718/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghammetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Incessant Martyrdom",
+   "artist": "Memoriam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/d/0/f1dc24e52c3e73eecff6dae558b2d744.mp3?hdnea=exp=1787252595~acl=/api/1/1/f/1/d/0/f1dc24e52c3e73eecff6dae558b2d744.mp3*~data=user_id=0,application_id=42~hmac=b3e4d49b368f0b8e8b7070873b14465a285d4c59fcb5915b92019eab0dd896f1",
+   "deezerUrl": "https://www.deezer.com/track/138038239",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/988f80d9be48877f4401784f9de9e94e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghammetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ubiquitous",
+   "artist": "Origin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/0/0/520854d4675ffc9f2c830a093985dbb1.mp3?hdnea=exp=1787252596~acl=/api/1/1/5/2/0/0/520854d4675ffc9f2c830a093985dbb1.mp3*~data=user_id=0,application_id=42~hmac=943d7080c20bd165360613b10d6aade9a7b5d9acaad9a92dbed7dc475bfe7f68",
+   "deezerUrl": "https://www.deezer.com/track/16373786",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d3030603a0661e38a23617a13cca924/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghammetal",
+   "why": "related"
+  },
+  {
+   "title": "Infliction",
+   "artist": "Origin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/2/0/50290130b80f9e2b31825a0e673f8811.mp3?hdnea=exp=1787252596~acl=/api/1/1/5/0/2/0/50290130b80f9e2b31825a0e673f8811.mp3*~data=user_id=0,application_id=42~hmac=3c09ed7ec6bd5f9ac245a799033e17c0263e7da1f5008c7ff66082d3ec7e544e",
+   "deezerUrl": "https://www.deezer.com/track/10970525",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2dd58e22176fafe6967cb224dc73e20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghammetal",
+   "why": "related"
+  },
+  {
+   "title": "never runaway (feat. dirty tricksta & fibman)",
+   "artist": "Dirty Tricks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/9/0/ed98f861a8ee7777f481d62e6c9d5f30.mp3?hdnea=exp=1787252597~acl=/api/1/1/e/d/9/0/ed98f861a8ee7777f481d62e6c9d5f30.mp3*~data=user_id=0,application_id=42~hmac=5510481594a1b06a3bb635b92b9ad74acb406a3406e298acaacb79656827f588",
+   "deezerUrl": "https://www.deezer.com/track/3859173921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b0f7e969c945e68f8ba71362a71ba69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamgrime",
+   "why": "search"
+  },
+  {
+   "title": "sluts (feat. dirty tricksta, ddot1 & ashbash)",
+   "artist": "Dirty Tricks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/4/0/654df1000fd7f2242c11ad1256ffe0f8.mp3?hdnea=exp=1787252597~acl=/api/1/1/6/5/4/0/654df1000fd7f2242c11ad1256ffe0f8.mp3*~data=user_id=0,application_id=42~hmac=38f59781bac164e54dbf2e5016630f1de40e4d8aae55d18f9fb0ae6feb36f293",
+   "deezerUrl": "https://www.deezer.com/track/3859174011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b0f7e969c945e68f8ba71362a71ba69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamgrime",
+   "why": "search"
+  },
+  {
+   "title": "Talk Birmingham Grime",
+   "artist": "RGG Tech",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/1/0/d71a951d9309764f2fb4af0de2cd67c4.mp3?hdnea=exp=1787252597~acl=/api/1/1/d/7/1/0/d71a951d9309764f2fb4af0de2cd67c4.mp3*~data=user_id=0,application_id=42~hmac=5f6e08b24cba2980a1a79bb4e8e91975b210a3a5c7a01fc87a99ecf8990ba260",
+   "deezerUrl": "https://www.deezer.com/track/3150510601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb017d39e0ef18d71e9399637af62db8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamgrime",
+   "why": "search"
+  },
+  {
+   "title": "everything stays",
+   "artist": "Peace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/9/0/689a40b42e846f2705afaabb94d3e232.mp3?hdnea=exp=1787252598~acl=/api/1/1/6/8/9/0/689a40b42e846f2705afaabb94d3e232.mp3*~data=user_id=0,application_id=42~hmac=66c7413131748bdbb3bb21eaa6a6e4ab23f7fd45fed572f5851b35f64ce68162",
+   "deezerUrl": "https://www.deezer.com/track/2848002912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e604321115e8eaff933e68485a2114e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like Being Stoned (Travis Emmons Vocal Remix)",
+   "artist": "Peace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/3/0/cf38709e64f600496d4ee577d76f9913.mp3?hdnea=exp=1787252598~acl=/api/1/1/c/f/3/0/cf38709e64f600496d4ee577d76f9913.mp3*~data=user_id=0,application_id=42~hmac=39c46f1a4bd88b2cecfc6c64a4d01081c4e4128786eface64b2914f6be9e59f0",
+   "deezerUrl": "https://www.deezer.com/track/950436352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a14f00beec3dd7f924bbfdab9fc81f70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "birminghamindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "On Being a Slave",
+   "artist": "Anaal Nathrakh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/0/0/2e0837e61d50740658ada3a5491a29d1.mp3?hdnea=exp=1787252599~acl=/api/1/1/2/e/0/0/2e0837e61d50740658ada3a5491a29d1.mp3*~data=user_id=0,application_id=42~hmac=74b2b4b3972aec992485fe8a027755855d7850941a54e3a5ff19dbd7afbd1528",
+   "deezerUrl": "https://www.deezer.com/track/130316540",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcfe0e5e7e9aad7701cd169e9b483950/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishgrindcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "We Will Fucking Kill You",
+   "artist": "Anaal Nathrakh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/4/0/98415dfac118fe3dff0d762525a0cc95.mp3?hdnea=exp=1787252599~acl=/api/1/1/9/8/4/0/98415dfac118fe3dff0d762525a0cc95.mp3*~data=user_id=0,application_id=42~hmac=5637fd8925b8705a864b88e148d5c5501a513df20686e12f6f1628a44c54b449",
+   "deezerUrl": "https://www.deezer.com/track/130316530",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcfe0e5e7e9aad7701cd169e9b483950/250x250-000000-80-0-0.jpg",
+   "genreSlug": "britishgrindcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Husan (Bhangra Knights Radio Edit)",
+   "artist": "Bhangra Knights vs. Husan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/1/0/1a140094298e676df441bf1ec3029b93.mp3?hdnea=exp=1787252600~acl=/api/1/1/1/a/1/0/1a140094298e676df441bf1ec3029b93.mp3*~data=user_id=0,application_id=42~hmac=fc08f987d88e99bf5de58bd3dbe06eacb73784885c64ef5c327a7dee7cb36876",
+   "deezerUrl": "https://www.deezer.com/track/836103062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b55034bfd9f9fdd4c54f35f13d06ddb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bhangra",
+   "why": "search"
+  },
+  {
+   "title": "Reggae Metal Man",
+   "artist": "Dubmetal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/8/0/cb807491293b8a71da7a0bdeea10c507.mp3?hdnea=exp=1787252601~acl=/api/1/1/c/b/8/0/cb807491293b8a71da7a0bdeea10c507.mp3*~data=user_id=0,application_id=42~hmac=b8884e4279725242f2b16a42bd8af5adf53fcbd6ed17dde158be7d7d8cb96a79",
+   "deezerUrl": "https://www.deezer.com/track/795972902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33ae4a085237e8673b1940142e91293b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dubmetal",
+   "why": "search"
+  },
+  {
+   "title": "Behold Him",
+   "artist": "Jah Shaka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/2/0/482c72f9d6ffd579ffa3155a9f1aa530.mp3?hdnea=exp=1787252602~acl=/api/1/1/4/8/2/0/482c72f9d6ffd579ffa3155a9f1aa530.mp3*~data=user_id=0,application_id=42~hmac=96c3f33de74929d88f8e2a3a21ad7993050b0282150d5d079dc67000c9509254",
+   "deezerUrl": "https://www.deezer.com/track/64559668",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95555a1585635b0f2d90d87a4ce5ee4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukreggae",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shaka Special",
+   "artist": "Jah Shaka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/4/0/1d43f4ae731261fbe09d2147d24edfa2.mp3?hdnea=exp=1787252602~acl=/api/1/1/1/d/4/0/1d43f4ae731261fbe09d2147d24edfa2.mp3*~data=user_id=0,application_id=42~hmac=605a45c4705d7e0f8ee8b3b9ee003f4e4f563d17d9491fb5c15d033d0a92d5e7",
+   "deezerUrl": "https://www.deezer.com/track/64559664",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95555a1585635b0f2d90d87a4ce5ee4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukreggae",
+   "why": "exemplar"
+  }
+ ]
+}

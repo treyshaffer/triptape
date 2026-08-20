@@ -1,0 +1,186 @@
+{
+ "citySlug": "cork",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Baby Talk",
+   "artist": "Mick Flannery",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/5/0/1758fc09bb6f1976a78a40d0be51eeae.mp3?hdnea=exp=1787253021~acl=/api/1/1/1/7/5/0/1758fc09bb6f1976a78a40d0be51eeae.mp3*~data=user_id=0,application_id=42~hmac=d8090ce451f7ab7ab78991ae90affad1263c584ef21483d051dfa57f2a34a735",
+   "deezerUrl": "https://www.deezer.com/track/866144152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c0b582698e4b3c66f77b6d43650d5ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wish You Well",
+   "artist": "Mick Flannery",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/6/0/ad648cf1a2c4590906913cecf42426a4.mp3?hdnea=exp=1787253021~acl=/api/1/1/a/d/6/0/ad648cf1a2c4590906913cecf42426a4.mp3*~data=user_id=0,application_id=42~hmac=d3d045dbb238988896dea045f42462ad4801307290ffc089328622979bc294c6",
+   "deezerUrl": "https://www.deezer.com/track/3142275",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/196076e3437e62ac39dccaef814cedb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "High Hope",
+   "artist": "Glen Hansard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/6/0/ec6a71f753a48e16874c046857acced6.mp3?hdnea=exp=1787253021~acl=/api/1/1/e/c/6/0/ec6a71f753a48e16874c046857acced6.mp3*~data=user_id=0,application_id=42~hmac=2147473f96c3f1ce29048644ecdd6ddb4f09c0ee57bf05d41b08d4d9d2edc5fc",
+   "deezerUrl": "https://www.deezer.com/track/378375321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0c6edc7f04d403a2009983cf10e922d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "Volcano",
+   "artist": "Damien Rice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/5/0/f2557db938e58476157fc47007fef05d.mp3?hdnea=exp=1787253021~acl=/api/1/1/f/2/5/0/f2557db938e58476157fc47007fef05d.mp3*~data=user_id=0,application_id=42~hmac=2923813127f4e9edd3ccde9ec94a313db901a688090305943efd7d1e8bb8cdad",
+   "deezerUrl": "https://www.deezer.com/track/904287",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fb2dfbd954d1bf84405bdafa9a76491/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "9 Crimes",
+   "artist": "Damien Rice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/d/0/dcd742034bbca991249e4116d335ff4a.mp3?hdnea=exp=1787253021~acl=/api/1/1/d/c/d/0/dcd742034bbca991249e4116d335ff4a.mp3*~data=user_id=0,application_id=42~hmac=beeeb8c8a1188ba8a2ffe20896fca5cf99b15eb8f7f6fc9d109ca37b26952c46",
+   "deezerUrl": "https://www.deezer.com/track/3614808",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5094bf1f2ea97a30082fb2b11564147e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "Love That Conquers",
+   "artist": "The Swell Season",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/b/0/b4b48b92bbd38f7c9c397fdacee7879c.mp3?hdnea=exp=1787253021~acl=/api/1/1/b/4/b/0/b4b48b92bbd38f7c9c397fdacee7879c.mp3*~data=user_id=0,application_id=42~hmac=e033801775d924fa11acd943bd7b23a915741003c32ef0d0fe1e9bd97f88bf42",
+   "deezerUrl": "https://www.deezer.com/track/3463869461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cf14ae148cba218ee367bca4464a465/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "Falling Slowly",
+   "artist": "Glen Hansard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/7/0/1279c0fe5a879143c860cda34941f975.mp3?hdnea=exp=1787253021~acl=/api/1/1/1/2/7/0/1279c0fe5a879143c860cda34941f975.mp3*~data=user_id=0,application_id=42~hmac=f8632b5bcebedf034c8345e3de5382bb18ceebb49b565c20f9b839d02246be0e",
+   "deezerUrl": "https://www.deezer.com/track/15439785",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4035e1ada4452ecd427454a6ed72cf1e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "My Father's Daughter",
+   "artist": "Olivia Vedder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/2/0/a22cfce0b96187009e3af9429e50a0dd.mp3?hdnea=exp=1787253021~acl=/api/1/1/a/2/2/0/a22cfce0b96187009e3af9429e50a0dd.mp3*~data=user_id=0,application_id=42~hmac=c567715d2e381db2af76e6355532b7a99b3668662c97bf59da6fed716f85d8d5",
+   "deezerUrl": "https://www.deezer.com/track/1463297262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b2826800127619ad336022ddbc5cf93/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "Shavkat",
+   "artist": "Freeze Corleone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/9/0/f39d5a35a9441f134ceeb657f7d75c84.mp3?hdnea=exp=1787253022~acl=/api/1/1/f/3/9/0/f39d5a35a9441f134ceeb657f7d75c84.mp3*~data=user_id=0,application_id=42~hmac=9abf7fc8f2bf125f97feae9f51b4fbbd0ae9cc54d51d4b5d1f14869d0ab2e6cb",
+   "deezerUrl": "https://www.deezer.com/track/2380025925",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57a210710eaaf517a3b07c9a61c57c8f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Azul e Branco É o Coração",
+   "artist": "Alberto Indio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/0/0/5f078a6d79acba56f4cbdd2faa8e385f.mp3?hdnea=exp=1787253022~acl=/api/1/1/5/f/0/0/5f078a6d79acba56f4cbdd2faa8e385f.mp3*~data=user_id=0,application_id=42~hmac=bb0ef1693437d3487df03935ba9814fa3475fa5642015ec9a81fc8adbe76e8b8",
+   "deezerUrl": "https://www.deezer.com/track/499751952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00eace78ce96045edde5f485b8005ccc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Freeze Raël (Video Edit)",
+   "artist": "Freeze Corleone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/5/0/d15e40eb8c81b904ddd53c31b7d62289.mp3?hdnea=exp=1787253022~acl=/api/1/1/d/1/5/0/d15e40eb8c81b904ddd53c31b7d62289.mp3*~data=user_id=0,application_id=42~hmac=c266f0caa72bdfecee5ce9622b4d959ac00034abbd83734d1830b136ea091fdc",
+   "deezerUrl": "https://www.deezer.com/track/1423414442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1aa463bd875f54594c3db4f68ffdf260/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "A Pesar de Mí (feat. Un Corazón, Abby Valdez, Indiomar)",
+   "artist": "Alex Zurdo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/f/0/fbfe053e93a40828a0d3a1904ca4b100.mp3?hdnea=exp=1787253022~acl=/api/1/1/f/b/f/0/fbfe053e93a40828a0d3a1904ca4b100.mp3*~data=user_id=0,application_id=42~hmac=bcaab367616094958e7b2be1eae601c6e56cd52b94d42456e20fcc4e3fd08fd5",
+   "deezerUrl": "https://www.deezer.com/track/1177591592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcc691fc62c9ccfd3bae1b3c2000a246/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Écoute ton cœur I (De \"Pocahontas - Une Légende Indienne\"/Bande Originale Française du Film)",
+   "artist": "Annie Cordy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/6/0/97636fcb3a2085d0d3f72a97dd2f531a.mp3?hdnea=exp=1787253022~acl=/api/1/1/9/7/6/0/97636fcb3a2085d0d3f72a97dd2f531a.mp3*~data=user_id=0,application_id=42~hmac=feb637a17ee84443a6d8930bae55171a5d65fd72cd4d87c3f7f9d49f7c496e6f",
+   "deezerUrl": "https://www.deezer.com/track/714372172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/087a7368f6a6c8877ed58ce3c2b6da04/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Siempre en Mi Corazón",
+   "artist": "Los Indios Tabajaras",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/2/0/dd27139b32da324e84438ddcce1891da.mp3?hdnea=exp=1787253022~acl=/api/1/1/d/d/2/0/dd27139b32da324e84438ddcce1891da.mp3*~data=user_id=0,application_id=42~hmac=299fefc38c7d861239b78760e12c2fb2c97f5f8d744007a1f4a3bb36d9c51eaf",
+   "deezerUrl": "https://www.deezer.com/track/90079477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b9ddc67231ae8ddf4ef644289276ac4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Coração De Pedra",
+   "artist": "Bruno & Marrone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/2/0/fd2c8aeec11adf4b1ceb89e53051b8d8.mp3?hdnea=exp=1787253022~acl=/api/1/1/f/d/2/0/fd2c8aeec11adf4b1ceb89e53051b8d8.mp3*~data=user_id=0,application_id=42~hmac=f357287a8872aa8860550dc3790c64bf86375aadb5f5aa4d528bdd8bb47e3dea",
+   "deezerUrl": "https://www.deezer.com/track/13252105",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00f8e90ad5e6982b849513a2eeabdafc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "search"
+  },
+  {
+   "title": "Boy With a Coin",
+   "artist": "Iron & Wine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/4/0/0f41d56352e68e1a890ba016945f3d70.mp3?hdnea=exp=1787252510~acl=/api/1/1/0/f/4/0/0f41d56352e68e1a890ba016945f3d70.mp3*~data=user_id=0,application_id=42~hmac=f5df85e16821e22ae57955a93a49d87e5c153b94f17c580cd57a91dd55a51524",
+   "deezerUrl": "https://www.deezer.com/track/1137194372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/143cde9110159cbce325eb306d2dea68/250x250-000000-80-0-0.jpg",
+   "genreSlug": "corkindie",
+   "why": "related"
+  },
+  {
+   "title": "The Connaught Orphan",
+   "artist": "Declan O'Rourke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/3/0/cd309fa1765fd95a06d96927ece5e86a.mp3?hdnea=exp=1787252853~acl=/api/1/1/c/d/3/0/cd309fa1765fd95a06d96927ece5e86a.mp3*~data=user_id=0,application_id=42~hmac=34f9edcae76b042f43d7d367c2db45661ed9364de4a0312be6fc25fbea5e7c5e",
+   "deezerUrl": "https://www.deezer.com/track/417195392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d904cdc7e002c7faf994d858c01a6175/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Time Machine",
+   "artist": "Declan O'Rourke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/8/0/d18402759e081ef0a9a16e2ea2cef3bb.mp3?hdnea=exp=1787252853~acl=/api/1/1/d/1/8/0/d18402759e081ef0a9a16e2ea2cef3bb.mp3*~data=user_id=0,application_id=42~hmac=8df7bc9868729cd959b6de08851645be8451c7d147448ad610e06dbdcbd5fcbf",
+   "deezerUrl": "https://www.deezer.com/track/92553174",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a2829895fb5039be1b0e04673c6a892/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "FÓS",
+   "artist": "Le Boom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/c/0/3bc2741e4f67361da067a5da0fb0adcc.mp3?hdnea=exp=1787252334~acl=/api/1/1/3/b/c/0/3bc2741e4f67361da067a5da0fb0adcc.mp3*~data=user_id=0,application_id=42~hmac=e06ec00ebcd3a127ddaf05b65b50838be3d25c1d35d0f9076bb2dbd250112c80",
+   "deezerUrl": "https://www.deezer.com/track/3717328442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3fd1da788d5f52f7f42f17a8180cb54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Orange Glow",
+   "artist": "Le Boom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/4/0/fa4bfb6c2866c20e6a393a651d5aeb19.mp3?hdnea=exp=1787252334~acl=/api/1/1/f/a/4/0/fa4bfb6c2866c20e6a393a651d5aeb19.mp3*~data=user_id=0,application_id=42~hmac=1f008f09d58af12477e6f5351d610f90697aed01f651fd063027f5f4b3c17619",
+   "deezerUrl": "https://www.deezer.com/track/2517455471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/395aa0048e56c3441bac03027b4189f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpop",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "citySlug": "sanjuan",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Could You Be Loved (Rock)",
+   "artist": "Sol D' Menta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/0/0/c60fdf7aff8bb380ec585f4d36e95891.mp3?hdnea=exp=1787253210~acl=/api/1/1/c/6/0/0/c60fdf7aff8bb380ec585f4d36e95891.mp3*~data=user_id=0,application_id=42~hmac=b30a8c9fed1fb1ff976e07fed6414859f03f824f01b2d1309b215c0ba4dd2fcf",
+   "deezerUrl": "https://www.deezer.com/track/1317430",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb36d73a4554271dbf5fd6c74bc5b197/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Calle Luna, Calle Sol",
+   "artist": "Sol D' Menta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/f/0/9afa79b8dfdb63e6c9126c44cf045efe.mp3?hdnea=exp=1787253210~acl=/api/1/1/9/a/f/0/9afa79b8dfdb63e6c9126c44cf045efe.mp3*~data=user_id=0,application_id=42~hmac=76b758a930be683a9b57ff592590e40aab9b5a4dbbea0cceaf4110aa19656be6",
+   "deezerUrl": "https://www.deezer.com/track/1353825",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a7d83df2a5229be2c7791c505e20ddd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bongo Rock",
+   "artist": "Charles Sano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/8/0/518b01a73659620eef1684655af18c86.mp3?hdnea=exp=1787253210~acl=/api/1/1/5/1/8/0/518b01a73659620eef1684655af18c86.mp3*~data=user_id=0,application_id=42~hmac=1db6ad5dd3437b5ffc0dc65e730957cfbbb934fda022b11246592349d870fb8d",
+   "deezerUrl": "https://www.deezer.com/track/84225595",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aac6f5c3ec99de4cba1d9460dce2abc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "Duele Verte",
+   "artist": "Ricardo Arjona",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/7/0/487c855ba18ec1ed6d6653eed4b3f2e3.mp3?hdnea=exp=1787253210~acl=/api/1/1/4/8/7/0/487c855ba18ec1ed6d6653eed4b3f2e3.mp3*~data=user_id=0,application_id=42~hmac=2b02133eda427dffedc22aa1ea6525da1702e1950a8988a574e10851633cbc93",
+   "deezerUrl": "https://www.deezer.com/track/3175295941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0c63ab2c01dc6838179e9c966e5cf75/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "Crack Rock Park",
+   "artist": "Puerto Rican Space Program",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/2/0/92237a92ed4a15fe0c320f4887c434e5.mp3?hdnea=exp=1787253210~acl=/api/1/1/9/2/2/0/92237a92ed4a15fe0c320f4887c434e5.mp3*~data=user_id=0,application_id=42~hmac=9d75609071e6f3c7a856350b9fe36b32f3d5900d8fb10cce13974cad2ed8c820",
+   "deezerUrl": "https://www.deezer.com/track/551501802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87fdba395af36793051d7d8d4ca1fb94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "Brilho No Olhar / Oyá (Ao Vivo)",
+   "artist": "Doce Encontro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/f/0/bcf9f5e9c158533772b039f2aea1c5ed.mp3?hdnea=exp=1787253210~acl=/api/1/1/b/c/f/0/bcf9f5e9c158533772b039f2aea1c5ed.mp3*~data=user_id=0,application_id=42~hmac=c9e3039b64fda5b202b639d93ae19364c8517fe17392cc2f825fa16edbfe68e8",
+   "deezerUrl": "https://www.deezer.com/track/3189321501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/12bbd88b6b3dab4df7840154c56be525/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "Puerto Rican Eyes",
+   "artist": "The Crystalairs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/2/0/fe2d52bbebad000b5812c986aa7a0078.mp3?hdnea=exp=1787253210~acl=/api/1/1/f/e/2/0/fe2d52bbebad000b5812c986aa7a0078.mp3*~data=user_id=0,application_id=42~hmac=0b10f348946d70ac2ffa870e46663f63c83c6dfec5dbe0b1d292b011308a6a9a",
+   "deezerUrl": "https://www.deezer.com/track/970804172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a1c06ef767909e449541a81a7e1f5a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "I'm Not Puerto Rican",
+   "artist": "Joey Villagomez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/d/0/ddd52d7f2f2fdb81fac5273fa2e4cd70.mp3?hdnea=exp=1787253210~acl=/api/1/1/d/d/d/0/ddd52d7f2f2fdb81fac5273fa2e4cd70.mp3*~data=user_id=0,application_id=42~hmac=4489cb5e0c7839b9cb7491f38c247376062d0ec3193391ba7e4c8568e28a36d4",
+   "deezerUrl": "https://www.deezer.com/track/2710824432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4dae6cb23f73ef60516e0a99158c7031/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  },
+  {
+   "title": "Deus No Comando (Ao Vivo)",
+   "artist": "Doce Encontro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/e/0/62efc13d7e4b2ea7b74227cf2575bc4e.mp3?hdnea=exp=1787253210~acl=/api/1/1/6/2/e/0/62efc13d7e4b2ea7b74227cf2575bc4e.mp3*~data=user_id=0,application_id=42~hmac=448c0fe4f496715e7276b4857c87d03374e58f9dba3b2dd5ebec2188c1d0f58e",
+   "deezerUrl": "https://www.deezer.com/track/3380555561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ebd55c8fc5884a7aa3e5bb638215850/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puertoricanrock",
+   "why": "search"
+  }
+ ]
+}

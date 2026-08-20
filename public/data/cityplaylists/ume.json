@@ -1,0 +1,69 @@
+{
+ "citySlug": "ume",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Punk Enough",
+   "artist": "Final Exit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/c/0/13cdb533a3a9e1921da28b0358ac6fb4.mp3?hdnea=exp=1787253169~acl=/api/1/1/1/3/c/0/13cdb533a3a9e1921da28b0358ac6fb4.mp3*~data=user_id=0,application_id=42~hmac=ca6fdef3bba59653bbd3ffcf1039b0c6bd489345e627886be70fda14bd1bf57f",
+   "deezerUrl": "https://www.deezer.com/track/3003950531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/294a8c2f662f2a10c8ee0ad43deaba1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fukked Up On Glue",
+   "artist": "DS-13",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/4/0/f548b29e2f99843be8f521c33b0a58b9.mp3?hdnea=exp=1787253169~acl=/api/1/1/f/5/4/0/f548b29e2f99843be8f521c33b0a58b9.mp3*~data=user_id=0,application_id=42~hmac=5d3c14c9aca11b99516567896a4eb78c30bcd9269ea3c15704f5a7e344d93c3c",
+   "deezerUrl": "https://www.deezer.com/track/538294632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/080a10ded8cd0df2821477bcfb0da46a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  },
+  {
+   "title": "World Wide Hardcore Pride",
+   "artist": "DS-13",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/b/0/f0bf5d9cd859d188f56239cf9e350d01.mp3?hdnea=exp=1787253169~acl=/api/1/1/f/0/b/0/f0bf5d9cd859d188f56239cf9e350d01.mp3*~data=user_id=0,application_id=42~hmac=5ba1cc8742b8caca81d46a71298dce5dbc3c229dc1009977ff75a482734cd403",
+   "deezerUrl": "https://www.deezer.com/track/538294952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/080a10ded8cd0df2821477bcfb0da46a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  },
+  {
+   "title": "Umeå Hardcore",
+   "artist": "DS 13",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/8/0/ce8556a9ef3705dece0b256956e9bce2.mp3?hdnea=exp=1787253169~acl=/api/1/1/c/e/8/0/ce8556a9ef3705dece0b256956e9bce2.mp3*~data=user_id=0,application_id=42~hmac=17c9ff9b784c01e74afee6d0944d288a854167f204ecf297b51d866ab6b4dbe4",
+   "deezerUrl": "https://www.deezer.com/track/1849549",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58383beb540b3cac73e47774ecf645c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  },
+  {
+   "title": "Umeå Hardcore",
+   "artist": "Gatuplan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/e/0/16e0acffee3a06d855d67f188033c515.mp3?hdnea=exp=1787253169~acl=/api/1/1/1/6/e/0/16e0acffee3a06d855d67f188033c515.mp3*~data=user_id=0,application_id=42~hmac=1157506ff55cc39ab5669b37c9680c0f52eb846eaef8de4e164fcbe0712b3f3b",
+   "deezerUrl": "https://www.deezer.com/track/2115555597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bdc57f380d7bf0ad125f6c24b91912e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  },
+  {
+   "title": "Sur violents breakbeats",
+   "artist": "Ideal J",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/0/0/e40e42eb782eda47fbd6b2c33d62bcfd.mp3?hdnea=exp=1787253169~acl=/api/1/1/e/4/0/0/e40e42eb782eda47fbd6b2c33d62bcfd.mp3*~data=user_id=0,application_id=42~hmac=d7d229b15c3d02e87f0b6b2aaa29783136268a871de02dadc4593e90e070c8d1",
+   "deezerUrl": "https://www.deezer.com/track/1111413082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cedefac7d9c989a6946e71c326b6990/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  },
+  {
+   "title": "Hardcore",
+   "artist": "Ideal J",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/2/0/e12574e7559b9b6708cf5f950a7d2f14.mp3?hdnea=exp=1787253169~acl=/api/1/1/e/1/2/0/e12574e7559b9b6708cf5f950a7d2f14.mp3*~data=user_id=0,application_id=42~hmac=4c206a8e604a5ccf8192247a8f04073f7dafa2990b2a3d21676c20a6408386bd",
+   "deezerUrl": "https://www.deezer.com/track/504992592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e659356133790bcb90bfa068377f3dbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "umeahardcore",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "citySlug": "desmoines",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ain't No Sunshine",
+   "artist": "William Elliott Whitmore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/1/0/6e1e2640a6b7b6ff6fa0145b2aca7393.mp3?hdnea=exp=1787253219~acl=/api/1/1/6/e/1/0/6e1e2640a6b7b6ff6fa0145b2aca7393.mp3*~data=user_id=0,application_id=42~hmac=beed4eb8c01325aa5fa5fc599bf83659ac61f08a40c9d41e71fefb9f014a3109",
+   "deezerUrl": "https://www.deezer.com/track/3874685131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cda249637b789ff2dfbfc46fd4f6170e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "One Man's Shame",
+   "artist": "William Elliott Whitmore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/5/0/c1542dc50f1ce6bdcfcd4b44dbb68a83.mp3?hdnea=exp=1787253219~acl=/api/1/1/c/1/5/0/c1542dc50f1ce6bdcfcd4b44dbb68a83.mp3*~data=user_id=0,application_id=42~hmac=3edf93ab60232a1199c0c88fb1cdd4bcad9261e659aaa9864419fb0f37c00643",
+   "deezerUrl": "https://www.deezer.com/track/2829370482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f0e801ff0ae61ca4cdbbfc013c0c9bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lay Low",
+   "artist": "Tejon Street Corner Thieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/e/0/71eef310ce7e11cdb84755c75b3618af.mp3?hdnea=exp=1787253220~acl=/api/1/1/7/1/e/0/71eef310ce7e11cdb84755c75b3618af.mp3*~data=user_id=0,application_id=42~hmac=472d0cf2db9f152f545e00a8e42a235d6b279e84a47c637c498367003fcf9f98",
+   "deezerUrl": "https://www.deezer.com/track/1489301502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/930e4c5033fe3dd70cfa931151595902/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  },
+  {
+   "title": "Lazy Moonshiner",
+   "artist": "Lost Dog Street Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/4/0/3b48ed0a03a1856c74acbac907d9685f.mp3?hdnea=exp=1787253220~acl=/api/1/1/3/b/4/0/3b48ed0a03a1856c74acbac907d9685f.mp3*~data=user_id=0,application_id=42~hmac=9e92caa715f461ca7fe3f7dee091600e90beac78276ddca523a308b92dbab29b",
+   "deezerUrl": "https://www.deezer.com/track/2622503712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c46ff712dbf62a4474472406b126274a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  },
+  {
+   "title": "I Put A Spell On You",
+   "artist": "Tejon Street Corner Thieves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/1/0/8c17f44c510c6dafcacdbdd9c84291e3.mp3?hdnea=exp=1787253220~acl=/api/1/1/8/c/1/0/8c17f44c510c6dafcacdbdd9c84291e3.mp3*~data=user_id=0,application_id=42~hmac=bb32bb9a15bfbf41a9455b49bd2386662b3ed276586021ebb40e1e6d23bcb558",
+   "deezerUrl": "https://www.deezer.com/track/1956950677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30494bdbd7fa7e0283b05e62f5972981/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  },
+  {
+   "title": "Brighter Shade",
+   "artist": "Lost Dog Street Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/8/0/d589dd8a5e9cbf6bc613bb067a7fd0bf.mp3?hdnea=exp=1787253220~acl=/api/1/1/d/5/8/0/d589dd8a5e9cbf6bc613bb067a7fd0bf.mp3*~data=user_id=0,application_id=42~hmac=5f19de7dc998f2e1361cb9bd1fd1e0e3d93df62ac7215341976d408ba00a3c55",
+   "deezerUrl": "https://www.deezer.com/track/2564200222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/101c9f44262923ef902aee9c0a4549be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  },
+  {
+   "title": "Ode to Iowa (Indie Version)",
+   "artist": "Klattinum",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/2/0/6027516230ced78bc165c62e6876756b.mp3?hdnea=exp=1787253220~acl=/api/1/1/6/0/2/0/6027516230ced78bc165c62e6876756b.mp3*~data=user_id=0,application_id=42~hmac=0fae088d81ce2edbea65d643f6294959dd5e341a04b1292ca215b5430640c099",
+   "deezerUrl": "https://www.deezer.com/track/3247120981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c83096eae75892507837b471bb80904/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "Prática da Ioga",
+   "artist": "Adrián Clarolagos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/2/0/172a0d4face8f9d013b1822780ef3c2b.mp3?hdnea=exp=1787253220~acl=/api/1/1/1/7/2/0/172a0d4face8f9d013b1822780ef3c2b.mp3*~data=user_id=0,application_id=42~hmac=cd8ec1e295a93569c6fe8a7f2b312e29db432db43288c5b9c2a25be9ea30d4ac",
+   "deezerUrl": "https://www.deezer.com/track/406716052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a58bf91f1e6c47b2d78b5f2098a7673/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "Como Abrir o Terceiro Olho",
+   "artist": "Caroline da India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/c/0/9cccb8c6867594f4df5e23775042804c.mp3?hdnea=exp=1787253220~acl=/api/1/1/9/c/c/0/9cccb8c6867594f4df5e23775042804c.mp3*~data=user_id=0,application_id=42~hmac=9cc43c4952a6af2eb632eeef4333f5cd8c2564b35cb059318bbecebb7f1f185c",
+   "deezerUrl": "https://www.deezer.com/track/1175304552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f2ee0fe1a6e4a7bdcea3e1084ffe9f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "Yes Indeed",
+   "artist": "Kodak Black",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/b/0/27bc61bd320dab13983d7dda3e97c865.mp3?hdnea=exp=1787253220~acl=/api/1/1/2/7/b/0/27bc61bd320dab13983d7dda3e97c865.mp3*~data=user_id=0,application_id=42~hmac=a2b349398959b2361e5fc47a913412c2c3d43fea9a65422a1d04d7a591eb5166",
+   "deezerUrl": "https://www.deezer.com/track/3626500232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b52d3bdc65c8c9187232d86c80b5459/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "L'été indien",
+   "artist": "Jonathan Dassin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/c/0/5ac18f9c53a51cc4dc3d4e77ea382e51.mp3?hdnea=exp=1787253220~acl=/api/1/1/5/a/c/0/5ac18f9c53a51cc4dc3d4e77ea382e51.mp3*~data=user_id=0,application_id=42~hmac=b36cd9edff8426a0bf22267a6e59dfa45eeb8dba0a3cba33d3f6f765013e94ae",
+   "deezerUrl": "https://www.deezer.com/track/3625493392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80d6f4179e89d3ae3fecf7a82c4f89d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "I Wanna Life",
+   "artist": "Goldfrapp",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/3/0/223b818f3c682df0cb1df2efa4a95ea1.mp3?hdnea=exp=1787253220~acl=/api/1/1/2/2/3/0/223b818f3c682df0cb1df2efa4a95ea1.mp3*~data=user_id=0,application_id=42~hmac=f3cac6e25b408a33725f24ccf53ed2989348002414c004787d6ea379e4d0670f",
+   "deezerUrl": "https://www.deezer.com/track/3785948852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e425520da86697b351fd6658590a6615/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "Inward Journey",
+   "artist": "Indian Calling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/2/0/1720c361403eaf5846b656501b38bdf9.mp3?hdnea=exp=1787253220~acl=/api/1/1/1/7/2/0/1720c361403eaf5846b656501b38bdf9.mp3*~data=user_id=0,application_id=42~hmac=4f3dbbc5e2a850e1daf8348167a730b66529001cb4504db1530b95bf2f7e319f",
+   "deezerUrl": "https://www.deezer.com/track/140185591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a3b1e6b897be337ff8261b8bf0633b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "search"
+  },
+  {
+   "title": "The Plank",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3?hdnea=exp=1787252860~acl=/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3*~data=user_id=0,application_id=42~hmac=149ba6b48e35e87cd66f5783258c5720ae883da7685ba8e7b8d23038158e62dd",
+   "deezerUrl": "https://www.deezer.com/track/62435616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  },
+  {
+   "title": "Old Number Seven",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/4/0/2741a392e8a2a58db4b8d2de627a89fc.mp3?hdnea=exp=1787252860~acl=/api/1/1/2/7/4/0/2741a392e8a2a58db4b8d2de627a89fc.mp3*~data=user_id=0,application_id=42~hmac=7a6ef772eef7f6f55af934357e807cb6c941103d1e98d73f120134abd927467d",
+   "deezerUrl": "https://www.deezer.com/track/62435621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "iowaindie",
+   "why": "related"
+  }
+ ]
+}

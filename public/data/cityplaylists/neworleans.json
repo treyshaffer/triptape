@@ -1,0 +1,186 @@
+{
+ "citySlug": "neworleans",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Eyomzi (Album Version)",
+   "artist": "The Dirty Dozen Brass Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/8/0/ea81eb50b9f8f63bd85771af5b8f7453.mp3?hdnea=exp=1787252319~acl=/api/1/1/e/a/8/0/ea81eb50b9f8f63bd85771af5b8f7453.mp3*~data=user_id=0,application_id=42~hmac=325f0a7325e7e8c65035d77f4d18b0336ad988acaa46d599b11af57313317a5e",
+   "deezerUrl": "https://www.deezer.com/track/15175899",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5130144207b4bb4a97acbe0ce670566b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lil' lisa Jane",
+   "artist": "The Dirty Dozen Brass Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/2/0/782f212c33eab28f59f4a263120b6dd4.mp3?hdnea=exp=1787252319~acl=/api/1/1/7/8/2/0/782f212c33eab28f59f4a263120b6dd4.mp3*~data=user_id=0,application_id=42~hmac=d75ffc9954d7b5f12d006714a2314285e37731a32819350643a69be77699acd5",
+   "deezerUrl": "https://www.deezer.com/track/703314032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/333c87bcc7ae31ec2bbffd308dc488e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Arleen",
+   "artist": "Widespread Panic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/8/0/da82e4af1e8fa565c8f0ce03f04f93e6.mp3?hdnea=exp=1787252319~acl=/api/1/1/d/a/8/0/da82e4af1e8fa565c8f0ce03f04f93e6.mp3*~data=user_id=0,application_id=42~hmac=6d1f0f263c187dd51ea44b459fd98b8ed757f79b111959f7d08f455fde143d32",
+   "deezerUrl": "https://www.deezer.com/track/30534431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e5ce81282931c2b2cc3311d6a90b4c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Faith in Love",
+   "artist": "The Lostines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/7/0/887f3fd7607c4171185000c052bca044.mp3?hdnea=exp=1787252321~acl=/api/1/1/8/8/7/0/887f3fd7607c4171185000c052bca044.mp3*~data=user_id=0,application_id=42~hmac=b2f90bcfb647cd1cfc8d668676c369bb36b3fbcb5994a3e82caffdc164bcdbf5",
+   "deezerUrl": "https://www.deezer.com/track/1974545477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cd89fa186d2a8e7aa809a4c6a406399/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "It's Been Wrong",
+   "artist": "The Lostines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/3/0/fa388232f7f32c201d3c2f8502e91ab8.mp3?hdnea=exp=1787252321~acl=/api/1/1/f/a/3/0/fa388232f7f32c201d3c2f8502e91ab8.mp3*~data=user_id=0,application_id=42~hmac=c80be8918ee090da2db54eff73f279cb66df76d385be15f409062a2ef5617527",
+   "deezerUrl": "https://www.deezer.com/track/1974545487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cd89fa186d2a8e7aa809a4c6a406399/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Goodbye Pork Pie Hat",
+   "artist": "Bert Jansch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/8/0/6d82b8b45fe9607cd7aacbfb8f5ec64a.mp3?hdnea=exp=1787252321~acl=/api/1/1/6/d/8/0/6d82b8b45fe9607cd7aacbfb8f5ec64a.mp3*~data=user_id=0,application_id=42~hmac=a138f9c656570718775e49f6f02e4e03f0f633e04ec712892d999e0b95dcf10e",
+   "deezerUrl": "https://www.deezer.com/track/3801444402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edbce7388d86ede0b0464e93ba25aa24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansamericana",
+   "why": "related"
+  },
+  {
+   "title": "Get the Hump Out Yo Back",
+   "artist": "New Birth Brass Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/d/0/22da31984436b4e878bbf7b35b7c21ee.mp3?hdnea=exp=1787252322~acl=/api/1/1/2/2/d/0/22da31984436b4e878bbf7b35b7c21ee.mp3*~data=user_id=0,application_id=42~hmac=d063bf1cbeaaa4a87515c07961d5ac9200e3faeb9e19beb883ae9063da66fbea",
+   "deezerUrl": "https://www.deezer.com/track/11564651",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d25d00587acfedb85b83453eac8a29ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "secondline",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crack House",
+   "artist": "New Birth Brass Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/8/0/da8488ad753efa107ead69806f3c5924.mp3?hdnea=exp=1787252322~acl=/api/1/1/d/a/8/0/da8488ad753efa107ead69806f3c5924.mp3*~data=user_id=0,application_id=42~hmac=0bc8403fc2e97f0c7111b68e644339b3b3f0d36a16eebb9077d41f73e7f03732",
+   "deezerUrl": "https://www.deezer.com/track/11564654",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d25d00587acfedb85b83453eac8a29ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "secondline",
+   "why": "exemplar"
+  },
+  {
+   "title": "At The Foot Of Canal Street",
+   "artist": "John Boutté",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/d/0/1bd9aa7e2081c28cc9772d2700aaabca.mp3?hdnea=exp=1787252322~acl=/api/1/1/1/b/d/0/1bd9aa7e2081c28cc9772d2700aaabca.mp3*~data=user_id=0,application_id=42~hmac=c434905a0974bb0c5153c0583420986ccb8f92b5a67da72e2a5b4e85d271823a",
+   "deezerUrl": "https://www.deezer.com/track/84522541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f1c70e257a26205a81098ea9b6507ae/250x250-000000-80-0-0.jpg",
+   "genreSlug": "secondline",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tico Tico",
+   "artist": "James Booker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/5/0/2f5c41b82ce0b42fcbfabb41e33f12e7.mp3?hdnea=exp=1787252323~acl=/api/1/1/2/f/5/0/2f5c41b82ce0b42fcbfabb41e33f12e7.mp3*~data=user_id=0,application_id=42~hmac=91ca3699c3b1258fd2d93846dbf8f77eac2af065d2e223bb8572334298f92e40",
+   "deezerUrl": "https://www.deezer.com/track/12188592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55710615d0a02f7523ab1b95a4c55457/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "Junco Partner (Live at Leipzig, 1978)",
+   "artist": "James Booker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/1/0/881254bb4fc3cc5a93655013d56061e9.mp3?hdnea=exp=1787252323~acl=/api/1/1/8/8/1/0/881254bb4fc3cc5a93655013d56061e9.mp3*~data=user_id=0,application_id=42~hmac=6f89024e13f7a4eb8bd9adfac9a0d878296bef3b3e51d95c56b4bfc2f8581083",
+   "deezerUrl": "https://www.deezer.com/track/12188577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9af3e9f2bc96c463b0e0818aaf541da0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "Seven Lonely Days",
+   "artist": "Georgia Gibbs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/7/0/037cd84a0299fff5d0f6bcba25e7a695.mp3?hdnea=exp=1787252323~acl=/api/1/1/0/3/7/0/037cd84a0299fff5d0f6bcba25e7a695.mp3*~data=user_id=0,application_id=42~hmac=efa66ea1197394a91d3a220113336d90ea25882bdc4dd977be0025b690e3f6e8",
+   "deezerUrl": "https://www.deezer.com/track/1763287467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b91536b95b84a731fa93d3031c14ec3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansblues",
+   "why": "related"
+  },
+  {
+   "title": "From What I Was Told",
+   "artist": "Soulja Slim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/8/0/928fd8529daa1adcd23d878b270c1bbe.mp3?hdnea=exp=1787252324~acl=/api/1/1/9/2/8/0/928fd8529daa1adcd23d878b270c1bbe.mp3*~data=user_id=0,application_id=42~hmac=88472771c7ba915e7f7a720289beda618a32b3af571fedba5ae5dd19312deee1",
+   "deezerUrl": "https://www.deezer.com/track/3265035",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/536b949091eeed451cb2568d6aa313f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "N.L. Party",
+   "artist": "Soulja Slim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/b/0/f2bee42cfcb8dccd8e000a813ac18180.mp3?hdnea=exp=1787252324~acl=/api/1/1/f/2/b/0/f2bee42cfcb8dccd8e000a813ac18180.mp3*~data=user_id=0,application_id=42~hmac=df974e35c221bd9f0c1870e9c88aba036a25f48b893c4af3031c6aa98a30e790",
+   "deezerUrl": "https://www.deezer.com/track/3265054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/536b949091eeed451cb2568d6aa313f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "T'Ain't It the Truth",
+   "artist": "Ernie K-Doe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/d/0/7ad07dc908e382f4acd3aad881d2d95e.mp3?hdnea=exp=1787252326~acl=/api/1/1/7/a/d/0/7ad07dc908e382f4acd3aad881d2d95e.mp3*~data=user_id=0,application_id=42~hmac=8ad5f60a991501cee9796ad75e14e9fb2545695776d50923b7e7000aa61606c1",
+   "deezerUrl": "https://www.deezer.com/track/17045836",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75388ab6894c7b3dc2c974a8d28acc5f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleanssoul",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mother In Law",
+   "artist": "Ernie K. Doe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/5/0/e65c369081285ac15dd85c125e0f271e.mp3?hdnea=exp=1787252326~acl=/api/1/1/e/6/5/0/e65c369081285ac15dd85c125e0f271e.mp3*~data=user_id=0,application_id=42~hmac=d99a2fa792b026dacfdbb04f3cfa1aa7602803a85cc99a236187d6e62e27f5e5",
+   "deezerUrl": "https://www.deezer.com/track/6063117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10343eb57350827338d3e106258cf268/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleanssoul",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get Ready Ready (Remix)",
+   "artist": "DJ Jubilee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/a/0/e3aa6b9a7e09a41c6ec4208be3230cee.mp3?hdnea=exp=1787252327~acl=/api/1/1/e/3/a/0/e3aa6b9a7e09a41c6ec4208be3230cee.mp3*~data=user_id=0,application_id=42~hmac=74cf45af5e6d63c7030676a1e60622d08bba475d4c8ffa30c2c6d0320de69aba",
+   "deezerUrl": "https://www.deezer.com/track/666303812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0edc9c90489ff7d61cced3cf89710bc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bounce",
+   "why": "exemplar"
+  },
+  {
+   "title": "Back That Thang Up",
+   "artist": "DJ Jubilee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/e/0/b8ef50fb918ccede85f147f16654c8b5.mp3?hdnea=exp=1787252327~acl=/api/1/1/b/8/e/0/b8ef50fb918ccede85f147f16654c8b5.mp3*~data=user_id=0,application_id=42~hmac=2c5ea3b89a6edd231fd0a2e0dacce46565740a74058bf45729571dadc853db3e",
+   "deezerUrl": "https://www.deezer.com/track/666303722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0edc9c90489ff7d61cced3cf89710bc2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bounce",
+   "why": "exemplar"
+  },
+  {
+   "title": "Apple Pie",
+   "artist": "PØPE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/9/0/ae9cbeb3763f3f58ec08c80976dae327.mp3?hdnea=exp=1787252329~acl=/api/1/1/a/e/9/0/ae9cbeb3763f3f58ec08c80976dae327.mp3*~data=user_id=0,application_id=42~hmac=ec7b1620d7272641dcabad31c526237c1bd0c9b8590496eb6d83f3a8d4b915e6",
+   "deezerUrl": "https://www.deezer.com/track/3417718191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5105027eb9119e2a7f97a7d3696ec509/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Red Lagoon",
+   "artist": "7&Nine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/d/0/0bd0aea706721c54c5589923c6af22cd.mp3?hdnea=exp=1787252329~acl=/api/1/1/0/b/d/0/0bd0aea706721c54c5589923c6af22cd.mp3*~data=user_id=0,application_id=42~hmac=59cde2ecf56f238ec0a988c621de414bbb42b7ede498cb727a01006a4e255d30",
+   "deezerUrl": "https://www.deezer.com/track/1512557472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa9833f835c06253206b3b04288926a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neworleansindie",
+   "why": "exemplar"
+  }
+ ]
+}

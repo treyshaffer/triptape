@@ -1,0 +1,114 @@
+{
+ "citySlug": "cincinnati",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Lilacs in Bloom",
+   "artist": "HARBOUR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/3/0/7a346db74e529a41611d1546111a5363.mp3?hdnea=exp=1787253113~acl=/api/1/1/7/a/3/0/7a346db74e529a41611d1546111a5363.mp3*~data=user_id=0,application_id=42~hmac=c880663b78c37275cddba9e4ddd34eb2ea6a764999ac2bf048d364fe7a31ce6c",
+   "deezerUrl": "https://www.deezer.com/track/3597008052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ef02e6c709de1fe7a6894be370d0c29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get You High",
+   "artist": "HARBOUR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/a/0/88afffa557a743555a3f61f251f64b76.mp3?hdnea=exp=1787253113~acl=/api/1/1/8/8/a/0/88afffa557a743555a3f61f251f64b76.mp3*~data=user_id=0,application_id=42~hmac=58f1af8634743d0d6991bf994d18566921fb7184763075b5affd2162b3c6da8d",
+   "deezerUrl": "https://www.deezer.com/track/2835357892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/05d185bc1c63347e2b1a316e8d31f705/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "First Class",
+   "artist": "Rainbow Kitten Surprise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/e/0/79e858f00515a071898bab67de49e557.mp3?hdnea=exp=1787253113~acl=/api/1/1/7/9/e/0/79e858f00515a071898bab67de49e557.mp3*~data=user_id=0,application_id=42~hmac=4e9e4d316f08b18efb1d23ec0e16afbcb66d2ceb83ac40fa11d3272c329f2744",
+   "deezerUrl": "https://www.deezer.com/track/2626253992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab2dda8ef1aff33d84b745e2c75fd8b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Painkillers",
+   "artist": "Rainbow Kitten Surprise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/a/0/12aa4ff984bcc872742fe7d1374fcb59.mp3?hdnea=exp=1787253113~acl=/api/1/1/1/2/a/0/12aa4ff984bcc872742fe7d1374fcb59.mp3*~data=user_id=0,application_id=42~hmac=3ff9cec41cd6b5c15dd2190565b87a03e48a88d87a6f7fe9df5070f2808bc4b8",
+   "deezerUrl": "https://www.deezer.com/track/480330002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b4d7b01e4834d306696ab276aa43f81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Cutie",
+   "artist": "COIN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/3/0/233d7580f7418d4c39f0d0ff19ea7530.mp3?hdnea=exp=1787252920~acl=/api/1/1/2/3/3/0/233d7580f7418d4c39f0d0ff19ea7530.mp3*~data=user_id=0,application_id=42~hmac=780d0397911e4aa158dacb104589be77772390ab00664b0e98ccf25924110cd2",
+   "deezerUrl": "https://www.deezer.com/track/2494337511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b28433a4055682a188734a25bbe39b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Chapstick",
+   "artist": "COIN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/1/0/2e10cb98bc3dc5e1ae16dc84f8e9bcd4.mp3?hdnea=exp=1787252920~acl=/api/1/1/2/e/1/0/2e10cb98bc3dc5e1ae16dc84f8e9bcd4.mp3*~data=user_id=0,application_id=42~hmac=8ad44fd7b70512220718d989e1bd611df080adda6ef22bcbf84c176518609dc9",
+   "deezerUrl": "https://www.deezer.com/track/2494337501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b28433a4055682a188734a25bbe39b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Under My Skin",
+   "artist": "Briston Maroney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/8/0/188aa9ddde20aa8bbd9f922798043232.mp3?hdnea=exp=1787252919~acl=/api/1/1/1/8/8/0/188aa9ddde20aa8bbd9f922798043232.mp3*~data=user_id=0,application_id=42~hmac=70df8d0bd4fd2bd951343c7dd399d7acece9af74ccfc982561fd4dea2fb25514",
+   "deezerUrl": "https://www.deezer.com/track/585967832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92961965aa3fe6c4e7cd5d25560fa4d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Freakin' Out On the Interstate",
+   "artist": "Briston Maroney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/0/0/250de9e70ee57b0831f2c5b8eb50b2d0.mp3?hdnea=exp=1787252919~acl=/api/1/1/2/5/0/0/250de9e70ee57b0831f2c5b8eb50b2d0.mp3*~data=user_id=0,application_id=42~hmac=c86d3a9c1398a539ff883b3c9fba893b0a431b4898cf84579b30784a4f8773a1",
+   "deezerUrl": "https://www.deezer.com/track/585967822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92961965aa3fe6c4e7cd5d25560fa4d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "related"
+  },
+  {
+   "title": "Puttin' On The Ritz (From \"Puttin' On The Ritz\")",
+   "artist": "Erich Kunzel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/8/0/cf8d6258054a8c8b2191b0e17f168d43.mp3?hdnea=exp=1787253113~acl=/api/1/1/c/f/8/0/cf8d6258054a8c8b2191b0e17f168d43.mp3*~data=user_id=0,application_id=42~hmac=628617b5439437133d1e9096a7b2f074b19a90978fd2abae568410bbb68ad250",
+   "deezerUrl": "https://www.deezer.com/track/1840395667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9956ba5f5bf6872dd1af1de1ab7d01a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "search"
+  },
+  {
+   "title": "The Gospel Truth (From \"Hercules\")",
+   "artist": "Erich Kunzel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/2/0/20297c8a6f703a9978f552da4b5d53f8.mp3?hdnea=exp=1787253113~acl=/api/1/1/2/0/2/0/20297c8a6f703a9978f552da4b5d53f8.mp3*~data=user_id=0,application_id=42~hmac=b2992b2a32b80e65a2b041efb46f357c140be7e12d74aea0d478615de6835da8",
+   "deezerUrl": "https://www.deezer.com/track/3163260361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebaba4fb5a6dea601d8f470901dbb7c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "search"
+  },
+  {
+   "title": "Suite From Beauty and the Beast: Be Our Guest",
+   "artist": "Cincinnati Pops Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/f/0/25f7a862cb26347354e0d44ec90374c9.mp3?hdnea=exp=1787253113~acl=/api/1/1/2/5/f/0/25f7a862cb26347354e0d44ec90374c9.mp3*~data=user_id=0,application_id=42~hmac=5ec691c8fb5bdae0436e0592e18113a620eb86d4fcee1207455d734cca4c0f35",
+   "deezerUrl": "https://www.deezer.com/track/1788290387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a82d844e5916f084c1bb741d1a801f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "search"
+  },
+  {
+   "title": "Suite From The Little Mermaid: Introduction",
+   "artist": "Cincinnati Pops Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/a/0/2ea7f5607bf9e5f04433a7322ef3aec1.mp3?hdnea=exp=1787253113~acl=/api/1/1/2/e/a/0/2ea7f5607bf9e5f04433a7322ef3aec1.mp3*~data=user_id=0,application_id=42~hmac=fadcc6a4b31fe7f5b88c8de836c427cddc6eff3630bef07f372412135c3fa629",
+   "deezerUrl": "https://www.deezer.com/track/1788290297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a82d844e5916f084c1bb741d1a801f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cincinnatiindie",
+   "why": "search"
+  }
+ ]
+}

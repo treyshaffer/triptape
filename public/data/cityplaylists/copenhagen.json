@@ -1,0 +1,186 @@
+{
+ "citySlug": "copenhagen",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Menghitung Hari",
+   "artist": "Kris Dayanti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/f/0/15f36971ba02cf76d7f57f4e374885b3.mp3?hdnea=exp=1787252266~acl=/api/1/1/1/5/f/0/15f36971ba02cf76d7f57f4e374885b3.mp3*~data=user_id=0,application_id=42~hmac=8238064a6a3e6975eb1effeedf38ad2c88550098fa7bff702fc64572e6defff6",
+   "deezerUrl": "https://www.deezer.com/track/3898851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f000f0d987406b75b9430bd6d1302337/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpop",
+   "why": "related"
+  },
+  {
+   "title": "You Are My Everything (feat. Red) (Album Version)",
+   "artist": "Glenn Fredly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/1/0/9a197d4283d4d3c66e9983c82907e272.mp3?hdnea=exp=1787252266~acl=/api/1/1/9/a/1/0/9a197d4283d4d3c66e9983c82907e272.mp3*~data=user_id=0,application_id=42~hmac=b1d44a31b87e804ef9550288ee5d700c4e99202e8f102479bd353430850b66fc",
+   "deezerUrl": "https://www.deezer.com/track/13306877",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9520c51a09d772fa3fc5feb101ac69b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpop",
+   "why": "related"
+  },
+  {
+   "title": "Cukup Sudah",
+   "artist": "Glenn Fredly",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/b/0/96b4e1cc399cc40f5ac1cebc442f764a.mp3?hdnea=exp=1787252266~acl=/api/1/1/9/6/b/0/96b4e1cc399cc40f5ac1cebc442f764a.mp3*~data=user_id=0,application_id=42~hmac=e3855c8f9a74c2f2e947cc0dd38c7b7de2d95d799e2b6511ce2dfa5a206b9ddc",
+   "deezerUrl": "https://www.deezer.com/track/13258374",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfe515fd0c4ffaaa8e2bb0c1dcb35b4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpop",
+   "why": "related"
+  },
+  {
+   "title": "Simplicity",
+   "artist": "Spleen United",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/c/0/16cd87d3a5cdad1b47716d84d891e732.mp3?hdnea=exp=1787252266~acl=/api/1/1/1/6/c/0/16cd87d3a5cdad1b47716d84d891e732.mp3*~data=user_id=0,application_id=42~hmac=43b15d8b78da74c09ff97bc496d7b4b6e6568de4ae6250deae001dd81265347f",
+   "deezerUrl": "https://www.deezer.com/track/64971676",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfb18d86366c01fdc5f27409bf9c2f7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Spleen Utd.",
+   "artist": "Spleen United",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/f/0/acf0f7fb76d37198c97f9df2232bdc6c.mp3?hdnea=exp=1787252266~acl=/api/1/1/a/c/f/0/acf0f7fb76d37198c97f9df2232bdc6c.mp3*~data=user_id=0,application_id=42~hmac=3b845ee198d1c76bf7d6b7ff11e130fbaded052651f1ccea572a7d03d3cc5f14",
+   "deezerUrl": "https://www.deezer.com/track/15431887",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6437bbf283281f4dab9a0701e7e3d636/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Someone We Used To Love (Extended Mix)",
+   "artist": "Aname",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/9/0/829723e361418028c7465e753dfd5355.mp3?hdnea=exp=1787252267~acl=/api/1/1/8/2/9/0/829723e361418028c7465e753dfd5355.mp3*~data=user_id=0,application_id=42~hmac=ef6f9747b80e80cd98a7fedb14b436fc6d21c01c64cc8bc25b61cdf6ebe62802",
+   "deezerUrl": "https://www.deezer.com/track/2348742225",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e7e647741300f0d09407255230dbfb22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishrock",
+   "why": "related"
+  },
+  {
+   "title": "I Saw You Close Your Eyes",
+   "artist": "Local Natives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/f/0/10f8c0686b9860272603467125a54f42.mp3?hdnea=exp=1787252268~acl=/api/1/1/1/0/f/0/10f8c0686b9860272603467125a54f42.mp3*~data=user_id=0,application_id=42~hmac=a92b742bde236536a43526547ee7704cb909fbc3b21810544c4538bcd248a4e8",
+   "deezerUrl": "https://www.deezer.com/track/144828914",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d2156b6e0445abca790c3065a3da4a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishelectropop",
+   "why": "related"
+  },
+  {
+   "title": "Mt. Washington",
+   "artist": "Local Natives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/a/0/92ada20d7d4389a42e4441fade5371cc.mp3?hdnea=exp=1787252268~acl=/api/1/1/9/2/a/0/92ada20d7d4389a42e4441fade5371cc.mp3*~data=user_id=0,application_id=42~hmac=b0bfa6f3010f57961c3d7d6d8f2ddf34c2da7ac60dec675b0080677da0caa1b4",
+   "deezerUrl": "https://www.deezer.com/track/954056792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/56a6a8cfe859c8dcf432c2ee908f28f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishelectropop",
+   "why": "related"
+  },
+  {
+   "title": "So Young",
+   "artist": "Portugal. The Man",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/0/0/ad0cc6254b88a890e326b52e667617b5.mp3?hdnea=exp=1787252268~acl=/api/1/1/a/d/0/0/ad0cc6254b88a890e326b52e667617b5.mp3*~data=user_id=0,application_id=42~hmac=4a5eb6ffd2de366447ff2f93c5a9236918c030dc39f90c107b9db9685c892922",
+   "deezerUrl": "https://www.deezer.com/track/371593491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c088a8e43543bd7995f40cde3c174ab3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishelectropop",
+   "why": "related"
+  },
+  {
+   "title": "Kys bruden",
+   "artist": "TV-2",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/4/0/124d9fcb781e166f709386c96e7481aa.mp3?hdnea=exp=1787252269~acl=/api/1/1/1/2/4/0/124d9fcb781e166f709386c96e7481aa.mp3*~data=user_id=0,application_id=42~hmac=30f33f5ce4263cf1db28c3287566a88637722950ed7b44edff4a3f949c67027c",
+   "deezerUrl": "https://www.deezer.com/track/15668849",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c138c419ea812449220a3e44ac0242c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpoprock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nærmest Lykkelig",
+   "artist": "TV-2",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/2/0/2222b927ae85a2f58fa9092f71758a32.mp3?hdnea=exp=1787252269~acl=/api/1/1/2/2/2/0/2222b927ae85a2f58fa9092f71758a32.mp3*~data=user_id=0,application_id=42~hmac=5be0f0907cdc3a510a7fcda8c6f715ee43a1e9c4cf95840ba5e562412e2aa278",
+   "deezerUrl": "https://www.deezer.com/track/71016174",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4af610c53fb6701aa3161fae6613a8f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpoprock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stupid Man (feat. Gobs & Thomas Helmig)",
+   "artist": "Mike Lowrey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/5/0/fa52d8d045e7ce6230c921b40daf645f.mp3?hdnea=exp=1787252269~acl=/api/1/1/f/a/5/0/fa52d8d045e7ce6230c921b40daf645f.mp3*~data=user_id=0,application_id=42~hmac=23f84ac6a5534e85166b35174a35c96b9b52707dde15d1329d8952917df718f2",
+   "deezerUrl": "https://www.deezer.com/track/1765189967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91fe0bcb4f09ea6de3ec6166eddec272/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpoprock",
+   "why": "related"
+  },
+  {
+   "title": "Langt Ude",
+   "artist": "Ude af Kontrol",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/d/0/19d8da0bf907a850d39ad0a0191a433d.mp3?hdnea=exp=1787252271~acl=/api/1/1/1/9/d/0/19d8da0bf907a850d39ad0a0191a433d.mp3*~data=user_id=0,application_id=42~hmac=85244c9d524d4a91bd4da1727e585a74ea6d55ebf3d6813a22604cfd9fc422f9",
+   "deezerUrl": "https://www.deezer.com/track/755831412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0fd81b87c4980deb22566ee34ec9958/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dakkedak",
+   "why": "related"
+  },
+  {
+   "title": "UNG & DUM",
+   "artist": "Finn Pind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/d/0/25d966901df8d6a6b46140579bea6d2d.mp3?hdnea=exp=1787252271~acl=/api/1/1/2/5/d/0/25d966901df8d6a6b46140579bea6d2d.mp3*~data=user_id=0,application_id=42~hmac=3e5ad8644da286ed9d2d4593c35aa227028c23cd6a1e7f51de9a52a6c02fec47",
+   "deezerUrl": "https://www.deezer.com/track/814561452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f61f8eaeb2e7dccd248744e8c364ab53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dakkedak",
+   "why": "related"
+  },
+  {
+   "title": "Der flyder en kilde (Roirs sang)",
+   "artist": "Dreamers' Circus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/b/0/64b72cdae849e5e8ea82010be2398919.mp3?hdnea=exp=1787252272~acl=/api/1/1/6/4/b/0/64b72cdae849e5e8ea82010be2398919.mp3*~data=user_id=0,application_id=42~hmac=8a585be71cf8224c739417578f890942110348968d70f11c16e11e3ae1c1513b",
+   "deezerUrl": "https://www.deezer.com/track/3997380201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f05dbb8e05867f8d81079c1cb0a48c08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Azizem x Alternative Rock by DANNYX",
+   "artist": "Danish Thanvi DannyX",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/4/0/f74acfd0f3a6068c3527fbe2750d49c0.mp3?hdnea=exp=1787252272~acl=/api/1/1/f/7/4/0/f74acfd0f3a6068c3527fbe2750d49c0.mp3*~data=user_id=0,application_id=42~hmac=2ebfef36134e49f297018be62e7a68b7f18e8c40891f5a261f55c310b80d3cdc",
+   "deezerUrl": "https://www.deezer.com/track/3499631581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e8c1470da8e1d522bed2d268db22dfb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishalternativerock",
+   "why": "search"
+  },
+  {
+   "title": "Capo (South Of Caspian)",
+   "artist": "Ganger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/6/0/5b64380b942f51453776d9271dba5655.mp3?hdnea=exp=1787252272~acl=/api/1/1/5/b/6/0/5b64380b942f51453776d9271dba5655.mp3*~data=user_id=0,application_id=42~hmac=7b2b13beec4074abff280c7ca756ed822b8bb71c5b101c545e0a1f4e3b173a76",
+   "deezerUrl": "https://www.deezer.com/track/71990549",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e0ee45af88df047814f7a6bc5781874/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cats Dogs And Babies Jaws",
+   "artist": "Ganger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/f/0/a7f5f204c98b9cfd2814a9d4abf9302f.mp3?hdnea=exp=1787252272~acl=/api/1/1/a/7/f/0/a7f5f204c98b9cfd2814a9d4abf9302f.mp3*~data=user_id=0,application_id=42~hmac=3c82b656ad45ed566955bbe40b3b1ac970cf9528b767423cfc7ce34a613f14e3",
+   "deezerUrl": "https://www.deezer.com/track/71990547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e0ee45af88df047814f7a6bc5781874/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inner City Pigeon",
+   "artist": "Marching Church",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/c/0/86c26a3c519f4adfc74b7244201b7698.mp3?hdnea=exp=1787252273~acl=/api/1/1/8/6/c/0/86c26a3c519f4adfc74b7244201b7698.mp3*~data=user_id=0,application_id=42~hmac=1c90895c151394a2ff643b3dba921c556ea28f3cccf6da360980f2161f3aaaaf",
+   "deezerUrl": "https://www.deezer.com/track/133386316",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/487a6f6fdc2c001a81634ab258b4b95c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Up for Days",
+   "artist": "Marching Church",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/d/0/36df2f37b4ae3c9fbf007389b1ece5c8.mp3?hdnea=exp=1787252273~acl=/api/1/1/3/6/d/0/36df2f37b4ae3c9fbf007389b1ece5c8.mp3*~data=user_id=0,application_id=42~hmac=883dbe73c779ceb37a81980edfab806bc3119737ef2158a35f28f6eaa9e7ac53",
+   "deezerUrl": "https://www.deezer.com/track/133386312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/487a6f6fdc2c001a81634ab258b4b95c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "danishpostpunk",
+   "why": "exemplar"
+  }
+ ]
+}

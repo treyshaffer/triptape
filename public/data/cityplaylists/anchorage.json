@@ -1,0 +1,141 @@
+{
+ "citySlug": "anchorage",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Day Forgives",
+   "artist": "Medium Build",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/5/0/da50a993ee6b00b328c27bd75f0e6477.mp3?hdnea=exp=1787253208~acl=/api/1/1/d/a/5/0/da50a993ee6b00b328c27bd75f0e6477.mp3*~data=user_id=0,application_id=42~hmac=8d042fc748e02caeb19ada9809b60282020feb1894c11bbb84f5b33c307ebad7",
+   "deezerUrl": "https://www.deezer.com/track/2478361031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0cde97ea5f2e7ce0387b251736c9f923/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Armor",
+   "artist": "Medium Build",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/3/0/cc3ffe080f39d4755a3477aa5f20cdb6.mp3?hdnea=exp=1787253208~acl=/api/1/1/c/c/3/0/cc3ffe080f39d4755a3477aa5f20cdb6.mp3*~data=user_id=0,application_id=42~hmac=465a19a001d974a40b0abc64ee34d6cda78b2fe5e3f4e3e21482bb2d35d0d8a2",
+   "deezerUrl": "https://www.deezer.com/track/4098248591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce67eac0498663a252f3266fc91957bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "pull me out",
+   "artist": "Evan Honer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/3/0/5e3069b41c56061fecb5e43046b9e982.mp3?hdnea=exp=1787253208~acl=/api/1/1/5/e/3/0/5e3069b41c56061fecb5e43046b9e982.mp3*~data=user_id=0,application_id=42~hmac=b31174f10c8c8d0c6a88be8950b28b3af2a05deb15873c16ee6de6b319cff422",
+   "deezerUrl": "https://www.deezer.com/track/4140981781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10c2d2befe10e27eea657c374647dc73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "End of August",
+   "artist": "Noah Kahan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/8/0/b9817955a02288e40afc0dcbf50902d0.mp3?hdnea=exp=1787253209~acl=/api/1/1/b/9/8/0/b9817955a02288e40afc0dcbf50902d0.mp3*~data=user_id=0,application_id=42~hmac=1211e960e9dee8973f94520e52ec16b2231c863837a03656ca7bf5f59f62f782",
+   "deezerUrl": "https://www.deezer.com/track/3979667701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0b05276a5231399968dffaa1a6b4cf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "alarm",
+   "artist": "liv romano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/9/0/289eb9f9bf7abdfffcf646ec2fb02fb6.mp3?hdnea=exp=1787253209~acl=/api/1/1/2/8/9/0/289eb9f9bf7abdfffcf646ec2fb02fb6.mp3*~data=user_id=0,application_id=42~hmac=4e154881f86380731be76d822b43dad668e9c7db4ece21fe8865d949b2b90b1a",
+   "deezerUrl": "https://www.deezer.com/track/3965216631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0814e035623737b695aca9984eb2ad9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "Stick Season",
+   "artist": "Noah Kahan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/d/0/d8df01eb0dd908964629c331f1213644.mp3?hdnea=exp=1787253209~acl=/api/1/1/d/8/d/0/d8df01eb0dd908964629c331f1213644.mp3*~data=user_id=0,application_id=42~hmac=4e4e85b22feefdb57bb6e3b1659fc6ba247ee1208508f8e1adf7f0a6c338ec2b",
+   "deezerUrl": "https://www.deezer.com/track/2310201655",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cf9edd5673e4f9a070054fbd6166134/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "Merry Christmas, Please Don't Call",
+   "artist": "Bleachers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/e/0/aae0b8e87b07d6ec47273b42e691f632.mp3?hdnea=exp=1787253209~acl=/api/1/1/a/a/e/0/aae0b8e87b07d6ec47273b42e691f632.mp3*~data=user_id=0,application_id=42~hmac=7a945d47c7c900b5629dbab29c980f353169ccaf820a0402f72fbcafc297c69a",
+   "deezerUrl": "https://www.deezer.com/track/3059583721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f644c8f3b558e955aaccbb489ca5eed5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "I Wanna Get Better",
+   "artist": "Bleachers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51da72c5bcd63be809a0648c5f2c7b99.mp3?hdnea=exp=1787253209~acl=/api/1/1/5/1/d/0/51da72c5bcd63be809a0648c5f2c7b99.mp3*~data=user_id=0,application_id=42~hmac=64903e5100e436049e4d54624dd4023e074f8c0423dbedf06999bee4c6ad272c",
+   "deezerUrl": "https://www.deezer.com/track/79426175",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17c3f2f520de166e44903d9d1a2ea4d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "painted walls",
+   "artist": "liv romano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/4/0/4649687264ea7e7621ede069f70f16a5.mp3?hdnea=exp=1787253209~acl=/api/1/1/4/6/4/0/4649687264ea7e7621ede069f70f16a5.mp3*~data=user_id=0,application_id=42~hmac=fcbfbd6ed7a25532e126e7de854683139c29109c457b0d4b94db6b2fa9dd4ffa",
+   "deezerUrl": "https://www.deezer.com/track/3965216621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0814e035623737b695aca9984eb2ad9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "related"
+  },
+  {
+   "title": "Variabile indipendente",
+   "artist": "Come Rane in Alaska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/7/0/1e7d1272743adbf65fdaed58ff906abc.mp3?hdnea=exp=1787253209~acl=/api/1/1/1/e/7/0/1e7d1272743adbf65fdaed58ff906abc.mp3*~data=user_id=0,application_id=42~hmac=33f6b31f8ae00cdf1d0659337d37167eb5754834df42884c86320c643ea14e2d",
+   "deezerUrl": "https://www.deezer.com/track/1887284657",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/847d1491f529c6603b3068c8cbc814d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  },
+  {
+   "title": "Alaakaa Loova Unplugged (From \"OM Chapter 1: Udhiram - The Blood Wood\") [Tamil]",
+   "artist": "Sai Abhyankkar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/c/0/b8cc99c596534e06731206a22fd821ef.mp3?hdnea=exp=1787253209~acl=/api/1/1/b/8/c/0/b8cc99c596534e06731206a22fd821ef.mp3*~data=user_id=0,application_id=42~hmac=de4ee09db47a5dc4296205597a309d1fe8feb0c387493284d736c3e495bcb2b1",
+   "deezerUrl": "https://www.deezer.com/track/4199702752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86545287b72c3f290375c4a3d654afaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  },
+  {
+   "title": "Sithira Puthiri (From \"Think Indie\")",
+   "artist": "Sai Abhyankkar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/d/0/07db06d6e833f9f46994671b028144e7.mp3?hdnea=exp=1787253209~acl=/api/1/1/0/7/d/0/07db06d6e833f9f46994671b028144e7.mp3*~data=user_id=0,application_id=42~hmac=247bdc9fa819f0530fdfc2b6ad4a078414029c5ca5fa425631e0f18f2cd693e3",
+   "deezerUrl": "https://www.deezer.com/track/3210298911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e942ca9735adc8acc7ba9b2f6a91756/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  },
+  {
+   "title": "Alaska",
+   "artist": "Maggie Rogers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/9/0/3997c6a1c9b5d1a491b8d7a867006e8b.mp3?hdnea=exp=1787253209~acl=/api/1/1/3/9/9/0/3997c6a1c9b5d1a491b8d7a867006e8b.mp3*~data=user_id=0,application_id=42~hmac=f92bd516c678db2f761d37aeaef3d6ef0ca29307f36309dc15a0fc2a284469ac",
+   "deezerUrl": "https://www.deezer.com/track/4156628192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2e0577b504d7f5f914dd635b1aec16f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  },
+  {
+   "title": "Alaska (Maxie Devine Remix)",
+   "artist": "Indira Paganotto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/2/0/9626ffb5cba343698e2ec6cfc1120d13.mp3?hdnea=exp=1787253209~acl=/api/1/1/9/6/2/0/9626ffb5cba343698e2ec6cfc1120d13.mp3*~data=user_id=0,application_id=42~hmac=997dc8b1d966e4b6be5d7e6981b99770335d75be5407659bdeed88bfae7dc122",
+   "deezerUrl": "https://www.deezer.com/track/2642775152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b3bbedc618cfb4e3313aaa9b3d9d397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  },
+  {
+   "title": "Alaska",
+   "artist": "Indira Paganotto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/b/0/f5b178ace7db0e9296aaa921e48a36ad.mp3?hdnea=exp=1787253209~acl=/api/1/1/f/5/b/0/f5b178ace7db0e9296aaa921e48a36ad.mp3*~data=user_id=0,application_id=42~hmac=de869645381a8119a8f5aabf93d70fcbd241790dd93c01cefb03f6da8f982db6",
+   "deezerUrl": "https://www.deezer.com/track/2642775132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b3bbedc618cfb4e3313aaa9b3d9d397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alaskaindie",
+   "why": "search"
+  }
+ ]
+}

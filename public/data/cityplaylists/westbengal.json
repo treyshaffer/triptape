@@ -1,0 +1,186 @@
+{
+ "citySlug": "westbengal",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Folge 112: Der bengalische Tiger, Teil 9",
+   "artist": "Sherlock Holmes Chronicles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/7/0/387310b9b345092b2353ce4106ffe4c0.mp3?hdnea=exp=1787252525~acl=/api/1/1/3/8/7/0/387310b9b345092b2353ce4106ffe4c0.mp3*~data=user_id=0,application_id=42~hmac=6a8b75d5650e85cb00fe69e724bc3ea9fc0ef85705ff64ce805bd50ff3ff171f",
+   "deezerUrl": "https://www.deezer.com/track/3429402171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92a004c64bd07cb6de2507d318af2fa6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bengalifolk",
+   "why": "search"
+  },
+  {
+   "title": "Folge 112: Der bengalische Tiger, Teil 1",
+   "artist": "Sherlock Holmes Chronicles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/b/0/9cb52d13b2a2dddf628081899f7fc5a2.mp3?hdnea=exp=1787252525~acl=/api/1/1/9/c/b/0/9cb52d13b2a2dddf628081899f7fc5a2.mp3*~data=user_id=0,application_id=42~hmac=d8481e7fa7c117fff49210dc9409b052084b840ff8bda34a23370be82853983b",
+   "deezerUrl": "https://www.deezer.com/track/3429402081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92a004c64bd07cb6de2507d318af2fa6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bengalifolk",
+   "why": "search"
+  },
+  {
+   "title": "Bengali Folksong",
+   "artist": "Hariprasad Chaurasia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/3/0/f73358c727f1332f95118eab9720caa2.mp3?hdnea=exp=1787252525~acl=/api/1/1/f/7/3/0/f73358c727f1332f95118eab9720caa2.mp3*~data=user_id=0,application_id=42~hmac=e8a8d894329d0d6fa908a0318b0f1523f05b9e73dac259a5df9d9dcc62764d6e",
+   "deezerUrl": "https://www.deezer.com/track/12020262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0945fec9bde1f0d457abdc2471decdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bengalifolk",
+   "why": "search"
+  },
+  {
+   "title": "Ta Jani Na",
+   "artist": "Minar Rahman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/3/0/ea302c090045a9a943487eced4f9d8a0.mp3?hdnea=exp=1787252525~acl=/api/1/1/e/a/3/0/ea302c090045a9a943487eced4f9d8a0.mp3*~data=user_id=0,application_id=42~hmac=a401c1b54f83eb9ca9ab7cd25f6b29b4cc6d28aa5895b5cf3c1eaccf07c035a6",
+   "deezerUrl": "https://www.deezer.com/track/387759681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fef60fbb41b658e73c08b6939e2d3d45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Keu Kotha Rakheni",
+   "artist": "Minar Rahman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/d/0/f5d498d7095c8bfbefba8c2005461680.mp3?hdnea=exp=1787252525~acl=/api/1/1/f/5/d/0/f5d498d7095c8bfbefba8c2005461680.mp3*~data=user_id=0,application_id=42~hmac=206653a5bad5395edb4298dbe429162b4c489b867c7ecd941707994c9fffa0a4",
+   "deezerUrl": "https://www.deezer.com/track/2210231417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd440254703bee6b84f523a252f83b5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bacalar",
+   "artist": "Dead Poet Society",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/c/0/1fce97e251c1258d2c5fc71cbe99b877.mp3?hdnea=exp=1787252525~acl=/api/1/1/1/f/c/0/1fce97e251c1258d2c5fc71cbe99b877.mp3*~data=user_id=0,application_id=42~hmac=5c535ae48d481a98f120c5d57029d211713b238829459f6c04293041ebabb62a",
+   "deezerUrl": "https://www.deezer.com/track/1861155467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b9c297a83de56eb75621398ff3d2ce2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "Niye Gele",
+   "artist": "Popeye Bangladesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/2/0/2c2642ebce835ce0edfb3fec3dce2dce.mp3?hdnea=exp=1787252525~acl=/api/1/1/2/c/2/0/2c2642ebce835ce0edfb3fec3dce2dce.mp3*~data=user_id=0,application_id=42~hmac=756f8837bdefe014d0930e000249d9f3bcf339c6ac9559e976553d6f25e23025",
+   "deezerUrl": "https://www.deezer.com/track/2342271195",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/05c5178d952997387dc76090c0f4a178/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "Papillon",
+   "artist": "Banga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/c/0/02ca3e8324d23ab7e63652f351bbb2af.mp3?hdnea=exp=1787252525~acl=/api/1/1/0/2/c/0/02ca3e8324d23ab7e63652f351bbb2af.mp3*~data=user_id=0,application_id=42~hmac=aa010388576da9d1e09076a2bbe5088008a40fd462f4988f312d3bebe157e418",
+   "deezerUrl": "https://www.deezer.com/track/1683603287",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c41f1adec8e205cc095a48dcf95ed259/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "Bangladesh",
+   "artist": "Ian McConnell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/e/0/65e748897557b4d0b193674d5ca9b650.mp3?hdnea=exp=1787252884~acl=/api/1/1/6/5/e/0/65e748897557b4d0b193674d5ca9b650.mp3*~data=user_id=0,application_id=42~hmac=656ea4c961026231f0d31ed42a3f428037b23c4fb1713c8315951aeec3e40895",
+   "deezerUrl": "https://www.deezer.com/track/4044612951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8888eccf76792d19722444b0d90c9587/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbanglapop",
+   "why": "search"
+  },
+  {
+   "title": "Pompeii",
+   "artist": "Ian McConnell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/6/0/7b650af4e51c4d7c647309a355d27e13.mp3?hdnea=exp=1787252884~acl=/api/1/1/7/b/6/0/7b650af4e51c4d7c647309a355d27e13.mp3*~data=user_id=0,application_id=42~hmac=7f698468aa59871319e9b415c98b2168ac8a15aa103ba1c3ce23d1f8ac79e2f5",
+   "deezerUrl": "https://www.deezer.com/track/2006300417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/098a5e51a6b701e15d33bc2c51c70445/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbanglapop",
+   "why": "search"
+  },
+  {
+   "title": "O Je Mane Na Mana",
+   "artist": "Somlata Acharyya Chowdhury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/f/0/5cf823379a7d68c3b58d7e5fffac4e4d.mp3?hdnea=exp=1787252523~acl=/api/1/1/5/c/f/0/5cf823379a7d68c3b58d7e5fffac4e4d.mp3*~data=user_id=0,application_id=42~hmac=15310577be9e4aaf85cc85db7f821e583a2931c02ab611730f3576949907f87b",
+   "deezerUrl": "https://www.deezer.com/track/940574062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d189c37432cf62d8426fb8fdecc8e67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westbengalipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mayabono Biharini",
+   "artist": "Somlata Acharyya Chowdhury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/1/0/2d1bc226e989545d6ebfe32cdd54512b.mp3?hdnea=exp=1787252523~acl=/api/1/1/2/d/1/0/2d1bc226e989545d6ebfe32cdd54512b.mp3*~data=user_id=0,application_id=42~hmac=584a3483de94637665246070157315e672978d84091b6b344cd6c8ec4298dda2",
+   "deezerUrl": "https://www.deezer.com/track/3261689521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d4dcc6aa4565c4e2b6c8368b5331f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westbengalipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Ustad Amjad Ali Khan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/6/0/8a6450c1fcd1b025f36b7ce1cb6d3a38.mp3?hdnea=exp=1787252523~acl=/api/1/1/8/a/6/0/8a6450c1fcd1b025f36b7ce1cb6d3a38.mp3*~data=user_id=0,application_id=42~hmac=d3d816302a15136b01cdfd8c4fe025b9b0a28b5cf86de5a2e84f373bb6a29125",
+   "deezerUrl": "https://www.deezer.com/track/4061345421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db621d787325e41c46ccf96a2f238d76/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Bikash Ranjan Bhattacharya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/4/0/9f4ed06cdc88d7fd0daa2e91132912b4.mp3?hdnea=exp=1787252523~acl=/api/1/1/9/f/4/0/9f4ed06cdc88d7fd0daa2e91132912b4.mp3*~data=user_id=0,application_id=42~hmac=17863086b9c4c31199676fcaa9f45710e167094cf6f7aef0adea65b5111481d7",
+   "deezerUrl": "https://www.deezer.com/track/517824992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/443cc64015bef240680ad192892b767f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Morron Iccha",
+   "artist": "Popeye Bangladesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/b/0/91b66a7702c737ee5a2d3c8bd2544b48.mp3?hdnea=exp=1787252525~acl=/api/1/1/9/1/b/0/91b66a7702c737ee5a2d3c8bd2544b48.mp3*~data=user_id=0,application_id=42~hmac=563a1d322d30804acb8462a61f33ce4c0503db7d11386e3f84e167e96745ef10",
+   "deezerUrl": "https://www.deezer.com/track/1358388722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ea95568b8a3e290b31686f04341f9ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "Hold Down the City (Remix) / Nyc / Cali / Coast 2 Coast Banga",
+   "artist": "Joe Peoples",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/c/0/1ece1289fa250cd89644c1c2422f2e00.mp3?hdnea=exp=1787252525~acl=/api/1/1/1/e/c/0/1ece1289fa250cd89644c1c2422f2e00.mp3*~data=user_id=0,application_id=42~hmac=3edceb1526370a6006018915e48b39d6038f280ebf8130e23784f4520503e02b",
+   "deezerUrl": "https://www.deezer.com/track/403926442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1511a6c70f53857365617056fb7ddfd6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "NIJEKE (BANGLA POP ROCK)",
+   "artist": "Rubai Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/3/0/e73e2a506522a42a5f5d48a49b4d4922.mp3?hdnea=exp=1787252525~acl=/api/1/1/e/7/3/0/e73e2a506522a42a5f5d48a49b4d4922.mp3*~data=user_id=0,application_id=42~hmac=f86fee59fc0d4884dc4d0d86deab9f89a1464dd951760330272af470d38c69db",
+   "deezerUrl": "https://www.deezer.com/track/3529267021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fead19848579986cabd66644ca0a127a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "banglapop",
+   "why": "search"
+  },
+  {
+   "title": "Kotobaro Bhebechinu",
+   "artist": "Rabindra Sangeet Piano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/f/0/cffb9d01f1a3b2c435fd9864d62e3c01.mp3?hdnea=exp=1787252523~acl=/api/1/1/c/f/f/0/cffb9d01f1a3b2c435fd9864d62e3c01.mp3*~data=user_id=0,application_id=42~hmac=f6d4075953b0513605701e3a94996a75907ec7029c8c5c74ae5c0d6a79a3fbe4",
+   "deezerUrl": "https://www.deezer.com/track/1420938672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc4ea6bbc5805a0456d54bdf56f9318a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "DR SUJIT KUMAR BOSE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/9/0/c19c54cc2fb3f8fa7502974abaf09ef0.mp3?hdnea=exp=1787252523~acl=/api/1/1/c/1/9/0/c19c54cc2fb3f8fa7502974abaf09ef0.mp3*~data=user_id=0,application_id=42~hmac=1c0e53af8a60164e3014ea521de79b1fc332b989e29b199198c4e55b2948691d",
+   "deezerUrl": "https://www.deezer.com/track/2830017502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5abebfd91d7014bcd7cef786aeb6cb9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  },
+  {
+   "title": "Rabindra Sangeet",
+   "artist": "Bratati Bandyopadhyay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/1/0/911b2ddc3e62676961c3f90edcbc68d8.mp3?hdnea=exp=1787252523~acl=/api/1/1/9/1/1/0/911b2ddc3e62676961c3f90edcbc68d8.mp3*~data=user_id=0,application_id=42~hmac=a39fa6fa6c2a9743ede2f3560cdb476db1ecdb36d9e181d94a68a6b68b3d35a9",
+   "deezerUrl": "https://www.deezer.com/track/1686883777",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d98c884758c18afde70d499a940be5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rabindrasangeet",
+   "why": "search"
+  }
+ ]
+}

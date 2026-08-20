@@ -1,0 +1,186 @@
+{
+ "citySlug": "kiev",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ти мене кохай",
+   "artist": "Мята",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/b/0/78b897175283955face712ac9d4aaa0c.mp3?hdnea=exp=1787252755~acl=/api/1/1/7/8/b/0/78b897175283955face712ac9d4aaa0c.mp3*~data=user_id=0,application_id=42~hmac=decdf40de75290f89ef15b9d1f44da0e55afd50cd6d42ec97247e32e9f3706d2",
+   "deezerUrl": "https://www.deezer.com/track/670442652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7344d0602a3f7a924024baa3a3725275/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Холодна ніч",
+   "artist": "Ivan NAVI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/e/0/49e03c2efe5eaae8ac0a3cb291b0dbff.mp3?hdnea=exp=1787252755~acl=/api/1/1/4/9/e/0/49e03c2efe5eaae8ac0a3cb291b0dbff.mp3*~data=user_id=0,application_id=42~hmac=e5919419cb34e8e73097972c53b4ef501e189e24c726227eface4b35d242a358",
+   "deezerUrl": "https://www.deezer.com/track/2757528731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec3e9e24092f653bc0b8cb819a62c496/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Такі молоді",
+   "artist": "Ivan NAVI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/4/0/4d4e7606225d1a91801d975ae9a61bb4.mp3?hdnea=exp=1787252755~acl=/api/1/1/4/d/4/0/4d4e7606225d1a91801d975ae9a61bb4.mp3*~data=user_id=0,application_id=42~hmac=4fd64e7f6f0bf510a5025169f67f9b2e8d9b3e1334db8e332009a8258e23d7c6",
+   "deezerUrl": "https://www.deezer.com/track/1616326632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3638c6d975414aa440009a7e477781c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ти мене кохай (Bakun Remix)",
+   "artist": "Мята",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/c/0/b7cce9d3dae96aa40f798c30d43c9115.mp3?hdnea=exp=1787252755~acl=/api/1/1/b/7/c/0/b7cce9d3dae96aa40f798c30d43c9115.mp3*~data=user_id=0,application_id=42~hmac=a0fb5184b48bf193d37e04e74b987420d550a4866910fdcf4cb3102cc569a9a9",
+   "deezerUrl": "https://www.deezer.com/track/733257062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e377dde57040f3a411971550f83441e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Тримай",
+   "artist": "Христина Соловій",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/6/0/ca66068fa5ea099b868d82a2e7b77c11.mp3?hdnea=exp=1787252755~acl=/api/1/1/c/a/6/0/ca66068fa5ea099b868d82a2e7b77c11.mp3*~data=user_id=0,application_id=42~hmac=fd01a08d3783cc978116775ef8d1114ec7ba1cdcbc77a666ff24891e2ed0bee4",
+   "deezerUrl": "https://www.deezer.com/track/107436080",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd9ab31f91ef6d0f6c9108456459271c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "related"
+  },
+  {
+   "title": "Самолітом",
+   "artist": "Drevo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/4/0/4e40cfea3d1e747a7a2cff5176d07d3e.mp3?hdnea=exp=1787252756~acl=/api/1/1/4/e/4/0/4e40cfea3d1e747a7a2cff5176d07d3e.mp3*~data=user_id=0,application_id=42~hmac=6c56eaf9fccd6e4cbdfdd8ae29cd71691646a076c5db40fd3b8cfac3b28ae4a6",
+   "deezerUrl": "https://www.deezer.com/track/3017781541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e56a9df68beca7e5e7d5928f309293f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianpop",
+   "why": "related"
+  },
+  {
+   "title": "Там, куди я йду",
+   "artist": "Гурт [О]",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/1/0/711cc47d938d6592ae61576075168153.mp3?hdnea=exp=1787252756~acl=/api/1/1/7/1/1/0/711cc47d938d6592ae61576075168153.mp3*~data=user_id=0,application_id=42~hmac=944bf214dd66e44c63008188bc272a70e48464ddd76a5e109cefd82c1c8ba64f",
+   "deezerUrl": "https://www.deezer.com/track/857550522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6b9f19b1810c7831f881aed1694e78d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Вінні-Пух",
+   "artist": "Арсен Мірзоян",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/3/0/ce30ca4d13f9b04c06c685a88d95078c.mp3?hdnea=exp=1787252757~acl=/api/1/1/c/e/3/0/ce30ca4d13f9b04c06c685a88d95078c.mp3*~data=user_id=0,application_id=42~hmac=9e357797e7a9b393c776ce29308caa506c825a414ca46fe5f615099051846f51",
+   "deezerUrl": "https://www.deezer.com/track/608244502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3adf6eabbea2d620c4dc0b578aa6059b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianindie",
+   "why": "related"
+  },
+  {
+   "title": "Судоми",
+   "artist": "OTOY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/0/0/0208b31c14c641a3a390d8271e91b32f.mp3?hdnea=exp=1787252757~acl=/api/1/1/0/2/0/0/0208b31c14c641a3a390d8271e91b32f.mp3*~data=user_id=0,application_id=42~hmac=1e4952845f57a9a91ef513938ff198b0b2c94fecd2e3231ae59a7dde02b5fa6e",
+   "deezerUrl": "https://www.deezer.com/track/2458573015",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cf6cad57141fb00147c3994d08d9f66/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianindie",
+   "why": "related"
+  },
+  {
+   "title": "Танці",
+   "artist": "SadSvit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/7/0/cf71bc371f6a4ed3117bee57899360b2.mp3?hdnea=exp=1787252756~acl=/api/1/1/c/f/7/0/cf71bc371f6a4ed3117bee57899360b2.mp3*~data=user_id=0,application_id=42~hmac=065070e8bf96b376c517d71799288a3199950c217a44a3f9e958cd107b73e75f",
+   "deezerUrl": "https://www.deezer.com/track/1581799422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/098dec8c1528ab14284a6d5cca7e5fcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianindie",
+   "why": "related"
+  },
+  {
+   "title": "Можеш як...",
+   "artist": "Арсен Мірзоян",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/3/0/4b327e4fb6bbf081a6043c990d63e319.mp3?hdnea=exp=1787252757~acl=/api/1/1/4/b/3/0/4b327e4fb6bbf081a6043c990d63e319.mp3*~data=user_id=0,application_id=42~hmac=776714dca78743c9b3aa3d34cdfdd068c270aa778608da3df678fbfebe9eef25",
+   "deezerUrl": "https://www.deezer.com/track/608125072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63e57e75052784ddc6788f18feee49a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianindie",
+   "why": "related"
+  },
+  {
+   "title": "Сьогодні",
+   "artist": "Artem Pivovarov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/9/0/b69f808117d8a9db51e4ad179a6f7c37.mp3?hdnea=exp=1787252757~acl=/api/1/1/b/6/9/0/b69f808117d8a9db51e4ad179a6f7c37.mp3*~data=user_id=0,application_id=42~hmac=6f8dff584f2c4ea7d217316dc7588c7d94ac8e7c3cd13496cc00a83d461ac210",
+   "deezerUrl": "https://www.deezer.com/track/3041584631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d20eab7ae4091ec640fa2023cea847f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Думи",
+   "artist": "Артем Пивоваров",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/0/0/63041b19f891287871292d2d6fdb67e0.mp3?hdnea=exp=1787252757~acl=/api/1/1/6/3/0/0/63041b19f891287871292d2d6fdb67e0.mp3*~data=user_id=0,application_id=42~hmac=e6ff7eca84c060757ba2feae6131ff08065a97997b434279290c740db7312c80",
+   "deezerUrl": "https://www.deezer.com/track/2465831635",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/05c2bb71e0afba1c5e36dbaa8500fd97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Підманула",
+   "artist": "Artem Pivovarov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/f/0/c8f91a1145b924811660ceced8e0e27e.mp3?hdnea=exp=1787252757~acl=/api/1/1/c/8/f/0/c8f91a1145b924811660ceced8e0e27e.mp3*~data=user_id=0,application_id=42~hmac=0f1da23bb516099a124ab6f9ed99393beac16880856000791efd8cb921ebe35b",
+   "deezerUrl": "https://www.deezer.com/track/3239218071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbdb17d4cf1cd4ba116af3c7d7281c58/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fight For Life",
+   "artist": "Korolova",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/8/0/b28e071d4a4c49658f5718f60f2b1715.mp3?hdnea=exp=1787252757~acl=/api/1/1/b/2/8/0/b28e071d4a4c49658f5718f60f2b1715.mp3*~data=user_id=0,application_id=42~hmac=6160598f768bac3faca7e67119e6c57294ccba02db16ee4ee120fce1aab3187c",
+   "deezerUrl": "https://www.deezer.com/track/3440245131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f31cee1589e529d150109dfcb516fb22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Together (Original Mix)",
+   "artist": "Spartaque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/5/0/775173473e2c1418a4640da4ea5186f0.mp3?hdnea=exp=1787252759~acl=/api/1/1/7/7/5/0/775173473e2c1418a4640da4ea5186f0.mp3*~data=user_id=0,application_id=42~hmac=98465f0f932b25baa7b6e9f38bc587c087c115f7044b0f6bd31063a61a79f3e5",
+   "deezerUrl": "https://www.deezer.com/track/1690449477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc19747f21a08946e96cf3c4d5d97324/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bailar La Noche",
+   "artist": "Spartaque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/7/0/5e7c7667534d3df00114c64760f13f59.mp3?hdnea=exp=1787252759~acl=/api/1/1/5/e/7/0/5e7c7667534d3df00114c64760f13f59.mp3*~data=user_id=0,application_id=42~hmac=220defb1531a9d7a7fc71dc6a7a4ee68c4bbb3e653fd32da5fefa4184c9ebdb2",
+   "deezerUrl": "https://www.deezer.com/track/3881095481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1de839eb309f73d93559a0035dd3052/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Жар птиця",
+   "artist": "Мотор'ролла",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/8/0/568db0968f9605243338ca282dafdffd.mp3?hdnea=exp=1787252761~acl=/api/1/1/5/6/8/0/568db0968f9605243338ca282dafdffd.mp3*~data=user_id=0,application_id=42~hmac=123c569f895cbc93d3b17e7696f321a8db68f9d7ec3e339227d8261cf3d130eb",
+   "deezerUrl": "https://www.deezer.com/track/102512878",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/200ae257351ddcddf0ff6783aa890c0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Гуцулка Ксеня",
+   "artist": "Мотор'ролла",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/f/0/09f7a731c4aa82a8c763c8c47383ea4f.mp3?hdnea=exp=1787252761~acl=/api/1/1/0/9/f/0/09f7a731c4aa82a8c763c8c47383ea4f.mp3*~data=user_id=0,application_id=42~hmac=08ea9eba056319522a15742d482df29f92abeae19baa2364271ce25940ecee70",
+   "deezerUrl": "https://www.deezer.com/track/81630618",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/529d0cde96ad70266e574c278512211d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ukrainianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Where You Wanna Be",
+   "artist": "R3HAB",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/0/0/a50ff00917d4f09a87f88cdd648d00b8.mp3?hdnea=exp=1787252762~acl=/api/1/1/a/5/0/0/a50ff00917d4f09a87f88cdd648d00b8.mp3*~data=user_id=0,application_id=42~hmac=cb73607e91b6f81dac67d32645ef8af5da106f57444eb6662875e2f9b4aed232",
+   "deezerUrl": "https://www.deezer.com/track/1988204877",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c814b2552533da8f53848b1b1065cf43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianpop",
+   "why": "exemplar"
+  }
+ ]
+}

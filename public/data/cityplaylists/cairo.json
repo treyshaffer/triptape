@@ -1,0 +1,186 @@
+{
+ "citySlug": "cairo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Kaliny Maak",
+   "artist": "Ramy Ayach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/d/0/c5d86b255c7a74e5cf7635cb5bd9fe3e.mp3?hdnea=exp=1787253229~acl=/api/1/1/c/5/d/0/c5d86b255c7a74e5cf7635cb5bd9fe3e.mp3*~data=user_id=0,application_id=42~hmac=261dd841e4bd9893a2dc24d7deb186ac556b5cbe1c41ba63e86c5a094f6e6646",
+   "deezerUrl": "https://www.deezer.com/track/1583359302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cb51fe21a714a0c277f59e4a1a22751/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Efrah Fiki",
+   "artist": "Ramy Ayach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/f/0/69f336780170e83194589110a2261113.mp3?hdnea=exp=1787253229~acl=/api/1/1/6/9/f/0/69f336780170e83194589110a2261113.mp3*~data=user_id=0,application_id=42~hmac=5e1cb175a80491bab85a322bb98c5795560c196d70b7de5c5943edb6b572369f",
+   "deezerUrl": "https://www.deezer.com/track/75778373",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed586c6a4016754f6c4439ddae4eab73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Omri Kellou",
+   "artist": "Wael Kfoury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/2/0/482aacf200be9be6db6d6ee78dce3027.mp3?hdnea=exp=1787253229~acl=/api/1/1/4/8/2/0/482aacf200be9be6db6d6ee78dce3027.mp3*~data=user_id=0,application_id=42~hmac=b0973a0fd26ff075755ab25420cc37273905c52bcc213ce0cdefe37d72c2e8eb",
+   "deezerUrl": "https://www.deezer.com/track/1583509612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29831208438652ef09a5b84f175a6a9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Habbet Delwaat",
+   "artist": "Carole Samaha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/d/0/e9d7ab0b36fce52dac3070854f114761.mp3?hdnea=exp=1787253230~acl=/api/1/1/e/9/d/0/e9d7ab0b36fce52dac3070854f114761.mp3*~data=user_id=0,application_id=42~hmac=e5985852785ba282cfdfe522e90f40b5c0cf132c3585de0a66633a882d9c36e2",
+   "deezerUrl": "https://www.deezer.com/track/963875152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3d07ddf63a83d4cedb3a9da7d2616c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Albi",
+   "artist": "Wael Kfoury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/c/0/34cf8a0f2aad53a4c64deb1bdb038331.mp3?hdnea=exp=1787253229~acl=/api/1/1/3/4/c/0/34cf8a0f2aad53a4c64deb1bdb038331.mp3*~data=user_id=0,application_id=42~hmac=466c7e780cbd4148e755758e1f5ca6e97083e2f25e11a736c79c4fec8d000277",
+   "deezerUrl": "https://www.deezer.com/track/1041094282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/09dd5ea8080b63896df2d16e6b6eab6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Ya Rab",
+   "artist": "Marwan Khoury",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/7/0/3470b802d16dbc84088befb5c9afdcbf.mp3?hdnea=exp=1787253230~acl=/api/1/1/3/4/7/0/3470b802d16dbc84088befb5c9afdcbf.mp3*~data=user_id=0,application_id=42~hmac=661775830ddca8e438d8d445dc19ca411c79f34b32c366c077018d0d45c1abf7",
+   "deezerUrl": "https://www.deezer.com/track/1584539142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/829260183d118bda471565f71a5a98fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Ahla Rasma",
+   "artist": "Fadel Chaker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/f/0/15ff5270e24b039f60ecbba342978af1.mp3?hdnea=exp=1787253229~acl=/api/1/1/1/5/f/0/15ff5270e24b039f60ecbba342978af1.mp3*~data=user_id=0,application_id=42~hmac=ed5707eb0911f24c821ce7ac3a2fb5c0a0391ca3e16063604283ceb934f09577",
+   "deezerUrl": "https://www.deezer.com/track/3330683661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cadd7e80db74f8c90798c25018de5d94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Ya Ghayeb",
+   "artist": "Fadel Chaker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/f/0/b4fa7e8273159bbe0022c117b75ce7eb.mp3?hdnea=exp=1787253229~acl=/api/1/1/b/4/f/0/b4fa7e8273159bbe0022c117b75ce7eb.mp3*~data=user_id=0,application_id=42~hmac=036946efac651a84e8b812ed3c017db436758efcd6f24d3ff3f6a5aacc2241c2",
+   "deezerUrl": "https://www.deezer.com/track/1055280122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/526244168ba5a3ac2674a7b2a2626e31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Aaool Ansak",
+   "artist": "Carole Samaha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/c/0/2dceb827c02ccbcd8a6befb0f931fcad.mp3?hdnea=exp=1787253230~acl=/api/1/1/2/d/c/0/2dceb827c02ccbcd8a6befb0f931fcad.mp3*~data=user_id=0,application_id=42~hmac=923d3d31929e1910dd75cafcbbbcf879131094b653c5273f906e1bf35d94d988",
+   "deezerUrl": "https://www.deezer.com/track/72741739",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e57a751f80dedb6bbc228f061d498312/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "related"
+  },
+  {
+   "title": "Nem Mais uma Dúvida",
+   "artist": "Zezé Di Camargo & Luciano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/9/0/3697e86a29811cd4c10d4961173852df.mp3?hdnea=exp=1787253230~acl=/api/1/1/3/6/9/0/3697e86a29811cd4c10d4961173852df.mp3*~data=user_id=0,application_id=42~hmac=18df0dfb40eb82d2501fa19dddf82f2550a6b06e846bbe8c70a817c1d75b9e33",
+   "deezerUrl": "https://www.deezer.com/track/15317394",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27042e516780272ead9dfdb139db253d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "How Can You Expect To Be Taken Seriously?",
+   "artist": "Canal Pop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/f/0/fcf2aed0228dadc110ad46678d7f48c6.mp3?hdnea=exp=1787253230~acl=/api/1/1/f/c/f/0/fcf2aed0228dadc110ad46678d7f48c6.mp3*~data=user_id=0,application_id=42~hmac=b1aff9b8da82df28f1e63448d4e8f51a4b77296160461a8a4af1d71819f1702e",
+   "deezerUrl": "https://www.deezer.com/track/395446292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63480ef9bf5082ddc0c2ba8a369f832a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Habibi - Nour Al Ain (Famous Arabic Pop Love Song)",
+   "artist": "Brothers of the Baladi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/3/0/c934b4fb329893b3b560089697531769.mp3?hdnea=exp=1787253230~acl=/api/1/1/c/9/3/0/c934b4fb329893b3b560089697531769.mp3*~data=user_id=0,application_id=42~hmac=e741583e2d4bedba76e27bd72496a55ed8b3e58fc566d7e8962fd5a34ccf2afb",
+   "deezerUrl": "https://www.deezer.com/track/12150606",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ee65ad75d2a7c701e8c034187629d1c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Canzone araba (Canti Popolari Siciliani, raccolti ed illustrati da Giuseppe Pitre, 1875)",
+   "artist": "Pino de Vittorio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/8/0/3588867539dad117d41496bcf40f46b5.mp3?hdnea=exp=1787253230~acl=/api/1/1/3/5/8/0/3588867539dad117d41496bcf40f46b5.mp3*~data=user_id=0,application_id=42~hmac=8b7e338bd29e9546fedab9cabe4f71537c4d154130058624106834bf307af122",
+   "deezerUrl": "https://www.deezer.com/track/2792801402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/767e045b427878a5a155dd2d4893d8fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "POPPIA (SAUDI ARABIA Ver.)",
+   "artist": "PENTAGON",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/f/0/eef57745d4f6a0bf76d5baf39dbfadf1.mp3?hdnea=exp=1787253230~acl=/api/1/1/e/e/f/0/eef57745d4f6a0bf76d5baf39dbfadf1.mp3*~data=user_id=0,application_id=42~hmac=e4ac29567377ce1e4dac2d76d8794d7387ab6a88853ba70e4474d5413a65a0cd",
+   "deezerUrl": "https://www.deezer.com/track/1940138547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b55e9e65c4d6f16739e0f29c3015ac7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Arabic Pop",
+   "artist": "Kyrylo Zaplotynskyi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/f/0/02f30722ce54159677961f457df6a6a3.mp3?hdnea=exp=1787253230~acl=/api/1/1/0/2/f/0/02f30722ce54159677961f457df6a6a3.mp3*~data=user_id=0,application_id=42~hmac=c343bb99338bdec640d7c76e23704f4f42b86077864e26846ab953ab9b0cbd46",
+   "deezerUrl": "https://www.deezer.com/track/2189264237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42e3199da659c3897e5012ae16c77906/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Arabian Melody",
+   "artist": "Pop Concerto Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/e/0/70e6b4542eaaddefd075a3c58f6fc9f7.mp3?hdnea=exp=1787253230~acl=/api/1/1/7/0/e/0/70e6b4542eaaddefd075a3c58f6fc9f7.mp3*~data=user_id=0,application_id=42~hmac=55427df36b65a8196d5045ed20c3426e0c686aed7c9abbaae12ee611e80e2aac",
+   "deezerUrl": "https://www.deezer.com/track/125570234",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a626ed1188811ae5ae5769c165238b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Arabcha popuri",
+   "artist": "Dilso'z",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/4/0/e3409360ed85e0be5eaf327558807772.mp3?hdnea=exp=1787253230~acl=/api/1/1/e/3/4/0/e3409360ed85e0be5eaf327558807772.mp3*~data=user_id=0,application_id=42~hmac=6464869b498e7ef5efc44983aa5173aa3b3ac06476c797f1df3810e5f470b0e7",
+   "deezerUrl": "https://www.deezer.com/track/2769919841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bca00b4e96a978ed82a68f515b6b83d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Tanzsuite aus Klavierstücken von François Couperin, TrV 245: V. Gavotte",
+   "artist": "Valentin Zhuk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/c/0/a2ca2e2bf2badfde71debe3bc505c67c.mp3?hdnea=exp=1787253230~acl=/api/1/1/a/2/c/0/a2ca2e2bf2badfde71debe3bc505c67c.mp3*~data=user_id=0,application_id=42~hmac=efcf71623a96b9f62f733ae06d5f98dd55f465c9e3db24d942a842b986366a74",
+   "deezerUrl": "https://www.deezer.com/track/1057732162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5db02ee1f6e57773785dab0a1a51a6c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Arabian Knights",
+   "artist": "The London Pops Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/a/0/24af7a55b2eced01c8f48265a043721d.mp3?hdnea=exp=1787253230~acl=/api/1/1/2/4/a/0/24af7a55b2eced01c8f48265a043721d.mp3*~data=user_id=0,application_id=42~hmac=2ce366980e9e8593345d094d4e44899a16faa698894e4f760f18e30357c54421",
+   "deezerUrl": "https://www.deezer.com/track/4498728",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a74581b1ac29e6c2f8c724cd19388d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  },
+  {
+   "title": "Overture To \"Lawrence of Arabia\"",
+   "artist": "Boston Pops Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/d/0/8cde9a77197a73f0fa6537219d6acf5e.mp3?hdnea=exp=1787253230~acl=/api/1/1/8/c/d/0/8cde9a77197a73f0fa6537219d6acf5e.mp3*~data=user_id=0,application_id=42~hmac=7fde83cd9ff79a9cc8a9c9d84b5bd8a1482aca2e832ceec6c6a1d31a27adc52f",
+   "deezerUrl": "https://www.deezer.com/track/104726460",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc4c53d858aee39cd72509069c6dec2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arabpop",
+   "why": "search"
+  }
+ ]
+}

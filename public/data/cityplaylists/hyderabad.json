@@ -1,0 +1,186 @@
+{
+ "citySlug": "hyderabad",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Pulsar Bike",
+   "artist": "Bheems Ceciroleo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/b/0/e2b13f9a3a7be6628168163ea4e9f193.mp3?hdnea=exp=1787253231~acl=/api/1/1/e/2/b/0/e2b13f9a3a7be6628168163ea4e9f193.mp3*~data=user_id=0,application_id=42~hmac=c83168948649637e47284eb0c0373c6a4f567daa01f15bc58b2a7ca001b9a08a",
+   "deezerUrl": "https://www.deezer.com/track/2410402075",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9868e495e856707b3d1b3e1eccf68e23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rubaroo (From \"Dacoit (Hindi)\")",
+   "artist": "Faheem Abdullah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/1/0/841a620715e5bfc9dd54b4f5f18cd5a2.mp3?hdnea=exp=1787253231~acl=/api/1/1/8/4/1/0/841a620715e5bfc9dd54b4f5f18cd5a2.mp3*~data=user_id=0,application_id=42~hmac=296320d1c78e44491e759206432800727d794dbad3b67d6ab620fd05bae52643",
+   "deezerUrl": "https://www.deezer.com/track/3868885161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03c6dd40b5caf3a834436ccafb672c11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blockbuster Pongal (From \"Sankranthiki Vasthunam\")",
+   "artist": "Venkatesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/0/0/9a07aa036755031d7aa77911b3881545.mp3?hdnea=exp=1787253231~acl=/api/1/1/9/a/0/0/9a07aa036755031d7aa77911b3881545.mp3*~data=user_id=0,application_id=42~hmac=cfbde15f2d347e604591e2164b678c40052e2493b153518b9069b069c7ee5a63",
+   "deezerUrl": "https://www.deezer.com/track/3165566061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e343f4a17439defb485a0b3ad33a009b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Super Masss",
+   "artist": "Thaman S",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/f/0/32fda42a972fe6195207fe485427cd16.mp3?hdnea=exp=1787253232~acl=/api/1/1/3/2/f/0/32fda42a972fe6195207fe485427cd16.mp3*~data=user_id=0,application_id=42~hmac=52d631e5a4947352bac1db0140466bb638eeea9f6a43b23036d01f14982f231f",
+   "deezerUrl": "https://www.deezer.com/track/3572203121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9184e0576c13519ea5432b4e3ad2c378/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Hilesso Hilessa (From \"Thandel\")",
+   "artist": "Devi Sri Prasad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/1/0/ab14995ecc68d3a75f11661f37257a9e.mp3?hdnea=exp=1787253232~acl=/api/1/1/a/b/1/0/ab14995ecc68d3a75f11661f37257a9e.mp3*~data=user_id=0,application_id=42~hmac=3fed19dcd27d2641aaa412bfc51d85079dfc5edafca54c3ea44a6fa2be3bbec2",
+   "deezerUrl": "https://www.deezer.com/track/3199873121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b04f606bb9578ab9cf04f05099def27f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Oo Antava Oo Oo Antava (From \"Pushpa - The Rise Part - 01 \")",
+   "artist": "Indravathi Chauhan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/0/0/d0043ca5011835c4c61b9f9a2f597d99.mp3?hdnea=exp=1787253232~acl=/api/1/1/d/0/0/0/d0043ca5011835c4c61b9f9a2f597d99.mp3*~data=user_id=0,application_id=42~hmac=1de3371483f92492c899755fd2e3e541fb647cbc166f0b994c629dadb15d9ee7",
+   "deezerUrl": "https://www.deezer.com/track/1585881522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79ac4cb3add3e1a2ec20cc6fc98af33f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "En Peru Meenakumari",
+   "artist": "Devi Sri Prasad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/6/0/786b4fcf527535939662a8ef9e27bd10.mp3?hdnea=exp=1787253232~acl=/api/1/1/7/8/6/0/786b4fcf527535939662a8ef9e27bd10.mp3*~data=user_id=0,application_id=42~hmac=7f0beaaea54c8e267c5623c05510a39a2f55dbe02bedba2b0e903301f0e41294",
+   "deezerUrl": "https://www.deezer.com/track/3571911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb13ba3aedd2065dc577d8e17287dae1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Selfie Le Le Re",
+   "artist": "Vishal Dadlani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/e/0/a5e2dab998fa39065d7992d3b81d39c0.mp3?hdnea=exp=1787253232~acl=/api/1/1/a/5/e/0/a5e2dab998fa39065d7992d3b81d39c0.mp3*~data=user_id=0,application_id=42~hmac=dfc7f8673585bd4aff25689868a55a64b34eb9fc2cb324194568810717ac2559",
+   "deezerUrl": "https://www.deezer.com/track/3180340661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/958c72a6af56f4ff6bad060df3c76866/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Ranjithame",
+   "artist": "Anurag Kulkarni",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/7/0/6173dcbb5ad692dca30a7ebc09a774fe.mp3?hdnea=exp=1787253232~acl=/api/1/1/6/1/7/0/6173dcbb5ad692dca30a7ebc09a774fe.mp3*~data=user_id=0,application_id=42~hmac=5b4af62fe112f6494bbc516ed3f538d728591e3b6acea69e171356c2f1314668",
+   "deezerUrl": "https://www.deezer.com/track/3156428441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9b6ce03b3df7033e92c4e3a71de3e83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Rai Rai Raa Raa (From \"Peddi\") [Hindi]",
+   "artist": "A.R. Rahman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/c/0/32c2769107605f537e981615ad497262.mp3?hdnea=exp=1787253232~acl=/api/1/1/3/2/c/0/32c2769107605f537e981615ad497262.mp3*~data=user_id=0,application_id=42~hmac=53318086e1e1c49c2e6c28879a99bce9fc5a5231793f5d419b1c42527a14e771",
+   "deezerUrl": "https://www.deezer.com/track/3878439291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d3628e31be106f2869518bc9f4fac87/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "The Rage of Daaku",
+   "artist": "Nakash Aziz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/9/0/d590093fc0f1c73947442f4ac0482b26.mp3?hdnea=exp=1787253232~acl=/api/1/1/d/5/9/0/d590093fc0f1c73947442f4ac0482b26.mp3*~data=user_id=0,application_id=42~hmac=fcd4f6d2efe128a8c48e4371a3e0ca9f0cd308753973038dcf1aa8aff2a857f2",
+   "deezerUrl": "https://www.deezer.com/track/3413543121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf6ea79b5cddc24e951cfa7a08c33311/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "related"
+  },
+  {
+   "title": "Day Drinking",
+   "artist": "Trollfest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/3/0/8c3a7f05a915777658bc3f300999b034.mp3?hdnea=exp=1787253232~acl=/api/1/1/8/c/3/0/8c3a7f05a915777658bc3f300999b034.mp3*~data=user_id=0,application_id=42~hmac=95135763f9bdd71e93ecee2a468c59953d97353675782b184940aa8e291d1895",
+   "deezerUrl": "https://www.deezer.com/track/4140944731",
+   "cover": null,
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Boom Boom Boom Boom (From \"Paramapadha Sopanam\")",
+   "artist": "Geetha Madhuri",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/6/0/886cd523b0881d378c2a342acdbcdc2b.mp3?hdnea=exp=1787253232~acl=/api/1/1/8/8/6/0/886cd523b0881d378c2a342acdbcdc2b.mp3*~data=user_id=0,application_id=42~hmac=c21c9232d019207ec7a0fcbe879605fd9276d562618adb445ba72e1b23941a03",
+   "deezerUrl": "https://www.deezer.com/track/3569615031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ff5c513523938e7c7921a01fad58df3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Noh Gulu (feat. Wolfgang Niedecken)",
+   "artist": "Schmidbauer & Kälberer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/d/0/01d842af1d80723b59e08a1a662eb5b7.mp3?hdnea=exp=1787253232~acl=/api/1/1/0/1/d/0/01d842af1d80723b59e08a1a662eb5b7.mp3*~data=user_id=0,application_id=42~hmac=a1d3cfd001e5ed975516ac93746ede3da1cec5e7b5617d61dde07fe251be4d71",
+   "deezerUrl": "https://www.deezer.com/track/492946622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98c516dfe1d7bfd8c2bbd67f1213a0ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Easy day (feat. Bananafishbones) (Live)",
+   "artist": "Schmidbauer & Kälberer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/4/0/e640f434c008aab6bb3b7dd5188000a1.mp3?hdnea=exp=1787253232~acl=/api/1/1/e/6/4/0/e640f434c008aab6bb3b7dd5188000a1.mp3*~data=user_id=0,application_id=42~hmac=a9c3bdfe9a6971a9c3e68b78ac4898c54fb7dc44379c6a22b1d9fca219f1b746",
+   "deezerUrl": "https://www.deezer.com/track/492946662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98c516dfe1d7bfd8c2bbd67f1213a0ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Rollywood",
+   "artist": "Henk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/0/0/7b05745324ea63bd1621c382380d081e.mp3?hdnea=exp=1787253232~acl=/api/1/1/7/b/0/0/7b05745324ea63bd1621c382380d081e.mp3*~data=user_id=0,application_id=42~hmac=c1f7243c9f36033da77f0dfd8072e18ab4e76e2f53ea1dc8a1252733373e2571",
+   "deezerUrl": "https://www.deezer.com/track/2623869632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a0a6f6413f3c7fb197c3712fbb33d12/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Thames Troll(Wood)",
+   "artist": "Hil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/9/0/7397a45be087ecf4bfa7f92fb616f46c.mp3?hdnea=exp=1787253232~acl=/api/1/1/7/3/9/0/7397a45be087ecf4bfa7f92fb616f46c.mp3*~data=user_id=0,application_id=42~hmac=e506bd26a76f2d61e75ad820e2f452f28303fad5d7ef3706b01f16001be9771f",
+   "deezerUrl": "https://www.deezer.com/track/1434601812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b65d5106fd210ab58ce48120e16ee9e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "TROLLYWOOD 2.1",
+   "artist": "ARMBH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/a/0/82ab1722355d2af1adb21def6979de91.mp3?hdnea=exp=1787253232~acl=/api/1/1/8/2/a/0/82ab1722355d2af1adb21def6979de91.mp3*~data=user_id=0,application_id=42~hmac=2cf3a38b8c40980104388302509b2708e949d6c6f927686ebf03458ff062d51f",
+   "deezerUrl": "https://www.deezer.com/track/3721143752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e82cd70f0c43f01980b1bd3f8de7164c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "TROLLYWOOD 2.2",
+   "artist": "ARMBH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/6/0/48692fcc68b1fc796f5aaade251afb7b.mp3?hdnea=exp=1787253232~acl=/api/1/1/4/8/6/0/48692fcc68b1fc796f5aaade251afb7b.mp3*~data=user_id=0,application_id=42~hmac=2b18674e121b60c6edfb9007b438c3ddc4e051b741235484414608d53c8a40e6",
+   "deezerUrl": "https://www.deezer.com/track/3721143762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e82cd70f0c43f01980b1bd3f8de7164c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  },
+  {
+   "title": "Jai Tollywood Jai Jai Tollywood",
+   "artist": "MGR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/9/0/5c9f0a4c9875180e5965cde4832189e6.mp3?hdnea=exp=1787253232~acl=/api/1/1/5/c/9/0/5c9f0a4c9875180e5965cde4832189e6.mp3*~data=user_id=0,application_id=42~hmac=7cf30abb710984c5134d58208fe993e6881fc9d6b0f45b6ab2ecd0a37e069544",
+   "deezerUrl": "https://www.deezer.com/track/3935736641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61ab15c4e30a9c06d25f34cdde69be45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tollywood",
+   "why": "search"
+  }
+ ]
+}

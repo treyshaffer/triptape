@@ -1,0 +1,186 @@
+{
+ "citySlug": "nice",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Lonely Baby (feat. Kiiara)",
+   "artist": "HYPHEN HYPHEN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/9/0/1a9a0daefb9a2df018c292575fc7aa49.mp3?hdnea=exp=1787253180~acl=/api/1/1/1/a/9/0/1a9a0daefb9a2df018c292575fc7aa49.mp3*~data=user_id=0,application_id=42~hmac=54f5f0b0c591a656b29109e244417446cff7be8f8fa4ee60e2ff28afeb9dec96",
+   "deezerUrl": "https://www.deezer.com/track/647327162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/145e57fe03605fec9e76b5b765273a29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like Boys (feat. Suprême Flows) (The Shoes Remix)",
+   "artist": "HYPHEN HYPHEN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/0/0/6208cdd3c41654f6cead441a4ab35a33.mp3?hdnea=exp=1787253180~acl=/api/1/1/6/2/0/0/6208cdd3c41654f6cead441a4ab35a33.mp3*~data=user_id=0,application_id=42~hmac=6d5cb62155099987a5f5b883bcebdff9ead89974a03d873a63ba1381c5c548bb",
+   "deezerUrl": "https://www.deezer.com/track/496117242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/709c85c02a7cccff8fa193f83298c3a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Unlike Me",
+   "artist": "Charlie Winston",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/9/0/6d9346276080737ddf395f7310745dbb.mp3?hdnea=exp=1787253180~acl=/api/1/1/6/d/9/0/6d9346276080737ddf395f7310745dbb.mp3*~data=user_id=0,application_id=42~hmac=17acc1b9066a3d920ee243fc5abdd64853472032267ccdb2a01136250cd40658",
+   "deezerUrl": "https://www.deezer.com/track/99269054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16456dfa1e0baa219aebdf5f7737f0ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Young Souls",
+   "artist": "Broken Back",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/1/0/261034ccd12ba80f3b6c51d4528d503f.mp3?hdnea=exp=1787253180~acl=/api/1/1/2/6/1/0/261034ccd12ba80f3b6c51d4528d503f.mp3*~data=user_id=0,application_id=42~hmac=7ab2735eb2ff7597bedb4d2abbbedb7184bc180ec44eaee4756261ee762d82c7",
+   "deezerUrl": "https://www.deezer.com/track/104749764",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3047ffaba17ea454c9cf84b00cd378f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "She Went Quietly",
+   "artist": "Charlie Winston",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/0/0/640330f6fb9d85b8cdd33d4e8aa74eee.mp3?hdnea=exp=1787253180~acl=/api/1/1/6/4/0/0/640330f6fb9d85b8cdd33d4e8aa74eee.mp3*~data=user_id=0,application_id=42~hmac=2daf268992cd0154c15bead00d1c959a18339be602fedb572d1c245fcd648875",
+   "deezerUrl": "https://www.deezer.com/track/99269052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16456dfa1e0baa219aebdf5f7737f0ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Prayer in C (Nitefreak Remix)",
+   "artist": "Lilly Wood and the Prick",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/2/0/b428e0010cf5f25e1200b0de984ce196.mp3?hdnea=exp=1787253180~acl=/api/1/1/b/4/2/0/b428e0010cf5f25e1200b0de984ce196.mp3*~data=user_id=0,application_id=42~hmac=ce6267023d9c1acf0980683a2d43a7b420ec27598dd7dbf13064bb4de98326d4",
+   "deezerUrl": "https://www.deezer.com/track/2840414602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e99f3b649b84c690274809cd86dccc99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Prayer in C (Robin Schulz Radio Edit)",
+   "artist": "Lilly Wood and the Prick",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/3/0/cf306d0a8debcfa48346be26f3771a99.mp3?hdnea=exp=1787253180~acl=/api/1/1/c/f/3/0/cf306d0a8debcfa48346be26f3771a99.mp3*~data=user_id=0,application_id=42~hmac=98cac15b231c7e18602ad14fa3f259e2f8ae264988e906bbbf61a4219056e277",
+   "deezerUrl": "https://www.deezer.com/track/2079363677",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc9b5d3e9cb99c4b11f3437e7b5f560a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Halcyon Birds",
+   "artist": "Broken Back",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/6/0/236ad2608847b3eec0fbc049a6b75965.mp3?hdnea=exp=1787253180~acl=/api/1/1/2/3/6/0/236ad2608847b3eec0fbc049a6b75965.mp3*~data=user_id=0,application_id=42~hmac=3ab4b10a15c66793fc29a383a6cb8b465992b8f01da1b14a8bb5d2f82896173e",
+   "deezerUrl": "https://www.deezer.com/track/104749760",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3047ffaba17ea454c9cf84b00cd378f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Dusty Men",
+   "artist": "Saule",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/9/0/6e9a9e4b668925666a127a79e0c534ea.mp3?hdnea=exp=1787253180~acl=/api/1/1/6/e/9/0/6e9a9e4b668925666a127a79e0c534ea.mp3*~data=user_id=0,application_id=42~hmac=4ae6c68b9f21f99b36d8077e2cfef37513c1238fe990a38a8c359f19d2c35a70",
+   "deezerUrl": "https://www.deezer.com/track/61889080",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed990771f324c59d72b2ce60071960d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "RIVA (Restart the Game) (Radio Edit)",
+   "artist": "Klingande",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/c/0/d3cd0740a841acea9c4042a22cea880b.mp3?hdnea=exp=1787253180~acl=/api/1/1/d/3/c/0/d3cd0740a841acea9c4042a22cea880b.mp3*~data=user_id=0,application_id=42~hmac=549ccad4b767a96123131fb96e2b1827d253a7991c817b7a34dd6407053ed3b1",
+   "deezerUrl": "https://www.deezer.com/track/95644348",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b30e83473e2292a4ebc7ffb0abbac341/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "related"
+  },
+  {
+   "title": "Richtig Nice (Die richtig nice Version)",
+   "artist": "Grossraum Indie Fresse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/4/0/534ec49d7a4afbb76a4674e3752a0a4f.mp3?hdnea=exp=1787253181~acl=/api/1/1/5/3/4/0/534ec49d7a4afbb76a4674e3752a0a4f.mp3*~data=user_id=0,application_id=42~hmac=cf80ba05c4ed92fc6b69d6c7a7cf41e9dd139cc8ff762163bf2fb4874726f0e1",
+   "deezerUrl": "https://www.deezer.com/track/105771044",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2c88625b888535ba0f39857b385fb65/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo (Cosmjn Remix)",
+   "artist": "Nice`n Trick",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/0/0/9d08b91b182ecd8ceca19b23e543f9ab.mp3?hdnea=exp=1787253181~acl=/api/1/1/9/d/0/0/9d08b91b182ecd8ceca19b23e543f9ab.mp3*~data=user_id=0,application_id=42~hmac=b4603e42dd05407c425fe0dfbe35f16baf82a47137bdebc9557e7f597d53af83",
+   "deezerUrl": "https://www.deezer.com/track/705410172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3743876e337dff8b8b06426880ee522a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Si volviera yo a nacer / Que me entierren sin un chavo (Live)",
+   "artist": "Juancho Marqués",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/d/0/2ddf6e6a0709e3b9fcbfb8194eeed607.mp3?hdnea=exp=1787253181~acl=/api/1/1/2/d/d/0/2ddf6e6a0709e3b9fcbfb8194eeed607.mp3*~data=user_id=0,application_id=42~hmac=1801af1a3b5ebbf0373226c50e60643362ccedcab05c6b8e96a480f8d4cd76a8",
+   "deezerUrl": "https://www.deezer.com/track/3417585451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13060a92f8ca0eaffa877d4820407fb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "The Indie Queens Are Waiting",
+   "artist": "Dan Mangan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/c/0/8bcfc0c098a1fc27055827b3f2d9f96e.mp3?hdnea=exp=1787253181~acl=/api/1/1/8/b/c/0/8bcfc0c098a1fc27055827b3f2d9f96e.mp3*~data=user_id=0,application_id=42~hmac=3bbea74f69de0dc6ee8017486c3be675bee46c6078bc2d6419d822d43e5d76bc",
+   "deezerUrl": "https://www.deezer.com/track/432381922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48c9ac16b3dfdaf2addde9af16284678/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "No Necesito Que Estes Arriba (Lmdi)",
+   "artist": "La Murga Del Indigente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/c/0/45c66e762918728edfb79d0d7614f4e7.mp3?hdnea=exp=1787253181~acl=/api/1/1/4/5/c/0/45c66e762918728edfb79d0d7614f4e7.mp3*~data=user_id=0,application_id=42~hmac=fbe3bd81bb638ef9ef9fb10e83c5f7130b352cca8ba40ae3eed616a1134706e1",
+   "deezerUrl": "https://www.deezer.com/track/939046802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8758bf84ae8a5856f70aa9e3628ada9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Pretty Nice",
+   "artist": "The Indiana Drones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/5/0/e55018c123138b173c274578e72a9cb9.mp3?hdnea=exp=1787253181~acl=/api/1/1/e/5/5/0/e55018c123138b173c274578e72a9cb9.mp3*~data=user_id=0,application_id=42~hmac=71289950108746c7df6c2578b218f37790d691768a25de3473385508a881d601",
+   "deezerUrl": "https://www.deezer.com/track/1073875902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ea6b763fca13f2bbca062b37561d4be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Pueblo Que Me Vio Nacer",
+   "artist": "Leandro Ríos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/6/0/0262d11ffd6c8c03a6a8163bf50d8d54.mp3?hdnea=exp=1787253181~acl=/api/1/1/0/2/6/0/0262d11ffd6c8c03a6a8163bf50d8d54.mp3*~data=user_id=0,application_id=42~hmac=9cd109f0ed04a743dcffa5dfea425c3af25ef53f3f0fd59209ef4e7c8f6f21a7",
+   "deezerUrl": "https://www.deezer.com/track/1447925682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e4b0a3f254334efb2193e82a5cf2d578/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Night",
+   "artist": "Tamino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/8/0/958caf6538c2af348ccbdb92d8bf59a2.mp3?hdnea=exp=1787253181~acl=/api/1/1/9/5/8/0/958caf6538c2af348ccbdb92d8bf59a2.mp3*~data=user_id=0,application_id=42~hmac=3bacb67ce2f45edbb8e72a3025e954f08c04a059247cbdbafb8701267711b385",
+   "deezerUrl": "https://www.deezer.com/track/493802422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e837a0a1b7b2af6b9e2092d07336ecd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "À la file indienne (Nace Remix)",
+   "artist": "Nace",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/9/0/aa98211e8929892ae27bdb52541ddc5a.mp3?hdnea=exp=1787253181~acl=/api/1/1/a/a/9/0/aa98211e8929892ae27bdb52541ddc5a.mp3*~data=user_id=0,application_id=42~hmac=f6d385407ae9b8102309a93f6d2c050013e8b4224d87367496c688ea4a183e6a",
+   "deezerUrl": "https://www.deezer.com/track/2027276027",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17272d8446785c338f9052225e1e74c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Low",
+   "artist": "Scott Nice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/3/0/6c32b1a7709fc5fa4eaff2b1ab99fbea.mp3?hdnea=exp=1787253181~acl=/api/1/1/6/c/3/0/6c32b1a7709fc5fa4eaff2b1ab99fbea.mp3*~data=user_id=0,application_id=42~hmac=984fcbb50805f6bc9f43ecba042a8b2a5f55324d5f51b92ac22d3a5595f7c673",
+   "deezerUrl": "https://www.deezer.com/track/2857160802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a620c237f2de9388b12e0238722a12b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "niceindie",
+   "why": "search"
+  }
+ ]
+}

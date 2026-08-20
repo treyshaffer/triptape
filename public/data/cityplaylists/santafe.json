@@ -1,0 +1,177 @@
+{
+ "citySlug": "santafe",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "GO-LUCKY",
+   "artist": "99jakes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/b/0/96b9111841a43012898e0df85f53af45.mp3?hdnea=exp=1787253156~acl=/api/1/1/9/6/b/0/96b9111841a43012898e0df85f53af45.mp3*~data=user_id=0,application_id=42~hmac=f6f4f5d55ebf013fcf6a0c840d639e6d3b9383f20906ef669cd4b5acb27eae43",
+   "deezerUrl": "https://www.deezer.com/track/2454448945",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59858cfc8738351d50ca8cc606bf466e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ups and Downs",
+   "artist": "99jakes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/a/0/c7ab05cc21342c87e7fcf410258f1847.mp3?hdnea=exp=1787253156~acl=/api/1/1/c/7/a/0/c7ab05cc21342c87e7fcf410258f1847.mp3*~data=user_id=0,application_id=42~hmac=f9845cfab1c99df25ba8214c553793e6c941b67cddb4a82c9523f4355111d778",
+   "deezerUrl": "https://www.deezer.com/track/2060791547",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ae781d4c534b4712db22ec208ab7234/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "gonna break u",
+   "artist": "recovery girl",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/5/0/3a52529a106f91870ee3ad4847ecba81.mp3?hdnea=exp=1787253156~acl=/api/1/1/3/a/5/0/3a52529a106f91870ee3ad4847ecba81.mp3*~data=user_id=0,application_id=42~hmac=675fb6abd8a87f14407bbe64faf47b52ee13edf7f57bbcfefb29a49c290239b9",
+   "deezerUrl": "https://www.deezer.com/track/1284156022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46d3272d05e6f051e13cfb15203da9b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "do it!",
+   "artist": "Alice Gas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/f/0/5ffc3ad38c9706fc26b57bf0b240ec98.mp3?hdnea=exp=1787253156~acl=/api/1/1/5/f/f/0/5ffc3ad38c9706fc26b57bf0b240ec98.mp3*~data=user_id=0,application_id=42~hmac=8c796765e32fa82266365170855cbb968656eb512acb602a625f30ebf1414e8e",
+   "deezerUrl": "https://www.deezer.com/track/3566041111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07ed017a54081d0f59dfb1899b094b19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lumina",
+   "artist": "Exodia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/d/0/61d2296779c298b51359c27eea901296.mp3?hdnea=exp=1787253157~acl=/api/1/1/6/1/d/0/61d2296779c298b51359c27eea901296.mp3*~data=user_id=0,application_id=42~hmac=a75226732e40bf429351d4f4860a30460e2795264064ab8ee51f9f5ef4acb579",
+   "deezerUrl": "https://www.deezer.com/track/2888157362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/356503db439acd255faeb885ac8a181d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "Moth Mantra",
+   "artist": "Prolaps",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/0/0/2a06b5e2369758a2bad380a18f63034d.mp3?hdnea=exp=1787253157~acl=/api/1/1/2/a/0/0/2a06b5e2369758a2bad380a18f63034d.mp3*~data=user_id=0,application_id=42~hmac=5becff71fea0543c141e7be6b3b4d8af20c8cb936718b8d95b35df62dd6559d6",
+   "deezerUrl": "https://www.deezer.com/track/862061112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44c0e209ed9ebf89021548337807d10c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "rayquaza ex",
+   "artist": "Exodia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/1/0/1619f88877f560fefe2648ee9fc6a767.mp3?hdnea=exp=1787253157~acl=/api/1/1/1/6/1/0/1619f88877f560fefe2648ee9fc6a767.mp3*~data=user_id=0,application_id=42~hmac=a84ceeccdcb9d64974626ed32b5dcbb1938ce70cabf942338942e1262baf77f0",
+   "deezerUrl": "https://www.deezer.com/track/1922263607",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/981bb856e21fde4c038dac0dc626c8d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "Sveiki",
+   "artist": "Anthony1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/4/0/6840eee033b227e6547522639f689383.mp3?hdnea=exp=1787253157~acl=/api/1/1/6/8/4/0/6840eee033b227e6547522639f689383.mp3*~data=user_id=0,application_id=42~hmac=2470ce2bbacb711aae4c7d51447fddfc17473b1c5c45026390c7d534159daa1a",
+   "deezerUrl": "https://www.deezer.com/track/1738672067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f2971856741e95f01221e67237d377d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "Eostre",
+   "artist": "Anthony1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/f/0/c7fb6fb197aaf4af20c886e4ff367193.mp3?hdnea=exp=1787253157~acl=/api/1/1/c/7/f/0/c7fb6fb197aaf4af20c886e4ff367193.mp3*~data=user_id=0,application_id=42~hmac=a83c2a47d59afd72b14bc8b6953794bd428915e5e004d97119daca9a52aa072f",
+   "deezerUrl": "https://www.deezer.com/track/2888157342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/356503db439acd255faeb885ac8a181d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "Lord Cam Girl",
+   "artist": "Prolaps",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/0/0/3100bfb0f515ede621da44c9a60e9c7d.mp3?hdnea=exp=1787253157~acl=/api/1/1/3/1/0/0/3100bfb0f515ede621da44c9a60e9c7d.mp3*~data=user_id=0,application_id=42~hmac=6b99fa4ee49b793abedb57890835a556d98ed72398449d7643e3e6bc2848f228",
+   "deezerUrl": "https://www.deezer.com/track/862061152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44c0e209ed9ebf89021548337807d10c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "related"
+  },
+  {
+   "title": "La Muy Indigna",
+   "artist": "Los Palmeras",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/3/0/2f31e53ac23717ca16559a1a2ea38c19.mp3?hdnea=exp=1787253157~acl=/api/1/1/2/f/3/0/2f31e53ac23717ca16559a1a2ea38c19.mp3*~data=user_id=0,application_id=42~hmac=847cddf070f29562cfe6c6905c3fc9677bead583ca45d215b26807e586691700",
+   "deezerUrl": "https://www.deezer.com/track/14007740",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0face5f2bf9e8524b780444211ad6902/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Sansational v2 (Indie Cross) (feat. k.net)",
+   "artist": "zerohpoint",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/b/0/f4b6d81654c7330a527dfaf277d82c61.mp3?hdnea=exp=1787253157~acl=/api/1/1/f/4/b/0/f4b6d81654c7330a527dfaf277d82c61.mp3*~data=user_id=0,application_id=42~hmac=c61b41db2f4f923a83fc5845b7658c5f34703ebeaa667d596831c2d62d2762c4",
+   "deezerUrl": "https://www.deezer.com/track/2238340197",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0a896ef560320521d09b8ce751fd272/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Santa Fe Sunsets",
+   "artist": "Will May",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/f/0/08f13ebed22e21ba515e9b56258390d6.mp3?hdnea=exp=1787253157~acl=/api/1/1/0/8/f/0/08f13ebed22e21ba515e9b56258390d6.mp3*~data=user_id=0,application_id=42~hmac=a6a1953baa94b65510ac7a59ca85daea56637fd625585590a791b3c386916899",
+   "deezerUrl": "https://www.deezer.com/track/2074651817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/132019b24b3961eb22aa9f8dd895b3a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Santa Fe Skyway (Radio Edit)",
+   "artist": "Martin Carr",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/6/0/2b66f2755dc6962904bacf215776f784.mp3?hdnea=exp=1787253157~acl=/api/1/1/2/b/6/0/2b66f2755dc6962904bacf215776f784.mp3*~data=user_id=0,application_id=42~hmac=bfcb709015112ecb0fb600c7cd5e8fa158a0add7eafddb51b7f63aa8194ae8b2",
+   "deezerUrl": "https://www.deezer.com/track/1819017167",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc2be30b1a543033d9dabf875d3e4ba5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Summer Day",
+   "artist": "Santa Fe & The Fat City Horns",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/e/0/96e9835dbeb726cf16b34e93ae137272.mp3?hdnea=exp=1787253157~acl=/api/1/1/9/6/e/0/96e9835dbeb726cf16b34e93ae137272.mp3*~data=user_id=0,application_id=42~hmac=eaab7dee156fca0272d306cc1b00d43d88d2d3921fa1b98136cb0201188905f4",
+   "deezerUrl": "https://www.deezer.com/track/8669704",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db99b54dfed03e1d369021d00800846b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Vou Festejar",
+   "artist": "Sambabook",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/4/0/0b4c0091a82eb82e1fb43e774393a176.mp3?hdnea=exp=1787253157~acl=/api/1/1/0/b/4/0/0b4c0091a82eb82e1fb43e774393a176.mp3*~data=user_id=0,application_id=42~hmac=18798ed10cae2785ff170728e956b400699c4fb9fe643bb2e039ec5abc26912d",
+   "deezerUrl": "https://www.deezer.com/track/128702397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/690b48b1af262b50d1f88c810a494920/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Santa Fe",
+   "artist": "Indira Paganotto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/d/0/a1d93e8f22abdbe5146b748163e758a6.mp3?hdnea=exp=1787253157~acl=/api/1/1/a/1/d/0/a1d93e8f22abdbe5146b748163e758a6.mp3*~data=user_id=0,application_id=42~hmac=f0e4acb7b51a976005408e89ac7fd544d673f31f3159a6c3af2edab1946480ef",
+   "deezerUrl": "https://www.deezer.com/track/715018292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be0b55fd98e4f284c3fa27d2c9689aee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "Santa Fe (Fredrik Astevall Remix)",
+   "artist": "Indira Paganotto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/f/0/5df73bfae45548a182a2f6e622c09872.mp3?hdnea=exp=1787253157~acl=/api/1/1/5/d/f/0/5df73bfae45548a182a2f6e622c09872.mp3*~data=user_id=0,application_id=42~hmac=e9de533523e09e60df08e775ec66cdc88f735d8dc2f2fd875be01164a0b68bb4",
+   "deezerUrl": "https://www.deezer.com/track/715018332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be0b55fd98e4f284c3fa27d2c9689aee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  },
+  {
+   "title": "While My Guitar Gently Weeps (feat. India.Arie & Yo-Yo Ma)",
+   "artist": "Santana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/4/0/f4403aba7631b86700933cfda9efac07.mp3?hdnea=exp=1787253157~acl=/api/1/1/f/4/4/0/f4403aba7631b86700933cfda9efac07.mp3*~data=user_id=0,application_id=42~hmac=7df0ef2fddbb67ce01a0061bfbbdbbcdde0ae485c443ed19b3e32c23aadba917",
+   "deezerUrl": "https://www.deezer.com/track/7132019",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d989c900f6b193ac335ea29f797a97e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "santafeindie",
+   "why": "search"
+  }
+ ]
+}

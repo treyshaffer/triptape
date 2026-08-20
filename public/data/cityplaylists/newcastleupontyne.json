@@ -1,0 +1,78 @@
+{
+ "citySlug": "newcastleupontyne",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Turn It Around",
+   "artist": "The Pale White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/b/0/78b2ae76dea18e763cbb59dd9f2e7854.mp3?hdnea=exp=1787253128~acl=/api/1/1/7/8/b/0/78b2ae76dea18e763cbb59dd9f2e7854.mp3*~data=user_id=0,application_id=42~hmac=78b77f175f2084c3be58ce86024310ae391383042e4c1279ede076aa5e3a75e1",
+   "deezerUrl": "https://www.deezer.com/track/1865981227",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa08a387ca316b8dbfdc30854d71c2e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Medusa",
+   "artist": "The Pale White",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/d/0/1edb4878a7bf29a87aaebe3f159c6a5b.mp3?hdnea=exp=1787253128~acl=/api/1/1/1/e/d/0/1edb4878a7bf29a87aaebe3f159c6a5b.mp3*~data=user_id=0,application_id=42~hmac=b73415100acef1e9e78c03a2c5d523df9bae39697b044e98f29de8afab65f269",
+   "deezerUrl": "https://www.deezer.com/track/3613520582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24b39e09f5fe6e85e546d75188883755/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stainless Steel",
+   "artist": "Kid Kapichi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/f/0/57f00987912e0caf369f6b2ae767d825.mp3?hdnea=exp=1787253128~acl=/api/1/1/5/7/f/0/57f00987912e0caf369f6b2ae767d825.mp3*~data=user_id=0,application_id=42~hmac=ae4cccd07523cbc01333c77955425889bc0f222ed771b89701dc28cbf5394d64",
+   "deezerUrl": "https://www.deezer.com/track/3585218141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29db58be75dd5ab0597e8e4ee98076b8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  },
+  {
+   "title": "Haat De Stank",
+   "artist": "Demob Happy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/f/0/63f7d80b51863ff4f332763a1c64cee0.mp3?hdnea=exp=1787253128~acl=/api/1/1/6/3/f/0/63f7d80b51863ff4f332763a1c64cee0.mp3*~data=user_id=0,application_id=42~hmac=b2587dca2ce770b9f361f6f8b9994d3c1e35c5c24ff12a1397b26bacdf04ef2e",
+   "deezerUrl": "https://www.deezer.com/track/123057138",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e71548b4cf7e79c4ef4c1f2f9f6acc71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  },
+  {
+   "title": "999",
+   "artist": "Kid Kapichi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/5/0/5b5972c1313cd3d18ba26969dcd8e1b6.mp3?hdnea=exp=1787253128~acl=/api/1/1/5/b/5/0/5b5972c1313cd3d18ba26969dcd8e1b6.mp3*~data=user_id=0,application_id=42~hmac=b1e9a522e81750df74fd3f4bb22e0ea97b02f421d86ceffa79bf45a390442c36",
+   "deezerUrl": "https://www.deezer.com/track/2537967491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c5a790c434c868ae0bf059814ec415d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  },
+  {
+   "title": "Useless Sentiment",
+   "artist": "Blood Red Shoes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/8/0/768ffffe44587566cecb35cd23f818fd.mp3?hdnea=exp=1787253128~acl=/api/1/1/7/6/8/0/768ffffe44587566cecb35cd23f818fd.mp3*~data=user_id=0,application_id=42~hmac=3d1da410390abc662675674210b37bc00f551864c9a2e98a282cc081a188e0b2",
+   "deezerUrl": "https://www.deezer.com/track/4145754692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a10865adc95e5777ba1901b016ee9d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  },
+  {
+   "title": "Elijah",
+   "artist": "Blood Red Shoes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/9/0/f99d6accb797ee980e3f0aef0f116c74.mp3?hdnea=exp=1787253128~acl=/api/1/1/f/9/9/0/f99d6accb797ee980e3f0aef0f116c74.mp3*~data=user_id=0,application_id=42~hmac=5462093751424a3550332940e96055c777b7a836f92d5bc52240581c963d7572",
+   "deezerUrl": "https://www.deezer.com/track/556877452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23f235bf2c1945ee04e0ee14eb2c8938/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  },
+  {
+   "title": "Loosen It",
+   "artist": "Demob Happy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/c/0/53c49aae21d6133a6308b28e46b16268.mp3?hdnea=exp=1787253128~acl=/api/1/1/5/3/c/0/53c49aae21d6133a6308b28e46b16268.mp3*~data=user_id=0,application_id=42~hmac=1f0cae536c7e26490a83cba972af446ef68ddc9eeeacc93acb1acc55db797f90",
+   "deezerUrl": "https://www.deezer.com/track/474977202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5640c46d221aade445d9601267c176c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newcastleindie",
+   "why": "related"
+  }
+ ]
+}

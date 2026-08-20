@@ -1,0 +1,186 @@
+{
+ "citySlug": "luanda",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Angolé (Maurício Pacheco RMX)",
+   "artist": "Teta Lando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/c/0/3ec264e1d3cd21b00d4c35b261259298.mp3?hdnea=exp=1787253178~acl=/api/1/1/3/e/c/0/3ec264e1d3cd21b00d4c35b261259298.mp3*~data=user_id=0,application_id=42~hmac=6ec1fd2d89c74c42e1d65328a9042159de1b82457dc5e82e00a9d215085893fc",
+   "deezerUrl": "https://www.deezer.com/track/99106616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a0c5aff357f2c501eabb1b622bc2397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lulendo Mpaxi",
+   "artist": "Teta Lando",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa049f527acfd12ca86b587f9dc2c18c.mp3?hdnea=exp=1787253178~acl=/api/1/1/f/a/0/0/fa049f527acfd12ca86b587f9dc2c18c.mp3*~data=user_id=0,application_id=42~hmac=4cdfa1f42803ed1f38a83889f2a34c3893b02503dbc4225598ccd7f44c369d74",
+   "deezerUrl": "https://www.deezer.com/track/3059398321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1dd99c53df5ff71bf3d94e7dd146344/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Saudades de Luanda",
+   "artist": "Os Kiezos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/6/0/d26640b8338df85b20c4929ffeae4f28.mp3?hdnea=exp=1787253179~acl=/api/1/1/d/2/6/0/d26640b8338df85b20c4929ffeae4f28.mp3*~data=user_id=0,application_id=42~hmac=3954cc863e79a730e5855a6deff65fac898e3efa1f91ee890942753c08307712",
+   "deezerUrl": "https://www.deezer.com/track/115700122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/095d9f6a32cdbade51e55f368321989c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Sodade",
+   "artist": "Cesária Évora",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/7/0/4a74433c4b4235a516238c5ff81faefd.mp3?hdnea=exp=1787253179~acl=/api/1/1/4/a/7/0/4a74433c4b4235a516238c5ff81faefd.mp3*~data=user_id=0,application_id=42~hmac=cb52985f45746971ff56689bd0f7672675f928652222cdd160fc1c888fe33fbb",
+   "deezerUrl": "https://www.deezer.com/track/7696449",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec84705da7b45a87b0d1688175a70666/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Mulemba Xangola",
+   "artist": "Bonga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/b/0/05b21eb801047a75f9db2be9149c3366.mp3?hdnea=exp=1787253179~acl=/api/1/1/0/5/b/0/05b21eb801047a75f9db2be9149c3366.mp3*~data=user_id=0,application_id=42~hmac=ee91c907d222c360d410fa968d38ce1c561d09c249b295f502145a89fbc17df1",
+   "deezerUrl": "https://www.deezer.com/track/13040145",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ee0a16ade5633d4d7009b4abd1e7d0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Balumukeno",
+   "artist": "Bonga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/5/0/0650dc0e73e76ac99b9e46429dc31dc8.mp3?hdnea=exp=1787253179~acl=/api/1/1/0/6/5/0/0650dc0e73e76ac99b9e46429dc31dc8.mp3*~data=user_id=0,application_id=42~hmac=c5eba3d06272f7b502eac4edc4da86a351395d026d5e36fd75154c999d8209ac",
+   "deezerUrl": "https://www.deezer.com/track/3764670852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1708f68d59f946dd5f75a1ab63561fbf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Miami",
+   "artist": "Andy Palacio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/f/0/38f1de43319077e89464e14305ae0e5c.mp3?hdnea=exp=1787253179~acl=/api/1/1/3/8/f/0/38f1de43319077e89464e14305ae0e5c.mp3*~data=user_id=0,application_id=42~hmac=fc3da292bb5c13244492ecdb9a54a222f6ced8ecd7e7f35f25eb16b432ec78df",
+   "deezerUrl": "https://www.deezer.com/track/414591842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95788999e35e78ecf18f83037896e8c7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Muxima",
+   "artist": "Os Kiezos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/f/0/e5fefd9377477f4f96a79bb238df86ac.mp3?hdnea=exp=1787253179~acl=/api/1/1/e/5/f/0/e5fefd9377477f4f96a79bb238df86ac.mp3*~data=user_id=0,application_id=42~hmac=344cea9be729ca8cfb620e29f053819c67f83ce9fa65401888b5d4d1ebd2533c",
+   "deezerUrl": "https://www.deezer.com/track/115700132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/095d9f6a32cdbade51e55f368321989c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "Nabi",
+   "artist": "Andy Palacio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/3/0/cd38b966e719f12ef32aa0fc157a6430.mp3?hdnea=exp=1787253179~acl=/api/1/1/c/d/3/0/cd38b966e719f12ef32aa0fc157a6430.mp3*~data=user_id=0,application_id=42~hmac=abf0826315aae83a4edb8ca2ddd8a11ad922860e20e5fcdd083fa438d0efca41",
+   "deezerUrl": "https://www.deezer.com/track/1780277",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95771901410df41a16cecd272d4a1be7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "related"
+  },
+  {
+   "title": "PS5",
+   "artist": "Sembari +",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/8/0/598bdf9895163618022ce1aa7019bf9e.mp3?hdnea=exp=1787253179~acl=/api/1/1/5/9/8/0/598bdf9895163618022ce1aa7019bf9e.mp3*~data=user_id=0,application_id=42~hmac=71d16532981b82b405c5b20d331a25c9b458c9f35a280606d79988ff5bff9b53",
+   "deezerUrl": "https://www.deezer.com/track/1357848192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9102a87163cda4e4d69a56f464ec1856/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Sámbame (Radio Edit Remix)",
+   "artist": "UPA Dance",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/1/0/d712d3abb06be175eac467e43076e412.mp3?hdnea=exp=1787253179~acl=/api/1/1/d/7/1/0/d712d3abb06be175eac467e43076e412.mp3*~data=user_id=0,application_id=42~hmac=04f0da1ef621f1706a97ef18d9bc98d4f5f2da4bbb7cf1673886ab7fbe81b7e3",
+   "deezerUrl": "https://www.deezer.com/track/3226528581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0c1407475e7ad98a5c4f1aeb546e6cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Semba do Pé",
+   "artist": "Matias Damásio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/7/0/6d7693702e07b4b68e7a1b7b4650161f.mp3?hdnea=exp=1787253179~acl=/api/1/1/6/d/7/0/6d7693702e07b4b68e7a1b7b4650161f.mp3*~data=user_id=0,application_id=42~hmac=6b40c003dbcf2c05f783c8635d1a04e079c180196d14cde540ab1908dd1ab55b",
+   "deezerUrl": "https://www.deezer.com/track/563967182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/002a35c64370d26a94f1ebde1545cbea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Semba no Quintal da Mamã Zefa (Bonus Track)",
+   "artist": "Zé Túbia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/6/0/ef6aaa493c0570ea8da8b650495fb255.mp3?hdnea=exp=1787253179~acl=/api/1/1/e/f/6/0/ef6aaa493c0570ea8da8b650495fb255.mp3*~data=user_id=0,application_id=42~hmac=a6f5cfc16d48c59e8c59409485b558537680c3e9f9d1db3b01b1afcf2d19037c",
+   "deezerUrl": "https://www.deezer.com/track/4048686061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53b8a8c36241aa4c5e6e517b64c62d53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Choro de Semba",
+   "artist": "Texas Guitarrista",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/f/0/73f9e81b7b765c20cee5c0fb80c6c89f.mp3?hdnea=exp=1787253179~acl=/api/1/1/7/3/f/0/73f9e81b7b765c20cee5c0fb80c6c89f.mp3*~data=user_id=0,application_id=42~hmac=7d0d9c9c245f4416647fb49c2fc4347edebcbe6190a8eb4d6b9d2a952b248a28",
+   "deezerUrl": "https://www.deezer.com/track/2657800502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43e4758adb518447c1cd9efcd999390b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Pull Me In",
+   "artist": "Semba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/4/0/4746ed99deb27a4001713bb87e857ec4.mp3?hdnea=exp=1787253179~acl=/api/1/1/4/7/4/0/4746ed99deb27a4001713bb87e857ec4.mp3*~data=user_id=0,application_id=42~hmac=e9204588cc348a6161f9e5496dc2bb9ce90b2d9826e87b9eda55cb123c176ecc",
+   "deezerUrl": "https://www.deezer.com/track/4129259751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78acdef3d64107129edd95f08cb4e12d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Semba Semba (Versão Quadradinho)",
+   "artist": "Calo Pascoal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/e/0/a3e316983c6a8f88efffb23d853e226e.mp3?hdnea=exp=1787253179~acl=/api/1/1/a/3/e/0/a3e316983c6a8f88efffb23d853e226e.mp3*~data=user_id=0,application_id=42~hmac=dcc114d004e6a73876a9d91bf1540719ef8f498a364957c2f1cd77fcbc432107",
+   "deezerUrl": "https://www.deezer.com/track/1949553067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1a59d72a75289325dcc96fc93f9885e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "O Meu Semba",
+   "artist": "Bruno Castro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/6/0/ab6ac95894a49ece837c60a227e5e5f0.mp3?hdnea=exp=1787253179~acl=/api/1/1/a/b/6/0/ab6ac95894a49ece837c60a227e5e5f0.mp3*~data=user_id=0,application_id=42~hmac=7599ad3b91721e7439ba5b887ce7b588021c72463ea11823e479b712d5b152dd",
+   "deezerUrl": "https://www.deezer.com/track/1155151342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26de0c1c37b9857c86ea5b1379409ae2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Samba Lélé",
+   "artist": "Les comptines de Pauline",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/d/0/b7d91c2bd87d9323ead84e76aaa3008e.mp3?hdnea=exp=1787253179~acl=/api/1/1/b/7/d/0/b7d91c2bd87d9323ead84e76aaa3008e.mp3*~data=user_id=0,application_id=42~hmac=32c697fafb6601b74dcf8edae3871ca94817051a1646f9d85da5459bc0b470e8",
+   "deezerUrl": "https://www.deezer.com/track/3841876551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33cdd4cc466f3def0932af909378f253/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Semba",
+   "artist": "Paul Christian (DE)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/f/0/71f7485906d841dd9e0891d23419eef5.mp3?hdnea=exp=1787253179~acl=/api/1/1/7/1/f/0/71f7485906d841dd9e0891d23419eef5.mp3*~data=user_id=0,application_id=42~hmac=96f6d32277cb804fcb2f3a2326521b70b8a3fcc4a9a4d26d06ac50e01575ac6b",
+   "deezerUrl": "https://www.deezer.com/track/4175681812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6ca9fb04337cb77c3120ff7b541cf73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  },
+  {
+   "title": "Among Us",
+   "artist": "Sembari +",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/5/0/22586ad4271820c1e30bbdf84b876e65.mp3?hdnea=exp=1787253179~acl=/api/1/1/2/2/5/0/22586ad4271820c1e30bbdf84b876e65.mp3*~data=user_id=0,application_id=42~hmac=7dfc2d0e3f7131864bfd28e8850b31c9bb0cdd7f2e4590c405144e00d1c2be8b",
+   "deezerUrl": "https://www.deezer.com/track/1126504552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d7da64f6bef54eaf13b573b7add3d24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "semba",
+   "why": "search"
+  }
+ ]
+}

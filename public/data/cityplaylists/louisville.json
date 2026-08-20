@@ -1,0 +1,186 @@
+{
+ "citySlug": "louisville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Just Us (feat. Doja Cat)",
+   "artist": "Jack Harlow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/d/0/4ddc361180bbc8d2f8ced5cfe7736ad1.mp3?hdnea=exp=1787252747~acl=/api/1/1/4/d/d/0/4ddc361180bbc8d2f8ced5cfe7736ad1.mp3*~data=user_id=0,application_id=42~hmac=b909ad51d5a975adf280d2e1302137d3dd1eaf38b2dfbc3ee1daa33f3395dfb5",
+   "deezerUrl": "https://www.deezer.com/track/3285906311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e30e48a6b1969b6fa2de04b5485accab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tyler Herro",
+   "artist": "Jack Harlow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/a/0/5ea453167eb03e9317b88a5ee4ce3f0c.mp3?hdnea=exp=1787252747~acl=/api/1/1/5/e/a/0/5ea453167eb03e9317b88a5ee4ce3f0c.mp3*~data=user_id=0,application_id=42~hmac=48d9ccb9c8b83aafe8a2adacf7b14d09749dfdb90eee3b4a197356deb6df7258",
+   "deezerUrl": "https://www.deezer.com/track/1117791832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06fe2e851a66dee87cd5710dc356f35d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "3D (feat. Jack Harlow)",
+   "artist": "JUNG KOOK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/f/0/71fb3729c13d748dda82a5e4f2b32c60.mp3?hdnea=exp=1787252747~acl=/api/1/1/7/1/f/0/71fb3729c13d748dda82a5e4f2b32c60.mp3*~data=user_id=0,application_id=42~hmac=959233d04525715dbbc440a4189adebbd450c5376892fde9f503c2c8f42da499",
+   "deezerUrl": "https://www.deezer.com/track/2473397771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b04868e04381e39af6b595c6dd5385ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "New Flower! (feat. Leon Thomas)",
+   "artist": "Aminé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/1/0/8112581b6faaece3c8e797e5bd417282.mp3?hdnea=exp=1787252748~acl=/api/1/1/8/1/1/0/8112581b6faaece3c8e797e5bd417282.mp3*~data=user_id=0,application_id=42~hmac=70202125634b6b6682c2d24b07b9a736b79a8c696c94cf8d868086996905b969",
+   "deezerUrl": "https://www.deezer.com/track/3350472441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b41d266117fb03ede58fba6271cf77b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "FEED ME TO THE PIGS",
+   "artist": "Get The Shot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/8/0/5d80fc92d4970f594d0bd6f840b0dbfa.mp3?hdnea=exp=1787252749~acl=/api/1/1/5/d/8/0/5d80fc92d4970f594d0bd6f840b0dbfa.mp3*~data=user_id=0,application_id=42~hmac=fdb44c7784443ee21c20e83a1279af500bacfb703d7c8256edecd7957717e0be",
+   "deezerUrl": "https://www.deezer.com/track/4057346461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0093d00b7bd9a70aaf08017f1913ee81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckypunk",
+   "why": "related"
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "artist": "Guilt Trip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/4/0/4b4e2f4c40fd2a07f0233e4c12b3658c.mp3?hdnea=exp=1787252749~acl=/api/1/1/4/b/4/0/4b4e2f4c40fd2a07f0233e4c12b3658c.mp3*~data=user_id=0,application_id=42~hmac=6f664204ff657707d5ef217635aeb448b136d40f6936a28332d7d9d3cf6b2453",
+   "deezerUrl": "https://www.deezer.com/track/2379800305",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27b8bb1089b87b1291940d63768a72ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckypunk",
+   "why": "related"
+  },
+  {
+   "title": "Pit of Misery",
+   "artist": "Get The Shot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/b/0/cdbf4ca39c63ad5deec5dfb5485c2c82.mp3?hdnea=exp=1787252749~acl=/api/1/1/c/d/b/0/cdbf4ca39c63ad5deec5dfb5485c2c82.mp3*~data=user_id=0,application_id=42~hmac=a36fd66c077b68a4bb2c14f97a9641e13627a77724002c10002c363bc9ef1cac",
+   "deezerUrl": "https://www.deezer.com/track/3228214101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b36f9ab05149e43a9c8e0604f654334c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckypunk",
+   "why": "related"
+  },
+  {
+   "title": "Angel Eyes",
+   "artist": "Guilt Trip",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/f/0/d7f5dd8ab8ce398163baf5d51d7a3761.mp3?hdnea=exp=1787252749~acl=/api/1/1/d/7/f/0/d7f5dd8ab8ce398163baf5d51d7a3761.mp3*~data=user_id=0,application_id=42~hmac=cdc82594c76a08cb64a1e042dbf4e4e96e5ecb3c93ea81d01e0aca076f5669d3",
+   "deezerUrl": "https://www.deezer.com/track/3931926941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fdfe497ad2a785b44704679a0de4ad2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckypunk",
+   "why": "related"
+  },
+  {
+   "title": "Golden",
+   "artist": "My Morning Jacket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/b/0/53b976b7bf8c695e02e51e6eff3895e6.mp3?hdnea=exp=1787252750~acl=/api/1/1/5/3/b/0/53b976b7bf8c695e02e51e6eff3895e6.mp3*~data=user_id=0,application_id=42~hmac=d4e4c12fcae9d4bdf90ea47fcaa15e45b7ece0c65bbf5cf9e9e565f67d078272",
+   "deezerUrl": "https://www.deezer.com/track/82153200",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e7ecdb7e3447691e60fb410cc0548fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "It Beats For You",
+   "artist": "My Morning Jacket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/4/0/814ba0b03085276a2d68dadcf9a9b54f.mp3?hdnea=exp=1787252750~acl=/api/1/1/8/1/4/0/814ba0b03085276a2d68dadcf9a9b54f.mp3*~data=user_id=0,application_id=42~hmac=1f29ee4f0b2d11955e246139584225448a37665ba0f978b81a2ddbf2ffd91164",
+   "deezerUrl": "https://www.deezer.com/track/82153250",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9d02c10335e8632c68d7112e516906f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "E-Pro",
+   "artist": "Beck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/3/0/613e2c0b2ba999ed54702f971531e989.mp3?hdnea=exp=1787252750~acl=/api/1/1/6/1/3/0/613e2c0b2ba999ed54702f971531e989.mp3*~data=user_id=0,application_id=42~hmac=71020ad586a37ce8ae36d5a8f6214bb5cd5927e491d65539a3d3d2057610036c",
+   "deezerUrl": "https://www.deezer.com/track/60724757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e276d669c223950598cbc5b95fc658d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Devils Haircut",
+   "artist": "Beck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/c/0/bdc314cfcda6f6b3cddaba2061696697.mp3?hdnea=exp=1787252750~acl=/api/1/1/b/d/c/0/bdc314cfcda6f6b3cddaba2061696697.mp3*~data=user_id=0,application_id=42~hmac=4377acb866fec505cbb8f686f790ed6566549dd26b40f8c2520cf10007352250",
+   "deezerUrl": "https://www.deezer.com/track/971422832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48672b2cf30e7651e5b5428e0e12d3a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Im Underground (feat. Dj Pimp Dre & Rube 808)",
+   "artist": "DJ Pimp DRE of of Immortal lowlife & Rube 808 of Fishoota Band presents",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/0/0/6602140eebcf92efae627ea03de41b37.mp3?hdnea=exp=1787252752~acl=/api/1/1/6/6/0/0/6602140eebcf92efae627ea03de41b37.mp3*~data=user_id=0,application_id=42~hmac=4b95715032d32492954cc89f6b2bbbf755048810a3dd6492f7bf697d7c1efe21",
+   "deezerUrl": "https://www.deezer.com/track/9782559",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b2bd1214113e4b19b289bcaa1e5b3fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "louisvilleunderground",
+   "why": "search"
+  },
+  {
+   "title": "Wij Zijn Niet Echt",
+   "artist": "Mula B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/b/0/4abe8a198e391726a29cd668d180ebfa.mp3?hdnea=exp=1787252752~acl=/api/1/1/4/a/b/0/4abe8a198e391726a29cd668d180ebfa.mp3*~data=user_id=0,application_id=42~hmac=c91f8d8a3d761db0ad8b24e804ff36da0da949e3e96c788be3d2d36a206a0725",
+   "deezerUrl": "https://www.deezer.com/track/3211974721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d498b8b66bd6d61822c0f63f40fa1d48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckymetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "AaAAaa",
+   "artist": "Mula B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/4/0/1a48e99261b0559e16a4a9ea167cfd82.mp3?hdnea=exp=1787252752~acl=/api/1/1/1/a/4/0/1a48e99261b0559e16a4a9ea167cfd82.mp3*~data=user_id=0,application_id=42~hmac=7ca2557db1ba714d85b984fa1a13169274554c875b9ef9abe093c1f952208097",
+   "deezerUrl": "https://www.deezer.com/track/2491566811",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/277c89bbfe498d4b51992f6d613c4121/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckymetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Haywire",
+   "artist": "Bedhead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/2/0/b72471f4b3061492b35a21589363d87d.mp3?hdnea=exp=1787252753~acl=/api/1/1/b/7/2/0/b72471f4b3061492b35a21589363d87d.mp3*~data=user_id=0,application_id=42~hmac=6918e98d4821fc5bf9d74366fad3346d882ac0a99d5a847f9a2c6c6ab1f2372a",
+   "deezerUrl": "https://www.deezer.com/track/99132374",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92adb2033b5aa9dd368bdc5fb5a0737b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "slowcore",
+   "why": "exemplar"
+  },
+  {
+   "title": "Give Me a Night in June",
+   "artist": "Michigan Jake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/8/0/29867da2d1027077b87c2d4c97f252be.mp3?hdnea=exp=1787252733~acl=/api/1/1/2/9/8/0/29867da2d1027077b87c2d4c97f252be.mp3*~data=user_id=0,application_id=42~hmac=30bb5fc6f0d2c58a3e722270d028ed52d4eab493e3322fc5b10c1618d0ba069b",
+   "deezerUrl": "https://www.deezer.com/track/11702042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36e23a4730002a93eb2a46721343fe9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barbershop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Caroline",
+   "artist": "Aminé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/f/0/05fa4655291bc8981fe6581532f2a22c.mp3?hdnea=exp=1787252748~acl=/api/1/1/0/5/f/0/05fa4655291bc8981fe6581532f2a22c.mp3*~data=user_id=0,application_id=42~hmac=720d4eeb3d53a864fd841f1c99c212dfccd83d59d19450b82c34dd69ec75ef14",
+   "deezerUrl": "https://www.deezer.com/track/120429104",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2970ac0227fd31c358fe0d91fc5eab32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "3:15 (Breathe)",
+   "artist": "Russ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/1/0/6b1cfa5472cc7736b36b90a1ec34251b.mp3?hdnea=exp=1787252748~acl=/api/1/1/6/b/1/0/6b1cfa5472cc7736b36b90a1ec34251b.mp3*~data=user_id=0,application_id=42~hmac=8cc79282e09347f9e912102b0037acff5ba8410870f874f86e84f032543d1d6e",
+   "deezerUrl": "https://www.deezer.com/track/1369147482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3eac118bf3fa6f6199ef3bf90a92484b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Beware",
+   "artist": "Big Sean",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/6/0/506a2aa6006171bd6c5e3a1389b267f9.mp3?hdnea=exp=1787252748~acl=/api/1/1/5/0/6/0/506a2aa6006171bd6c5e3a1389b267f9.mp3*~data=user_id=0,application_id=42~hmac=340fe5ef5b4fb6c8721b3b7886c9452026196a7f32779ac6d5898c9b798ff887",
+   "deezerUrl": "https://www.deezer.com/track/96823342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3e32c0117ec9880860d340eadee6a09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kentuckyhiphop",
+   "why": "related"
+  }
+ ]
+}

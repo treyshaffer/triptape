@@ -1,0 +1,186 @@
+{
+ "citySlug": "columbus",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Watch Yourself (You're Gonna Hurt Somebody)",
+   "artist": "The Southern River Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/e/0/01eb12d33d83a8e504191360d667aff9.mp3?hdnea=exp=1787253065~acl=/api/1/1/0/1/e/0/01eb12d33d83a8e504191360d667aff9.mp3*~data=user_id=0,application_id=42~hmac=58039b5d408e57c706b6912680ed1ef67e8f66e70fc8fdd2dce2832d30c88e5b",
+   "deezerUrl": "https://www.deezer.com/track/1986149667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff0ef5b4e96bffc6e4b142eabeaa0206/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Second Best",
+   "artist": "The Southern River Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/9/0/6e9a6b02c7fa6b63fa5130ca64f795e9.mp3?hdnea=exp=1787253065~acl=/api/1/1/6/e/9/0/6e9a6b02c7fa6b63fa5130ca64f795e9.mp3*~data=user_id=0,application_id=42~hmac=7a8f35d172cda3c409456dee0de66b1273c9f9adeacd1f73be6f3daf0d2b72b9",
+   "deezerUrl": "https://www.deezer.com/track/2854192232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b007dc7b68d3cd035a1520fbe2db206/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sympathy for the Devil",
+   "artist": "Motörhead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/2/0/8c28cce3168a2fbaf7262f0cef2f5f6a.mp3?hdnea=exp=1787253065~acl=/api/1/1/8/c/2/0/8c28cce3168a2fbaf7262f0cef2f5f6a.mp3*~data=user_id=0,application_id=42~hmac=b0b454da29e679275508b96fdf240bbaf1e33ed397d7a39193a4097d73a464eb",
+   "deezerUrl": "https://www.deezer.com/track/3884562641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef11c483eccf2d053e50a23ebe130087/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Strong Arm Of The Law (1997 Remastered Version)",
+   "artist": "Saxon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/a/0/02a02adde258e0d641958b5b23e0614b.mp3?hdnea=exp=1787253065~acl=/api/1/1/0/2/a/0/02a02adde258e0d641958b5b23e0614b.mp3*~data=user_id=0,application_id=42~hmac=cf6a22c5de066145ad8f3f6e0c9577846d96ce534b1943c345f9ef33879891a2",
+   "deezerUrl": "https://www.deezer.com/track/3100305",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba369a996f3e97766875dce3dddb3cac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Princess of the Night",
+   "artist": "Saxon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/2/0/fb2bd07b9a67c5ebbe21304cca63348e.mp3?hdnea=exp=1787253065~acl=/api/1/1/f/b/2/0/fb2bd07b9a67c5ebbe21304cca63348e.mp3*~data=user_id=0,application_id=42~hmac=49a70e0d66f208ee63586d74ebf7ac668ffd2bbc3507511a54b8869994057a4b",
+   "deezerUrl": "https://www.deezer.com/track/3100307",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba369a996f3e97766875dce3dddb3cac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Hellraiser",
+   "artist": "Motörhead",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/b/0/54b82ce6ce0558dd041d55a2b9fd4851.mp3?hdnea=exp=1787253065~acl=/api/1/1/5/4/b/0/54b82ce6ce0558dd041d55a2b9fd4851.mp3*~data=user_id=0,application_id=42~hmac=ea1c495406864bbb114565b2ddd3ce94b392179ce3042c320a18a40b9e627250",
+   "deezerUrl": "https://www.deezer.com/track/1064720",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f3a0795ffe90c5b252e85bd2f732f49/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Hellraiser (30th Anniversary Edition)",
+   "artist": "Ozzy Osbourne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/1/0/ef13832e1b87c3c8f80881a3c641f48b.mp3?hdnea=exp=1787253065~acl=/api/1/1/e/f/1/0/ef13832e1b87c3c8f80881a3c641f48b.mp3*~data=user_id=0,application_id=42~hmac=daabf4dac96d04d0d03f23a3d2cd3d22ee94661dc4ed1fe8dda6090931f31cc5",
+   "deezerUrl": "https://www.deezer.com/track/1487860222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/201f1aa3a35f12cc1130fc7d70566740/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "You've Got Another Thing Comin'",
+   "artist": "Judas Priest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/e/0/cde913b5af191dad5c4d8a062b732f61.mp3?hdnea=exp=1787253065~acl=/api/1/1/c/d/e/0/cde913b5af191dad5c4d8a062b732f61.mp3*~data=user_id=0,application_id=42~hmac=cab8590778f5cd3fd2a804cfef4a4498aa1396898329fda9561ec8472b6c6687",
+   "deezerUrl": "https://www.deezer.com/track/870942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b5c85ac151387805158bcb8c3c8dfd3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Living After Midnight",
+   "artist": "Judas Priest",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/a/0/19a299dbe1f65d17ed4a453237df6831.mp3?hdnea=exp=1787253065~acl=/api/1/1/1/9/a/0/19a299dbe1f65d17ed4a453237df6831.mp3*~data=user_id=0,application_id=42~hmac=57c0efe8b722fafb17c47114ff998593043f5d1bd4015202fe6ab40361e975aa",
+   "deezerUrl": "https://www.deezer.com/track/557641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89de830c50ac44b2ed8ed096e205335e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "columbusohioindie",
+   "why": "related"
+  },
+  {
+   "title": "Aww Shit",
+   "artist": "Bone Thugs-N-Harmony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/d/0/f8dd5a85543f8958573c429efa2f435c.mp3?hdnea=exp=1787252910~acl=/api/1/1/f/8/d/0/f8dd5a85543f8958573c429efa2f435c.mp3*~data=user_id=0,application_id=42~hmac=153d46548a8d91b588d5a97e39e428a34291274df856e406185c337d54518c11",
+   "deezerUrl": "https://www.deezer.com/track/2888063612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8010731dfcc6e6c9fb2cb80d24d7ffa1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Difficult Questions",
+   "artist": "Layzie Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/7/0/a473a38d3dd499b627fec44ab33e63f2.mp3?hdnea=exp=1787252910~acl=/api/1/1/a/4/7/0/a473a38d3dd499b627fec44ab33e63f2.mp3*~data=user_id=0,application_id=42~hmac=a5e2104843067bbacd56094b089d3cf1c7fc065f5a92a951900583e261822509",
+   "deezerUrl": "https://www.deezer.com/track/533103682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/947ef5419a73e9aa0c08c44575c536ee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Annihilation",
+   "artist": "Layzie Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/2/0/1e29589e9148c3e8b291e986e0342e6b.mp3?hdnea=exp=1787252910~acl=/api/1/1/1/e/2/0/1e29589e9148c3e8b291e986e0342e6b.mp3*~data=user_id=0,application_id=42~hmac=83cffad0277f4e5bb074802e5a05cd64af60db8f13311346680a1f756775df51",
+   "deezerUrl": "https://www.deezer.com/track/613615032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9ec1b17e8d4628d66842074dc45da19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Double U",
+   "artist": "Bizzy Bone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/7/0/9274fc2a0064fc91819a217d28d15cc1.mp3?hdnea=exp=1787252910~acl=/api/1/1/9/2/7/0/9274fc2a0064fc91819a217d28d15cc1.mp3*~data=user_id=0,application_id=42~hmac=507af816c87c2a5d75bce44d09e306bdd9f0b6e069d017d544025ec378cf6fe4",
+   "deezerUrl": "https://www.deezer.com/track/65980869",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2352166383e0d17cd0c993624e7e8a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Road Nights",
+   "artist": "Bone Thugs-N-Harmony",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/9/0/3291320657ca2e265459df974ff477cb.mp3?hdnea=exp=1787252910~acl=/api/1/1/3/2/9/0/3291320657ca2e265459df974ff477cb.mp3*~data=user_id=0,application_id=42~hmac=65f4cf7ca670e2e3be57379f492c09703a07c929f6010b980364e2a9b2f6597c",
+   "deezerUrl": "https://www.deezer.com/track/3619300362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb2955f67d44e3fc410286daba195243/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "F*** Faces",
+   "artist": "Scarface",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/5/0/ca5051635d79c11d2a5375fe2f24fdba.mp3?hdnea=exp=1787252910~acl=/api/1/1/c/a/5/0/ca5051635d79c11d2a5375fe2f24fdba.mp3*~data=user_id=0,application_id=42~hmac=b16b6a0be5579a88c4729f02ef945b561ddc6f4e82af7080573ed6dbdf068a45",
+   "deezerUrl": "https://www.deezer.com/track/6494166",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/724f049002be5533bea3a6b11074118b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "related"
+  },
+  {
+   "title": "On My Block",
+   "artist": "Scarface",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/e/0/2ced95310496eadc38a98811d133b7ab.mp3?hdnea=exp=1787252910~acl=/api/1/1/2/c/e/0/2ced95310496eadc38a98811d133b7ab.mp3*~data=user_id=0,application_id=42~hmac=c84c6120822b3e3ef58167584530da3e2e8c95a54678f23c0f33945f9a289ba5",
+   "deezerUrl": "https://www.deezer.com/track/623719162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e85e1c628e80e70bfa5c82f9839a2dcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "related"
+  },
+  {
+   "title": "My Aaliyah (Extended / Hip Hop Version)",
+   "artist": "Ryo Ohio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/a/0/e1a495eb58d41347d6931fe588850ea0.mp3?hdnea=exp=1787252910~acl=/api/1/1/e/1/a/0/e1a495eb58d41347d6931fe588850ea0.mp3*~data=user_id=0,application_id=42~hmac=5a1d47ed5bd6f32ff80619d5ed50a523f2386e177b194c07942c3711f05cfe55",
+   "deezerUrl": "https://www.deezer.com/track/1485591722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20fe64d73b7b2a5c515831d617c9a2a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Muralha de Hipócritas",
+   "artist": "Ódio Social",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/7/0/a17d77f99532704ebec5688629993b68.mp3?hdnea=exp=1787252910~acl=/api/1/1/a/1/7/0/a17d77f99532704ebec5688629993b68.mp3*~data=user_id=0,application_id=42~hmac=7dadc9babc45f1746f0a37ede8221de001cd261ff3f687ad905664d753ba8311",
+   "deezerUrl": "https://www.deezer.com/track/1005098552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fa8788176a2aebc9856f3193d9b3f13/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "search"
+  },
+  {
+   "title": "2 Phút Hơn (KAIZ Remix)",
+   "artist": "Phao",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/5/0/06536e8b93874914814efce87effc313.mp3?hdnea=exp=1787252910~acl=/api/1/1/0/6/5/0/06536e8b93874914814efce87effc313.mp3*~data=user_id=0,application_id=42~hmac=8b992b693b726eb2956730f1b44a0a918a00871b4782fd7792f6bb59b0ba7c58",
+   "deezerUrl": "https://www.deezer.com/track/1180071292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/693fcdd0d92d0e1e22d554ebcda556e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hip hop marseillais",
+   "artist": "Kheops",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/1/0/9518353a857d04f94d3ed4dcd6736d96.mp3?hdnea=exp=1787252910~acl=/api/1/1/9/5/1/0/9518353a857d04f94d3ed4dcd6736d96.mp3*~data=user_id=0,application_id=42~hmac=066c0604e02f026b9844f2ad7f47c38147fcc4e03383fddc3076734028e6677c",
+   "deezerUrl": "https://www.deezer.com/track/3521916",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fddeb3b040541ff795a961ddc572b7ff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ohiohiphop",
+   "why": "search"
+  }
+ ]
+}

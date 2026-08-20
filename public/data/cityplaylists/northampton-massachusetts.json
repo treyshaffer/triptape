@@ -1,0 +1,78 @@
+{
+ "citySlug": "northampton-massachusetts",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "So Long",
+   "artist": "Sebadoh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/6/0/ad6695f7d81dff8c411f6bbdc24e8422.mp3?hdnea=exp=1787253225~acl=/api/1/1/a/d/6/0/ad6695f7d81dff8c411f6bbdc24e8422.mp3*~data=user_id=0,application_id=42~hmac=15044e69035c3c5890c67068b1ea07ed46dc172362e621a3c2f435fb93a4b5a3",
+   "deezerUrl": "https://www.deezer.com/track/1137204052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c5dfa9f45f1ec9588ba7e9605ed8859/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "On Fire",
+   "artist": "Sebadoh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/9/0/71937d318ce24cec596bf47da7dc7a58.mp3?hdnea=exp=1787253225~acl=/api/1/1/7/1/9/0/71937d318ce24cec596bf47da7dc7a58.mp3*~data=user_id=0,application_id=42~hmac=bf08e9bc7f8eb91fdb76de013b5440631eacd0cd2f57f27faad9662029757138",
+   "deezerUrl": "https://www.deezer.com/track/1137209072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2aec8a250db821c27cf542a725447314/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Race for the Prize (2017 Remaster)",
+   "artist": "The Flaming Lips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/f/0/9af00e7b558a46befec81c69ad4a6892.mp3?hdnea=exp=1787253226~acl=/api/1/1/9/a/f/0/9af00e7b558a46befec81c69ad4a6892.mp3*~data=user_id=0,application_id=42~hmac=3ffc482b833e451190dc33af5cc981f25f8468c0ca5735083d261e2d18c751df",
+   "deezerUrl": "https://www.deezer.com/track/372697821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/187e05c677e47065a8f51af7b7293fb2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  },
+  {
+   "title": "Youth Against Fascism",
+   "artist": "Sonic Youth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/4/0/724d1cf75f21f70bd9e4019d45bb8ea6.mp3?hdnea=exp=1787252396~acl=/api/1/1/7/2/4/0/724d1cf75f21f70bd9e4019d45bb8ea6.mp3*~data=user_id=0,application_id=42~hmac=346e344163e942c2ff155464a17623e68f4994d6535d68f29a8f5c042dff15b1",
+   "deezerUrl": "https://www.deezer.com/track/2263435",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab5c531e608be415c1efcf2877c66c5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  },
+  {
+   "title": "Do You Realize??",
+   "artist": "The Flaming Lips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/a/0/f4aaed9becafecc852d143cb2c703184.mp3?hdnea=exp=1787253226~acl=/api/1/1/f/4/a/0/f4aaed9becafecc852d143cb2c703184.mp3*~data=user_id=0,application_id=42~hmac=7723ed010a26ddba8934beeef098c8d6a30d761e31bc08066ba6461ca34c23a8",
+   "deezerUrl": "https://www.deezer.com/track/2657834",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/985f7e71bd80ec255087f8c2282d467e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  },
+  {
+   "title": "Teen Age Riot (Album Version)",
+   "artist": "Sonic Youth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/7/0/aa778531a10f3c77789d6907e37c5aad.mp3?hdnea=exp=1787252396~acl=/api/1/1/a/a/7/0/aa778531a10f3c77789d6907e37c5aad.mp3*~data=user_id=0,application_id=42~hmac=2d55769f445af3c774b3d17deca95f0e73e4f7503d2afa7307148254e17bee73",
+   "deezerUrl": "https://www.deezer.com/track/104234528",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72f81ca7d2e4d281468de1e417e3e671/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  },
+  {
+   "title": "Cut Your Hair",
+   "artist": "Pavement",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/d/0/64d17aa76f47ddf5360b8213ad0e61a4.mp3?hdnea=exp=1787252370~acl=/api/1/1/6/4/d/0/64d17aa76f47ddf5360b8213ad0e61a4.mp3*~data=user_id=0,application_id=42~hmac=f9bce976f247c811822a0ae89d45b71b5c7c8111f44b8dcd86aa19b3ef849cee",
+   "deezerUrl": "https://www.deezer.com/track/948331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f7553a1987ef17d30c6e7c3c78674ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  },
+  {
+   "title": "Harness Your Hopes (B-side)",
+   "artist": "Pavement",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/0/0/4a03fe0af7b7d77bbc57578ecec16033.mp3?hdnea=exp=1787252370~acl=/api/1/1/4/a/0/0/4a03fe0af7b7d77bbc57578ecec16033.mp3*~data=user_id=0,application_id=42~hmac=7942dc2f0c3b2f696d99a46d55e23e701b63f16da3a5c398841791de856efc8b",
+   "deezerUrl": "https://www.deezer.com/track/2539362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35c93747b7d11e9c59eb1a84bb893236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "westernmassindie",
+   "why": "related"
+  }
+ ]
+}

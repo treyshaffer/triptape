@@ -1,0 +1,114 @@
+{
+ "citySlug": "rennes",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Tombé pour la France",
+   "artist": "Etienne Daho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/0/0/0a00a3e7d6fd40fd5beb1f8a2b7efacb.mp3?hdnea=exp=1787253185~acl=/api/1/1/0/a/0/0/0a00a3e7d6fd40fd5beb1f8a2b7efacb.mp3*~data=user_id=0,application_id=42~hmac=39ed0fa4b0faa619ccfbf7bb7d1ae86ff77e24601f451baebbbd5c6d5afa96ec",
+   "deezerUrl": "https://www.deezer.com/track/3456113",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/896ab8c9123c4bd84feb757df3fee9cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Week-end à Rome (2014 Remaster)",
+   "artist": "Etienne Daho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/2/0/bf266feaeed2a1127471721ffbb3e121.mp3?hdnea=exp=1787253185~acl=/api/1/1/b/f/2/0/bf266feaeed2a1127471721ffbb3e121.mp3*~data=user_id=0,application_id=42~hmac=34807eacb637a8c543e6e67b892167205730d19c8a05ed522959f025d5000610",
+   "deezerUrl": "https://www.deezer.com/track/775737962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfd539d8ac6f69f865eedd7996058530/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Les hérons (Version Remasterisée 2019)",
+   "artist": "Jean-Louis Murat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/9/0/8894e4c4898d04f56514cf27700d87e9.mp3?hdnea=exp=1787253185~acl=/api/1/1/8/8/9/0/8894e4c4898d04f56514cf27700d87e9.mp3*~data=user_id=0,application_id=42~hmac=56736f66a57c76778831722de4e5176ee5ec343c51b53c9e8f241eb20cbe282c",
+   "deezerUrl": "https://www.deezer.com/track/3491161221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5d4e6ae1b6763a4b5157ba927c2838e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "San Salvador",
+   "artist": "Bernard Lavilliers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/b/0/e6b47106c7f7a23693df236d35d51add.mp3?hdnea=exp=1787253185~acl=/api/1/1/e/6/b/0/e6b47106c7f7a23693df236d35d51add.mp3*~data=user_id=0,application_id=42~hmac=2805e706c950d29966716853846c4cd9c2418cbd4fd732a46e7c7536eb2a4625",
+   "deezerUrl": "https://www.deezer.com/track/3783196092",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b17b3dcf4f8272fcace56a7de2c78d48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Ce que tu désires (Version Remasterisée 2021)",
+   "artist": "Jean-Louis Murat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/c/0/dac05ac3adb490d151a422fee46d7182.mp3?hdnea=exp=1787253185~acl=/api/1/1/d/a/c/0/dac05ac3adb490d151a422fee46d7182.mp3*~data=user_id=0,application_id=42~hmac=be8fa8061c507e5f3b7d16afe8f530e4abc39cae6a5e7c843b068bd50c7d3ec5",
+   "deezerUrl": "https://www.deezer.com/track/2148071727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/73b44480655c1082815c7f50bfd11d31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Manureva (Aeroplane version) (Aeroplane version)",
+   "artist": "Alain Chamfort",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/f/0/21fd8ab1780e4f224578e0f2f60bbc02.mp3?hdnea=exp=1787253185~acl=/api/1/1/2/1/f/0/21fd8ab1780e4f224578e0f2f60bbc02.mp3*~data=user_id=0,application_id=42~hmac=ffe79b288c76068b13007d25c96468d2d653159a18a42a77d49def9621ce7479",
+   "deezerUrl": "https://www.deezer.com/track/3788137652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22ecb2de8091d1f63bacccfafae9789d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Le temps qui court",
+   "artist": "Alain Chamfort",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/7/0/8a77533025cc8e09dde6e775a31eb815.mp3?hdnea=exp=1787253185~acl=/api/1/1/8/a/7/0/8a77533025cc8e09dde6e775a31eb815.mp3*~data=user_id=0,application_id=42~hmac=da2e4c1fcb8d3d97aab0f1fbc379c6f0704c1f235a3e76a44f000b004de206c3",
+   "deezerUrl": "https://www.deezer.com/track/3805854482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3940a92e839fff326019cf702b3ebd3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Noir et blanc",
+   "artist": "Bernard Lavilliers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/e/0/eeed629ddd960236edc6b0c1837f87d3.mp3?hdnea=exp=1787253185~acl=/api/1/1/e/e/e/0/eeed629ddd960236edc6b0c1837f87d3.mp3*~data=user_id=0,application_id=42~hmac=40a200bf39042a27b7181e1d86640252f2934b8494326f0935146eb794df5fe6",
+   "deezerUrl": "https://www.deezer.com/track/90728579",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95ae3128c7333b57f68eeeaa03f43cd5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Androgyne",
+   "artist": "CHLOE (Thévenin)",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/9/0/919f21f483a63d8d54c826837b2a6e6a.mp3?hdnea=exp=1787253185~acl=/api/1/1/9/1/9/0/919f21f483a63d8d54c826837b2a6e6a.mp3*~data=user_id=0,application_id=42~hmac=2a0b9c3ba43ec125e1e173ccdeedfa1314207fdb4dbb7d05f15dbd56a847e220",
+   "deezerUrl": "https://www.deezer.com/track/3776602532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ca62dcfcdcd909deabb7e580feb0337/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "related"
+  },
+  {
+   "title": "Schlafen ist individuelle Anarchie",
+   "artist": "Les Reines Prochaines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/4/0/df4b7d071c91a2d67ba394ae01bfbc2e.mp3?hdnea=exp=1787253186~acl=/api/1/1/d/f/4/0/df4b7d071c91a2d67ba394ae01bfbc2e.mp3*~data=user_id=0,application_id=42~hmac=274b99f4c5e76fbf9b4362d8f1ffbe8c0be630126aff89d8a50fde672d9123fc",
+   "deezerUrl": "https://www.deezer.com/track/411050652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a05a2693433b3d366df534b8e1172aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "search"
+  },
+  {
+   "title": "✪ Ego (feat. GIMS & Lola Indigo)",
+   "artist": "Emkal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/3/0/1a31719d2933ac46d1f8ad97aec431eb.mp3?hdnea=exp=1787253186~acl=/api/1/1/1/a/3/0/1a31719d2933ac46d1f8ad97aec431eb.mp3*~data=user_id=0,application_id=42~hmac=ee956e7ac4046eef9447e94ec91e183fba5516c1288dfa80df504b33f555733f",
+   "deezerUrl": "https://www.deezer.com/track/3144745531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f60b8b6ad25140a3a87c4934322f4c44/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "search"
+  },
+  {
+   "title": "Indian Giver (2002 Remaster)",
+   "artist": "Ramones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/0/0/4a0f588a7d35dbcf96463b4f7ad43f07.mp3?hdnea=exp=1787253186~acl=/api/1/1/4/a/0/0/4a0f588a7d35dbcf96463b4f7ad43f07.mp3*~data=user_id=0,application_id=42~hmac=358732c1fceae1a92b72f2100974d247cd7db9eca37d1b93091d0653e5226525",
+   "deezerUrl": "https://www.deezer.com/track/2812478",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57cc30bc7ccc99a35ec296de9dd25da4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rennesindie",
+   "why": "search"
+  }
+ ]
+}

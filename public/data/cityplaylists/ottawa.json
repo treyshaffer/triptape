@@ -1,0 +1,186 @@
+{
+ "citySlug": "ottawa",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "A Little Touch Of Madness",
+   "artist": "Hollerado",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/2/0/b32863bdf2097b37be145fab0c11dc57.mp3?hdnea=exp=1787253001~acl=/api/1/1/b/3/2/0/b32863bdf2097b37be145fab0c11dc57.mp3*~data=user_id=0,application_id=42~hmac=16389c8aff4285e8d5a65b53c1a0411d303b4e5fa708521a11804435aa8afa6c",
+   "deezerUrl": "https://www.deezer.com/track/689423602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a79cf555f3140dee581460e43f0f57dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "King Kong",
+   "artist": "Hollerado",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/0/0/590c2636792b7ecfc3ddd2ecd3de3247.mp3?hdnea=exp=1787253001~acl=/api/1/1/5/9/0/0/590c2636792b7ecfc3ddd2ecd3de3247.mp3*~data=user_id=0,application_id=42~hmac=231baf6701e70500831088cbdceeaae89fdfedb4a165d599ea024e1227f404e3",
+   "deezerUrl": "https://www.deezer.com/track/689423562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a79cf555f3140dee581460e43f0f57dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Miss You",
+   "artist": "Feeder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/b/0/06bdb6ae09282d29d23e85580790f9b4.mp3?hdnea=exp=1787253002~acl=/api/1/1/0/6/b/0/06bdb6ae09282d29d23e85580790f9b4.mp3*~data=user_id=0,application_id=42~hmac=a14946c3cbee812c3ae039103e4c07bdecaed04cbf38598c3e2440c77143f0ef",
+   "deezerUrl": "https://www.deezer.com/track/3783859792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9c8297f1836a177d159102f5105d6ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "High",
+   "artist": "Feeder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/b/0/a1b420d6db1fde68ce14acbb74419a92.mp3?hdnea=exp=1787253002~acl=/api/1/1/a/1/b/0/a1b420d6db1fde68ce14acbb74419a92.mp3*~data=user_id=0,application_id=42~hmac=ec5cb9c5041deaaaa29a88b2aa7606e60e5f9b0e8178fabd34078a554d65a8e2",
+   "deezerUrl": "https://www.deezer.com/track/3750984412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f57821069279ff361792882f943b5666/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Hiye Otawan",
+   "artist": "Drumming Songs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/2/0/6d2211e8c97be3841b33a3017934ab31.mp3?hdnea=exp=1787253002~acl=/api/1/1/6/d/2/0/6d2211e8c97be3841b33a3017934ab31.mp3*~data=user_id=0,application_id=42~hmac=4b1337053335acf8d1cbbd9cc88ec61bb63780031c6227393912580eddde92d0",
+   "deezerUrl": "https://www.deezer.com/track/89815331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a72af7058a2e136f7064bf04c67898d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "search"
+  },
+  {
+   "title": "Cold Hard Bitch",
+   "artist": "Jet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/f/0/34f27d77a10d2634373a1f854cfa40b6.mp3?hdnea=exp=1787252727~acl=/api/1/1/3/4/f/0/34f27d77a10d2634373a1f854cfa40b6.mp3*~data=user_id=0,application_id=42~hmac=c305418c36809305f99cfd06e15285896fe703b89baefce8c1bb7999271c9f1a",
+   "deezerUrl": "https://www.deezer.com/track/1148692242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bd1b9573246b9323bd54d41b1c838e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Are You Gonna Be My Girl",
+   "artist": "Jet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/2/0/7a28707d321baf8680d6b7aa702dc848.mp3?hdnea=exp=1787252727~acl=/api/1/1/7/a/2/0/7a28707d321baf8680d6b7aa702dc848.mp3*~data=user_id=0,application_id=42~hmac=ad8988099ef1ef90b27c84156071c8d4d06c9aa2cdba569ddeba5a02dc3e21ed",
+   "deezerUrl": "https://www.deezer.com/track/1148692172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bd1b9573246b9323bd54d41b1c838e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Family Affair",
+   "artist": "Eagles Of Death Metal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/f/0/a0fdd1f3e4844587440cdd7fe172035e.mp3?hdnea=exp=1787252480~acl=/api/1/1/a/0/f/0/a0fdd1f3e4844587440cdd7fe172035e.mp3*~data=user_id=0,application_id=42~hmac=4d7ff9927e0b2190b04fb4e149b27789f78c6a9a8e35a17fed83494a900a45d9",
+   "deezerUrl": "https://www.deezer.com/track/664640922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4a37952510ee9bcdde4c22825642e57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Save A Prayer",
+   "artist": "Eagles Of Death Metal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/6/0/ee6f06f685821122af89a40627c5d3cf.mp3?hdnea=exp=1787252480~acl=/api/1/1/e/e/6/0/ee6f06f685821122af89a40627c5d3cf.mp3*~data=user_id=0,application_id=42~hmac=8e004446e3e2b38c3865192a11e28033cf9ae8a59419519897ac7a9560ee68cc",
+   "deezerUrl": "https://www.deezer.com/track/107768534",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55c1e5bef8e9c545bce8fea95cdb5c0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ottawaindie",
+   "why": "related"
+  },
+  {
+   "title": "Facing West",
+   "artist": "The Staves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/b/0/6cb85688ca13aeedc7f5d29fbe6ab4ef.mp3?hdnea=exp=1787253003~acl=/api/1/1/6/c/b/0/6cb85688ca13aeedc7f5d29fbe6ab4ef.mp3*~data=user_id=0,application_id=42~hmac=498d167ee76d0683f6ae1d70312d286d18281887dbd17246045c401558aa5402",
+   "deezerUrl": "https://www.deezer.com/track/65361206",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67ebc810152523ccd94b53bcf91dddf2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "New York",
+   "artist": "The Milk Carton Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/c/0/cac6affb224678f81fa39a0b278148cf.mp3?hdnea=exp=1787253003~acl=/api/1/1/c/a/c/0/cac6affb224678f81fa39a0b278148cf.mp3*~data=user_id=0,application_id=42~hmac=f608e2f7530d0b88a071c53072884659452fa920de725cf09959db9274919230",
+   "deezerUrl": "https://www.deezer.com/track/1006374662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6813251832a508be263eae3913aac611/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "In the Long Run",
+   "artist": "The Staves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/8/0/c785d388ab29e5a8cb983d2864007ba9.mp3?hdnea=exp=1787253003~acl=/api/1/1/c/7/8/0/c785d388ab29e5a8cb983d2864007ba9.mp3*~data=user_id=0,application_id=42~hmac=8c7f7b59dc944c8243074aeb9ba60e12376f5079f3d0462958398b3e1a70f04a",
+   "deezerUrl": "https://www.deezer.com/track/65361207",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67ebc810152523ccd94b53bcf91dddf2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "Whisper In Her Ear",
+   "artist": "The Milk Carton Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/f/0/3cf7b1cfd384176e86eaf2d3b2858ff9.mp3?hdnea=exp=1787253003~acl=/api/1/1/3/c/f/0/3cf7b1cfd384176e86eaf2d3b2858ff9.mp3*~data=user_id=0,application_id=42~hmac=1224e07e9e5f82e9b2fa2999e99f250e27004f4c825ecf07ddf2cbca575c3f72",
+   "deezerUrl": "https://www.deezer.com/track/378365271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ec6b8baea79e2acaff84c998c559545/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "MONTAGEM VECNA",
+   "artist": "DJ Escobar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/7/0/7873b1d8a71cd6a93bc6011f67158b9d.mp3?hdnea=exp=1787253003~acl=/api/1/1/7/8/7/0/7873b1d8a71cd6a93bc6011f67158b9d.mp3*~data=user_id=0,application_id=42~hmac=f8c923f7b04290995d79a31957c45ddbcd52ff4843d970bed118d5950256e5a8",
+   "deezerUrl": "https://www.deezer.com/track/3773010492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2beb127c45d9dad9f5047870b55956e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "search"
+  },
+  {
+   "title": "Never Fall In Love Again",
+   "artist": "Shawn Desman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/d/0/5ad069324407177f1e282a5651ed8058.mp3?hdnea=exp=1787252204~acl=/api/1/1/5/a/d/0/5ad069324407177f1e282a5651ed8058.mp3*~data=user_id=0,application_id=42~hmac=0979166d60fea151259faf153430931d7d066da71ca35866bef698dc8c5bfefe",
+   "deezerUrl": "https://www.deezer.com/track/2867478262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fad96d72531163faf9780ec686b90263/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canadianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "When The Storm Has Passed (Acoustic)",
+   "artist": "Great Lake Swimmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/8/0/5d83c9aeacf40b8ec21a9fba33a303bc.mp3?hdnea=exp=1787253002~acl=/api/1/1/5/d/8/0/5d83c9aeacf40b8ec21a9fba33a303bc.mp3*~data=user_id=0,application_id=42~hmac=71f8084f958f8d451e2e7e515a635055125712a182806c23e041041027127272",
+   "deezerUrl": "https://www.deezer.com/track/2449066415",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7b268c46117eb2322f9419e3108614b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Moving Pictures Silent Films",
+   "artist": "Great Lake Swimmers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/f/0/51fabbda57e871e50e212f890b145343.mp3?hdnea=exp=1787253002~acl=/api/1/1/5/1/f/0/51fabbda57e871e50e212f890b145343.mp3*~data=user_id=0,application_id=42~hmac=3fafaede07e195173de1e2e03985abc0febf41bc3a43373190080584b1310571",
+   "deezerUrl": "https://www.deezer.com/track/10847281",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1a2ed16640e69b85da0b848f2d543e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Master Pretender",
+   "artist": "First Aid Kit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/a/0/81adcf0b5c658e5f1fe277ebc989fae5.mp3?hdnea=exp=1787252467~acl=/api/1/1/8/1/a/0/81adcf0b5c658e5f1fe277ebc989fae5.mp3*~data=user_id=0,application_id=42~hmac=db77509afa615dc24a31d348db391b8fcada5c646764a8db3682e73015f919a0",
+   "deezerUrl": "https://www.deezer.com/track/78956230",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47beac9dc340e15af33614ca382a90f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "Boulder To Birmingham (Live)",
+   "artist": "Emmylou Harris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/b/0/0ab2d81c8923b33086d115141a217838.mp3?hdnea=exp=1787253003~acl=/api/1/1/0/a/b/0/0ab2d81c8923b33086d115141a217838.mp3*~data=user_id=0,application_id=42~hmac=3b32436c73ae0cb3b858b94f70cd18f5acedc6cebf475ce38de60ba67001d593",
+   "deezerUrl": "https://www.deezer.com/track/134524860",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbea63172a8e88b633ae466381b4ad6e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  },
+  {
+   "title": "My Silver Lining",
+   "artist": "First Aid Kit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/3/0/8b331e264876d205b71ee325d5993ed3.mp3?hdnea=exp=1787252467~acl=/api/1/1/8/b/3/0/8b331e264876d205b71ee325d5993ed3.mp3*~data=user_id=0,application_id=42~hmac=eadcf2d77fc87d247a1063261957c5670f8af2680a5661f59ad003a21d2a28e0",
+   "deezerUrl": "https://www.deezer.com/track/78956229",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47beac9dc340e15af33614ca382a90f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ontarioindie",
+   "why": "related"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "citySlug": "brighton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Play My Favourite Song",
+   "artist": "Tigercub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/8/0/9c847eb37445b8aa31d03ffd5006e0aa.mp3?hdnea=exp=1787253199~acl=/api/1/1/9/c/8/0/9c847eb37445b8aa31d03ffd5006e0aa.mp3*~data=user_id=0,application_id=42~hmac=ab9d1a288c33d3d652412ad40738cf3b9cb3f5f9ca2552297911bb30f0b959e6",
+   "deezerUrl": "https://www.deezer.com/track/2070291487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2db6d169ad6c596c14a25e9c1f2def3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Burning Effigies",
+   "artist": "Tigercub",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/0/0/8e054d545aea6f965cbfb4754415486f.mp3?hdnea=exp=1787253199~acl=/api/1/1/8/e/0/0/8e054d545aea6f965cbfb4754415486f.mp3*~data=user_id=0,application_id=42~hmac=55fb75cc4af737e945887a3a512d4331a0a74370a5688393abeb3a2d94612301",
+   "deezerUrl": "https://www.deezer.com/track/133707272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d16f926ee343b8b758cfefebf3f83fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bloodfeather",
+   "artist": "Highly Suspect",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/7/0/76791bad0f8c1e5eec4e564a46310166.mp3?hdnea=exp=1787253200~acl=/api/1/1/7/6/7/0/76791bad0f8c1e5eec4e564a46310166.mp3*~data=user_id=0,application_id=42~hmac=a266e30d2251b42e4aad756d231fb63f9f17b665bc967c37e835cb4a50e17b8b",
+   "deezerUrl": "https://www.deezer.com/track/103856378",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0790c389d40b0395066eaf2d5c3d50eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "Typhoons",
+   "artist": "Royal Blood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/8/0/b481c667cd224e21bab8cd662ad91126.mp3?hdnea=exp=1787253201~acl=/api/1/1/b/4/8/0/b481c667cd224e21bab8cd662ad91126.mp3*~data=user_id=0,application_id=42~hmac=9f6cb806b5fa9d7624610a78a8dd3cdfcc127e5c2d9d47d4b0d09cea6992e948",
+   "deezerUrl": "https://www.deezer.com/track/1330701192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d1ed577f90cc8b2eb9e9bc34bd42e43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "Lydia",
+   "artist": "Highly Suspect",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/6/0/d669c424acd75da3d408946293a58660.mp3?hdnea=exp=1787253200~acl=/api/1/1/d/6/6/0/d669c424acd75da3d408946293a58660.mp3*~data=user_id=0,application_id=42~hmac=09bbef9f48f7f1206dc40ee2f2aa9e7d10792de94b4317229495d70495a5c487",
+   "deezerUrl": "https://www.deezer.com/track/103856370",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0790c389d40b0395066eaf2d5c3d50eb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "Superstar",
+   "artist": "Frank Carter & The Rattlesnakes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/a/0/caa0022b25e9376aff9151b0af1a1968.mp3?hdnea=exp=1787253200~acl=/api/1/1/c/a/a/0/caa0022b25e9376aff9151b0af1a1968.mp3*~data=user_id=0,application_id=42~hmac=c42726d4de7aeb67adebc70b000f398a6fc273687e9e87e464b4648a3a1c2056",
+   "deezerUrl": "https://www.deezer.com/track/2452692475",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc5dc7c816c851d18c278ed0df9d7e08/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "Lullaby",
+   "artist": "Frank Carter & The Rattlesnakes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/d/0/afd2a5577d65e2612fec4bf039378efa.mp3?hdnea=exp=1787253200~acl=/api/1/1/a/f/d/0/afd2a5577d65e2612fec4bf039378efa.mp3*~data=user_id=0,application_id=42~hmac=88cc64a5ed0722627656cc472dbb309f05bfa00d23fe0161ac38a62dea6006f4",
+   "deezerUrl": "https://www.deezer.com/track/1895233397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41659f967ff4179d17fca8b961b9bd9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "Trouble’s Coming",
+   "artist": "Royal Blood",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/8/0/f887dbe77fce44edba6fa13b07e4bcec.mp3?hdnea=exp=1787253201~acl=/api/1/1/f/8/8/0/f887dbe77fce44edba6fa13b07e4bcec.mp3*~data=user_id=0,application_id=42~hmac=6759fbbec9eff1080259ae6f0bf2418ed31044de810af0056b175461d4b1a674",
+   "deezerUrl": "https://www.deezer.com/track/1086530062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ece7c63f969a51e9804c385b541642c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "related"
+  },
+  {
+   "title": "A Brighter Tomorrow",
+   "artist": "Mandy, Indiana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/2/0/73224f32b1d6bb8d3f9e9e8e1e8e5be8.mp3?hdnea=exp=1787253201~acl=/api/1/1/7/3/2/0/73224f32b1d6bb8d3f9e9e8e1e8e5be8.mp3*~data=user_id=0,application_id=42~hmac=fe03efc7a523285040f86bb6036fe34f907f7031871ad84af8494d24e72f6e86",
+   "deezerUrl": "https://www.deezer.com/track/3604345122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/588a61dcd8c76e50a6fcf618d0b50d1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  },
+  {
+   "title": "Love Is Like (Illa J Remix)",
+   "artist": "Omar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/0/0/ea0fb98ba94edfe1957d25ac0de28a16.mp3?hdnea=exp=1787253201~acl=/api/1/1/e/a/0/0/ea0fb98ba94edfe1957d25ac0de28a16.mp3*~data=user_id=0,application_id=42~hmac=f48b6882fef85111a9e4f9df41eb77c1ba0330f97a5c40c0a38b37d4439a91a1",
+   "deezerUrl": "https://www.deezer.com/track/3889756631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b5f7c0183f185fb1d12f80e3e819dbb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  },
+  {
+   "title": "Love Is Like",
+   "artist": "Omar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/8/0/298d8389becb3947b0a718c4bec96bd8.mp3?hdnea=exp=1787253201~acl=/api/1/1/2/9/8/0/298d8389becb3947b0a718c4bec96bd8.mp3*~data=user_id=0,application_id=42~hmac=133d2f2c8e33cf212155ff9ece89c45267d1f397c6aad052a3adbeb34d6da216",
+   "deezerUrl": "https://www.deezer.com/track/3190628331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/705792842327a0727345dc19b11efc3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  },
+  {
+   "title": "Brighter Days",
+   "artist": "Fm Belfast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/4/0/654efc0a6b71ae029c56b0dce1ebf8eb.mp3?hdnea=exp=1787253201~acl=/api/1/1/6/5/4/0/654efc0a6b71ae029c56b0dce1ebf8eb.mp3*~data=user_id=0,application_id=42~hmac=3bac4ae28f1ed4b437ea4a4ca062ed7a23804c10bace9f95686985577d094b4f",
+   "deezerUrl": "https://www.deezer.com/track/571467422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a400c20c8c151a60c9a52686c7b398a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  },
+  {
+   "title": "The Fairy Queen, Z. 629, Act V: Hymen \"My torch indeed will from such brightness shine\" (2023 Remaster)",
+   "artist": "Les Arts Florissants",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/4/0/6d48f8e1947a41e16f0acdd9e6acc18a.mp3?hdnea=exp=1787253201~acl=/api/1/1/6/d/4/0/6d48f8e1947a41e16f0acdd9e6acc18a.mp3*~data=user_id=0,application_id=42~hmac=28ea2b12209c16fe8be3d6c597e8be0bdcd81f52c9831a3bbe04ddb65f12a351",
+   "deezerUrl": "https://www.deezer.com/track/2612647372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d2504bfd1f2cc175973ee04adf06364/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  },
+  {
+   "title": "Jigs \"Robbin Powers Fancy - Miss Douglas Brigton's Jigg - Cosey's Jigg\"",
+   "artist": "The Curious Bards",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/d/0/d9da049c3bd4e9912c3194ce151dd8e2.mp3?hdnea=exp=1787253201~acl=/api/1/1/d/9/d/0/d9da049c3bd4e9912c3194ce151dd8e2.mp3*~data=user_id=0,application_id=42~hmac=92250e7425be5cc04a331d25e38375dd067131b32a2a3f49ea741ef10e5d1a15",
+   "deezerUrl": "https://www.deezer.com/track/2221118217",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4da6e34d94f2fb2bddf0d5a55ba049a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brightonindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "citySlug": "charlottesville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Belong To You",
+   "artist": "Cut Copy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/a/0/8ba782a084eb198829848f5847274ab3.mp3?hdnea=exp=1787253124~acl=/api/1/1/8/b/a/0/8ba782a084eb198829848f5847274ab3.mp3*~data=user_id=0,application_id=42~hmac=5cd24956cb46fd227e95252da015292e88ebb06fa4becb44eec0e9408fe513cf",
+   "deezerUrl": "https://www.deezer.com/track/3419931761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74f5f8197a2868ed1e40813b7ddb89b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Untitled",
+   "artist": "Kate Bollinger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/3/0/0239ec150fba7a9135a68ab3e968b336.mp3?hdnea=exp=1787253124~acl=/api/1/1/0/2/3/0/0239ec150fba7a9135a68ab3e968b336.mp3*~data=user_id=0,application_id=42~hmac=82497a844b3bcd035558165c7773b0c5914d1e705e4d11bbd163fc15979a00ed",
+   "deezerUrl": "https://www.deezer.com/track/4010577121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af120353acd555ab7ab3a0de1a66f897/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shadows",
+   "artist": "Kate Bollinger",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/c/0/40cd0bbe66ef9d1fed4947d0cb462212.mp3?hdnea=exp=1787253124~acl=/api/1/1/4/0/c/0/40cd0bbe66ef9d1fed4947d0cb462212.mp3*~data=user_id=0,application_id=42~hmac=50dfdab556e4691d6ea7a3c441317abc34f498f799f6f878ea0b42374d5a4361",
+   "deezerUrl": "https://www.deezer.com/track/1454131772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83aeeeefa6445c4819c1f08ccfb8a373/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pictures of You",
+   "artist": "Drugdealer",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/b/0/9db299ae91f1e05962fe027db6da31a9.mp3?hdnea=exp=1787253124~acl=/api/1/1/9/d/b/0/9db299ae91f1e05962fe027db6da31a9.mp3*~data=user_id=0,application_id=42~hmac=9c5ab75c957dade1bbfe004200b34500ae9c059a02928c09a948f5dd84cca3b1",
+   "deezerUrl": "https://www.deezer.com/track/3063789621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb2b5daf090d6403384b1f35e980bcd3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Give It to Me",
+   "artist": "Homeshake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/a/0/73a80dbb550b2a4cc7428a97ff594636.mp3?hdnea=exp=1787253125~acl=/api/1/1/7/3/a/0/73a80dbb550b2a4cc7428a97ff594636.mp3*~data=user_id=0,application_id=42~hmac=5707903cfd7118b3318dbc54fe43b9d397e8a87cd8ed537d1f2ecf584bebede3",
+   "deezerUrl": "https://www.deezer.com/track/4157656982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1cc3d842456c271a026b6ab48652c44e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "See You Later, I'm Gone",
+   "artist": "Whitney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/d/0/e3d32625afd4fea8342be0a0a2cba370.mp3?hdnea=exp=1787253125~acl=/api/1/1/e/3/d/0/e3d32625afd4fea8342be0a0a2cba370.mp3*~data=user_id=0,application_id=42~hmac=63868b2d9617bf7bd3d0c3baf707cac955000f9d3fa405760d5f89159283bd60",
+   "deezerUrl": "https://www.deezer.com/track/3960182591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dbfbfe9d6b711d1f30ee4d28d6518bd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Call Me Up",
+   "artist": "Homeshake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/a/0/ada03df60d9dad46f60b2a1e4d18e1e8.mp3?hdnea=exp=1787253125~acl=/api/1/1/a/d/a/0/ada03df60d9dad46f60b2a1e4d18e1e8.mp3*~data=user_id=0,application_id=42~hmac=c1b4305ac9b717aeb35f36039ccb9b255b0134024a961afed25aeabdd265ffcf",
+   "deezerUrl": "https://www.deezer.com/track/4157648602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1b6495b84f669c298ee57a16a50d932/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Lover / / Over the Moon",
+   "artist": "Alice Phoebe Lou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/4/0/2746fc0fc7259bcd5824c7bc58a7fab8.mp3?hdnea=exp=1787253125~acl=/api/1/1/2/7/4/0/2746fc0fc7259bcd5824c7bc58a7fab8.mp3*~data=user_id=0,application_id=42~hmac=b97cfb2f0f84444a5f2598fe22ff09b2547b6093b1e410d6c567e84b9886784d",
+   "deezerUrl": "https://www.deezer.com/track/3287686121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/242c25679eb780658e0a28b457d832e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Witches",
+   "artist": "Alice Phoebe Lou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/d/0/71df7bb8957ae8a171a68cf37d87aac8.mp3?hdnea=exp=1787253125~acl=/api/1/1/7/1/d/0/71df7bb8957ae8a171a68cf37d87aac8.mp3*~data=user_id=0,application_id=42~hmac=aad21d0777a1e9820f0f34553ef2014318a7c25667251d1a925d730379cc702c",
+   "deezerUrl": "https://www.deezer.com/track/3287728861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68330ea4c100546cf10fa4b667a91e7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Giving Up",
+   "artist": "Whitney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/3/0/19331484ee1c8e81c0c402e3a155fb5e.mp3?hdnea=exp=1787253125~acl=/api/1/1/1/9/3/0/19331484ee1c8e81c0c402e3a155fb5e.mp3*~data=user_id=0,application_id=42~hmac=361fabdbcca3ef0e4149657be465a46e7473c6dab5cec417b1d0ace924b6697c",
+   "deezerUrl": "https://www.deezer.com/track/717238532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0ecf9a50e519c07f931e53485d598ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "charlottesvilleindie",
+   "why": "related"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "halifax",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "On the Hood",
+   "artist": "Matt Mays",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/9/0/0c93499abeea936b1f2c32362a15925e.mp3?hdnea=exp=1787253054~acl=/api/1/1/0/c/9/0/0c93499abeea936b1f2c32362a15925e.mp3*~data=user_id=0,application_id=42~hmac=7fd429f7ca2964a37f62cef2d5cb338a0fdcbbb01ca0c6b4326a9cee162fd88a",
+   "deezerUrl": "https://www.deezer.com/track/1550676002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aff80e515fd6bedb6cf6ab37d7d309cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Queen of Portland Street",
+   "artist": "Matt Mays",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/b/0/f2b651f65445a3bb5516723f7e338840.mp3?hdnea=exp=1787253054~acl=/api/1/1/f/2/b/0/f2b651f65445a3bb5516723f7e338840.mp3*~data=user_id=0,application_id=42~hmac=9fc066d3c029a438d8f0650803b7deb343e4bd51f1227e097ebdda645c33252d",
+   "deezerUrl": "https://www.deezer.com/track/1550666822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dbbb19c537083386d0b7e1321139e99f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Always Be One (EP Version)",
+   "artist": "Night Terrors of 1927",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/9/0/ce97b2fcf8ec9f03c42668ea7f9ee234.mp3?hdnea=exp=1787253055~acl=/api/1/1/c/e/9/0/ce97b2fcf8ec9f03c42668ea7f9ee234.mp3*~data=user_id=0,application_id=42~hmac=426ee55ecbaaf66e5a9f1c1c2471256b5575804a4d32c020d05944b38cf5a769",
+   "deezerUrl": "https://www.deezer.com/track/92872314",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d421c30dc8c9a21d31dcb755506af4a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "related"
+  },
+  {
+   "title": "There’s No Tellin’ Me",
+   "artist": "Big Sugar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/0/0/5a063131805253527ca8a79e30595d20.mp3?hdnea=exp=1787253054~acl=/api/1/1/5/a/0/0/5a063131805253527ca8a79e30595d20.mp3*~data=user_id=0,application_id=42~hmac=a09e4ef259f6ad778d1952dd7a2a149f3f27bd940dc31c19b054d6c7990fa7eb",
+   "deezerUrl": "https://www.deezer.com/track/3274410601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2278addf7266e4b9cc995f01be6620ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "related"
+  },
+  {
+   "title": "Nicotina (She's All That)",
+   "artist": "Big Sugar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/e/0/5fe3b888c7dbefd84908c4e3c41925d8.mp3?hdnea=exp=1787253054~acl=/api/1/1/5/f/e/0/5fe3b888c7dbefd84908c4e3c41925d8.mp3*~data=user_id=0,application_id=42~hmac=92dc59518d20a8b4b74e3c27320ca2c28ce1a479dd87d5a35f6d5968e8266667",
+   "deezerUrl": "https://www.deezer.com/track/2191941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0418920b125e2579d9729c0cb695959c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "related"
+  },
+  {
+   "title": "Fire with Fire",
+   "artist": "Night Terrors of 1927",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/8/0/238a17853d2e0185ab58173bb3d31c22.mp3?hdnea=exp=1787253055~acl=/api/1/1/2/3/8/0/238a17853d2e0185ab58173bb3d31c22.mp3*~data=user_id=0,application_id=42~hmac=13cf824a29fd9d98890ffbcfb9f5ab7157b7e8ac8188c684b24634b5456642d8",
+   "deezerUrl": "https://www.deezer.com/track/92872312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d421c30dc8c9a21d31dcb755506af4a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "related"
+  },
+  {
+   "title": "Halifax",
+   "artist": "Rhineland",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/2/0/0f2ed3f0d839d4b41009438d2dfab5e7.mp3?hdnea=exp=1787253055~acl=/api/1/1/0/f/2/0/0f2ed3f0d839d4b41009438d2dfab5e7.mp3*~data=user_id=0,application_id=42~hmac=80cc5721f896b589015b2ae1e70edc4529e09bd00769156c7d9a4ec81a6e19a3",
+   "deezerUrl": "https://www.deezer.com/track/2074112377",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de083ec852f73c2854ca121a62f8e45e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "search"
+  },
+  {
+   "title": "Halifax",
+   "artist": "Emory Duncan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/0/0/3402f0b0757cd19e7539016b6ae98c75.mp3?hdnea=exp=1787253055~acl=/api/1/1/3/4/0/0/3402f0b0757cd19e7539016b6ae98c75.mp3*~data=user_id=0,application_id=42~hmac=26d912d402d559035f9df9ae11dd6df03f545a306441fb2608d7264a6450ac04",
+   "deezerUrl": "https://www.deezer.com/track/4029621921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcd35dd2b0ce0a0260bb522c91f36296/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "search"
+  },
+  {
+   "title": "Iskra",
+   "artist": "Indira Forza",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/c/0/3fc446332725d82acff269785c1daa2f.mp3?hdnea=exp=1787253055~acl=/api/1/1/3/f/c/0/3fc446332725d82acff269785c1daa2f.mp3*~data=user_id=0,application_id=42~hmac=5f9ec4c09177a886f5f28ad75959de513d78ffe5aea3ebe244c03356775d6ee8",
+   "deezerUrl": "https://www.deezer.com/track/1764748607",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50a266c26909734154997955cf0d31d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "search"
+  },
+  {
+   "title": "Souvenirs, souvenirs",
+   "artist": "Johnny Hallyday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/e/5/0/ee581148b28600447e3a3c59fef86c7e.mp3?hdnea=exp=1787253055~acl=/api/1/1/e/e/5/0/ee581148b28600447e3a3c59fef86c7e.mp3*~data=user_id=0,application_id=42~hmac=93844444fe60ba0767abaf7a4e99a8ea216ddd103761684a0a43d9b3e6416cd6",
+   "deezerUrl": "https://www.deezer.com/track/549690",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccba8d7fe2e2e73a296864b05ea7e465/250x250-000000-80-0-0.jpg",
+   "genreSlug": "halifaxindie",
+   "why": "search"
+  },
+  {
+   "title": "Changes",
+   "artist": "Classified",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/4/0/6e4b37b79a01166bd22c278cccce8f38.mp3?hdnea=exp=1787253055~acl=/api/1/1/6/e/4/0/6e4b37b79a01166bd22c278cccce8f38.mp3*~data=user_id=0,application_id=42~hmac=e73c2cd04a8a4684e149c7ef07b04b911ad4b3ffabfa5953d72fad23e64a2d7a",
+   "deezerUrl": "https://www.deezer.com/track/487066392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/70de2945db19395f90ec8eff6f866bdb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inner Ninja (feat. David Myles)",
+   "artist": "Classified",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/0/0/2f0939c9ed891e6c055d9fb87d8cc4d0.mp3?hdnea=exp=1787253055~acl=/api/1/1/2/f/0/0/2f0939c9ed891e6c055d9fb87d8cc4d0.mp3*~data=user_id=0,application_id=42~hmac=f8e4014e7e1401450d4433a0f439c415210dcad4ac28c9983840f77390a23096",
+   "deezerUrl": "https://www.deezer.com/track/69083930",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2c9ac9aae73d792feadfa53be0dc489/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "While Driving",
+   "artist": "Berner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/b/0/29b4f5f557448fa0778658b043f54a17.mp3?hdnea=exp=1787253056~acl=/api/1/1/2/9/b/0/29b4f5f557448fa0778658b043f54a17.mp3*~data=user_id=0,application_id=42~hmac=cbe9238629076cec10e7cfe562525ac24353d5b9d5ee84e1dfda5f67f6c54cd4",
+   "deezerUrl": "https://www.deezer.com/track/1145984232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52a77a255c5d401ec0f49194dbd303ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Pressure",
+   "artist": "Swollen Members",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/b/0/a5b7b52b1e7dc52d1c1202d9b131f536.mp3?hdnea=exp=1787253056~acl=/api/1/1/a/5/b/0/a5b7b52b1e7dc52d1c1202d9b131f536.mp3*~data=user_id=0,application_id=42~hmac=afb0355db510f925dbb8b598800646b0f9b3286a342c91a137f77ab48a8702a5",
+   "deezerUrl": "https://www.deezer.com/track/5948545",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb16b98b9bdc49db7c9b42f45bc0eda9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Chemical Imbalance",
+   "artist": "Swollen Members",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/0/0/5e08e71c521104661d1c37930f94e627.mp3?hdnea=exp=1787253056~acl=/api/1/1/5/e/0/0/5e08e71c521104661d1c37930f94e627.mp3*~data=user_id=0,application_id=42~hmac=00a142d031f44592a089b61f6020cdaf1fea366c7d0bd1139d3600fa1e664e3e",
+   "deezerUrl": "https://www.deezer.com/track/9965252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c418b9ad78d21b65e23c09628ae7edb2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Lots Of Green",
+   "artist": "Berner",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/8/0/f585cdc8b8d81233c50dd22ce1ed6ca5.mp3?hdnea=exp=1787253056~acl=/api/1/1/f/5/8/0/f585cdc8b8d81233c50dd22ce1ed6ca5.mp3*~data=user_id=0,application_id=42~hmac=7db33c1faed8491f000560e1a477eb9a7979a7b761b33f8e373123292f0cae11",
+   "deezerUrl": "https://www.deezer.com/track/3058952391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1ee84a23ec4fe9357d66ca9413d8191/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Snitch",
+   "artist": "Obie Trice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/c/0/01cf7c9c46cd04864a7a456ab4316295.mp3?hdnea=exp=1787253056~acl=/api/1/1/0/1/c/0/01cf7c9c46cd04864a7a456ab4316295.mp3*~data=user_id=0,application_id=42~hmac=1fed429127e36ad20d8e36b54e6c40b28387b18c1d47e274ea49ef8e19c947bd",
+   "deezerUrl": "https://www.deezer.com/track/1574047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1c7ec5f39706455f5207dac4861bc67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Start A Fire",
+   "artist": "B-Real",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/b/0/cdb1b5877416275c3e261b6dc9a440b7.mp3?hdnea=exp=1787253056~acl=/api/1/1/c/d/b/0/cdb1b5877416275c3e261b6dc9a440b7.mp3*~data=user_id=0,application_id=42~hmac=c3c621e49607ca3177db57ea8b59ac9717b6d0d234156d1718d1f712809954c5",
+   "deezerUrl": "https://www.deezer.com/track/479338992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd6ab7db825d24d0ba5e159740cb0b7f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "The Setup",
+   "artist": "Obie Trice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/e/0/e8eddd61f21e13a52feb140d2a6ffcd4.mp3?hdnea=exp=1787253056~acl=/api/1/1/e/8/e/0/e8eddd61f21e13a52feb140d2a6ffcd4.mp3*~data=user_id=0,application_id=42~hmac=7f7d798e4aa5514c1de2d8eaef4eef783ae713bfc955de2540a1333e41f73538",
+   "deezerUrl": "https://www.deezer.com/track/2231821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a6fa0abc822b2625aa707f0f52e4905/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  },
+  {
+   "title": "Don't Ya Dare Laugh",
+   "artist": "B-Real",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/a/0/9fa9be0d98a628a7265e7ba4eb836add.mp3?hdnea=exp=1787253056~acl=/api/1/1/9/f/a/0/9fa9be0d98a628a7265e7ba4eb836add.mp3*~data=user_id=0,application_id=42~hmac=0c42ba94c77f9057bf402f65b2953d40c7819ee32c84aa39fec92f44a1171429",
+   "deezerUrl": "https://www.deezer.com/track/69228113",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dcac9eeced9f23c7db2459739a81cab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "atlanticcanadahiphop",
+   "why": "related"
+  }
+ ]
+}

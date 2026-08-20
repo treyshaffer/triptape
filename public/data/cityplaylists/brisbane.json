@@ -1,0 +1,186 @@
+{
+ "citySlug": "brisbane",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "INDIE**",
+   "artist": "Chase B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/5/0/dd5405e648de97310abf29003c20bde2.mp3?hdnea=exp=1787252620~acl=/api/1/1/d/d/5/0/dd5405e648de97310abf29003c20bde2.mp3*~data=user_id=0,application_id=42~hmac=c96d3c4c10382571132a292ca98234166bfd8e09024dc48f3a12fab3a324d36d",
+   "deezerUrl": "https://www.deezer.com/track/3869678581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fdb33f716136f6fd42ed951e63f0e30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbaneindie",
+   "why": "search"
+  },
+  {
+   "title": "Brisbane / Electrical Storm",
+   "artist": "John Kennedy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/d/0/38def86988ead12bb7c4c48014585d93.mp3?hdnea=exp=1787252620~acl=/api/1/1/3/8/d/0/38def86988ead12bb7c4c48014585d93.mp3*~data=user_id=0,application_id=42~hmac=324356f92d13bcb23b0e36bb904885041174f94181d7b829a1200c2571a006d2",
+   "deezerUrl": "https://www.deezer.com/track/3490740031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cffcf38678796595360d9757166bdeb7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbaneindie",
+   "why": "search"
+  },
+  {
+   "title": "Resistiré",
+   "artist": "Resistiré 2020",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/1/0/4b18ee781a727e1eb203a641aeaa32e3.mp3?hdnea=exp=1787252620~acl=/api/1/1/4/b/1/0/4b18ee781a727e1eb203a641aeaa32e3.mp3*~data=user_id=0,application_id=42~hmac=7bf17d529795c10029f8aaad876720a0620bdc2d63486dcb8327dfa27fb2241a",
+   "deezerUrl": "https://www.deezer.com/track/918980822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffb209f13c8d1b19cbcb0772032c9117/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbaneindie",
+   "why": "search"
+  },
+  {
+   "title": "Olvide Respirar (feat. David Bisbal)",
+   "artist": "India Martinez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/7/0/f2725597f8e6104f126eb97c204ffab8.mp3?hdnea=exp=1787252620~acl=/api/1/1/f/2/7/0/f2725597f8e6104f126eb97c204ffab8.mp3*~data=user_id=0,application_id=42~hmac=0340617f6da3db8359a61d38755a3f055ff888d787c5705ebb141d8478871ead",
+   "deezerUrl": "https://www.deezer.com/track/87677223",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34a31a59b7421b8ac8e42c78b2f6f31b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbaneindie",
+   "why": "search"
+  },
+  {
+   "title": "Y, ¿Si Fuera Ella? (+ Es +)",
+   "artist": "Pablo Alborán",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/8/0/1f87199ec52c481d5b586b19931a402f.mp3?hdnea=exp=1787252620~acl=/api/1/1/1/f/8/0/1f87199ec52c481d5b586b19931a402f.mp3*~data=user_id=0,application_id=42~hmac=2dd73bb589fc60d95ac3f10e3ccd07e1a7dd78ae5938aabfe8efdbda086f5cf5",
+   "deezerUrl": "https://www.deezer.com/track/361103291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa62cab83f75384146280779fc4502d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbaneindie",
+   "why": "search"
+  },
+  {
+   "title": "MBAPPÉ (feat. KAHUKX)",
+   "artist": "DAY1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/7/0/a5714849d0d630684e73b5d94e98c9b8.mp3?hdnea=exp=1787252620~acl=/api/1/1/a/5/7/0/a5714849d0d630684e73b5d94e98c9b8.mp3*~data=user_id=0,application_id=42~hmac=487e4913410c19a5c15a0498e9616f3f8880c7e204d516d36bd9390006c741aa",
+   "deezerUrl": "https://www.deezer.com/track/1746104957",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c0803b03bc3153c96643d53cb233e70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "BOSS",
+   "artist": "DAY1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/9/0/fa94a91b0add7d139dc93935fb3cba3b.mp3?hdnea=exp=1787252620~acl=/api/1/1/f/a/9/0/fa94a91b0add7d139dc93935fb3cba3b.mp3*~data=user_id=0,application_id=42~hmac=7350675e3de1198397a516c65eeeed0426e8a8ceb31a8fa55422d3f73b7e47be",
+   "deezerUrl": "https://www.deezer.com/track/803405702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fa42794f762fd18b98a8a49ad4e2f33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Where We Go",
+   "artist": "TOBi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/8/0/5788074a2ed0cfe4cc4a675a3c604275.mp3?hdnea=exp=1787252620~acl=/api/1/1/5/7/8/0/5788074a2ed0cfe4cc4a675a3c604275.mp3*~data=user_id=0,application_id=42~hmac=9d34828e1dcf8faa8c2939b77658e82a607dde1c8477034100ad06497df8dbee",
+   "deezerUrl": "https://www.deezer.com/track/2781495552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7741bc6f8162623d0e1fd832b783ab40/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get You Right",
+   "artist": "Open Till L8",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/f/0/52f5f4b811778e2689528e457f5ec97c.mp3?hdnea=exp=1787252620~acl=/api/1/1/5/2/f/0/52f5f4b811778e2689528e457f5ec97c.mp3*~data=user_id=0,application_id=42~hmac=cb3b84abbf62e4a62f61404f991cdef8bd8ded1f365426886429c81f9b9bb517",
+   "deezerUrl": "https://www.deezer.com/track/3480707601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63d551603cb7e7d3bd6017ae1a5cc204/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get It (feat. Gunna, Abra Cadabra & Kelvyn Colt)",
+   "artist": "Charlie sloth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/8/0/1f88bbc1de4077ce3cd905a3c08ae853.mp3?hdnea=exp=1787252620~acl=/api/1/1/1/f/8/0/1f88bbc1de4077ce3cd905a3c08ae853.mp3*~data=user_id=0,application_id=42~hmac=ac751fd0fe03c9f46fdb8fc0b09b7c7359ee3626589b0c82dc9624f6df3c668a",
+   "deezerUrl": "https://www.deezer.com/track/1212810172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b4ee3664b7720620e234aa812a6a261/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Shitty Amps",
+   "artist": "Flangipanis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/9/0/86927c600949a4e02038adf4719a90d5.mp3?hdnea=exp=1787252621~acl=/api/1/1/8/6/9/0/86927c600949a4e02038adf4719a90d5.mp3*~data=user_id=0,application_id=42~hmac=0f1a9df76b5a85945d2bb7956d60ca88151778b01ee344964719ae7c060e8b86",
+   "deezerUrl": "https://www.deezer.com/track/570148412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5d174224f71ce5e20048c1b130de44d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fuck You and Your Stupid Party",
+   "artist": "Flangipanis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/f/0/22fc39cf707790c725964bd0e42ea76c.mp3?hdnea=exp=1787252621~acl=/api/1/1/2/2/f/0/22fc39cf707790c725964bd0e42ea76c.mp3*~data=user_id=0,application_id=42~hmac=0880a4434139a4dec5a86d3cd1bf77b634d3522fc3a0b051a629376f3befa1b3",
+   "deezerUrl": "https://www.deezer.com/track/570148382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5d174224f71ce5e20048c1b130de44d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Brisbane City Punk",
+   "artist": "Mouthguard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/4/0/e547fca02fdc18ad6bdf05322e7dc8f7.mp3?hdnea=exp=1787252621~acl=/api/1/1/e/5/4/0/e547fca02fdc18ad6bdf05322e7dc8f7.mp3*~data=user_id=0,application_id=42~hmac=4ab755f5ffad145b7a5597e11c8464d4f7b992c6e8539087d1f22456d50c40bd",
+   "deezerUrl": "https://www.deezer.com/track/4051517641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22dd07bf8330d32bbe4d111c39ec324a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "brisbanepunk",
+   "why": "search"
+  },
+  {
+   "title": "Looking Glass (Ed Solo Remix)",
+   "artist": "Kingfisha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/8/0/b68180e055f116fa619af6bd239145c6.mp3?hdnea=exp=1787252622~acl=/api/1/1/b/6/8/0/b68180e055f116fa619af6bd239145c6.mp3*~data=user_id=0,application_id=42~hmac=803b70c7024c971e70622ab645a5005f8d23d23b6d6cf5f2d8b2cb87768269c7",
+   "deezerUrl": "https://www.deezer.com/track/549758992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da6f7d768cb5d8121fe905ca3e992950/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianreggaefusion",
+   "why": "exemplar"
+  },
+  {
+   "title": "In a Memory",
+   "artist": "Kingfisha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/0/0/35049ab1518f3cece00691d0a5011ef5.mp3?hdnea=exp=1787252622~acl=/api/1/1/3/5/0/0/35049ab1518f3cece00691d0a5011ef5.mp3*~data=user_id=0,application_id=42~hmac=4358298b6204db50bb8281ab5a3b32012f2651064c433993e08c54b713243f5a",
+   "deezerUrl": "https://www.deezer.com/track/1813872927",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d482e613117ddd5961c81c419d7d84b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianreggaefusion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Caged",
+   "artist": "Death by Denim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/f/0/4bfa916ed542f2dc85ad3583e7e73003.mp3?hdnea=exp=1787252623~acl=/api/1/1/4/b/f/0/4bfa916ed542f2dc85ad3583e7e73003.mp3*~data=user_id=0,application_id=42~hmac=be46ff10b8ada9fed7a9eacb6e17847dfc8ab1e54964d0e5a4e3969b2f76b724",
+   "deezerUrl": "https://www.deezer.com/track/1283587852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a8981916a2cdb077f293770a47a245e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Wiggy",
+   "artist": "Death by Denim",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/6/0/3863b2aaa5ed9af84f561ebd7517900e.mp3?hdnea=exp=1787252623~acl=/api/1/1/3/8/6/0/3863b2aaa5ed9af84f561ebd7517900e.mp3*~data=user_id=0,application_id=42~hmac=15c385da7aa487f2f4a78c597fca9a7bd3e715df2d188912cd218d4711d47164",
+   "deezerUrl": "https://www.deezer.com/track/1283587882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f79b82c27d3b3a4ef7b616e153df2ee1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chiller",
+   "artist": "Dumb Punts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/c/0/b2cb25865d39259c3a7142b18d2bd65e.mp3?hdnea=exp=1787252625~acl=/api/1/1/b/2/c/0/b2cb25865d39259c3a7142b18d2bd65e.mp3*~data=user_id=0,application_id=42~hmac=cef7a5f82947f4a8235f7955cc480c4cbf828d0068ca3e05c67dcdb672f7e890",
+   "deezerUrl": "https://www.deezer.com/track/1102957202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c1d31abcd724b69a11eb8993171696af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiangaragepunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "RUN",
+   "artist": "San Cisco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/8/0/988384f604f7d51616df422ec65d1de0.mp3?hdnea=exp=1787252626~acl=/api/1/1/9/8/8/0/988384f604f7d51616df422ec65d1de0.mp3*~data=user_id=0,application_id=42~hmac=b4d74e9a1b63e77b263a44c19c8d47b9904dac9cbaaee0395bee3ca0b4b73409",
+   "deezerUrl": "https://www.deezer.com/track/87542771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b6b6fa9c887e89902ca3701227b947a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Touching and Talking",
+   "artist": "Sycco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/d/0/9eda35de0f464ab0b244ba2e3c561cc0.mp3?hdnea=exp=1787252237~acl=/api/1/1/9/e/d/0/9eda35de0f464ab0b244ba2e3c561cc0.mp3*~data=user_id=0,application_id=42~hmac=56c5366512fe67e123f392d38d6160d4ac9e1165cbbd402146505c4fb283f88b",
+   "deezerUrl": "https://www.deezer.com/track/2842531342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5dc5f79b5de612ed846a387060462e71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianalternativepop",
+   "why": "exemplar"
+  }
+ ]
+}

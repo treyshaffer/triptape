@@ -1,0 +1,186 @@
+{
+ "citySlug": "austin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Car Outside",
+   "artist": "Jimmy LaFave",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/1/0/8219b1c28230751ac123859730daadaf.mp3?hdnea=exp=1787252433~acl=/api/1/1/8/2/1/0/8219b1c28230751ac123859730daadaf.mp3*~data=user_id=0,application_id=42~hmac=dc652dca3e6365d27ccb21b9439036e1d5907c4eba3e08c52f209e3f182f98e2",
+   "deezerUrl": "https://www.deezer.com/track/611202922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a69bbc68d1a66e7a7dbc6fc719d5dc31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Beauty of You",
+   "artist": "Jimmy LaFave",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/8/0/068501296984cb2e145f52e3a3dcfee0.mp3?hdnea=exp=1787252433~acl=/api/1/1/0/6/8/0/068501296984cb2e145f52e3a3dcfee0.mp3*~data=user_id=0,application_id=42~hmac=1315f9d2d80d80d2ea240c4d9454d20a5fbf630f030f8b5b86ab860a2e1df1e0",
+   "deezerUrl": "https://www.deezer.com/track/130840636",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b142cb43342a776d233f15ce31ec0f10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinsingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Man's Blood",
+   "artist": "Ray Bonneville",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/1/0/0417980e3149fc6a36f30b27cf639e23.mp3?hdnea=exp=1787252434~acl=/api/1/1/0/4/1/0/0417980e3149fc6a36f30b27cf639e23.mp3*~data=user_id=0,application_id=42~hmac=84102cd557a36ed4f2405032a5a43ef485d367aa563025374e8da41523fbace4",
+   "deezerUrl": "https://www.deezer.com/track/616652352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41983bb58058ed299919e4ada22df394/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinsingersongwriter",
+   "why": "related"
+  },
+  {
+   "title": "The Lucky One",
+   "artist": "Alison Krauss & Union Station",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/8/0/6d82558dfb4e2b25c86bf395a4cdea13.mp3?hdnea=exp=1787252435~acl=/api/1/1/6/d/8/0/6d82558dfb4e2b25c86bf395a4cdea13.mp3*~data=user_id=0,application_id=42~hmac=9cb7989443c4c43a0cbb177d506b3c401aa55f09fa6d0ac8691e3b2a77731d2e",
+   "deezerUrl": "https://www.deezer.com/track/737298852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10952801718a12a1829dd54b7cc820c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinamericana",
+   "why": "related"
+  },
+  {
+   "title": "Everybody Wants To Be A Cowboy",
+   "artist": "Kacey Musgraves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/b/0/3eb0ed75e8c40f24678553b36700db19.mp3?hdnea=exp=1787252435~acl=/api/1/1/3/e/b/0/3eb0ed75e8c40f24678553b36700db19.mp3*~data=user_id=0,application_id=42~hmac=61c59bb306a89e963db727e1d6803b5e6ccef22dc30df0913baefc3dbbfe9683",
+   "deezerUrl": "https://www.deezer.com/track/3991431831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97eafa46695c2708becd77df73766e7c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinamericana",
+   "why": "related"
+  },
+  {
+   "title": "Paper Airplane",
+   "artist": "Alison Krauss & Union Station",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/9/0/499a2b4840e03e8d6448767f9ad6c022.mp3?hdnea=exp=1787252435~acl=/api/1/1/4/9/9/0/499a2b4840e03e8d6448767f9ad6c022.mp3*~data=user_id=0,application_id=42~hmac=b3b6035e30179250cf94519dd10bcc9fefb4618cb0f3c6a41a61a4cbb1276c30",
+   "deezerUrl": "https://www.deezer.com/track/10214144",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de169042f5747581f457ddcb16bf9855/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinamericana",
+   "why": "related"
+  },
+  {
+   "title": "Do Something New in my Life",
+   "artist": "Austine Okeke",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/5/0/7750cc30de7dcc467b20a3f70968e490.mp3?hdnea=exp=1787252436~acl=/api/1/1/7/7/5/0/7750cc30de7dcc467b20a3f70968e490.mp3*~data=user_id=0,application_id=42~hmac=a6cd2e10de0c49df8495ae375eae19a6ddbd7001d5d7a47db0046bbdf895a080",
+   "deezerUrl": "https://www.deezer.com/track/2969241741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d875b28976599f42d35c4ec35199e3ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austindie",
+   "why": "search"
+  },
+  {
+   "title": "33",
+   "artist": "Ntg",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/3/0/80387fd3b4e5d836d80566f99a66a4bd.mp3?hdnea=exp=1787252436~acl=/api/1/1/8/0/3/0/80387fd3b4e5d836d80566f99a66a4bd.mp3*~data=user_id=0,application_id=42~hmac=38750220c27bf30c8747f28c093847f40ba733bedd9b63db048b49bed7a332e6",
+   "deezerUrl": "https://www.deezer.com/track/2429357705",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c91190de8218e24c7ebe51f699e6e5d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austindie",
+   "why": "search"
+  },
+  {
+   "title": "Mmm Yeah",
+   "artist": "Austin Mahone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/5/0/8958cbc69da672800b0de257d9520263.mp3?hdnea=exp=1787252436~acl=/api/1/1/8/9/5/0/8958cbc69da672800b0de257d9520263.mp3*~data=user_id=0,application_id=42~hmac=1b02de4098fb544a1a2c8dcbcd8731872637ddff3fc047ddaf15cf8923f5de00",
+   "deezerUrl": "https://www.deezer.com/track/3801554592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9f775bb2d5cf66314219d3a595d5c83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austindie",
+   "why": "search"
+  },
+  {
+   "title": "Waking Up",
+   "artist": "Annabelle Chairlegs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/d/0/1ed2bfce85e2c2e663e6eca022252ae1.mp3?hdnea=exp=1787252437~acl=/api/1/1/1/e/d/0/1ed2bfce85e2c2e663e6eca022252ae1.mp3*~data=user_id=0,application_id=42~hmac=662e70e007b4d02219dfdfd081daa46fd9ede6ad04b064a7a006e012f681b6fe",
+   "deezerUrl": "https://www.deezer.com/track/3580716911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eca209c3566a4919546c677851bb5d59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pipeline",
+   "artist": "Annabelle Chairlegs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/8/0/5987b7e1b766f51549021304989b81f4.mp3?hdnea=exp=1787252437~acl=/api/1/1/5/9/8/0/5987b7e1b766f51549021304989b81f4.mp3*~data=user_id=0,application_id=42~hmac=02de421b3866a2f45f069b626a8d0dd3e9d679a6b74b874f0fe9dd770445941f",
+   "deezerUrl": "https://www.deezer.com/track/98077096",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2d0a38ba6f0ad01d200bd2be7b0a69b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Roam",
+   "artist": "The B-52's",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/1/0/e91a4a677696a2dacb0ac49b5b4c7e12.mp3?hdnea=exp=1787252437~acl=/api/1/1/e/9/1/0/e91a4a677696a2dacb0ac49b5b4c7e12.mp3*~data=user_id=0,application_id=42~hmac=35018ebdca1ba18e232e4abbdab331458fc2917d1a246a4ba172801c5ee28e56",
+   "deezerUrl": "https://www.deezer.com/track/3929352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/03fefe8c21e09377a1452d3c251b62ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinrock",
+   "why": "related"
+  },
+  {
+   "title": "Austin Texas Mental Hospital, Pt. 1",
+   "artist": "Stars of the Lid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/e/0/86e5da279d33be9d7b04f87cb46c9d70.mp3?hdnea=exp=1787252438~acl=/api/1/1/8/6/e/0/86e5da279d33be9d7b04f87cb46c9d70.mp3*~data=user_id=0,application_id=42~hmac=81fbb1b3e718e2df1213aae1946b3cd3951e3f68f4cbc96b46275235efcc5608",
+   "deezerUrl": "https://www.deezer.com/track/62304829",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec212fb04a1e1c82ea415c98c85c7b17/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinmetal",
+   "why": "search"
+  },
+  {
+   "title": "Austin Texas Mental Hospital, Pt. 2",
+   "artist": "Stars of the Lid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/a/0/a2aff21b6f0fd081bb5b8a4d531b95c0.mp3?hdnea=exp=1787252438~acl=/api/1/1/a/2/a/0/a2aff21b6f0fd081bb5b8a4d531b95c0.mp3*~data=user_id=0,application_id=42~hmac=98dcdfec0ed8e7d6e5c24d449467433c2a2ecb0a160f0d54163a1821bcfeeafe",
+   "deezerUrl": "https://www.deezer.com/track/62304830",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec212fb04a1e1c82ea415c98c85c7b17/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinmetal",
+   "why": "search"
+  },
+  {
+   "title": "Heavy Metal",
+   "artist": "Austin Snell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/a/0/97aab58939835e83281f691cfe7d80ec.mp3?hdnea=exp=1787252438~acl=/api/1/1/9/7/a/0/97aab58939835e83281f691cfe7d80ec.mp3*~data=user_id=0,application_id=42~hmac=73aaccf8ee1fa11da0e5678d82e625111353b73d2846a62a5821c2aab1c91b0d",
+   "deezerUrl": "https://www.deezer.com/track/3212941681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be2363d0a0a971d1a2632fb4fc31970f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austinmetal",
+   "why": "search"
+  },
+  {
+   "title": "If That Ain't Country- Part 2 (Live at Billy Bob's Texas, Forth Worth, TX)",
+   "artist": "David Allan Coe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/3/0/0633c3b5bf77bfd742ab424ab44979ad.mp3?hdnea=exp=1787252439~acl=/api/1/1/0/6/3/0/0633c3b5bf77bfd742ab424ab44979ad.mp3*~data=user_id=0,application_id=42~hmac=de7c5a2b22116687848b5a5110c8fe1d265b7fae806e666d8353a65dbb39cda7",
+   "deezerUrl": "https://www.deezer.com/track/1028521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ef2611493e80a4bc2bb22868b82e49b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texascountry",
+   "why": "search"
+  },
+  {
+   "title": "Yellow Rose of Texas (Live)",
+   "artist": "Country's Family Reunion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/4/0/904f4129ecf1e338ce1a888cc4ac364d.mp3?hdnea=exp=1787252439~acl=/api/1/1/9/0/4/0/904f4129ecf1e338ce1a888cc4ac364d.mp3*~data=user_id=0,application_id=42~hmac=e9e59abfe7e4ccfedfe7737d3cd56b0cb3e6e6c56d5c941f4b4a051af38a515d",
+   "deezerUrl": "https://www.deezer.com/track/2506722021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98fba263ff1aa239b9236a6bf65bc44d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texascountry",
+   "why": "search"
+  },
+  {
+   "title": "In This Life",
+   "artist": "Rock Bottom String Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/a/0/6dae4da70a0c3a4196d9754895953d56.mp3?hdnea=exp=1787252439~acl=/api/1/1/6/d/a/0/6dae4da70a0c3a4196d9754895953d56.mp3*~data=user_id=0,application_id=42~hmac=9ad9338a5602948f2da9f575acb42d380d2a7aa11a0c1772649175db214c69c7",
+   "deezerUrl": "https://www.deezer.com/track/2276804817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1def51ff97c96d0a8a520d5a3a16eb33/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanmarcostxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Devil in Me",
+   "artist": "Rock Bottom String Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/a/0/36ad2c0a647cf5328f7345d558a21f94.mp3?hdnea=exp=1787252439~acl=/api/1/1/3/6/a/0/36ad2c0a647cf5328f7345d558a21f94.mp3*~data=user_id=0,application_id=42~hmac=b7bd2c90adf449ebf9551e6a7327747d194f86eb611e5b888122485af046fdbd",
+   "deezerUrl": "https://www.deezer.com/track/77853179",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6d3ccff5bf6399ae98dfe73c6553100/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanmarcostxindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Paradise",
+   "artist": "Pat Green",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/6/0/8b6967fe2bddb38e7cccf07f7f4b4293.mp3?hdnea=exp=1787252440~acl=/api/1/1/8/b/6/0/8b6967fe2bddb38e7cccf07f7f4b4293.mp3*~data=user_id=0,application_id=42~hmac=9f1aa543cadfb50f8a50b185259152819af7ad0961dad4e6c586a86259f2e305",
+   "deezerUrl": "https://www.deezer.com/track/1349251812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f28fff025ca5b2069745732383c8dd88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classictexascountry",
+   "why": "exemplar"
+  }
+ ]
+}

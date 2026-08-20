@@ -1,0 +1,186 @@
+{
+ "citySlug": "richmond",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Kid Sisyphus",
+   "artist": "Piranha Rama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/4/0/194695d8de174de842bb9c2d40f2c37b.mp3?hdnea=exp=1787253017~acl=/api/1/1/1/9/4/0/194695d8de174de842bb9c2d40f2c37b.mp3*~data=user_id=0,application_id=42~hmac=d7f1db20df9d085ac17f88d9e868de9a3f8bfc4ed2db380c4255119c789a4f8e",
+   "deezerUrl": "https://www.deezer.com/track/4034347541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d2c4b0330e3f6b8a3165d82cb70532d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indigo Road",
+   "artist": "Joey Fehrenbach",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/8/0/a88bf680d2df7d1acd667bb8b2a90496.mp3?hdnea=exp=1787253018~acl=/api/1/1/a/8/8/0/a88bf680d2df7d1acd667bb8b2a90496.mp3*~data=user_id=0,application_id=42~hmac=063b54a0972c2e3a0550727ee0b65212093d2d6c621515b4eed5574e688d1625",
+   "deezerUrl": "https://www.deezer.com/track/73676174",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cc69cf7c7cd7facc12e6a53ef63913a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Beat It",
+   "artist": "Future",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/a/0/47acbf31043b5ba007249091ba99cfa8.mp3?hdnea=exp=1787253018~acl=/api/1/1/4/7/a/0/47acbf31043b5ba007249091ba99cfa8.mp3*~data=user_id=0,application_id=42~hmac=c5d7db295346ed4a02a65b113edbc164efdb4b4c33ca4011c08f1934a8d426da",
+   "deezerUrl": "https://www.deezer.com/track/2747874871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/475b27916ce9ad78b45236d307cd3b94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Raven Gegen Deutschland (Frittenbude Indiefresse Remix)",
+   "artist": "Egotronic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/2/0/8d221d257819d870f53a9a9f2010492d.mp3?hdnea=exp=1787253018~acl=/api/1/1/8/d/2/0/8d221d257819d870f53a9a9f2010492d.mp3*~data=user_id=0,application_id=42~hmac=36938792288f57aab10abb0e60ea59dbedc77337dba3e75a0d7131cb479d5260",
+   "deezerUrl": "https://www.deezer.com/track/1711533257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b47b6ee58926244ad145272f18dfd21d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "O Rei Da Rua / Paixão Na Índia / Salvador Dalino / Gênio Da Lata",
+   "artist": "Asa De Águia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/c/0/18c744fa345b024afbdd47e669abf21c.mp3?hdnea=exp=1787253018~acl=/api/1/1/1/8/c/0/18c744fa345b024afbdd47e669abf21c.mp3*~data=user_id=0,application_id=42~hmac=8225f0a562cd328dbca989ff03c509840ba0fd3da17634b6de5819f463da3c70",
+   "deezerUrl": "https://www.deezer.com/track/2744992411",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b57bedc033e6cb31a1015f9ce998a02/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Índio Mensageiro",
+   "artist": "Aguila Real",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/3/0/333a0fbd1ae7227bc71b1d2a995d31d4.mp3?hdnea=exp=1787253018~acl=/api/1/1/3/3/3/0/333a0fbd1ae7227bc71b1d2a995d31d4.mp3*~data=user_id=0,application_id=42~hmac=68b666d5bc8b081b860a75eae600156d69d75f7b72734b8541735dcc2e84874c",
+   "deezerUrl": "https://www.deezer.com/track/3140253381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b921d90de88f89c27d0b8c79f1e0a99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Really Wanna Be With You",
+   "artist": "Durand Jones & The Indications",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/f/0/72f2f37c64dce95e5fb11bdd8a737b44.mp3?hdnea=exp=1787253018~acl=/api/1/1/7/2/f/0/72f2f37c64dce95e5fb11bdd8a737b44.mp3*~data=user_id=0,application_id=42~hmac=9ed2f5e6dcf838511020d5932449cebcdd4c0ef1a501f0f938b33b856a398808",
+   "deezerUrl": "https://www.deezer.com/track/3243621071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e93e3e8d4cc2cafaecec14ded0e9aac5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Reach Out",
+   "artist": "Durand Jones & The Indications",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/d/0/03d91752ef4272e1a6ec4a3d5dcab2d4.mp3?hdnea=exp=1787253018~acl=/api/1/1/0/3/d/0/03d91752ef4272e1a6ec4a3d5dcab2d4.mp3*~data=user_id=0,application_id=42~hmac=9eb4bd7809ddccb2d72a917a7157a262da58702d2b6a2e588faf2a9d1e457364",
+   "deezerUrl": "https://www.deezer.com/track/1346281022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2c12f9832c7bcf0cbe9be16211c150b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Ready For Love",
+   "artist": "India.Arie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/0/0/be0d682af6e2fccd9e779c80546951b0.mp3?hdnea=exp=1787253018~acl=/api/1/1/b/e/0/0/be0d682af6e2fccd9e779c80546951b0.mp3*~data=user_id=0,application_id=42~hmac=47017def7660a7e9f65e4dd2ed7fd69c72ac1be13141468a00a476844b413c95",
+   "deezerUrl": "https://www.deezer.com/track/2112979",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60123178130932082a1247adec20803e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Reaction",
+   "artist": "Sick Individuals",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/0/0/f902f7785834973aa67d5d8beff51145.mp3?hdnea=exp=1787253018~acl=/api/1/1/f/9/0/0/f902f7785834973aa67d5d8beff51145.mp3*~data=user_id=0,application_id=42~hmac=5d4d8f546a60a9def64ba5765862ff8ae7de4cf9ad60a05550a9c287c4cc6b8a",
+   "deezerUrl": "https://www.deezer.com/track/1755300427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/517ff671a372d91437ef0af33b282b86/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rvaindie",
+   "why": "search"
+  },
+  {
+   "title": "Cross Tie",
+   "artist": "Avail",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/9/0/4695e79fe2abca618539ceb65999a55b.mp3?hdnea=exp=1787253018~acl=/api/1/1/4/6/9/0/4695e79fe2abca618539ceb65999a55b.mp3*~data=user_id=0,application_id=42~hmac=71971211c96016434f603953a2882ecbb2ea43bf206dde41ac4957049ed77e5d",
+   "deezerUrl": "https://www.deezer.com/track/378414481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca5dad62a7c3ac08fb1b8debfe78b578/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "S.R.O.",
+   "artist": "Avail",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/f/0/4af6aad9280f23c6633197e748c071df.mp3?hdnea=exp=1787253018~acl=/api/1/1/4/a/f/0/4af6aad9280f23c6633197e748c071df.mp3*~data=user_id=0,application_id=42~hmac=55afab30799e349b5ef86702598a9cf2248e389754e18397395aa6427855081d",
+   "deezerUrl": "https://www.deezer.com/track/378414441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca5dad62a7c3ac08fb1b8debfe78b578/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Santeria",
+   "artist": "Sublime",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/f/0/b8faff2f2f1afcc6045d2b9b7e144435.mp3?hdnea=exp=1787253018~acl=/api/1/1/b/8/f/0/b8faff2f2f1afcc6045d2b9b7e144435.mp3*~data=user_id=0,application_id=42~hmac=e706b0f6dbe10534019f5ad21f5fec97d89ef34e6344abe7f06245f80b63991c",
+   "deezerUrl": "https://www.deezer.com/track/3321210031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/394fb60bbf65955fbb9610cf56493bd0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Master Celebrator",
+   "artist": "No Fun At All",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/4/0/7b4c3de406af1b9c133e3a5816bd8e8b.mp3?hdnea=exp=1787253019~acl=/api/1/1/7/b/4/0/7b4c3de406af1b9c133e3a5816bd8e8b.mp3*~data=user_id=0,application_id=42~hmac=209c34475bd50dd64f649c2cf5d552d0105cdfe9f250008d4d8b474b19a6ba20",
+   "deezerUrl": "https://www.deezer.com/track/378234601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c06b77c0470f7be5a5fc3833af2ea3ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "related"
+  },
+  {
+   "title": "Out Of Bounds",
+   "artist": "No Fun At All",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/5/0/4259ae5667f705102db0e183defa42d4.mp3?hdnea=exp=1787253019~acl=/api/1/1/4/2/5/0/4259ae5667f705102db0e183defa42d4.mp3*~data=user_id=0,application_id=42~hmac=ebd5fac115f3fb4769e97eae974d17423e1998c4eec6d5c136f71a8f92e985e3",
+   "deezerUrl": "https://www.deezer.com/track/378234671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c06b77c0470f7be5a5fc3833af2ea3ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "related"
+  },
+  {
+   "title": "Kill My Girlfriend's Dad",
+   "artist": "Satanic Surfers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/8/0/1a82d8a23f29741a48b10f29be31e845.mp3?hdnea=exp=1787253018~acl=/api/1/1/1/a/8/0/1a82d8a23f29741a48b10f29be31e845.mp3*~data=user_id=0,application_id=42~hmac=1a9d975be95c9edf1d3a4d8654b0c469b5ce3173172042d04b5ed5976d07a550",
+   "deezerUrl": "https://www.deezer.com/track/11192457",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83de07c91c1b336a4b55c4966ee59fc7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "related"
+  },
+  {
+   "title": "Razorblade",
+   "artist": "Strung Out",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/2/0/bf2d4bf5d416d8c5f0ac67a481de15e4.mp3?hdnea=exp=1787253019~acl=/api/1/1/b/f/2/0/bf2d4bf5d416d8c5f0ac67a481de15e4.mp3*~data=user_id=0,application_id=42~hmac=fd65a3b9024670f8b2bf0227ba5c9c8708a0a9e1298c1967880cc1949cd46961",
+   "deezerUrl": "https://www.deezer.com/track/3471793221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41d7698d34e2cc59560e23b322ba9566/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiapunk",
+   "why": "related"
+  },
+  {
+   "title": "Dig Your Own Grave",
+   "artist": "DevilDriver",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/1/0/7d11879c51ea2402fc5932bc8f13f8b5.mp3?hdnea=exp=1787253020~acl=/api/1/1/7/d/1/0/7d11879c51ea2402fc5932bc8f13f8b5.mp3*~data=user_id=0,application_id=42~hmac=d5326e54e14dcc9347c76e654eaf0ea8d4558ddc7eccca7a1dd7935ca52e93e9",
+   "deezerUrl": "https://www.deezer.com/track/3913221421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c9e8164d809930432b327e0dc172093/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiametal",
+   "why": "related"
+  },
+  {
+   "title": "End Of The Line",
+   "artist": "DevilDriver",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/9/0/4e9445e414686080aeb2750a38ce7a8f.mp3?hdnea=exp=1787253020~acl=/api/1/1/4/e/9/0/4e9445e414686080aeb2750a38ce7a8f.mp3*~data=user_id=0,application_id=42~hmac=6bed2fb3c8cb5ccbec2f38245dedf8ddfc01968fd231d8ec854ace239a97c85e",
+   "deezerUrl": "https://www.deezer.com/track/3801364622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ad5024ea1249cb89ca123b922795598/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiametal",
+   "why": "related"
+  },
+  {
+   "title": "Air de métallophone",
+   "artist": "ALBANESE Virginie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/3/0/d03a66df5cf367e06f261d89d9f2812a.mp3?hdnea=exp=1787253020~acl=/api/1/1/d/0/3/0/d03a66df5cf367e06f261d89d9f2812a.mp3*~data=user_id=0,application_id=42~hmac=96049eebae39966b58015c5d2f5147cc4ff355f087d2f7343e7c67c4f75442d9",
+   "deezerUrl": "https://www.deezer.com/track/1393260232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d93bd984d8e4b4eadd5dc8a1003d5dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "virginiametal",
+   "why": "search"
+  }
+ ]
+}

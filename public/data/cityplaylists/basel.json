@@ -1,0 +1,42 @@
+{
+ "citySlug": "basel",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Indie Pop",
+   "artist": "Basel notebook",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/e/0/b0ebd56109417f1e3230f2a33e75ae0f.mp3?hdnea=exp=1787253192~acl=/api/1/1/b/0/e/0/b0ebd56109417f1e3230f2a33e75ae0f.mp3*~data=user_id=0,application_id=42~hmac=5bdefa3a1f3af2f3cf7b920b363d039733c2e2a60d9f671b8ddbef6a252827a3",
+   "deezerUrl": "https://www.deezer.com/track/3958254571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0e01d351921e301c776d3f31b226252/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baselindie",
+   "why": "search"
+  },
+  {
+   "title": "Heaven's Basement (Theme From 86'd)",
+   "artist": "Neon Indian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/0/0/9403089b565babf6ae36201f992b1daf.mp3?hdnea=exp=1787253192~acl=/api/1/1/9/4/0/0/9403089b565babf6ae36201f992b1daf.mp3*~data=user_id=0,application_id=42~hmac=42f86aa8860210ab6705149c7938e52261b070d078cc86e8d445bde8fc60d5b7",
+   "deezerUrl": "https://www.deezer.com/track/3875555181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0781c310a66a67a911c6cdd323b0ce29/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baselindie",
+   "why": "search"
+  },
+  {
+   "title": "Annabelle Lee",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/6/0/666e6ea26a7dea7a2fdcb04b62c622f0.mp3?hdnea=exp=1787253192~acl=/api/1/1/6/6/6/0/666e6ea26a7dea7a2fdcb04b62c622f0.mp3*~data=user_id=0,application_id=42~hmac=2c78f0fd600484aedeeff884966f5787afaa5baae5e7c191e47e00a1e14386ef",
+   "deezerUrl": "https://www.deezer.com/track/2979047661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6da3c1434ba5f52979bde9b0ddf9196d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baselindie",
+   "why": "search"
+  },
+  {
+   "title": "L'amour fou",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/2/0/902d47b7182b8cb58e3cd919b7fe9250.mp3?hdnea=exp=1787253192~acl=/api/1/1/9/0/2/0/902d47b7182b8cb58e3cd919b7fe9250.mp3*~data=user_id=0,application_id=42~hmac=9a836ea6495a38c7c6d342e41194f80111a111170ff36dec283248d719fc9db7",
+   "deezerUrl": "https://www.deezer.com/track/2979047521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6da3c1434ba5f52979bde9b0ddf9196d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "baselindie",
+   "why": "search"
+  }
+ ]
+}

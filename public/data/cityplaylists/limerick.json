@@ -1,0 +1,186 @@
+{
+ "citySlug": "limerick",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "CABRA DRIVE",
+   "artist": "Kojaque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/2/0/2725c5dd9303c21ef970fa43e28f6896.mp3?hdnea=exp=1787253088~acl=/api/1/1/2/7/2/0/2725c5dd9303c21ef970fa43e28f6896.mp3*~data=user_id=0,application_id=42~hmac=62941fd8004776cb502a7d7ab0fea73fe1269591bfbde6820a2e61e6a84b8f49",
+   "deezerUrl": "https://www.deezer.com/track/2389664155",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77bf00cc54dc998379dac1263f0fc784/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bubby's Cream",
+   "artist": "Kojaque",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/9/0/749ae22d9df7121d8e26d3e41d0cfa8e.mp3?hdnea=exp=1787253088~acl=/api/1/1/7/4/9/0/749ae22d9df7121d8e26d3e41d0cfa8e.mp3*~data=user_id=0,application_id=42~hmac=c3154d02928de3116cb308478c80b97f8cfa0eb8d0bc1757eccbcd026e3861d8",
+   "deezerUrl": "https://www.deezer.com/track/456135862",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/501fcd269578d06a78e4b404cf760c89/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Thru My Hair",
+   "artist": "¿Téo?",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/5/0/175321316d04ed0335304556d0dcce71.mp3?hdnea=exp=1787253088~acl=/api/1/1/1/7/5/0/175321316d04ed0335304556d0dcce71.mp3*~data=user_id=0,application_id=42~hmac=e2af403179bcb9cec3f5da0ea4e7fc9c9f91f9ed20b587a137af7e0932a83756",
+   "deezerUrl": "https://www.deezer.com/track/960710902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edbb3bd896946402ec51453dd16c9120/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Supernova",
+   "artist": "Sunni Colòn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/6/0/0e6a37d99e83cedffe37fc589123db9e.mp3?hdnea=exp=1787253088~acl=/api/1/1/0/e/6/0/0e6a37d99e83cedffe37fc589123db9e.mp3*~data=user_id=0,application_id=42~hmac=216e7fad135b3084f0087918830c46dfb9584fdd3f747284c137ff06b1fc11e8",
+   "deezerUrl": "https://www.deezer.com/track/761778042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/efa96c902345d26c506717fc8d8f08f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Provide",
+   "artist": "Sunni Colòn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/2/0/de2f40aa91aa11900b528fcc46072277.mp3?hdnea=exp=1787253088~acl=/api/1/1/d/e/2/0/de2f40aa91aa11900b528fcc46072277.mp3*~data=user_id=0,application_id=42~hmac=f9911bed518256a83b9077377d18179e27e224ffe7301720fae7881a7dd19353",
+   "deezerUrl": "https://www.deezer.com/track/1258440202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21d5798601115b6a5fb82ff1fcd01941/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Pantera",
+   "artist": "¿Téo?",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/c/0/30c87bd6444f0ad666dfc2aebe3ca839.mp3?hdnea=exp=1787253088~acl=/api/1/1/3/0/c/0/30c87bd6444f0ad666dfc2aebe3ca839.mp3*~data=user_id=0,application_id=42~hmac=f749dfb54ef3a9ba1700a2631430f9413239bad43c11ebc46aae5e40ba7f0908",
+   "deezerUrl": "https://www.deezer.com/track/1387570842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c25dd7bd885c6eae6817bed61251904/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Hip Hop 76 Inst. (Irish Hood Hop)",
+   "artist": "Smooth4Lyfe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/c/0/b7c68461595db259cdaad400cc70d24d.mp3?hdnea=exp=1787253089~acl=/api/1/1/b/7/c/0/b7c68461595db259cdaad400cc70d24d.mp3*~data=user_id=0,application_id=42~hmac=074d7f1e2faa3cb9e5d7c34b0d440e2addba7ec59d7bec581411db810ef07e47",
+   "deezerUrl": "https://www.deezer.com/track/5450333",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfc79241abf7121a00cc1f12403d626f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Parachute",
+   "artist": "Something Happens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/b/0/42b8d03a9aa3739a1f729654e4c25c4d.mp3?hdnea=exp=1787253089~acl=/api/1/1/4/2/b/0/42b8d03a9aa3739a1f729654e4c25c4d.mp3*~data=user_id=0,application_id=42~hmac=b9cffc09d3ec0a58d58860bf16b252ea8ee8c907647c985c85ada8416c62d452",
+   "deezerUrl": "https://www.deezer.com/track/589689342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f90d8f08c3cb72acdab66535dd8f13b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Live and Die for Hip Hop (with Aaliyah)",
+   "artist": "Kris Kross",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/3/0/dd368beaaad4c295488a547e9b4e95c3.mp3?hdnea=exp=1787253089~acl=/api/1/1/d/d/3/0/dd368beaaad4c295488a547e9b4e95c3.mp3*~data=user_id=0,application_id=42~hmac=4cf5f5e4f075a10a176f0ed293f99ce0b33543c618b39ce7e6f1b2a945dc1290",
+   "deezerUrl": "https://www.deezer.com/track/13197381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebd657fd24b04f54cb9f82632e92f3f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "The Happy Mask Salesman's Song of Healing [Il Eut Capri Hà] (from The Legend of Zelda: Majora's Mask) (Irish Low Whistle and Harp Duet)",
+   "artist": "Ian Martyn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/a/0/4ca1f930476f61d1a2978db6f81d8c26.mp3?hdnea=exp=1787253089~acl=/api/1/1/4/c/a/0/4ca1f930476f61d1a2978db6f81d8c26.mp3*~data=user_id=0,application_id=42~hmac=ee64114bd16e0790d7ca0e3da8cae64b0b6095c3608dfe95282243559ee709b9",
+   "deezerUrl": "https://www.deezer.com/track/1425723582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a235b8bb6e976ab6ea3e97851a836056/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Little Irish Troll",
+   "artist": "Julian Lehmann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/4/0/4f41988ca876edbfc95481db3193e6cf.mp3?hdnea=exp=1787253089~acl=/api/1/1/4/f/4/0/4f41988ca876edbfc95481db3193e6cf.mp3*~data=user_id=0,application_id=42~hmac=024489a86b28ebaec22a2dc92e724b220711e2796359ee373ff03404a9272a19",
+   "deezerUrl": "https://www.deezer.com/track/736660512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4530dfcaf397779b3a416d0f1e0624a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy St Patrick's Day",
+   "artist": "Celtic & Irish Players",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/b/0/ecb16e4b6da844f20cd154eed2124527.mp3?hdnea=exp=1787253089~acl=/api/1/1/e/c/b/0/ecb16e4b6da844f20cd154eed2124527.mp3*~data=user_id=0,application_id=42~hmac=3f4288da352c2a98ab8a09c84f0ba70f8b8f6da27c904f88cec1e1d078447276",
+   "deezerUrl": "https://www.deezer.com/track/471175572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20fba7b395f56e5d257711127680b566/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Irish Rover",
+   "artist": "Happy Ol' McWeasel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/f/0/7ff0353773a2f67eb8aa2f3c5a409a99.mp3?hdnea=exp=1787253089~acl=/api/1/1/7/f/f/0/7ff0353773a2f67eb8aa2f3c5a409a99.mp3*~data=user_id=0,application_id=42~hmac=d78cde17e5d0e1d0559719a6b43be7aaf9e75f502d4ba974e8f8520542b8382e",
+   "deezerUrl": "https://www.deezer.com/track/137002030",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2530873d64e252b9b05a8691a04b8c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "This Kind of Happy",
+   "artist": "Iris DeMent",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/9/0/1f9d3c0614caf04b18b20ea034aa74b2.mp3?hdnea=exp=1787253089~acl=/api/1/1/1/f/9/0/1f9d3c0614caf04b18b20ea034aa74b2.mp3*~data=user_id=0,application_id=42~hmac=45c1c03106629e7f9278c5a55ad5f9a5f5acd456ab79543e1c0e670912745f10",
+   "deezerUrl": "https://www.deezer.com/track/375076951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c09e15c0014caf681a317a09466dcb21/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Red is the Rose (Traditional Irish Cover)",
+   "artist": "Aline Happ",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/0/0/d10e9220eb75e116df59b3f5a4b5ca8e.mp3?hdnea=exp=1787253089~acl=/api/1/1/d/1/0/0/d10e9220eb75e116df59b3f5a4b5ca8e.mp3*~data=user_id=0,application_id=42~hmac=3fc831d202120d50328b06033ba828d5e42cdf1d799870bdcb408f59b2d88492",
+   "deezerUrl": "https://www.deezer.com/track/1713958037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89a18e2506c09a14d78ca8218064ee22/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Nightrider",
+   "artist": "Tom Misch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/5/0/f25895cd15c63e8552a3451eb7d38d3c.mp3?hdnea=exp=1787253088~acl=/api/1/1/f/2/5/0/f25895cd15c63e8552a3451eb7d38d3c.mp3*~data=user_id=0,application_id=42~hmac=50997f70cebc72befc2338f5ecb3e9dad405bf0afc1641665d989564850d8eb9",
+   "deezerUrl": "https://www.deezer.com/track/927572212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72e1cfff44febbd9147bfdc457af8fb2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Flowers In Bloom",
+   "artist": "Tom Misch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/4/0/124348b0d141dd792954cec5648e7559.mp3?hdnea=exp=1787253088~acl=/api/1/1/1/2/4/0/124348b0d141dd792954cec5648e7559.mp3*~data=user_id=0,application_id=42~hmac=16b787417386b3cc7c6253cc0fed6f51c32a621adb7d60baa7b9b7bb935805fa",
+   "deezerUrl": "https://www.deezer.com/track/3769637472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c701b26d584d7832dad75210d95ba752/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Happy Irish Love Song Fantasy",
+   "artist": "Andrei Krylov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/0/0/1a05fb2cb2e4d1bba7a896e2fe6d27ce.mp3?hdnea=exp=1787253089~acl=/api/1/1/1/a/0/0/1a05fb2cb2e4d1bba7a896e2fe6d27ce.mp3*~data=user_id=0,application_id=42~hmac=e3c98641def38114e310f8b25307ec81528f4d2654a8279be182d0a6774b0069",
+   "deezerUrl": "https://www.deezer.com/track/541949362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/835061c076114b6bf922de14a9352963/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Birthday (Irish Traditional Version 2025)",
+   "artist": "Happy Birthday Songs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/266e77bdf0bb05dd5d3acab0a3c4f0d5.mp3?hdnea=exp=1787253089~acl=/api/1/1/2/6/6/0/266e77bdf0bb05dd5d3acab0a3c4f0d5.mp3*~data=user_id=0,application_id=42~hmac=18e398e0d6158fc63bf270bf5513b412e0684db5e6b0a2965817afcd1ca761d2",
+   "deezerUrl": "https://www.deezer.com/track/3627364322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/413ae8eaa51097847378a05e6b439dd6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Second Happy Irish Love Song Fantasy",
+   "artist": "Andrei Krylov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/2/0/63202302ac2fe1985c9a095e8a6547fa.mp3?hdnea=exp=1787253089~acl=/api/1/1/6/3/2/0/63202302ac2fe1985c9a095e8a6547fa.mp3*~data=user_id=0,application_id=42~hmac=52e5379e3d749e4de4cd6eaf090b9335ac81a0567d0099f5688cf7817a58b6d5",
+   "deezerUrl": "https://www.deezer.com/track/541949402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/835061c076114b6bf922de14a9352963/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishhiphop",
+   "why": "search"
+  }
+ ]
+}

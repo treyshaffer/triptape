@@ -1,0 +1,78 @@
+{
+ "citySlug": "lawrence",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "16 Days",
+   "artist": "The Appleseed Cast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/1/0/4d193c16ec4951f2a44acc7a31963980.mp3?hdnea=exp=1787253140~acl=/api/1/1/4/d/1/0/4d193c16ec4951f2a44acc7a31963980.mp3*~data=user_id=0,application_id=42~hmac=a666eebe0d4aa089c194a80784ee3e0b63464d232d57e6077a6edb9279105e38",
+   "deezerUrl": "https://www.deezer.com/track/63634118",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0dbc9b222c6bd813b764dac8844516d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "30 Degrees 3 Am",
+   "artist": "The Appleseed Cast",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/f/0/24f2bc3103c896a41bdbbff5067b6254.mp3?hdnea=exp=1787253140~acl=/api/1/1/2/4/f/0/24f2bc3103c896a41bdbbff5067b6254.mp3*~data=user_id=0,application_id=42~hmac=8ae6d1533a95253beda620a510ec9ff5090555f3205e84257f852e03fce946d6",
+   "deezerUrl": "https://www.deezer.com/track/3282915941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7301a078198bb1626421617ffa3dadd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Why Did Ever We Meet",
+   "artist": "The Promise Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/7/0/c57841cdb7f059f1a7cbb27cb6a7c883.mp3?hdnea=exp=1787253141~acl=/api/1/1/c/5/7/0/c57841cdb7f059f1a7cbb27cb6a7c883.mp3*~data=user_id=0,application_id=42~hmac=1ae27c65722aa304a3faab4d36ec52dfb717d3a20b3d839116222bb6a9d2e7bf",
+   "deezerUrl": "https://www.deezer.com/track/109978614",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d70a0dcc72fb38e1d6cc0b061e0e930/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  },
+  {
+   "title": "Please Drive Faster",
+   "artist": "Braid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/5/0/425b5b83db115ef6dc3587eaaff1cef4.mp3?hdnea=exp=1787253140~acl=/api/1/1/4/2/5/0/425b5b83db115ef6dc3587eaaff1cef4.mp3*~data=user_id=0,application_id=42~hmac=39c39c5d01e77a4574cb114fe1d91e3b6e6effc224658414e847db598db7244c",
+   "deezerUrl": "https://www.deezer.com/track/1982392827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0248d8fe3c099891306d9a241bcef26c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  },
+  {
+   "title": "Never Will Come For Us",
+   "artist": "Braid",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/c/0/08c67b54de9bcdb7fe3b601f899a0eb0.mp3?hdnea=exp=1787253140~acl=/api/1/1/0/8/c/0/08c67b54de9bcdb7fe3b601f899a0eb0.mp3*~data=user_id=0,application_id=42~hmac=43cc78cd84ff6a0522db8938401bcecd9b4306bf5d53663d8f1b618ea13d2401",
+   "deezerUrl": "https://www.deezer.com/track/1982303177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac77d45347b00516822c473ad304042e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  },
+  {
+   "title": "Make Me A Chevy",
+   "artist": "The Promise Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/9/0/7991abe443ebe359dd9ac1022dade164.mp3?hdnea=exp=1787253141~acl=/api/1/1/7/9/9/0/7991abe443ebe359dd9ac1022dade164.mp3*~data=user_id=0,application_id=42~hmac=0fd9bd95442cfa857af3620cc8a92ba8972c7f2f26a6a1367482efd9f86cd5fe",
+   "deezerUrl": "https://www.deezer.com/track/109978616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d70a0dcc72fb38e1d6cc0b061e0e930/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  },
+  {
+   "title": "The Company Dime",
+   "artist": "The Get Up Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/d/0/4cd205dd80e80814669d98d4015bc166.mp3?hdnea=exp=1787253141~acl=/api/1/1/4/c/d/0/4cd205dd80e80814669d98d4015bc166.mp3*~data=user_id=0,application_id=42~hmac=caef5cb1f8ee2e17eaeb9058920a8f756e322b613d2a55865b845ff6f1eef461",
+   "deezerUrl": "https://www.deezer.com/track/3802993802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b014bf28051b6b315254b0a11dcb4c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  },
+  {
+   "title": "I'm A Loner Dottie, A Rebel",
+   "artist": "The Get Up Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/9/0/9196083b965ffcd4dba9e71aeedc6623.mp3?hdnea=exp=1787253141~acl=/api/1/1/9/1/9/0/9196083b965ffcd4dba9e71aeedc6623.mp3*~data=user_id=0,application_id=42~hmac=31b0a1e1e614a9b9bbaee2b74045878508dfdc01405ba3a32be8ee0882bd8236",
+   "deezerUrl": "https://www.deezer.com/track/3802993822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b014bf28051b6b315254b0a11dcb4c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lawrenceksindie",
+   "why": "related"
+  }
+ ]
+}

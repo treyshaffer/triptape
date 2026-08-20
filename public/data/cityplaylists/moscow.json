@@ -1,0 +1,186 @@
+{
+ "citySlug": "moscow",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "The Seasons, Op. 37a: X. October \"Autumn Song\"",
+   "artist": "Evgeny Svetlanov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/a/0/abae2bdf2ffed8be38c69ead3e1ac6c7.mp3?hdnea=exp=1787252302~acl=/api/1/1/a/b/a/0/abae2bdf2ffed8be38c69ead3e1ac6c7.mp3*~data=user_id=0,application_id=42~hmac=bd3de65dfb469535f790d33c3f9d7c8ec944c933ec994b71ba74766b91edcb21",
+   "deezerUrl": "https://www.deezer.com/track/3669208042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1b30fb17f31d64735d1a3894cdb1ac7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "Swan Lake, Op. 20 - Act 2: Scene (2021 Digitally Remastered)",
+   "artist": "Russian State Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/d/0/c8d200f47d236d99c60f39ecbe524ca0.mp3?hdnea=exp=1787252302~acl=/api/1/1/c/8/d/0/c8d200f47d236d99c60f39ecbe524ca0.mp3*~data=user_id=0,application_id=42~hmac=a8d20d1d3d5571e4f89931e8820d21ab5f3a6102c5b96026f9600e96d6015928",
+   "deezerUrl": "https://www.deezer.com/track/2292500515",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0c4fe7b9e5872054c7e1df87fb94d6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jazz Suite No. 2: III. Dance 1",
+   "artist": "Russian State Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/f/0/c2f015be0c9ab05181329ce20e243363.mp3?hdnea=exp=1787252302~acl=/api/1/1/c/2/f/0/c2f015be0c9ab05181329ce20e243363.mp3*~data=user_id=0,application_id=42~hmac=a61cc9614e870968d606cce77bdf9a870c9bd64e825f4bf8b34ad911b20aeab7",
+   "deezerUrl": "https://www.deezer.com/track/2769134731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c4742a30a8ab5edc93ce9c646e0652b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "3 Intermezzi, Op. 117: No. 3, Andante con moto (Live)",
+   "artist": "Mikhail Pletnev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/7/0/597afa362e81e1082cb1794f5fae3b20.mp3?hdnea=exp=1787252304~acl=/api/1/1/5/9/7/0/597afa362e81e1082cb1794f5fae3b20.mp3*~data=user_id=0,application_id=42~hmac=73e7a504430dba84ca75f699a947541cb1e1eed30f803bddd8afca51862f5205",
+   "deezerUrl": "https://www.deezer.com/track/2778349781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a656c39566b748488f5ac2e1a82e7a47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scriabin: 24 Preludes, Op. 11: No. 21 in B-Flat Major",
+   "artist": "Mikhail Pletnev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/6/0/93621a8527e06b8dc5f052387969e01c.mp3?hdnea=exp=1787252304~acl=/api/1/1/9/3/6/0/93621a8527e06b8dc5f052387969e01c.mp3*~data=user_id=0,application_id=42~hmac=f40dc756a95dead4907eae5a46ba2cfded0ea9a063bc0664c1d87ed2bed3e710",
+   "deezerUrl": "https://www.deezer.com/track/3334968",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba81aaa4a2309fffe7bacecd40535ab4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "6 Klavierstücke, Op. 118 : Brahms: 6 Klavierstücke, Op. 118: No. 2, Intermezzo in A Major",
+   "artist": "András Schiff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/4/0/6d492ac5334661de5812268fe2b508c9.mp3?hdnea=exp=1787252304~acl=/api/1/1/6/d/4/0/6d492ac5334661de5812268fe2b508c9.mp3*~data=user_id=0,application_id=42~hmac=fc3f65a24b2d6ff242c5516662513dedf4c9c2ae6ed35a07b93c5bcbbca7e254",
+   "deezerUrl": "https://www.deezer.com/track/4160447232",
+   "cover": null,
+   "genreSlug": "russianclassicalpiano",
+   "why": "related"
+  },
+  {
+   "title": "Ne dumat o tebe",
+   "artist": "Hovo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/5/0/d6538a710b5a05035160c6ba41d11d19.mp3?hdnea=exp=1787252305~acl=/api/1/1/d/6/5/0/d6538a710b5a05035160c6ba41d11d19.mp3*~data=user_id=0,application_id=42~hmac=c67a875d231f3fb75fe227ea9ac6b8e267dbf3c357de99d3fff40aa3438021eb",
+   "deezerUrl": "https://www.deezer.com/track/1572293322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/596cf6b04a22b562f6f4fcb958b4d45c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russiandance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Trepak (Russian Dance)",
+   "artist": "Tchaikovsky's Nutcracker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/b/0/79be8d558053687704da50b8c7553ce3.mp3?hdnea=exp=1787252305~acl=/api/1/1/7/9/b/0/79be8d558053687704da50b8c7553ce3.mp3*~data=user_id=0,application_id=42~hmac=997dbb7c038bdc3ce3d7b0df63560274a5f82ea217248b9e0d9a1a1fd165ea8b",
+   "deezerUrl": "https://www.deezer.com/track/72110863",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fa8aeb13c9c4c77050723d76d7456da9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russiandance",
+   "why": "search"
+  },
+  {
+   "title": "Swan Lake, Act III, Op. 20, TH 12: No. 20, Pt. 2, Russian Dance. Moderato - Andate simplice - Allegro vivo - Presto",
+   "artist": "Kirov Opera and Ballet Theatre Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/4/0/f140342c9e5c30659f5cc9dd27274d37.mp3?hdnea=exp=1787252305~acl=/api/1/1/f/1/4/0/f140342c9e5c30659f5cc9dd27274d37.mp3*~data=user_id=0,application_id=42~hmac=1314b29cef6ca8dd87eec22f672da5b55a478117040157913107e1c318170e96",
+   "deezerUrl": "https://www.deezer.com/track/351905831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6f5194c689d7d7073dbd2f1055ea96e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russiandance",
+   "why": "search"
+  },
+  {
+   "title": "MISTERIA",
+   "artist": "Сюзанна",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/5/0/b356d16b6a745125336ae45ac7a54675.mp3?hdnea=exp=1787252306~acl=/api/1/1/b/3/5/0/b356d16b6a745125336ae45ac7a54675.mp3*~data=user_id=0,application_id=42~hmac=556679a4386ace0b4ac52c05ebe74f4442cacb54525ca3d4b0f6ffccd9464065",
+   "deezerUrl": "https://www.deezer.com/track/1164570072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9e5156ec37f21a58eb4944b4dd1604a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianaltpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Кляп",
+   "artist": "Сюзанна",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/3/0/b838e7b086ba3435641bcbd6a7bf549a.mp3?hdnea=exp=1787252306~acl=/api/1/1/b/8/3/0/b838e7b086ba3435641bcbd6a7bf549a.mp3*~data=user_id=0,application_id=42~hmac=5377ff1e5b0326b75f14a960d98626a233dffe2a29bb04bef04f4504c74346dc",
+   "deezerUrl": "https://www.deezer.com/track/962348212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40943fc7201bf09cd5151a307a0d1b73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianaltpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Рядом с тобой",
+   "artist": "Мальбэк",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/f/0/7bf211c5cd9a726a505c54e62bad75ab.mp3?hdnea=exp=1787252306~acl=/api/1/1/7/b/f/0/7bf211c5cd9a726a505c54e62bad75ab.mp3*~data=user_id=0,application_id=42~hmac=04a1534558c624eec66e0b6d59868f244d4fa212124f366989bdad6c8966ea72",
+   "deezerUrl": "https://www.deezer.com/track/500227392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afb793fe0c33c53f3501053639423cc7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianaltpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "2 минуты",
+   "artist": "Markul",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/0/0/0f041ad2eeeb0716756c9060f144eb92.mp3?hdnea=exp=1787252307~acl=/api/1/1/0/f/0/0/0f041ad2eeeb0716756c9060f144eb92.mp3*~data=user_id=0,application_id=42~hmac=0f81f0de590abe69d2ac24377dd1bd54c7f811f08bd72ba051f872638a523526",
+   "deezerUrl": "https://www.deezer.com/track/1004612032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd4e809d78d46140a65f214ee7eff61a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ya v momente",
+   "artist": "Dzharakhov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/a/0/55a62bbc23aff719aeb9edf49807890e.mp3?hdnea=exp=1787252307~acl=/api/1/1/5/5/a/0/55a62bbc23aff719aeb9edf49807890e.mp3*~data=user_id=0,application_id=42~hmac=8595e6a2104c37e203ba70733671e9707b823e7ce869b6bbe7315157afdee490",
+   "deezerUrl": "https://www.deezer.com/track/1394022492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc054bc64c27ed009270386e28fab960/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like",
+   "artist": "Ленинград",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/b/0/4dbe7b895bbe55bfe4a731f7bd51c73d.mp3?hdnea=exp=1787252308~acl=/api/1/1/4/d/b/0/4dbe7b895bbe55bfe4a731f7bd51c73d.mp3*~data=user_id=0,application_id=42~hmac=42d2d97e171fc3a1215d4a4de7d1f58939342b86f8653c25eed47edf687e951b",
+   "deezerUrl": "https://www.deezer.com/track/920879732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6e82a139ba9bde27fa094a05a9d98f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sitar (Radio Edit)",
+   "artist": "Slider & Magnit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/a/0/d5a3bb75890d1aa6fd0f55c0f42a95e0.mp3?hdnea=exp=1787252308~acl=/api/1/1/d/5/a/0/d5a3bb75890d1aa6fd0f55c0f42a95e0.mp3*~data=user_id=0,application_id=42~hmac=1ed92cddb082a6523ab2b812332d871b2dd390df847de56280634c3287c947e6",
+   "deezerUrl": "https://www.deezer.com/track/97496108",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a75c3214c2801b41e3bb5cfa7c8bf170/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianedm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Belye rozy",
+   "artist": "7aRd1GrAd3",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/f/0/3bf42a4cd53b39a15d09342192a8827c.mp3?hdnea=exp=1787252310~acl=/api/1/1/3/b/f/0/3bf42a4cd53b39a15d09342192a8827c.mp3*~data=user_id=0,application_id=42~hmac=2a832e36b688d74a7f2c7780d8bd28abddcc36ad39b3ff913aca5d2a211377b3",
+   "deezerUrl": "https://www.deezer.com/track/3580936311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce79b56979d5007e27a70c9626fc7095/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicrussianpop",
+   "why": "search"
+  },
+  {
+   "title": "Suite From The Ballet [The Nutcracker] Op.71a-Russian Dance",
+   "artist": "Vladimir Fedoseev,Conductor/Moscow Radio Symphony Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/2/0/df2081911a5979c747e0b88fdc6a6d36.mp3?hdnea=exp=1787252310~acl=/api/1/1/d/f/2/0/df2081911a5979c747e0b88fdc6a6d36.mp3*~data=user_id=0,application_id=42~hmac=2e38e4fab113f6d79c5a5cb00b2543acaeba50c324edd52700364dee8ac7abaa",
+   "deezerUrl": "https://www.deezer.com/track/2126579397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/918610bb61b99b27f554ba23549ac232/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicrussianpop",
+   "why": "search"
+  },
+  {
+   "title": "Птицы над водой",
+   "artist": "ШЕFF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/1/0/4f12380b327c8116b32b380a732a7720.mp3?hdnea=exp=1787252310~acl=/api/1/1/4/f/1/0/4f12380b327c8116b32b380a732a7720.mp3*~data=user_id=0,application_id=42~hmac=d5bdbd9cd123b394649f97da0df2586f1395eaa32250efa76ffe84fe24f666cd",
+   "deezerUrl": "https://www.deezer.com/track/464076852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b34f46ead368a02d8116846edc48750/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianoldschoolhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Наведение резкости",
+   "artist": "SLIMUS",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/6/0/736d550aa0eb68c95f904ef21e3b18a2.mp3?hdnea=exp=1787252311~acl=/api/1/1/7/3/6/0/736d550aa0eb68c95f904ef21e3b18a2.mp3*~data=user_id=0,application_id=42~hmac=daf8898d4023a9d5ce8e4874098164633818a15fc2e3dd32fe3a48c235ec1e04",
+   "deezerUrl": "https://www.deezer.com/track/1951177257",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43b152bdec2e8e10be20781c151b9e54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "russianoldschoolhiphop",
+   "why": "related"
+  }
+ ]
+}

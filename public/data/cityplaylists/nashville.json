@@ -1,0 +1,186 @@
+{
+ "citySlug": "nashville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Doublewhiskeycokenoice",
+   "artist": "Dave Hause",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/2/0/6c259c3f82913d28263e6064474379e6.mp3?hdnea=exp=1787252191~acl=/api/1/1/6/c/2/0/6c259c3f82913d28263e6064474379e6.mp3*~data=user_id=0,application_id=42~hmac=de0fc2c3c58e7be68c750fafb848ae9a2ad96295afae5143c2b9614dca357d13",
+   "deezerUrl": "https://www.deezer.com/track/1084070652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1af9537ef597a14820c8c17e281ecad6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "To Die a Happy Man",
+   "artist": "Gary Louris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/4/0/a340cd3a43db3c82893acb4b6001ca4a.mp3?hdnea=exp=1787252191~acl=/api/1/1/a/3/4/0/a340cd3a43db3c82893acb4b6001ca4a.mp3*~data=user_id=0,application_id=42~hmac=ba9d373dbaec27de8fe16a1e40fb70aef6893954ed30d7e7eda0e102b083254d",
+   "deezerUrl": "https://www.deezer.com/track/353105601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cd80b8623adff4808b8b0d5fa996193/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleamericana",
+   "why": "related"
+  },
+  {
+   "title": "Meandering",
+   "artist": "Gary Louris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/7/0/397a745eb9b32832b117f7c188fb7746.mp3?hdnea=exp=1787252191~acl=/api/1/1/3/9/7/0/397a745eb9b32832b117f7c188fb7746.mp3*~data=user_id=0,application_id=42~hmac=a1bd6377ccb927d35138b3adf823a4a6f5eb582401259beb8fe59ffabc0ee619",
+   "deezerUrl": "https://www.deezer.com/track/353105671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cd80b8623adff4808b8b0d5fa996193/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleamericana",
+   "why": "related"
+  },
+  {
+   "title": "Kilby Girl",
+   "artist": "The Backseat Lovers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/a/0/aaac2050920ae06e5466a1e13eaaabe3.mp3?hdnea=exp=1787252192~acl=/api/1/1/a/a/a/0/aaac2050920ae06e5466a1e13eaaabe3.mp3*~data=user_id=0,application_id=42~hmac=38201b571358e1882ea82c3ad9cfe3be950cf82f08d755226e794ca57558d82d",
+   "deezerUrl": "https://www.deezer.com/track/984695922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de7cea79658f733402900155982957df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Damn",
+   "artist": "Del Water Gap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/5/0/035b6b093246751e03303cd438d0bf42.mp3?hdnea=exp=1787252192~acl=/api/1/1/0/3/5/0/035b6b093246751e03303cd438d0bf42.mp3*~data=user_id=0,application_id=42~hmac=e583035c898ba704da5665373c4cb8fcb8f6994fcd94688f9828e3a1e84062c7",
+   "deezerUrl": "https://www.deezer.com/track/3571010851",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3469f10c05359916c3c88b261e74479d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Watch Your Mouth",
+   "artist": "The Backseat Lovers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/3/0/293a1663ffa7f9b46458fdaba0f28395.mp3?hdnea=exp=1787252192~acl=/api/1/1/2/9/3/0/293a1663ffa7f9b46458fdaba0f28395.mp3*~data=user_id=0,application_id=42~hmac=817afe41c8683e504314efdb9410166dadb87a6968617971436e33deb41c8432",
+   "deezerUrl": "https://www.deezer.com/track/984695892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de7cea79658f733402900155982957df/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvilleindie",
+   "why": "related"
+  },
+  {
+   "title": "Where the Time Goes",
+   "artist": "Caroline Spence",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/f/0/b4f3b888d7b80de488129432b6309b47.mp3?hdnea=exp=1787252193~acl=/api/1/1/b/4/f/0/b4f3b888d7b80de488129432b6309b47.mp3*~data=user_id=0,application_id=42~hmac=08d17aa533309a52c0bd0ae1ec8fab5b8cfe8419bc3da52e25471e691e7c9d4d",
+   "deezerUrl": "https://www.deezer.com/track/3372419181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a889e36bd37ade9d804a4d7f347df3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillesingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "True North",
+   "artist": "Caroline Spence",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/b/0/49b7ccae2ff693f7e1f5c4b11102b458.mp3?hdnea=exp=1787252193~acl=/api/1/1/4/9/b/0/49b7ccae2ff693f7e1f5c4b11102b458.mp3*~data=user_id=0,application_id=42~hmac=b3ab8a60ae446ee1988da48c612a21871cc38fce3f11d4f95710d506984c178a",
+   "deezerUrl": "https://www.deezer.com/track/1728096177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94ac8e96605e7e8769e6f87f67f9304d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillesingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'll Keep You",
+   "artist": "Robby Hecht",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/3/0/9f3aadadda01705a7a094f14d5029ec0.mp3?hdnea=exp=1787252193~acl=/api/1/1/9/f/3/0/9f3aadadda01705a7a094f14d5029ec0.mp3*~data=user_id=0,application_id=42~hmac=db645e94ef25d7408c7b9ffc19ea726c0d52d53db31ae9d8c4301f196609bebe",
+   "deezerUrl": "https://www.deezer.com/track/483236832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf23191716f343fc9e9bed66f0705926/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillesingersongwriter",
+   "why": "exemplar"
+  },
+  {
+   "title": "Out The Gym",
+   "artist": "Derek Minor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/d/0/ebd5a3088a171cbd44e07a08dad9de10.mp3?hdnea=exp=1787252195~acl=/api/1/1/e/b/d/0/ebd5a3088a171cbd44e07a08dad9de10.mp3*~data=user_id=0,application_id=42~hmac=8e6efc9320cfd97fd6a5a628bbf9823a1a47fb4417d1aabd3c60c96478327411",
+   "deezerUrl": "https://www.deezer.com/track/2755758071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/244f75e03f0f419faa5521d439281a88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "So Many Rings",
+   "artist": "Derek Minor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/c/0/afc50d25cb9a2f772224e6025b5acc53.mp3?hdnea=exp=1787252195~acl=/api/1/1/a/f/c/0/afc50d25cb9a2f772224e6025b5acc53.mp3*~data=user_id=0,application_id=42~hmac=353089811329fcb9f2290116dd79ef9f7685f6159d3ace8e2c6550d47905ac07",
+   "deezerUrl": "https://www.deezer.com/track/2755757991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/244f75e03f0f419faa5521d439281a88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hold Up Lil Biish",
+   "artist": "FU Stan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/d/0/72d376990f342df4c6fb94375c7009b2.mp3?hdnea=exp=1787252195~acl=/api/1/1/7/2/d/0/72d376990f342df4c6fb94375c7009b2.mp3*~data=user_id=0,application_id=42~hmac=dc465de6cf627c3f610362b414c77e6aa3eb279370b13daf815468cbdfe2d4a5",
+   "deezerUrl": "https://www.deezer.com/track/2966536131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d2f1035e1617eccb32aaa1eadfb2397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nashvillehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kinda Single (feat. Lee Brice)",
+   "artist": "Colbie Caillat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/7/0/4174700db6bf24c7830bbf342152569a.mp3?hdnea=exp=1787252195~acl=/api/1/1/4/1/7/0/4174700db6bf24c7830bbf342152569a.mp3*~data=user_id=0,application_id=42~hmac=d5d840b942ac5f464d9a671f56d0b6c50655d75951e726d3b810817f426aaa72",
+   "deezerUrl": "https://www.deezer.com/track/3486567021",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d0b56304fea7bc50414b9903eccccf3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "contemporarycountry",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Knew You Were Trouble",
+   "artist": "Pure Country Hitmakers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/2/0/3c2d908626c61c00f57f2de942bc281b.mp3?hdnea=exp=1787252196~acl=/api/1/1/3/c/2/0/3c2d908626c61c00f57f2de942bc281b.mp3*~data=user_id=0,application_id=42~hmac=090a2a54b1e3a81a6d3b1b70de1c5f4c69bc22db91bb1049323de59d9b5ed4a9",
+   "deezerUrl": "https://www.deezer.com/track/63059097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35458aa596047d1aa066437209680026/250x250-000000-80-0-0.jpg",
+   "genreSlug": "contemporarycountry",
+   "why": "search"
+  },
+  {
+   "title": "Hey Pretty Girl",
+   "artist": "Kip Moore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/0/0/370834933d9e28ca51461ec436222886.mp3?hdnea=exp=1787252196~acl=/api/1/1/3/7/0/0/370834933d9e28ca51461ec436222886.mp3*~data=user_id=0,application_id=42~hmac=d3630cf2a3351a325db359b481c138c41fb5be0e9ae2d2496684c433e7ee6420",
+   "deezerUrl": "https://www.deezer.com/track/18228855",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/371e338a507185d3a66a4d29470280b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "moderncountryrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Somethin' 'Bout A Truck",
+   "artist": "Kip Moore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/4/0/bf46def08d847512f9ff3f819886377c.mp3?hdnea=exp=1787252196~acl=/api/1/1/b/f/4/0/bf46def08d847512f9ff3f819886377c.mp3*~data=user_id=0,application_id=42~hmac=3b45d2ad880e88ab52f01efb8df50fa5d27e608d6295dc26678dde903f600246",
+   "deezerUrl": "https://www.deezer.com/track/18228848",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/371e338a507185d3a66a4d29470280b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "moderncountryrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Said No Country Boy Ever",
+   "artist": "Lee Brice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/7/0/c47c8b6f7ef8761802b0ec2a9f476d6e.mp3?hdnea=exp=1787252198~acl=/api/1/1/c/4/7/0/c47c8b6f7ef8761802b0ec2a9f476d6e.mp3*~data=user_id=0,application_id=42~hmac=efa807604296d4ad470de61c59593cc2d8aff18fc701f50bf1f56743c9f984d7",
+   "deezerUrl": "https://www.deezer.com/track/3422892691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbab64d9b6b7d91258d5906391fa1ab8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "countryroad",
+   "why": "exemplar"
+  },
+  {
+   "title": "How Country Feels",
+   "artist": "Randy Houser",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/4/0/6746562026598240963172cf28ffd735.mp3?hdnea=exp=1787252198~acl=/api/1/1/6/7/4/0/6746562026598240963172cf28ffd735.mp3*~data=user_id=0,application_id=42~hmac=7c469665659c93a89b5d6ac09f7d97ed806f41d70e9508af2392aece8d9d6a06",
+   "deezerUrl": "https://www.deezer.com/track/3786236292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/257d7f40b8b82dd52f61b796f704c721/250x250-000000-80-0-0.jpg",
+   "genreSlug": "countryroad",
+   "why": "exemplar"
+  },
+  {
+   "title": "It Only Takes One",
+   "artist": "Brandon Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/f/0/e7f5a9ac6d7deddbfef4b841c22da5fb.mp3?hdnea=exp=1787252199~acl=/api/1/1/e/7/f/0/e7f5a9ac6d7deddbfef4b841c22da5fb.mp3*~data=user_id=0,application_id=42~hmac=20cb7e584a11c5625d8621d07f65d42ff01da32f3a4c11a4cd22f328a6be6090",
+   "deezerUrl": "https://www.deezer.com/track/1817163757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a287f4791af3007c939956700b3d4da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "countrypop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Used To",
+   "artist": "Brandon Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b15cda5f03dfa04b76dfeccf700adf9e.mp3?hdnea=exp=1787252199~acl=/api/1/1/b/1/5/0/b15cda5f03dfa04b76dfeccf700adf9e.mp3*~data=user_id=0,application_id=42~hmac=fcc0557037c65555048231ecd7ab8a17d2720fb60b7c2370f272b33ff99c1248",
+   "deezerUrl": "https://www.deezer.com/track/1231597192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e4d89330d74571ced6c3e2204868cb3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "countrypop",
+   "why": "exemplar"
+  }
+ ]
+}

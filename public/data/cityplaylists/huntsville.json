@@ -1,0 +1,186 @@
+{
+ "citySlug": "huntsville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Misty Eyes",
+   "artist": "Carver Commodore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/4/0/2e46629a48751ec679799b6f5e54ffe7.mp3?hdnea=exp=1787253083~acl=/api/1/1/2/e/4/0/2e46629a48751ec679799b6f5e54ffe7.mp3*~data=user_id=0,application_id=42~hmac=5cc0b88fe9a6bb3f22396fc29e6c2f9efd1b47633ffb6b56fe212ab3b4dfff99",
+   "deezerUrl": "https://www.deezer.com/track/1463488272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8712fe371156c3eb693ac9a20cb11ec0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pallbearer",
+   "artist": "Carver Commodore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/9/0/219ed49ecf5324a0e865192989035e20.mp3?hdnea=exp=1787253083~acl=/api/1/1/2/1/9/0/219ed49ecf5324a0e865192989035e20.mp3*~data=user_id=0,application_id=42~hmac=6d9298fabcb31a7d5854bd9564c32c68a337bb853d1577e93cff4105dca6803f",
+   "deezerUrl": "https://www.deezer.com/track/1497692512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/76972bacd68ff0f4138430d58d254ea6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Self Esteem (2008 Remaster)",
+   "artist": "The Offspring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/a/0/0aa57c3a09e262fb27415879b8e0ea0f.mp3?hdnea=exp=1787253083~acl=/api/1/1/0/a/a/0/0aa57c3a09e262fb27415879b8e0ea0f.mp3*~data=user_id=0,application_id=42~hmac=ad42f22b252d6f6d6762e52b567deb5b2226644c1ad4f0ef69a472f7173ca7ec",
+   "deezerUrl": "https://www.deezer.com/track/378299601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7199697566542a1b1d7918e3cb381899/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "You're Gonna Go Far, Kid",
+   "artist": "The Offspring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/f/0/25f9d22e1f669664aab0e47e698b2c78.mp3?hdnea=exp=1787253083~acl=/api/1/1/2/5/f/0/25f9d22e1f669664aab0e47e698b2c78.mp3*~data=user_id=0,application_id=42~hmac=76b670d9803b05ea4f5e78a009770951728aef7467b6e67b07ab1c7d01c773a1",
+   "deezerUrl": "https://www.deezer.com/track/137234202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc0ca84841a98ea63016062df48142e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "Die for the Government",
+   "artist": "Anti-Flag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/6/0/216a2dd7ea29a0d5dd5265c4f6816cd5.mp3?hdnea=exp=1787253084~acl=/api/1/1/2/1/6/0/216a2dd7ea29a0d5dd5265c4f6816cd5.mp3*~data=user_id=0,application_id=42~hmac=7b09d93de46d3887de19abe3c65aedcbe170b7738f3a54fe87e3713e882ab9f0",
+   "deezerUrl": "https://www.deezer.com/track/58272761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c27cda236f8b992ee265854641c2b9fc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "I Want to Conquer the World",
+   "artist": "Bad Religion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/b/0/99b5f2d2dd34a7155f6f4efef5c541d2.mp3?hdnea=exp=1787253084~acl=/api/1/1/9/9/b/0/99b5f2d2dd34a7155f6f4efef5c541d2.mp3*~data=user_id=0,application_id=42~hmac=750884f8d68fdcfeeb31073bc0840ab5d84591fb1e3b45f3e4332a649ff9fa89",
+   "deezerUrl": "https://www.deezer.com/track/378294591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a8798617ed8de0d67bd81f86d0701de1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "This Is the End (For You My Friend)",
+   "artist": "Anti-Flag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/1/0/8c1f1b9b8956562cc2b7d3e18bffd280.mp3?hdnea=exp=1787253084~acl=/api/1/1/8/c/1/0/8c1f1b9b8956562cc2b7d3e18bffd280.mp3*~data=user_id=0,application_id=42~hmac=3039fbb7207f16512bb7c55ebf7c4fb86a358b0d95e61ea984c67c4cc9d7c3e2",
+   "deezerUrl": "https://www.deezer.com/track/546929",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87c1c9cb711d552a97ec9befa027d1af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "You",
+   "artist": "Bad Religion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/d/0/3cd9e9e7aba1b14111f26b0df4569ee4.mp3?hdnea=exp=1787253084~acl=/api/1/1/3/c/d/0/3cd9e9e7aba1b14111f26b0df4569ee4.mp3*~data=user_id=0,application_id=42~hmac=dd6977ddab270cb0fc4f215c0b10193756b43d47d8f3fe21fd749ef37fb2f404",
+   "deezerUrl": "https://www.deezer.com/track/378294631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a8798617ed8de0d67bd81f86d0701de1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northalabamaindie",
+   "why": "related"
+  },
+  {
+   "title": "Sneaky Snails",
+   "artist": "Gideon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/6/0/0462e955c088b0ab5a56692630b169f0.mp3?hdnea=exp=1787252866~acl=/api/1/1/0/4/6/0/0462e955c088b0ab5a56692630b169f0.mp3*~data=user_id=0,application_id=42~hmac=025298c8d06680047dc8ebb7451473af46f9d7df42cdd9b2b544fa85fc9d9f51",
+   "deezerUrl": "https://www.deezer.com/track/3072467201",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/829172ade70ccc2705732a48e5b05ba4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Buttercups",
+   "artist": "Gideon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/0/0/4a0eb2300550c1297338e254f1496f7f.mp3?hdnea=exp=1787252866~acl=/api/1/1/4/a/0/0/4a0eb2300550c1297338e254f1496f7f.mp3*~data=user_id=0,application_id=42~hmac=a5da02d7298b61f9220c7f112d7237bfda565e0d932325a9b0954b0a90507678",
+   "deezerUrl": "https://www.deezer.com/track/2385780615",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ed3954ffd63c5a12d9824534299a6929/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Money Where Your Mouth Is",
+   "artist": "Lakeview",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/4/0/c445eda6a6f110c6c2b7010b93d071fc.mp3?hdnea=exp=1787252866~acl=/api/1/1/c/4/4/0/c445eda6a6f110c6c2b7010b93d071fc.mp3*~data=user_id=0,application_id=42~hmac=cd4de3bec97daaae0fd5d49ddcd643e263b2e534a3b7d7f7ec3ad5d7af3b0a4d",
+   "deezerUrl": "https://www.deezer.com/track/2768605161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/811bf3c4fc8d2c904cd9dd969b5bd3a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "exemplar"
+  },
+  {
+   "title": "With Loving Arms Disfigured",
+   "artist": "Counterparts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/7/0/277dde2d55a08767c642f898202b09f5.mp3?hdnea=exp=1787252866~acl=/api/1/1/2/7/7/0/277dde2d55a08767c642f898202b09f5.mp3*~data=user_id=0,application_id=42~hmac=043e81ee8df69e24d1174070713b092a23260f6959f60675502cc08032878a4b",
+   "deezerUrl": "https://www.deezer.com/track/3075898841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f09817e46f9e8a23ab7bfae56c84ba2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "Kubrick Stare",
+   "artist": "Stray From The Path",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/5/0/8954f6c7d68b3f2c57e8352a2a07c607.mp3?hdnea=exp=1787252867~acl=/api/1/1/8/9/5/0/8954f6c7d68b3f2c57e8352a2a07c607.mp3*~data=user_id=0,application_id=42~hmac=294de613b112d288efdc23825fbf2eebbcfdfa55438a82c54973ba3c0547fec8",
+   "deezerUrl": "https://www.deezer.com/track/3384600841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9df7e1933dca75dcd0a7b1c017168cbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "A Martyr Left Alive",
+   "artist": "Counterparts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/a/0/80acf85b5e519aa323fc1d88bc6b647a.mp3?hdnea=exp=1787252866~acl=/api/1/1/8/0/a/0/80acf85b5e519aa323fc1d88bc6b647a.mp3*~data=user_id=0,application_id=42~hmac=466b97c2cccc96d95e476a9a8771f4ca5b159c3b7ae8bab3ce76dff13fd3fdfd",
+   "deezerUrl": "https://www.deezer.com/track/3075898831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f09817e46f9e8a23ab7bfae56c84ba2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "Shot Caller",
+   "artist": "Stray From The Path",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/2/0/4f229a7c591f74f282b5cafad53cf5fb.mp3?hdnea=exp=1787252867~acl=/api/1/1/4/f/2/0/4f229a7c591f74f282b5cafad53cf5fb.mp3*~data=user_id=0,application_id=42~hmac=e639cf96b1f774717b25626a8c6caf5bf10160fb5fc4cb2d5c94a4f301d9cf80",
+   "deezerUrl": "https://www.deezer.com/track/3384600861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9df7e1933dca75dcd0a7b1c017168cbc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "Den of Thieves",
+   "artist": "August Burns Red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/4/0/a54a36d1cc404598b73534b3eeac7e89.mp3?hdnea=exp=1787252867~acl=/api/1/1/a/5/4/0/a54a36d1cc404598b73534b3eeac7e89.mp3*~data=user_id=0,application_id=42~hmac=7f4aa951ae157ba5aaf23897893080477d51fa30809150da9cee857c4253d0b8",
+   "deezerUrl": "https://www.deezer.com/track/4051713231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4cfccdff27fbfb880f6f422daa36aa3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "Whispers Like Splinters",
+   "artist": "August Burns Red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/5/0/505afe1d5a6848ffa584174c29eeb62b.mp3?hdnea=exp=1787252867~acl=/api/1/1/5/0/5/0/505afe1d5a6848ffa584174c29eeb62b.mp3*~data=user_id=0,application_id=42~hmac=b6d7197695e7611a4b9a57e3d87ebccefc9b7dc6342d82eff103f0f87482e3f3",
+   "deezerUrl": "https://www.deezer.com/track/4051713271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4cfccdff27fbfb880f6f422daa36aa3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "related"
+  },
+  {
+   "title": "Woke Up This Morning (Dam Metal Jam Mix)",
+   "artist": "Alabama 3",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/d/0/83d0c5574f6e44b522b835da898ff303.mp3?hdnea=exp=1787252867~acl=/api/1/1/8/3/d/0/83d0c5574f6e44b522b835da898ff303.mp3*~data=user_id=0,application_id=42~hmac=34c8226fa94863f78dfdf9dd6112697f0a3cb30fe36b86b4190799828bdecf10",
+   "deezerUrl": "https://www.deezer.com/track/1645568012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c0f6e6d58e40c5c83b7b6d35e117e98/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "search"
+  },
+  {
+   "title": "Sweet Home Alabama (Metal Version)",
+   "artist": "Leo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/f/0/e5f76e9868b3aacef7f542768b488b51.mp3?hdnea=exp=1787252867~acl=/api/1/1/e/5/f/0/e5f76e9868b3aacef7f542768b488b51.mp3*~data=user_id=0,application_id=42~hmac=7dbeafcc9e87b01a4cfa0b00b0b7f670c3214df2ef9e1c1e6e612780f03bc835",
+   "deezerUrl": "https://www.deezer.com/track/2779833571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f6d3c2a1daeffc375207c8c52cb5e2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "search"
+  },
+  {
+   "title": "Sweet Home Alabama (Metal Cover)",
+   "artist": "A Peaceful Eve",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/d/0/77d94e106b6bc1bd717941138c8dc7ac.mp3?hdnea=exp=1787252867~acl=/api/1/1/7/7/d/0/77d94e106b6bc1bd717941138c8dc7ac.mp3*~data=user_id=0,application_id=42~hmac=c924115d97702851cd2f0de04930eed9b0913817d5de2aea1b2cf99021bd83c4",
+   "deezerUrl": "https://www.deezer.com/track/1859815507",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7954e9fb023a8e6595e168bd268360d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alabamametal",
+   "why": "search"
+  }
+ ]
+}

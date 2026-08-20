@@ -1,0 +1,141 @@
+{
+ "citySlug": "tbilisi",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Menatreba",
+   "artist": "Nini Badurashvili",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/9/0/00926b43f2aa4534875388e7bc15b57b.mp3?hdnea=exp=1787253188~acl=/api/1/1/0/0/9/0/00926b43f2aa4534875388e7bc15b57b.mp3*~data=user_id=0,application_id=42~hmac=0e14896dec31e00cb46d37a60a1ce912581496588ce9e9a461ff25069e6133d8",
+   "deezerUrl": "https://www.deezer.com/track/2704184602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9812d08bfdf9114ef9e9466e72582029/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Midnight Train to Georgia (Short Version)",
+   "artist": "Gladys Knight & The Pips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/c/0/b4c1c9e1ed64f9b21f5ad186aff10b57.mp3?hdnea=exp=1787253188~acl=/api/1/1/b/4/c/0/b4c1c9e1ed64f9b21f5ad186aff10b57.mp3*~data=user_id=0,application_id=42~hmac=255e4096b6328eed87ad750b4ee927b699da118de36f846c46eea48e12184f5d",
+   "deezerUrl": "https://www.deezer.com/track/90556565",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a017ce65888d08210fcce2c11f0c6ee0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Jedina",
+   "artist": "Vlado Georgiev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/7/0/207c510717e62987d606233cd2abd791.mp3?hdnea=exp=1787253188~acl=/api/1/1/2/0/7/0/207c510717e62987d606233cd2abd791.mp3*~data=user_id=0,application_id=42~hmac=f792931d862a95e8808eac41bcc07371fedd4ba217204874d732a7a2e49d3f8f",
+   "deezerUrl": "https://www.deezer.com/track/3735395322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86e118efbbf40f163867d2899a62f09e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "The Devil Went Down to Georgia",
+   "artist": "Mia Asano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/4/0/f6464e61e51153a9cb637b7da6800937.mp3?hdnea=exp=1787253188~acl=/api/1/1/f/6/4/0/f6464e61e51153a9cb637b7da6800937.mp3*~data=user_id=0,application_id=42~hmac=e2071e5fdeeb1857d425022f111464be2d1534d414601629ba98222e2bad010f",
+   "deezerUrl": "https://www.deezer.com/track/2481689581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1a6971ef6d985d2060faf98a9f48de9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "poderia ter sido",
+   "artist": "Georgia Castro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/5/0/135f4b5112270b2dd8f19c87f9f09ac8.mp3?hdnea=exp=1787253188~acl=/api/1/1/1/3/5/0/135f4b5112270b2dd8f19c87f9f09ac8.mp3*~data=user_id=0,application_id=42~hmac=bd2a2e156c78629d59c317ff29a8d798c40141347d804562db2645a681c8d2e1",
+   "deezerUrl": "https://www.deezer.com/track/3532610511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/134bec5b585c1b0566c6d6f68833b9fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Opa Opa",
+   "artist": "Cipri Popescu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/7/0/cf7a1151f67a4e6266f3d322f5834ab6.mp3?hdnea=exp=1787253188~acl=/api/1/1/c/f/7/0/cf7a1151f67a4e6266f3d322f5834ab6.mp3*~data=user_id=0,application_id=42~hmac=0e5676cacacea4492b3fa0eb24c2674fb556747c469c9ea01110b2b85d7efc49",
+   "deezerUrl": "https://www.deezer.com/track/1474189102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27438b7e5feb749465ec4f66a1913ce6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Georgia Law Man",
+   "artist": "Poor Mans Poison",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/7/0/d77c88a1bc36868e5264cf148dfd7876.mp3?hdnea=exp=1787253188~acl=/api/1/1/d/7/7/0/d77c88a1bc36868e5264cf148dfd7876.mp3*~data=user_id=0,application_id=42~hmac=adc18c8991f784d36d5cd48a6ecdf7d13b08783ae97fb7bc472d86a454e58729",
+   "deezerUrl": "https://www.deezer.com/track/2213058017",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/359509ba41173a47e2873fea4195fc04/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Midnight Train to Georgia (Single Version)",
+   "artist": "Gladys Knight & The Pips",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/e/0/d3eebee4ddfde95b7d173b0e99f775eb.mp3?hdnea=exp=1787253188~acl=/api/1/1/d/3/e/0/d3eebee4ddfde95b7d173b0e99f775eb.mp3*~data=user_id=0,application_id=42~hmac=eb190831bf7a1772430cc1875ff09e22d573992c448bdb6ea5a7d508d7cc13b0",
+   "deezerUrl": "https://www.deezer.com/track/90556561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a017ce65888d08210fcce2c11f0c6ee0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Sweet Georgia Brown (Incomplete - Live at The Cellar, 1959)",
+   "artist": "Art Pepper",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/c/0/54c05da88172dfa51049de30e2822b9d.mp3?hdnea=exp=1787253188~acl=/api/1/1/5/4/c/0/54c05da88172dfa51049de30e2822b9d.mp3*~data=user_id=0,application_id=42~hmac=8d7837a6090c56f88bc93c8465663cf4bf69615ddd88b35bb4f27a15553c47ea",
+   "deezerUrl": "https://www.deezer.com/track/3804696122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4713289d2c0ae3a8bebd1a63fb5ee48d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Los Angeles Pocket Rocket",
+   "artist": "Lilblackkids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/8/0/658e28c3d9d536fe1f72dacda083a522.mp3?hdnea=exp=1787253188~acl=/api/1/1/6/5/8/0/658e28c3d9d536fe1f72dacda083a522.mp3*~data=user_id=0,application_id=42~hmac=709cc055f476a324e6d25c9e3b6469b482d41455fb1dfe47eb08dfe965814ea4",
+   "deezerUrl": "https://www.deezer.com/track/2481649171",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14fe6e39f96e989d8b72411e8ebe90fd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Toate in Viata S-Au Scumpit",
+   "artist": "Vali Vijelie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/c/0/3ac66b717844c132280110effc433558.mp3?hdnea=exp=1787253188~acl=/api/1/1/3/a/c/0/3ac66b717844c132280110effc433558.mp3*~data=user_id=0,application_id=42~hmac=32308a977caeb905ca65621e138cd30f11cd35e15f3b2fcdf8d6308c8c8134c3",
+   "deezerUrl": "https://www.deezer.com/track/2418714375",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b96b3733e56b8a30f5fe51055c58d5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "People Are Different",
+   "artist": "Florida Georgia Line",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/d/0/deda02764aead5f2f9a2c8c46e16ecf9.mp3?hdnea=exp=1787253188~acl=/api/1/1/d/e/d/0/deda02764aead5f2f9a2c8c46e16ecf9.mp3*~data=user_id=0,application_id=42~hmac=82b655b21b532563643eec2b700eae5009c33547b56432e89404f49ed332a51f",
+   "deezerUrl": "https://www.deezer.com/track/630830172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc076016ebcc167ba9591c68f5e36a97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Gandagana (Phonk)",
+   "artist": "Georgian Folk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/9/0/b99ad13f5efec8f43a49690ec26ccbbc.mp3?hdnea=exp=1787253188~acl=/api/1/1/b/9/9/0/b99ad13f5efec8f43a49690ec26ccbbc.mp3*~data=user_id=0,application_id=42~hmac=19e40843f4aba839da79c1527525d4d541985cd449f212bf388b0bf77ea682bf",
+   "deezerUrl": "https://www.deezer.com/track/2228787797",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9e220c26a9b02c6e4f95b98ce2819e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Party People",
+   "artist": "Florida Georgia Line",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/3/0/863d32c756486734fe7bb7413595a1e2.mp3?hdnea=exp=1787253188~acl=/api/1/1/8/6/3/0/863d32c756486734fe7bb7413595a1e2.mp3*~data=user_id=0,application_id=42~hmac=4d12ce6ee52aaffa7ccb051e8330286c80610c0f5e96e47b3a44c338d3714ddd",
+   "deezerUrl": "https://www.deezer.com/track/72517595",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dc65d09a58f33f41aae0fd4a6f07409/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  },
+  {
+   "title": "Georgia on my Mind",
+   "artist": "Fausto Papetti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/9/0/899d949607d374b4f4dcbb5b678d1508.mp3?hdnea=exp=1787253188~acl=/api/1/1/8/9/9/0/899d949607d374b4f4dcbb5b678d1508.mp3*~data=user_id=0,application_id=42~hmac=5958b691fcaacae8750d1a35a1041a5610603b5e4cce51692ea60d22fcdc2c50",
+   "deezerUrl": "https://www.deezer.com/track/75534866",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bba944dee3f608e6860372dad1633434/250x250-000000-80-0-0.jpg",
+   "genreSlug": "georgianpop",
+   "why": "search"
+  }
+ ]
+}

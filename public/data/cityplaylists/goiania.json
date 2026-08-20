@@ -1,0 +1,132 @@
+{
+ "citySlug": "goiania",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Screwdriver",
+   "artist": "Wednesday 13's Frankenstein Drag Queens From Planet 13",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/a/0/b3aab82c8b7193838e4a3df4a86e3f32.mp3?hdnea=exp=1787253118~acl=/api/1/1/b/3/a/0/b3aab82c8b7193838e4a3df4a86e3f32.mp3*~data=user_id=0,application_id=42~hmac=85b7faece1e68df85fc2e44097cf263c3ebe359370e8d137fae7f2750897e257",
+   "deezerUrl": "https://www.deezer.com/track/3885212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80584e8c62886359a75967d88b87888f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "related"
+  },
+  {
+   "title": "I Love to Say Fuck",
+   "artist": "Wednesday 13's Frankenstein Drag Queens From Planet 13",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/5/0/cb593e7aa2ef36273814ba6ddbaf56da.mp3?hdnea=exp=1787253118~acl=/api/1/1/c/b/5/0/cb593e7aa2ef36273814ba6ddbaf56da.mp3*~data=user_id=0,application_id=42~hmac=294e58521796b4308539fbcfbf13e11e6d4bfa0f8eca6a9549cc75e59a4f6f3f",
+   "deezerUrl": "https://www.deezer.com/track/3885424",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d961f0d637e58db9aeca64027df2a07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "related"
+  },
+  {
+   "title": "Kanatlarım Olsa",
+   "artist": "Kramp",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/a/0/f0a8c137e9cc5928eabfb219904663b8.mp3?hdnea=exp=1787253119~acl=/api/1/1/f/0/a/0/f0a8c137e9cc5928eabfb219904663b8.mp3*~data=user_id=0,application_id=42~hmac=06d087799f9771b084bed1b712ad208a5202490a1c35e18dd4176c07168d2b78",
+   "deezerUrl": "https://www.deezer.com/track/82065846",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff1d14d19e3a5e7fcd632abfe11e5648/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "related"
+  },
+  {
+   "title": "Si 'a chiù sincera",
+   "artist": "Rocco Gitano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/b/0/40bf57a09256030e7ab385c46f0aa0e6.mp3?hdnea=exp=1787253119~acl=/api/1/1/4/0/b/0/40bf57a09256030e7ab385c46f0aa0e6.mp3*~data=user_id=0,application_id=42~hmac=6f6ea25d0f9d871488c348b779ac0444584c04c34f3af78837b975663f94057f",
+   "deezerUrl": "https://www.deezer.com/track/144367372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06089d3ce578b74e0c9c52a269a1fa50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Eva (tu non sai)",
+   "artist": "Ricky Gianco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/d/0/ced67925cc931aa5db0e7de34af1b2ae.mp3?hdnea=exp=1787253119~acl=/api/1/1/c/e/d/0/ced67925cc931aa5db0e7de34af1b2ae.mp3*~data=user_id=0,application_id=42~hmac=1e389739208634199ccb81e6260c84a541faad5b7f5eb0036ddfb59f9caf2ecd",
+   "deezerUrl": "https://www.deezer.com/track/3726525",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e6535ad2317affe3e692c7e200f2059/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Bloco Barões: Tá Rocheda / Recairei (Ao Vivo em Goiânia)",
+   "artist": "Kamisa 10",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/d/0/bbd2ccb68dd27f005f61622c7f28ef06.mp3?hdnea=exp=1787253119~acl=/api/1/1/b/b/d/0/bbd2ccb68dd27f005f61622c7f28ef06.mp3*~data=user_id=0,application_id=42~hmac=dab2a71576a6fbfa858f82bbefdb32f17615d08548b4c008abc842e55cb1a120",
+   "deezerUrl": "https://www.deezer.com/track/1239903382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0a213bc54748086f0d3656d34ea89ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "CAMMINANTE",
+   "artist": "Speranza",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/5/0/6a5a835ff0fb2e01177eda409e9dbea8.mp3?hdnea=exp=1787253119~acl=/api/1/1/6/a/5/0/6a5a835ff0fb2e01177eda409e9dbea8.mp3*~data=user_id=0,application_id=42~hmac=1b30be7bc6649fb446796086ffbd6a34317b8458ac249c9e982680545c39c101",
+   "deezerUrl": "https://www.deezer.com/track/1415718712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a10df6145ff23e73bf8164163fe9e4e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "E' Rock 'n' Roll",
+   "artist": "Ricky Gianco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/b/0/b0bc9c88af4f6723492da2f301df2530.mp3?hdnea=exp=1787253119~acl=/api/1/1/b/0/b/0/b0bc9c88af4f6723492da2f301df2530.mp3*~data=user_id=0,application_id=42~hmac=0e50b890aeec146a17d59563d0f7e779ed58c57d9622a3578b7ff138932dd78f",
+   "deezerUrl": "https://www.deezer.com/track/61504301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3744f48a670bf299210be41a0c626593/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Só Pensando em Você / Eu Mereço (Belluco In Goiânia) (Ao Vivo)",
+   "artist": "Belluco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/d/0/91defd55e54b951b2dc75c6512024808.mp3?hdnea=exp=1787253119~acl=/api/1/1/9/1/d/0/91defd55e54b951b2dc75c6512024808.mp3*~data=user_id=0,application_id=42~hmac=6f669cddf2bd544607727775fed7d0348383edb93b3f0aaf73ae1758406c8e64",
+   "deezerUrl": "https://www.deezer.com/track/1837485157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6bda7ec52bbbb6ff792d145a7f0ac90f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Rumo a Goiânia / Brincar de Ser Feliz (Ao Vivo)",
+   "artist": "ROCA MUSIC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/b/0/4ab054b810cfeba044b87174f72c4e38.mp3?hdnea=exp=1787253119~acl=/api/1/1/4/a/b/0/4ab054b810cfeba044b87174f72c4e38.mp3*~data=user_id=0,application_id=42~hmac=d34c00595508f504092925a813764bb1f61340ef2f80de752d4e59aed19b9501",
+   "deezerUrl": "https://www.deezer.com/track/3135930091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8dfc7f04fe0f6f4791b947ceaffcdbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Paixão Goiana / O Doutor e a Empregada / Fuscão Preto (Ao Vivo)",
+   "artist": "Rick & Rangel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/7/0/287c27919abd7f5b558fa416022f2dae.mp3?hdnea=exp=1787253119~acl=/api/1/1/2/8/7/0/287c27919abd7f5b558fa416022f2dae.mp3*~data=user_id=0,application_id=42~hmac=5414be9c73820125e024333b177d6efa710a586255ed6545a608bac980bf2dd2",
+   "deezerUrl": "https://www.deezer.com/track/2999054991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/932b6cd3d85de0cb5e4ce367aadce1e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Goiano do Pé Quente (Ao Vivo)",
+   "artist": "Nillo Rocha Sanfoneiro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/9/0/78998f7dc79432f17a881fdce5c01933.mp3?hdnea=exp=1787253119~acl=/api/1/1/7/8/9/0/78998f7dc79432f17a881fdce5c01933.mp3*~data=user_id=0,application_id=42~hmac=95445f60b87aa1b0578ac4140431e296b00498577e82b7c042d4cfe25d2431c3",
+   "deezerUrl": "https://www.deezer.com/track/2772561691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ebb8bae17d53735ee551e6842e646b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Impossibile resistere",
+   "artist": "Rocco Gitano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/d/0/85d5d33bdb65431b38c85340c69da3df.mp3?hdnea=exp=1787253119~acl=/api/1/1/8/5/d/0/85d5d33bdb65431b38c85340c69da3df.mp3*~data=user_id=0,application_id=42~hmac=40a68d1f797d772ac425b39667aed816d589100dc0f0b6b16bd246b9ec0eb96f",
+   "deezerUrl": "https://www.deezer.com/track/144367366",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06089d3ce578b74e0c9c52a269a1fa50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  },
+  {
+   "title": "Viola Goiana",
+   "artist": "DJ Tubas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/9/0/a59a8ab2fd0c6cbf13430001f07e0847.mp3?hdnea=exp=1787253119~acl=/api/1/1/a/5/9/0/a59a8ab2fd0c6cbf13430001f07e0847.mp3*~data=user_id=0,application_id=42~hmac=76996c44e9ffc26248f8ca3903d06fdcb44def6bd4a0ddb9e11d2be2e443af9f",
+   "deezerUrl": "https://www.deezer.com/track/3041725351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2576ae7991e714ac2fc3a40fa444c0de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockgoiano",
+   "why": "search"
+  }
+ ]
+}

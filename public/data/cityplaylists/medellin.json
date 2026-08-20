@@ -1,0 +1,186 @@
+{
+ "citySlug": "medellin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Arriba Tomás",
+   "artist": "1280 Almas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/b/0/f4bf3ce59611d83b51ac80978946c34b.mp3?hdnea=exp=1787252790~acl=/api/1/1/f/4/b/0/f4bf3ce59611d83b51ac80978946c34b.mp3*~data=user_id=0,application_id=42~hmac=235e10b0d509bd53449202fb309ffd70beaf935694118855ab9892ed1358ad48",
+   "deezerUrl": "https://www.deezer.com/track/598568732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/754ae5e0cf9ffb2030eba31cd4616a27/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ya Verás Que Sí",
+   "artist": "1280 Almas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/c/0/86c5af643e8d3a5f2f741b3bc9d2e585.mp3?hdnea=exp=1787252790~acl=/api/1/1/8/6/c/0/86c5af643e8d3a5f2f741b3bc9d2e585.mp3*~data=user_id=0,application_id=42~hmac=10e67165da3e1a8ab35e4299b0a60ddd1d170a46300860c12c9c89b849fa9e43",
+   "deezerUrl": "https://www.deezer.com/track/829242282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9769ef9053b745a0c57d9d3a54c36aa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Dios Que Adora",
+   "artist": "La Derecha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/0/0/fe0892b497689cbd2a8f4bc151ea7803.mp3?hdnea=exp=1787252790~acl=/api/1/1/f/e/0/0/fe0892b497689cbd2a8f4bc151ea7803.mp3*~data=user_id=0,application_id=42~hmac=2c51acfb4e6450fc6f51b67c340025512b262b956ccbc2ccc241d03bf7239219",
+   "deezerUrl": "https://www.deezer.com/track/563626762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1544603775072de5517e0403b317efaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Ay Que Dolor",
+   "artist": "La Derecha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/8/0/848013a9175ea44ed6cf25d10a965857.mp3?hdnea=exp=1787252790~acl=/api/1/1/8/4/8/0/848013a9175ea44ed6cf25d10a965857.mp3*~data=user_id=0,application_id=42~hmac=30db33dcdd6a16417f8858f6654d289ba6cc8427d91b6b4dcbbc28bb61ee2727",
+   "deezerUrl": "https://www.deezer.com/track/100709694",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee4ddcc80082585ebe3e4a3e98f7321d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Lenguaje de Mi Piel",
+   "artist": "Kraken",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/6/0/0f630c2444c18bd693360230b6304e1c.mp3?hdnea=exp=1787252790~acl=/api/1/1/0/f/6/0/0f630c2444c18bd693360230b6304e1c.mp3*~data=user_id=0,application_id=42~hmac=41ebc077996b92713d006bdc6dcd33ea7c4f76a5e2ab4d5d97973f11d8cbea5d",
+   "deezerUrl": "https://www.deezer.com/track/1497340312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83fdb9f046e9d5b4352a9801c37e97da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Vestido De Cristal",
+   "artist": "Kraken",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/0/0/d20c845201805416fdef884a7774014e.mp3?hdnea=exp=1787252790~acl=/api/1/1/d/2/0/0/d20c845201805416fdef884a7774014e.mp3*~data=user_id=0,application_id=42~hmac=148674554cc7bea1af061636b13449c67271a33fd4f2e5e38947a203d0a09f1a",
+   "deezerUrl": "https://www.deezer.com/track/2022852747",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f62043b1851820a3b081f7727b8a123c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  },
+  {
+   "title": "Colombiani",
+   "artist": "Mario Basile",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/d/0/b6d21f61ac8aa81d6b22542e0e22d805.mp3?hdnea=exp=1787252791~acl=/api/1/1/b/6/d/0/b6d21f61ac8aa81d6b22542e0e22d805.mp3*~data=user_id=0,application_id=42~hmac=f641b552eea7ad89b5891b45b0c7809935828375ecae8059a666a16b68ed2663",
+   "deezerUrl": "https://www.deezer.com/track/1285870932",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/231fa105bbca0698c3427bcb485a8c05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "La Rockycumbia",
+   "artist": "Mi Barrio Colombiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/7/0/06726aab3e74d869b65acc4bef31625f.mp3?hdnea=exp=1787252791~acl=/api/1/1/0/6/7/0/06726aab3e74d869b65acc4bef31625f.mp3*~data=user_id=0,application_id=42~hmac=e4d00a84589f399160b8db00f0a9843adec66e81abd2d0ca730d65755c087c09",
+   "deezerUrl": "https://www.deezer.com/track/2536524051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ceff079096dd6449aaf5890ecbd4b1d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Fire Colombinha",
+   "artist": "Dj Rick Ofc",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/9/0/8595617d1086b98c15530708b0113ff2.mp3?hdnea=exp=1787252791~acl=/api/1/1/8/5/9/0/8595617d1086b98c15530708b0113ff2.mp3*~data=user_id=0,application_id=42~hmac=9c28ffeb9697d50363607c44882b1c680e9854066a676a8cb4abfcaec5a3d0ad",
+   "deezerUrl": "https://www.deezer.com/track/1894490967",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b7a65ad89bce7e18eb853e34338bf92/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colômbia",
+   "artist": "Nochica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/e/0/05e87cce4f3dae8c68fe5e26289f4794.mp3?hdnea=exp=1787252791~acl=/api/1/1/0/5/e/0/05e87cce4f3dae8c68fe5e26289f4794.mp3*~data=user_id=0,application_id=42~hmac=d9449e934ae564baca8080fb5196594324c3622141c7838c2a8b0270b77782a6",
+   "deezerUrl": "https://www.deezer.com/track/2393773155",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec6874c88622ec1ffdc7f42bded7dafb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombia Te Canto",
+   "artist": "Dj Ricky Campanelli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/3/0/d73900706c9c697bd8cb4541c06c0caf.mp3?hdnea=exp=1787252791~acl=/api/1/1/d/7/3/0/d73900706c9c697bd8cb4541c06c0caf.mp3*~data=user_id=0,application_id=42~hmac=7a3771873a77aa6fe0e5ff102c690ba7b4d4cc66d4d3b4b22eef213339d7f4c3",
+   "deezerUrl": "https://www.deezer.com/track/74477124",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c34ee042158c6d1aa19f66a65ebb343b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombia Rock",
+   "artist": "Arrow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/5/0/4f5b059648b5791e63515d7ec8d38420.mp3?hdnea=exp=1787252791~acl=/api/1/1/4/f/5/0/4f5b059648b5791e63515d7ec8d38420.mp3*~data=user_id=0,application_id=42~hmac=28eb84a48f4adbb8b4d95204f7619ae421d50152285259d8df80946d3c29e1a3",
+   "deezerUrl": "https://www.deezer.com/track/122976874",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ea248685bd7aa7c369b38e307ac475a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombia Rock, Música de Guatemala",
+   "artist": "Grupo Rana de Guatemala",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/e/0/99e420eae5f15a73373022b52fadc84d.mp3?hdnea=exp=1787252791~acl=/api/1/1/9/9/e/0/99e420eae5f15a73373022b52fadc84d.mp3*~data=user_id=0,application_id=42~hmac=7a8f43f6781ef05c0e4c34b0a31aec2088a00f71b439116ca8b41efeaabade00",
+   "deezerUrl": "https://www.deezer.com/track/4396350",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/075fd90b9881e7dec03489a0ad6d4311/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Quisiera Ser Jardinera (Colombianas Festeras)",
+   "artist": "Rocio Jurado",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/f/0/e2f7c47332b592a5defd4846442932a6.mp3?hdnea=exp=1787252791~acl=/api/1/1/e/2/f/0/e2f7c47332b592a5defd4846442932a6.mp3*~data=user_id=0,application_id=42~hmac=9a3e6d19754a76bfbdb92e49ff532501bcb56f5a4c63dbc10abe3504c27fd5d5",
+   "deezerUrl": "https://www.deezer.com/track/873587",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcbe4536242b729a14579520e0a69bd5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombiana (Mi Son Que Trajo la Mar)",
+   "artist": "Rocío Márquez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/a/0/5fa8fc5dc2d5bc5ad361943da7172f7c.mp3?hdnea=exp=1787252791~acl=/api/1/1/5/f/a/0/5fa8fc5dc2d5bc5ad361943da7172f7c.mp3*~data=user_id=0,application_id=42~hmac=8af71abd87493d700317005f20076e73f6d6d773a724b7afcbac7a26a6b41360",
+   "deezerUrl": "https://www.deezer.com/track/562835722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04a04252a0104c263850e3159a11b87d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombianos Comuna 13",
+   "artist": "The Sound Rocket",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/d/0/7dd6b2df5e70ffc80f638997a8b6536e.mp3?hdnea=exp=1787252791~acl=/api/1/1/7/d/d/0/7dd6b2df5e70ffc80f638997a8b6536e.mp3*~data=user_id=0,application_id=42~hmac=f874b243761b00d2b4802b0d875eeca4f9f7f08d49930834854b4855a0379a6d",
+   "deezerUrl": "https://www.deezer.com/track/599986312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da0a802744fc0967f3c3a0e052e1b6da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Rey de Rocha Sound System",
+   "artist": "Colombiafrica The Mystic Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/8/0/718a5247e8c151828e521767a793d096.mp3?hdnea=exp=1787252791~acl=/api/1/1/7/1/8/0/718a5247e8c151828e521767a793d096.mp3*~data=user_id=0,application_id=42~hmac=a1cd9dfe8747961e3b174375bec1e000e5ade3ff3133577e212950cf4f28884b",
+   "deezerUrl": "https://www.deezer.com/track/899521012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27aab7e86dee80679156197d53137793/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Colombia Rock",
+   "artist": "Grupo Rana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/e/0/03e7ef613fa879205d024330359a659e.mp3?hdnea=exp=1787252791~acl=/api/1/1/0/3/e/0/03e7ef613fa879205d024330359a659e.mp3*~data=user_id=0,application_id=42~hmac=795d2545714529355e2f818770927bbfac03c061dd5a662c39895f58fa7547b1",
+   "deezerUrl": "https://www.deezer.com/track/2329359255",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c6f59f4ef343f081c5c1bfd58260294/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "columbian issues",
+   "artist": "Rick",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/a/0/baaff2fa761ef4948e926a84d2ca92b2.mp3?hdnea=exp=1787252791~acl=/api/1/1/b/a/a/0/baaff2fa761ef4948e926a84d2ca92b2.mp3*~data=user_id=0,application_id=42~hmac=1f414d0646b11218b483e0ea2f2013679beb572820a4eda6367aedc56cc1ac57",
+   "deezerUrl": "https://www.deezer.com/track/4052926701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6be0eeda745e7db9d2bee721c55e409/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "search"
+  },
+  {
+   "title": "Florecita Rockera",
+   "artist": "Aterciopelados",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/f/0/3cfc9d57fcd25b2ea61a0f924a90a860.mp3?hdnea=exp=1787252791~acl=/api/1/1/3/c/f/0/3cfc9d57fcd25b2ea61a0f924a90a860.mp3*~data=user_id=0,application_id=42~hmac=b4ec2af1f2595429d54e68636e6f7535eb8b117c10f955fa7b3a9182971efc02",
+   "deezerUrl": "https://www.deezer.com/track/13186104",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b3cc72680162206756e6e1014ad35fc6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "colombianrock",
+   "why": "related"
+  }
+ ]
+}

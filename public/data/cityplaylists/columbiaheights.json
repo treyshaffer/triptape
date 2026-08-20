@@ -1,0 +1,114 @@
+{
+ "citySlug": "columbiaheights",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Missing Words (Live, Minneapolis 1991)",
+   "artist": "The Selecter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/6/0/14637fefa2956cffb4f06b996f91a428.mp3?hdnea=exp=1787252920~acl=/api/1/1/1/4/6/0/14637fefa2956cffb4f06b996f91a428.mp3*~data=user_id=0,application_id=42~hmac=45c235ebb2e28d8e13a1a32cd5ecd0874339247c6c17fd699e2d367cb18ac89b",
+   "deezerUrl": "https://www.deezer.com/track/1625971522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcf9e525fe6e937866d7507ef11b5ac1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Game Loading Screen",
+   "artist": "Beat Generation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/3/0/5d339ec1087ddb3f18e78cd0d2d836a6.mp3?hdnea=exp=1787252920~acl=/api/1/1/5/d/3/0/5d339ec1087ddb3f18e78cd0d2d836a6.mp3*~data=user_id=0,application_id=42~hmac=49bc3e6b19da30a7b26f1afc6aab071d22d76aab7d12c2be66e58287ff5be835",
+   "deezerUrl": "https://www.deezer.com/track/1279761272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15730923b0d5c72f8d683ab30460dd59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "On My Radio (Live, Minneapolis 1991)",
+   "artist": "The Selecter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/0/0/8b0b09def5fcd4de78b8e46ab506517d.mp3?hdnea=exp=1787252920~acl=/api/1/1/8/b/0/0/8b0b09def5fcd4de78b8e46ab506517d.mp3*~data=user_id=0,application_id=42~hmac=68a5941683427001b4a07a3d3139d3591df10ed2e995ae7235fde9615ec58c89",
+   "deezerUrl": "https://www.deezer.com/track/1625971512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcf9e525fe6e937866d7507ef11b5ac1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Cutie",
+   "artist": "COIN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/3/0/233d7580f7418d4c39f0d0ff19ea7530.mp3?hdnea=exp=1787252920~acl=/api/1/1/2/3/3/0/233d7580f7418d4c39f0d0ff19ea7530.mp3*~data=user_id=0,application_id=42~hmac=780d0397911e4aa158dacb104589be77772390ab00664b0e98ccf25924110cd2",
+   "deezerUrl": "https://www.deezer.com/track/2494337511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b28433a4055682a188734a25bbe39b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  },
+  {
+   "title": "Juno",
+   "artist": "Flipturn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/1/0/6610ecae058c1a097f81be6ea70beb65.mp3?hdnea=exp=1787252920~acl=/api/1/1/6/6/1/0/6610ecae058c1a097f81be6ea70beb65.mp3*~data=user_id=0,application_id=42~hmac=75df4bfe9804b9f0b282cf6c6328065b2ac62e90367f19aff1655c6c4f0066ec",
+   "deezerUrl": "https://www.deezer.com/track/3005840961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96601d134a04267a0786d8bca12ecfb0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  },
+  {
+   "title": "Chapstick",
+   "artist": "COIN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/1/0/2e10cb98bc3dc5e1ae16dc84f8e9bcd4.mp3?hdnea=exp=1787252920~acl=/api/1/1/2/e/1/0/2e10cb98bc3dc5e1ae16dc84f8e9bcd4.mp3*~data=user_id=0,application_id=42~hmac=8ad44fd7b70512220718d989e1bd611df080adda6ef22bcbf84c176518609dc9",
+   "deezerUrl": "https://www.deezer.com/track/2494337501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b28433a4055682a188734a25bbe39b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  },
+  {
+   "title": "Glistening",
+   "artist": "Flipturn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/5/0/f65d3b53383be4e4061bed8a2f61e77b.mp3?hdnea=exp=1787252920~acl=/api/1/1/f/6/5/0/f65d3b53383be4e4061bed8a2f61e77b.mp3*~data=user_id=0,application_id=42~hmac=f0c4c9bfa02adb9e3d92f52264a1ed4751bb40db1de01cd4711e31d733a045b8",
+   "deezerUrl": "https://www.deezer.com/track/863563542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb0ec50ea941bb86e31fa03fb0921fbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  },
+  {
+   "title": "Simple Season",
+   "artist": "Hippo Campus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/4/0/204f7f826dd388ec5f486cef18e05554.mp3?hdnea=exp=1787252919~acl=/api/1/1/2/0/4/0/204f7f826dd388ec5f486cef18e05554.mp3*~data=user_id=0,application_id=42~hmac=29d3fd2ccd30aa03fd812295d44c23efd4e089eace1e31ad9c47853803595a0b",
+   "deezerUrl": "https://www.deezer.com/track/134836922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3977d39036118a0ff709cfb533ee214d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bambi",
+   "artist": "Hippo Campus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/3/0/1e3c0e0838f297ffecba5cd8218a78f6.mp3?hdnea=exp=1787252919~acl=/api/1/1/1/e/3/0/1e3c0e0838f297ffecba5cd8218a78f6.mp3*~data=user_id=0,application_id=42~hmac=359fe15dd8692aeaacf959edfae2a3800dd0b31ab60be4226ddf1b9c22d53332",
+   "deezerUrl": "https://www.deezer.com/track/544717492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4fcd13a6012605b2896e9570dd07236/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Spirit of Minneapolis",
+   "artist": "Universal Production Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/7/0/e071d14565e24c667d51c7e9796e4176.mp3?hdnea=exp=1787252920~acl=/api/1/1/e/0/7/0/e071d14565e24c667d51c7e9796e4176.mp3*~data=user_id=0,application_id=42~hmac=1e90180f142d715269c380705947704f1988ec4ac25683b760110e9206a6d71b",
+   "deezerUrl": "https://www.deezer.com/track/1966394597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/204926c77b4ed4a7164ec72e15187927/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Under My Skin",
+   "artist": "Briston Maroney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/8/0/188aa9ddde20aa8bbd9f922798043232.mp3?hdnea=exp=1787252919~acl=/api/1/1/1/8/8/0/188aa9ddde20aa8bbd9f922798043232.mp3*~data=user_id=0,application_id=42~hmac=70df8d0bd4fd2bd951343c7dd399d7acece9af74ccfc982561fd4dea2fb25514",
+   "deezerUrl": "https://www.deezer.com/track/585967832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92961965aa3fe6c4e7cd5d25560fa4d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  },
+  {
+   "title": "Freakin' Out On the Interstate",
+   "artist": "Briston Maroney",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/0/0/250de9e70ee57b0831f2c5b8eb50b2d0.mp3?hdnea=exp=1787252919~acl=/api/1/1/2/5/0/0/250de9e70ee57b0831f2c5b8eb50b2d0.mp3*~data=user_id=0,application_id=42~hmac=c86d3a9c1398a539ff883b3c9fba893b0a431b4898cf84579b30784a4f8773a1",
+   "deezerUrl": "https://www.deezer.com/track/585967822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92961965aa3fe6c4e7cd5d25560fa4d6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "related"
+  }
+ ]
+}

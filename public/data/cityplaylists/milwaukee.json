@@ -1,0 +1,168 @@
+{
+ "citySlug": "milwaukee",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Made It",
+   "artist": "Tones And I",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/d/0/15d9ec39d4f5987e6ea2c1d1afaeb531.mp3?hdnea=exp=1787253049~acl=/api/1/1/1/5/d/0/15d9ec39d4f5987e6ea2c1d1afaeb531.mp3*~data=user_id=0,application_id=42~hmac=4900143b38d7d4bcf95246c9d8c5ec6bf3c16e2a343489f03449a8256a710930",
+   "deezerUrl": "https://www.deezer.com/track/2127440937",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccda03aae9b5253a703b900025f823c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Down Under",
+   "artist": "Tones And I",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/9/0/2694eaa03792ec0c9dca299deaa33b30.mp3?hdnea=exp=1787253049~acl=/api/1/1/2/6/9/0/2694eaa03792ec0c9dca299deaa33b30.mp3*~data=user_id=0,application_id=42~hmac=5ed3b0dc9fefd555a668eadf937ece52faa9360c5d7d155400ad7be0fcdebc5e",
+   "deezerUrl": "https://www.deezer.com/track/2712523701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c379db02cf692201da24765db65365bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Favour",
+   "artist": "FISHER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/0/0/9f04e13a1b5e607367cae23593b7796c.mp3?hdnea=exp=1787253049~acl=/api/1/1/9/f/0/0/9f04e13a1b5e607367cae23593b7796c.mp3*~data=user_id=0,application_id=42~hmac=4a755b7e5369c7e1d287bb8d30cf9a65a8a1bd5d03c07802446a7824942ce3cc",
+   "deezerUrl": "https://www.deezer.com/track/3906852781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85191ce8952c0167c8409adba8060483/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Greatest",
+   "artist": "Sia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/4/0/ea4e1d88b3843330ba99f5f0e0c9c042.mp3?hdnea=exp=1787253050~acl=/api/1/1/e/a/4/0/ea4e1d88b3843330ba99f5f0e0c9c042.mp3*~data=user_id=0,application_id=42~hmac=15bf591af2119b6d3e0e9dcc042ebe4614eccbf9c687348428d51067ca3b3ba9",
+   "deezerUrl": "https://www.deezer.com/track/134533250",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/305b06b02f21849dd2bf45614e0fafef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Make It Right",
+   "artist": "Tom Gregory",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/b/0/7eb090a9c132df7dedf11f7edd017647.mp3?hdnea=exp=1787253050~acl=/api/1/1/7/e/b/0/7eb090a9c132df7dedf11f7edd017647.mp3*~data=user_id=0,application_id=42~hmac=7d9df015b6f484692b0402d3d4737eb2832e368f63a42a056bcd4cb86920b208",
+   "deezerUrl": "https://www.deezer.com/track/3428766341",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dae024f39753d7ed29504459e0e9a6be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Elastic Heart",
+   "artist": "Sia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/9/0/e79fbd46734978e0673977c045d45599.mp3?hdnea=exp=1787253050~acl=/api/1/1/e/7/9/0/e79fbd46734978e0673977c045d45599.mp3*~data=user_id=0,application_id=42~hmac=6c374d9f4ebceaceed7d45d87884b09665b13a7873396044543896218f050047",
+   "deezerUrl": "https://www.deezer.com/track/99625806",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dd70cbed260cb5a4feabdcd6726756d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "I Ain't Worried",
+   "artist": "OneRepublic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/c/0/d1c72616e05256b8b07f42b6052fefd3.mp3?hdnea=exp=1787253050~acl=/api/1/1/d/1/c/0/d1c72616e05256b8b07f42b6052fefd3.mp3*~data=user_id=0,application_id=42~hmac=897dd64157790491dca3aa46a2855853b06181df312567e6c96e271d21b84ff2",
+   "deezerUrl": "https://www.deezer.com/track/1764283667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c86f870a3ea8782da239a9dd10315cdc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Apologize",
+   "artist": "OneRepublic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/0/0/ec0a952ff86ce94b0d4c495ccf85f33f.mp3?hdnea=exp=1787253050~acl=/api/1/1/e/c/0/0/ec0a952ff86ce94b0d4c495ccf85f33f.mp3*~data=user_id=0,application_id=42~hmac=69d567673bf5db895b440cfc4ff3c3fc6638a31b14408c7a38ade35fd9c30c02",
+   "deezerUrl": "https://www.deezer.com/track/646330632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a7a05d1be89befc56f81d0c6401bd4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Footprints",
+   "artist": "Tom Gregory",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/1/0/32180d992240b7029b31cc8881346c10.mp3?hdnea=exp=1787253050~acl=/api/1/1/3/2/1/0/32180d992240b7029b31cc8881346c10.mp3*~data=user_id=0,application_id=42~hmac=2aa5b90d6c4965be99fdb5a0ffe1942a49698782ff941fe69d30b28f93b89073",
+   "deezerUrl": "https://www.deezer.com/track/1462418992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/74b6103397080372bba91d69b98aec0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Hip-Hop",
+   "artist": "Tez Malone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/d/0/26d7c5a58a773aa546cd7952429aa010.mp3?hdnea=exp=1787253050~acl=/api/1/1/2/6/d/0/26d7c5a58a773aa546cd7952429aa010.mp3*~data=user_id=0,application_id=42~hmac=adec9b1d0caaed6ea3fb545ffef56a3d32ca6225ee28a92ca42a1bfb6220a8ad",
+   "deezerUrl": "https://www.deezer.com/track/2045703857",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/508a04d2675457ca61367ae4ce1f5066/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Moonlight",
+   "artist": "Abby Jeanne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/5/0/ec505e2c547f05a70668a85d390a86df.mp3?hdnea=exp=1787253051~acl=/api/1/1/e/c/5/0/ec505e2c547f05a70668a85d390a86df.mp3*~data=user_id=0,application_id=42~hmac=9a280b6acd728f7caab4fb783ea9c7db626c3b69cd0e2f42ccebe18866cf1d55",
+   "deezerUrl": "https://www.deezer.com/track/1215804702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e32ac9f60dc15dcf8976924b245b3c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Muse In Vein",
+   "artist": "Abby Jeanne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dce78f9f565d9c51ea92a596dd8d6bcb.mp3?hdnea=exp=1787253051~acl=/api/1/1/d/c/e/0/dce78f9f565d9c51ea92a596dd8d6bcb.mp3*~data=user_id=0,application_id=42~hmac=8727be5bf8dc04935fdec47d825bf72eb7ae02de7e9c03a0c454e00887f29968",
+   "deezerUrl": "https://www.deezer.com/track/1215804732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e32ac9f60dc15dcf8976924b245b3c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Brewin' Up a Storm (Milwaukee Brewers Chant) [Indie Rock]",
+   "artist": "Baseball Flurries",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/b/0/46b98d2e39827dbf14d65ee68b1b39ad.mp3?hdnea=exp=1787253051~acl=/api/1/1/4/6/b/0/46b98d2e39827dbf14d65ee68b1b39ad.mp3*~data=user_id=0,application_id=42~hmac=175a1024cfbde28dbd5a0dead968fe7e01a05423a10ee1763da08062a873758e",
+   "deezerUrl": "https://www.deezer.com/track/3827381191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c643183ee132928b32c12fa7ec80e1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeeindie",
+   "why": "search"
+  },
+  {
+   "title": "Sand Milwaukee Beach Buss",
+   "artist": "Hip Hop Construction Co.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/3/0/073c8cf91ffba8330a658fb970b7ee04.mp3?hdnea=exp=1787253050~acl=/api/1/1/0/7/3/0/073c8cf91ffba8330a658fb970b7ee04.mp3*~data=user_id=0,application_id=42~hmac=7952bd2f1d94f05e3f86a1b2f2e41921d9805b3de6c347c93545ecf15e0d146f",
+   "deezerUrl": "https://www.deezer.com/track/1876262517",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bb15437bd615a13ae79dc7e3b0b2766/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Old Milwaukee",
+   "artist": "The Muthafunkers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/7/7/0/d777c0c22d27c1624c94dacceec513ae.mp3?hdnea=exp=1787253050~acl=/api/1/1/d/7/7/0/d777c0c22d27c1624c94dacceec513ae.mp3*~data=user_id=0,application_id=42~hmac=1aef220b58651c470786da23e0bf367861846a747667d30d1899d5ab86a7585d",
+   "deezerUrl": "https://www.deezer.com/track/1438886892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a265f535259a7ff4649d332ea3724455/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Gone Gone Gone",
+   "artist": "David Guetta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/8/0/3b8552b29bf3c03ddc98da544d526c81.mp3?hdnea=exp=1787253049~acl=/api/1/1/3/b/8/0/3b8552b29bf3c03ddc98da544d526c81.mp3*~data=user_id=0,application_id=42~hmac=a3f4dae5d1ccc376f7d52c5bdab4f2c83139ac1419a891bc09a834bfe5761089",
+   "deezerUrl": "https://www.deezer.com/track/3580188661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34fdbc4aa1b7552d23d19117b02593d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dive",
+   "artist": "Lost Frequencies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/a/0/4ca009385b38bb68247965202b7d22d2.mp3?hdnea=exp=1787253050~acl=/api/1/1/4/c/a/0/4ca009385b38bb68247965202b7d22d2.mp3*~data=user_id=0,application_id=42~hmac=44cbef3aca785098b3b5ed2fb993eea6bd6d151fe0952569feabdea56414dafe",
+   "deezerUrl": "https://www.deezer.com/track/2393575535",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/caf328ee6c1a119c904bd5e7defe9a83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  },
+  {
+   "title": "Dusk Till Dawn (feat. Sia) (Radio Edit)",
+   "artist": "ZAYN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/2/0/ca2dbf2404ac73ae6d42ec9a2cb3a622.mp3?hdnea=exp=1787253050~acl=/api/1/1/c/a/2/0/ca2dbf2404ac73ae6d42ec9a2cb3a622.mp3*~data=user_id=0,application_id=42~hmac=2dfdbcc1f11028ec295d5ea851a13d2b01a4e813831f2bd8583eddf33bd930c8",
+   "deezerUrl": "https://www.deezer.com/track/403074632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a16b3974bb938cf6fdd290ea8c60baf0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "milwaukeehiphop",
+   "why": "related"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "guadalajara",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ana Paula (Viaje al 113)",
+   "artist": "Porter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/2/0/0a22db9d9157e412bc09fc3d4774cea1.mp3?hdnea=exp=1787252839~acl=/api/1/1/0/a/2/0/0a22db9d9157e412bc09fc3d4774cea1.mp3*~data=user_id=0,application_id=42~hmac=10977944061f813d50daab8d1ad6755b0cedc5824804bf72b76d538f0c6cc160",
+   "deezerUrl": "https://www.deezer.com/track/100551812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9e109d846d166879987b0f2378eaec1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Host of a Ghost",
+   "artist": "Porter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/d/0/a9d03f9ab0e2625bf34f0d81bbefdcf1.mp3?hdnea=exp=1787252839~acl=/api/1/1/a/9/d/0/a9d03f9ab0e2625bf34f0d81bbefdcf1.mp3*~data=user_id=0,application_id=42~hmac=cd19b76e49b5e39f4ef241c023eed0666a856be38c44775555717e7903ba84bb",
+   "deezerUrl": "https://www.deezer.com/track/100551800",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9e109d846d166879987b0f2378eaec1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cora",
+   "artist": "Hello Seahorse!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/2/0/6f26fd72b380a99a6e583032c84af6fc.mp3?hdnea=exp=1787252839~acl=/api/1/1/6/f/2/0/6f26fd72b380a99a6e583032c84af6fc.mp3*~data=user_id=0,application_id=42~hmac=fab081621b011cc5b9b84a792af076fc9abb4eb6634256a02d18beeda3a6f89f",
+   "deezerUrl": "https://www.deezer.com/track/3003436821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/586a85f382d2315a785076ad04013c96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nada",
+   "artist": "Zoé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/6/0/af68c8467522d03d5f3a97995cc91e80.mp3?hdnea=exp=1787252840~acl=/api/1/1/a/f/6/0/af68c8467522d03d5f3a97995cc91e80.mp3*~data=user_id=0,application_id=42~hmac=83f97df8803e1ba0412199597f52a3b33f39b1aeace783e3f4aba719dfb8c323",
+   "deezerUrl": "https://www.deezer.com/track/3226693",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/419f2fa86e7e756bd4882e4fb8aec6b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Azul",
+   "artist": "Zoé",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/c/0/58c1414539806d929379007ee742a318.mp3?hdnea=exp=1787252840~acl=/api/1/1/5/8/c/0/58c1414539806d929379007ee742a318.mp3*~data=user_id=0,application_id=42~hmac=09551995029f83afa883f6a7dc3a25050b0d7059e86e4d1103d74c632503e5f7",
+   "deezerUrl": "https://www.deezer.com/track/465840392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07c02fdf1e394c0ebc25d3b2ca05a928/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Impacto",
+   "artist": "Enjambre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/8/0/d28e97744b6f9829b68d8ce86b79ab04.mp3?hdnea=exp=1787252840~acl=/api/1/1/d/2/8/0/d28e97744b6f9829b68d8ce86b79ab04.mp3*~data=user_id=0,application_id=42~hmac=288b4ed6955f09548f18ab9a668ff18b2b1a25d71d79b8a89ad8c0a386930a31",
+   "deezerUrl": "https://www.deezer.com/track/41076511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d1a419237610b9989a5ea2958b77f130/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Intruso",
+   "artist": "Enjambre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/c/0/e6c3b923667e12c7e61e04f70101529d.mp3?hdnea=exp=1787252840~acl=/api/1/1/e/6/c/0/e6c3b923667e12c7e61e04f70101529d.mp3*~data=user_id=0,application_id=42~hmac=13e53cb6b60f541bff063b35a7547c47db6a08a6dd85350b03679a6dcedb5ac2",
+   "deezerUrl": "https://www.deezer.com/track/10247037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f945f5f0a55d01a16fbe8f23c1171297/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Pasiflorine",
+   "artist": "La Gusana Ciega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/8/0/32886d024994a7abe23836a731d55a9a.mp3?hdnea=exp=1787252283~acl=/api/1/1/3/2/8/0/32886d024994a7abe23836a731d55a9a.mp3*~data=user_id=0,application_id=42~hmac=7404e3c63fd4920f33487c7148268f2b06c7c8c925422ad4c60a58d1151cb344",
+   "deezerUrl": "https://www.deezer.com/track/564551362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/653e491a5eef5e515103049f523adaee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Tu Volverás",
+   "artist": "La Gusana Ciega",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/e/0/9ce92f7d00aedfc3358f41cbad885337.mp3?hdnea=exp=1787252283~acl=/api/1/1/9/c/e/0/9ce92f7d00aedfc3358f41cbad885337.mp3*~data=user_id=0,application_id=42~hmac=4fae762ca34d7ba6a0ce711755fd7570ab7ae1966c7c8140056f00c5289f2ffa",
+   "deezerUrl": "https://www.deezer.com/track/127327093",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aefa92a5b8f4614b0edb8907257b7cde/250x250-000000-80-0-0.jpg",
+   "genreSlug": "guadalajaraindie",
+   "why": "related"
+  },
+  {
+   "title": "Compas",
+   "artist": "Eptos Uno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/b/0/a9be4f666b620d4d5953ce458080e98d.mp3?hdnea=exp=1787252680~acl=/api/1/1/a/9/b/0/a9be4f666b620d4d5953ce458080e98d.mp3*~data=user_id=0,application_id=42~hmac=c67c4791473a091bdd4e123e5e0aec8444fb6ba04427f29fb57d2090abecc51a",
+   "deezerUrl": "https://www.deezer.com/track/531232441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b581d1d6eed66c0ee3420ddcc2da3f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Un Momento",
+   "artist": "Eptos Uno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/0/0/7e0275d30e8b864861cf8364ea2b3003.mp3?hdnea=exp=1787252680~acl=/api/1/1/7/e/0/0/7e0275d30e8b864861cf8364ea2b3003.mp3*~data=user_id=0,application_id=42~hmac=97300c750d8d8ce04cc2a84419b889c631137d25b59ffc4b6c8d345de3c1cedf",
+   "deezerUrl": "https://www.deezer.com/track/344968791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/656f814e861c65f6259b1dcc25ef37cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Los que Habitan los Maizales",
+   "artist": "Bizor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/4/0/104ec39612e8e1e425a491ad94951867.mp3?hdnea=exp=1787252680~acl=/api/1/1/1/0/4/0/104ec39612e8e1e425a491ad94951867.mp3*~data=user_id=0,application_id=42~hmac=e23862372ef07d19def7e5b7ef77b5e24c4526145ec295d018dcc87a16a1b1ab",
+   "deezerUrl": "https://www.deezer.com/track/1858521637",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/314a6d4185d280320852452f1207ed15/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tú Y Yo",
+   "artist": "Raymix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/c/0/56c64707ae1c547737a2698bf25f9e43.mp3?hdnea=exp=1787252282~acl=/api/1/1/5/6/c/0/56c64707ae1c547737a2698bf25f9e43.mp3*~data=user_id=0,application_id=42~hmac=9c8c01132a6c26a464170691d4809df06b6f558b637514ccfdd68e16944b2daf",
+   "deezerUrl": "https://www.deezer.com/track/903822182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/868eccc3a162c686651b55ce4502f540/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanpop",
+   "why": "related"
+  },
+  {
+   "title": "El Ultimo Adios",
+   "artist": "Paulina Rubio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/3/0/083b2a2fe750931af4b515e34f1d7431.mp3?hdnea=exp=1787252282~acl=/api/1/1/0/8/3/0/083b2a2fe750931af4b515e34f1d7431.mp3*~data=user_id=0,application_id=42~hmac=e879192c6e6d78e2cfd1fed3ac49d215545e3273b09fc80da963a44c4e284611",
+   "deezerUrl": "https://www.deezer.com/track/3011911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db5cfc7572fdbb83fae973a8406e5a6c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanpop",
+   "why": "related"
+  },
+  {
+   "title": "Soap",
+   "artist": "Melanie Martinez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/5/0/a757acf566952430cde902c207bee58c.mp3?hdnea=exp=1787252841~acl=/api/1/1/a/7/5/0/a757acf566952430cde902c207bee58c.mp3*~data=user_id=0,application_id=42~hmac=bd33fa86c8b3d6c6efb7f0c75a96b82ff5f6359b9201d5e97087aea7c1bc0b21",
+   "deezerUrl": "https://www.deezer.com/track/105286418",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0debfac5419ff21175ffb8330528e7d8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latinalternative",
+   "why": "search"
+  },
+  {
+   "title": "La Rebelion (Alternate Mix)",
+   "artist": "Orquesta Latinos Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/c/0/fecc7cf055f01f3989b98e7d9ae6a8f0.mp3?hdnea=exp=1787252841~acl=/api/1/1/f/e/c/0/fecc7cf055f01f3989b98e7d9ae6a8f0.mp3*~data=user_id=0,application_id=42~hmac=f2f6b3d541f66e5d835e55a0ab04eb8aafcc166236f4cb45ccbabb9fdb9e1fe3",
+   "deezerUrl": "https://www.deezer.com/track/10706663",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef3b0c74440db2bc008d68495f119856/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latinalternative",
+   "why": "search"
+  },
+  {
+   "title": "Caminar de Tu Mano (feat. Fonseca)",
+   "artist": "Río Roma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/c/0/2ccf2d92b7213aec3441986ba5b476bc.mp3?hdnea=exp=1787252841~acl=/api/1/1/2/c/c/0/2ccf2d92b7213aec3441986ba5b476bc.mp3*~data=user_id=0,application_id=42~hmac=727e0ba77d4e1899c71034ae54eaacd1820111618fe90429f152a6dec7de48a5",
+   "deezerUrl": "https://www.deezer.com/track/144944680",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0de0e3dceb2929d571a3820d37f1154f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latinarenapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Me Cambiaste la Vida",
+   "artist": "Río Roma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/6/0/9c679ce98eb742a575c4871bfc1a519b.mp3?hdnea=exp=1787252841~acl=/api/1/1/9/c/6/0/9c679ce98eb742a575c4871bfc1a519b.mp3*~data=user_id=0,application_id=42~hmac=d1cf40c157eec8985a732b56b360f0341e0eb61f427e85cb2228227a706e0a64",
+   "deezerUrl": "https://www.deezer.com/track/49945761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cafc2af538a69b3048312cb17ee5d605/250x250-000000-80-0-0.jpg",
+   "genreSlug": "latinarenapop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Golpes Bajos",
+   "artist": "Tijuana No!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/7/0/2f78fd59d67ad31f7aec349241859fca.mp3?hdnea=exp=1787252278~acl=/api/1/1/2/f/7/0/2f78fd59d67ad31f7aec349241859fca.mp3*~data=user_id=0,application_id=42~hmac=6d5b549272d3c4f2bbe4a84c87eac6c675503f18ad08ba0bd72da372139738b6",
+   "deezerUrl": "https://www.deezer.com/track/82699372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ee038cf287bedc2319a1ea004bf84dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nadie Dijo Nada",
+   "artist": "Tijuana No!",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/c/0/5ac99b149b8473e1c9a32bc8c1c9aa03.mp3?hdnea=exp=1787252278~acl=/api/1/1/5/a/c/0/5ac99b149b8473e1c9a32bc8c1c9aa03.mp3*~data=user_id=0,application_id=42~hmac=b6efbd3e51bf46a313b55f242f1209c4659b975de8428ca256c704a31a211a2a",
+   "deezerUrl": "https://www.deezer.com/track/13300587",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1879eece81f114559e114f847daff1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mexicanrock",
+   "why": "exemplar"
+  }
+ ]
+}

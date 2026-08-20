@@ -1,0 +1,168 @@
+{
+ "citySlug": "skopje",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Slaba Tocka",
+   "artist": "Jovan Jovanov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/1/0/80102ff700645d227a5a7c906a1749d0.mp3?hdnea=exp=1787253201~acl=/api/1/1/8/0/1/0/80102ff700645d227a5a7c906a1749d0.mp3*~data=user_id=0,application_id=42~hmac=f0ad47e72c4a5f16786e9d82add905ddb5ec8f2258e325fcb389e1d56a205843",
+   "deezerUrl": "https://www.deezer.com/track/718328422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b192ecd4259f5041861c06877584c8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ne Sum Bog Znae Sto",
+   "artist": "Jovan Jovanov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/3/0/563b4184357a97a84313a9a41dbb2e03.mp3?hdnea=exp=1787253201~acl=/api/1/1/5/6/3/0/563b4184357a97a84313a9a41dbb2e03.mp3*~data=user_id=0,application_id=42~hmac=b5c044d9c1d245c46c10930d22971cc5c90e61f6d7ed0e45fd2e5c29cae0c3f3",
+   "deezerUrl": "https://www.deezer.com/track/718328412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b192ecd4259f5041861c06877584c8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Magija (Remix)",
+   "artist": "Pajak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/a/0/7faaf5f35033c880c38d9a429c24bbec.mp3?hdnea=exp=1787253201~acl=/api/1/1/7/f/a/0/7faaf5f35033c880c38d9a429c24bbec.mp3*~data=user_id=0,application_id=42~hmac=63a7c89bca7b83f5c2df9ebf14c77d3fbf174a302f5d0946c7afd4d721967864",
+   "deezerUrl": "https://www.deezer.com/track/2565130102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f8bf28ec930216f5b491c4a8f34a67e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Crazy Macedonian Boy",
+   "artist": "Tihomir Asanović Pop",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/8/0/3d81eafceff78a56f68daf0cb76c0018.mp3?hdnea=exp=1787253202~acl=/api/1/1/3/d/8/0/3d81eafceff78a56f68daf0cb76c0018.mp3*~data=user_id=0,application_id=42~hmac=54e49ee85ca7d444733f5fc41b09711bba437f9952a82fd4feb663525294f5ed",
+   "deezerUrl": "https://www.deezer.com/track/3017731661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fedd9f35a9900127f132be513d3503dd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Go prodavam životot",
+   "artist": "Marijan Stojanovski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/8/0/bb8a2d6b433ca7592900fa4f415d569a.mp3?hdnea=exp=1787253202~acl=/api/1/1/b/b/8/0/bb8a2d6b433ca7592900fa4f415d569a.mp3*~data=user_id=0,application_id=42~hmac=3ab3d943b8802b8d103b4c2f744b647e44b62c14f0eff890f6ae0e70fa2e2651",
+   "deezerUrl": "https://www.deezer.com/track/5465724",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Papallones",
+   "artist": "Macedònia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/7/0/817aa4a1786adad120bde83980d29ffe.mp3?hdnea=exp=1787253202~acl=/api/1/1/8/1/7/0/817aa4a1786adad120bde83980d29ffe.mp3*~data=user_id=0,application_id=42~hmac=7f4378277ba10886c64c770b1fd2871f3e134c8641f1738367cfebd629f2643d",
+   "deezerUrl": "https://www.deezer.com/track/850798562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a049871f0adfd0c242f2490a6ba2ff72/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Macedonia",
+   "artist": "Pupi Poisson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/d/0/70d83e3580f41f2eca826f8ba00f144e.mp3?hdnea=exp=1787253202~acl=/api/1/1/7/0/d/0/70d83e3580f41f2eca826f8ba00f144e.mp3*~data=user_id=0,application_id=42~hmac=93c43c95bb557022837b77d5b3057ac56f325386a7f2b8536205911290c8aeb4",
+   "deezerUrl": "https://www.deezer.com/track/2324227965",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d85cf8a9bd66e88739d40ad78d5fc9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Kraj",
+   "artist": "Bojan Aleksovski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/3/0/333cf91fc67ba73bfbadee0e279c867d.mp3?hdnea=exp=1787253202~acl=/api/1/1/3/3/3/0/333cf91fc67ba73bfbadee0e279c867d.mp3*~data=user_id=0,application_id=42~hmac=9e535c57ed34633a28801a2c334bc64537aa39acdaef023b7d9487eb588f07c3",
+   "deezerUrl": "https://www.deezer.com/track/5465727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Za ljubov se pee do kraj",
+   "artist": "Risto Samardžiev & Vlatko Ilievski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/7/0/377bb3a6795c1a37a4be6c6727c026fa.mp3?hdnea=exp=1787253202~acl=/api/1/1/3/7/7/0/377bb3a6795c1a37a4be6c6727c026fa.mp3*~data=user_id=0,application_id=42~hmac=fab426039158d79ad439f4ee6c8e7336e9641694e8e8e80a53c2507f8e3e9c67",
+   "deezerUrl": "https://www.deezer.com/track/5465711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Sakaj me",
+   "artist": "David Grom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/d/0/d0d15995caa1a5d4bcd1878d51cf29bb.mp3?hdnea=exp=1787253202~acl=/api/1/1/d/0/d/0/d0d15995caa1a5d4bcd1878d51cf29bb.mp3*~data=user_id=0,application_id=42~hmac=90ac2dce0e5ada2ce33fed56e43632e99e35a38219ac67f812adbf9923b3f84e",
+   "deezerUrl": "https://www.deezer.com/track/5465728",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Nežna ko princeza",
+   "artist": "Danil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/3/0/5832919fc781fbae20aebfc39e5b90d0.mp3?hdnea=exp=1787253202~acl=/api/1/1/5/8/3/0/5832919fc781fbae20aebfc39e5b90d0.mp3*~data=user_id=0,application_id=42~hmac=37271be8d9a98c8b65bd1b84dc66260fcd84019d490352905cfe7c61b92437b8",
+   "deezerUrl": "https://www.deezer.com/track/5465715",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Tipka ludnica",
+   "artist": "Roger Brothers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/b/0/d6b481b69adbbfe8ba66928d5453db0f.mp3?hdnea=exp=1787253202~acl=/api/1/1/d/6/b/0/d6b481b69adbbfe8ba66928d5453db0f.mp3*~data=user_id=0,application_id=42~hmac=2345b5538191186f7a85d74dc4b00e61368b8108d7c22ba3133c4cf494481234",
+   "deezerUrl": "https://www.deezer.com/track/5465725",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Dali me sonuvaš",
+   "artist": "Maja Vukičević",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/2/0/8d27b1b6922fa0f6ee94f013a4d000b4.mp3?hdnea=exp=1787253202~acl=/api/1/1/8/d/2/0/8d27b1b6922fa0f6ee94f013a4d000b4.mp3*~data=user_id=0,application_id=42~hmac=20139bfd86fb58c572fa976836b916d3003923a3a97cba6c61a22fe76e944079",
+   "deezerUrl": "https://www.deezer.com/track/5465722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Haram (Macedonian Version)",
+   "artist": "Barbara Popovic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7eaecd116d5abb29e6cb9bbce83a725.mp3?hdnea=exp=1787253202~acl=/api/1/1/a/7/e/0/a7eaecd116d5abb29e6cb9bbce83a725.mp3*~data=user_id=0,application_id=42~hmac=a1390d0ef4b704c2c545ee9ee53a541330bdfab38feac14c5284535fdf1b14ea",
+   "deezerUrl": "https://www.deezer.com/track/3118191571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0278bb2988846ef21bd9e45cea506406/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Bidi miren",
+   "artist": "Deana Nikolovska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/a/0/6aa4b616438cd00977c1346337ff1d02.mp3?hdnea=exp=1787253202~acl=/api/1/1/6/a/a/0/6aa4b616438cd00977c1346337ff1d02.mp3*~data=user_id=0,application_id=42~hmac=4821a5616bebe3922d2e6a71948e2a8e1c31d194dc2c5b8d284f7fc8df880fa1",
+   "deezerUrl": "https://www.deezer.com/track/5465716",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Zošto moram da te nemam",
+   "artist": "Djoko Djorcev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/5/0/fa58e7db52dc23a32a149c65633af8b7.mp3?hdnea=exp=1787253202~acl=/api/1/1/f/a/5/0/fa58e7db52dc23a32a149c65633af8b7.mp3*~data=user_id=0,application_id=42~hmac=1acb060793a662e656a93a07b3fb4ba3de05d70b5b8821ae6a5cca233fb15fb1",
+   "deezerUrl": "https://www.deezer.com/track/5465717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Osameni",
+   "artist": "Nade Taleska",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/8/0/83873609e8887eb4e19d8a61b32a4a6b.mp3?hdnea=exp=1787253202~acl=/api/1/1/8/3/8/0/83873609e8887eb4e19d8a61b32a4a6b.mp3*~data=user_id=0,application_id=42~hmac=46ab3e1e3ae620dfc24138e0a634224e92f568b7d5753d83f6092a74eb186c51",
+   "deezerUrl": "https://www.deezer.com/track/5465714",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  },
+  {
+   "title": "Prati znak",
+   "artist": "Kristijan Jovanov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/7/0/227cf45c4075b6fac6f37e6dc5ca6172.mp3?hdnea=exp=1787253202~acl=/api/1/1/2/2/7/0/227cf45c4075b6fac6f37e6dc5ca6172.mp3*~data=user_id=0,application_id=42~hmac=65846ee14a05bf68069198eaccc0c0836fdf936ea12e5434b370af7715b20c73",
+   "deezerUrl": "https://www.deezer.com/track/5465718",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c3c45ea33122ed8c4b10e11a9abb6a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "macedonianpop",
+   "why": "search"
+  }
+ ]
+}

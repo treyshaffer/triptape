@@ -1,0 +1,78 @@
+{
+ "citySlug": "grandrapids",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Bitter Medicine",
+   "artist": "The Crane Wives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/1/0/ba1318c050d64c158f9d1a57fabb7be2.mp3?hdnea=exp=1787253149~acl=/api/1/1/b/a/1/0/ba1318c050d64c158f9d1a57fabb7be2.mp3*~data=user_id=0,application_id=42~hmac=c4b8907f9bfe86e43036c5ffcb60bc612e000bb995b3c9f18061c5565ceffa30",
+   "deezerUrl": "https://www.deezer.com/track/2797289822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/006ecf569aa530ecda9ae0fb4e72a556/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scars",
+   "artist": "The Crane Wives",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/f/0/0affbabde9fc5876ce8a4e99306949e3.mp3?hdnea=exp=1787253149~acl=/api/1/1/0/a/f/0/0affbabde9fc5876ce8a4e99306949e3.mp3*~data=user_id=0,application_id=42~hmac=e1761f727d0939603d8127c4f1ba63ed3e329ae60ccca2f4e630881e5e994590",
+   "deezerUrl": "https://www.deezer.com/track/2797289812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/006ecf569aa530ecda9ae0fb4e72a556/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Farewell Wanderlust",
+   "artist": "The Amazing Devil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/b/0/2dbd4ed9997663e4710bfbe03c06df9e.mp3?hdnea=exp=1787253150~acl=/api/1/1/2/d/b/0/2dbd4ed9997663e4710bfbe03c06df9e.mp3*~data=user_id=0,application_id=42~hmac=5a8a144162c0559c78295c2a0dfe4e51035fd90bad1ca6660fd23eea19562a41",
+   "deezerUrl": "https://www.deezer.com/track/900847002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ac38db3cad8bfdf1ab2e1586945927b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  },
+  {
+   "title": "I Don't Take Insults Lightly",
+   "artist": "Madds Buckley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/3/0/0831fc2bc5d928f259116cc090d28b4b.mp3?hdnea=exp=1787253150~acl=/api/1/1/0/8/3/0/0831fc2bc5d928f259116cc090d28b4b.mp3*~data=user_id=0,application_id=42~hmac=ee03961e01505ab7ced274349f9418a76aef7cfa4991a1d8d2b79175ac8febc8",
+   "deezerUrl": "https://www.deezer.com/track/3430598321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/90319e35105bd3d3b3e1c5ba6ebfff62/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  },
+  {
+   "title": "Inkpot Gods",
+   "artist": "The Amazing Devil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/2/0/d926bd3d00d8fa05ccaa57e5779667ce.mp3?hdnea=exp=1787253150~acl=/api/1/1/d/9/2/0/d926bd3d00d8fa05ccaa57e5779667ce.mp3*~data=user_id=0,application_id=42~hmac=f924b984ba776d146c0360ec48ca4f9384ff8bd9aa12418875a180dc3c26b63d",
+   "deezerUrl": "https://www.deezer.com/track/1548958692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4900657760ee82a7a50ad75bc9799a8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  },
+  {
+   "title": "Rule #34",
+   "artist": "Fish in a Birdcage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/2/0/5f222ab376f7a7520b7fdb51d04e764b.mp3?hdnea=exp=1787253150~acl=/api/1/1/5/f/2/0/5f222ab376f7a7520b7fdb51d04e764b.mp3*~data=user_id=0,application_id=42~hmac=42b33dca0e3e2a3c17354a98f0312f0bbce2bd7b9d95342f63d7cf9ee8ae7ce5",
+   "deezerUrl": "https://www.deezer.com/track/2685316392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cc3a504472af575433fe7fac66f60b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  },
+  {
+   "title": "Rule #9 - Child of the Stars",
+   "artist": "Fish in a Birdcage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/4/0/3a4a96a9f853574fdd6bb6a6e50627d9.mp3?hdnea=exp=1787253150~acl=/api/1/1/3/a/4/0/3a4a96a9f853574fdd6bb6a6e50627d9.mp3*~data=user_id=0,application_id=42~hmac=b7369eeebca8899a139cc9308df8ab3688c9482e70c893a70dc9904658e84708",
+   "deezerUrl": "https://www.deezer.com/track/1103311312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ac03125dae4f032fee225650755361a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  },
+  {
+   "title": "Tomes and Tombstones",
+   "artist": "Madds Buckley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/f/0/57f0f550c7d184fcfff65b8862ecbf2e.mp3?hdnea=exp=1787253150~acl=/api/1/1/5/7/f/0/57f0f550c7d184fcfff65b8862ecbf2e.mp3*~data=user_id=0,application_id=42~hmac=7342baf5d8d9b87e77973f121da89b9bcf2c2a47d1b1ae5148b082d6e937ca2c",
+   "deezerUrl": "https://www.deezer.com/track/4088966581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/decb499ee5c660a547d2249c2962cbcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "grandrapidsindie",
+   "why": "related"
+  }
+ ]
+}

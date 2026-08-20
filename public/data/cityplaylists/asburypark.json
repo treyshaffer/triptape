@@ -1,0 +1,42 @@
+{
+ "citySlug": "asburypark",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "You Blew It!",
+   "artist": "Little Hag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/9/0/8c9ed18c9eb364c6cc06c2dbbc1d09a3.mp3?hdnea=exp=1787253217~acl=/api/1/1/8/c/9/0/8c9ed18c9eb364c6cc06c2dbbc1d09a3.mp3*~data=user_id=0,application_id=42~hmac=304ed838ccdd4756b6125edb1f0e477a2723bb873ad8d0604859bdf150f5c466",
+   "deezerUrl": "https://www.deezer.com/track/2798848622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df5939664a58bab82c61aafdd73ae4be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "asburyparkindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "1000 Birds",
+   "artist": "Little Hag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/6/e/0/c6ec4d289532c4f50afffe29cd18ba58.mp3?hdnea=exp=1787253217~acl=/api/1/1/c/6/e/0/c6ec4d289532c4f50afffe29cd18ba58.mp3*~data=user_id=0,application_id=42~hmac=9c732ae1d75d04cf4efcb25167686d7c2cc971f14d8eea08bc11320d5707b692",
+   "deezerUrl": "https://www.deezer.com/track/2798848602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df5939664a58bab82c61aafdd73ae4be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "asburyparkindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Asbury Park Indie Vibe",
+   "artist": "YourTravelMusic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/4/0/41427cc7170e74e1bf7598183b5bdaf5.mp3?hdnea=exp=1787253218~acl=/api/1/1/4/1/4/0/41427cc7170e74e1bf7598183b5bdaf5.mp3*~data=user_id=0,application_id=42~hmac=660ec1a63f116d2b0e7dcc6e64067a6173a5492d9dd6b93e180dbcd422e367d4",
+   "deezerUrl": "https://www.deezer.com/track/4043621051",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e77a75e0196c5ad494a5b055c9ca7c55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "asburyparkindie",
+   "why": "search"
+  },
+  {
+   "title": "4th of July, Asbury Park (Sandy) (Live in Indianapolis, IN featuring Danny Federici - March 2008)",
+   "artist": "Bruce Springsteen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/a/0/4fa8bd248dcaec24ec592aa72b1d7f9c.mp3?hdnea=exp=1787253218~acl=/api/1/1/4/f/a/0/4fa8bd248dcaec24ec592aa72b1d7f9c.mp3*~data=user_id=0,application_id=42~hmac=b40148c1e28478503ebd510e7c4504f00168666a3d04d9f201f76387b40be774",
+   "deezerUrl": "https://www.deezer.com/track/988936",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/845043516a8686c85063f3fee861c52a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "asburyparkindie",
+   "why": "search"
+  }
+ ]
+}

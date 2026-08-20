@@ -1,7 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
 import type { MusicProvider } from './MusicProvider';
-import { parseExample } from '../cityTape';
+import { parseExample } from '../cityTape.ts';
 
 /** Resolves tracks/playlists instantly from the bundled everynoise dataset. */
 export class LocalProvider implements MusicProvider {

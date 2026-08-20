@@ -1,0 +1,186 @@
+{
+ "citySlug": "mumbaibombay",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cadeira de Aço (Ao Vivo)",
+   "artist": "Zé Neto & Cristiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/e/0/96ec34c8f7b60cc51f9fbe8477796221.mp3?hdnea=exp=1787252219~acl=/api/1/1/9/6/e/0/96ec34c8f7b60cc51f9fbe8477796221.mp3*~data=user_id=0,application_id=42~hmac=3a7b1cd69f2788e818b971f2be7de36a5bbb90dc9ddfcf0d8025adfa3edf9838",
+   "deezerUrl": "https://www.deezer.com/track/141045101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31aab4218f31e73c9d16770513403ece/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lata",
+   "why": "search"
+  },
+  {
+   "title": "Je T’aime",
+   "artist": "Lara Fabian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/9/0/4398ed43a20cdaf9bcd88dc8e8f2155c.mp3?hdnea=exp=1787252219~acl=/api/1/1/4/3/9/0/4398ed43a20cdaf9bcd88dc8e8f2155c.mp3*~data=user_id=0,application_id=42~hmac=203f45b18491d73df1ce08a09668e105dbbc8508e215fe6a776bad13f73da175",
+   "deezerUrl": "https://www.deezer.com/track/80921604",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bded046b24ead4903ce5844422fa8962/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lata",
+   "why": "search"
+  },
+  {
+   "title": "Zina",
+   "artist": "Raïna Raï",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/a/0/1fa57962a32873fe86a9caa6f63a0718.mp3?hdnea=exp=1787252219~acl=/api/1/1/1/f/a/0/1fa57962a32873fe86a9caa6f63a0718.mp3*~data=user_id=0,application_id=42~hmac=46a236d1b76830214ad5f10b7324534554ccef27273d616cc62917c0c23add38",
+   "deezerUrl": "https://www.deezer.com/track/616475312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7940a1be2d66fd193a5231c9e2865ba0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "lata",
+   "why": "search"
+  },
+  {
+   "title": "Velvet Nights in Mumbai — Saxophone, Piano & Santoor | Late Night Groove (Night Jazz & Jazz Fusion)",
+   "artist": "Brahma Raag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/e/0/38e7875f1bd407d4d43ec8d6b70d4fe1.mp3?hdnea=exp=1787252219~acl=/api/1/1/3/8/e/0/38e7875f1bd407d4d43ec8d6b70d4fe1.mp3*~data=user_id=0,application_id=42~hmac=788a6ae6639b590b69d39d425f14d0af1aba5fcf3dac1b6eb938094d9f7d4cd4",
+   "deezerUrl": "https://www.deezer.com/track/4103210721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6c0a84b7b5036d3be8c36d4e3235f9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mumbaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Indiferencia (feat. Mariola Membrives)",
+   "artist": "Daniel García Diego",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/a/0/72ab8719e129c82ce831c4fcf1e516ea.mp3?hdnea=exp=1787252219~acl=/api/1/1/7/2/a/0/72ab8719e129c82ce831c4fcf1e516ea.mp3*~data=user_id=0,application_id=42~hmac=a547f3b0d409ff343cef4162fd6e57d3f282940863bac687bab756bb50f0ecf6",
+   "deezerUrl": "https://www.deezer.com/track/115645806",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d111f0129a988dac65b0a02090c7cf7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mumbaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Jazz Beneath the Taj Dome — Saxophone, Tabla & Piano | Heritage Fusion (Night Jazz & Jazz Fusion)",
+   "artist": "Brahma Raag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/c/0/3bc36d59d7566828d6194d65261c6502.mp3?hdnea=exp=1787252219~acl=/api/1/1/3/b/c/0/3bc36d59d7566828d6194d65261c6502.mp3*~data=user_id=0,application_id=42~hmac=7d82ac136e21157f034369c961c8ddee7b584a73fc949347eb7a028dabdf6182",
+   "deezerUrl": "https://www.deezer.com/track/4103210701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6c0a84b7b5036d3be8c36d4e3235f9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "mumbaiindie",
+   "why": "search"
+  },
+  {
+   "title": "Marathon",
+   "artist": "Poirier",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/1/0/5715958a60055f3d113555e7a1aaef49.mp3?hdnea=exp=1787252220~acl=/api/1/1/5/7/1/0/5715958a60055f3d113555e7a1aaef49.mp3*~data=user_id=0,application_id=42~hmac=6e96d2f805b407de6cc602c0212e7912c0bda4cf420cb379fba387e5ae4f175d",
+   "deezerUrl": "https://www.deezer.com/track/923126872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a47ce245f7c81a9b6b541d3efd28a8b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "marathipop",
+   "why": "search"
+  },
+  {
+   "title": "Black Tar Marathon",
+   "artist": "Done For Good",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/3/0/c13fe330557c740d9460764e4e89392e.mp3?hdnea=exp=1787252220~acl=/api/1/1/c/1/3/0/c13fe330557c740d9460764e4e89392e.mp3*~data=user_id=0,application_id=42~hmac=4ec9f6e289d1625ba3807c1f21b9b6646ffd5e4272c3506dbca0d381e7a59b8a",
+   "deezerUrl": "https://www.deezer.com/track/552718722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff03e9c06b7c5c12e4b9972c2c793878/250x250-000000-80-0-0.jpg",
+   "genreSlug": "marathipop",
+   "why": "search"
+  },
+  {
+   "title": "Everywhere & Beyond (feat. Toshi Reagon, Carolyn Malachi & Be Steadwell)",
+   "artist": "Climbing PoeTree",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/2/0/2c20946a45b74b98901ce3b53e04e196.mp3?hdnea=exp=1787252220~acl=/api/1/1/2/c/2/0/2c20946a45b74b98901ce3b53e04e196.mp3*~data=user_id=0,application_id=42~hmac=6ef8716bbeba506e5d475d65c6249798fe9cf225b69869fbdf9e8202ab26f52b",
+   "deezerUrl": "https://www.deezer.com/track/145394968",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e77814b476f504c1b118140b777f3d8e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "marathipop",
+   "why": "search"
+  },
+  {
+   "title": "Mohabbat",
+   "artist": "Amaal Mallik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/9/0/cb9fdb2e95eef52f6db0dc8599f1c895.mp3?hdnea=exp=1787252221~acl=/api/1/1/c/b/9/0/cb9fdb2e95eef52f6db0dc8599f1c895.mp3*~data=user_id=0,application_id=42~hmac=e9c2d9f90426cf7dbbf271e7c2b5fa5cfce41044a958733e5a82b0c5d71af4ed",
+   "deezerUrl": "https://www.deezer.com/track/3147751501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd7820ae769e3bb0b457f975ed0da9a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "modernbollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Padhoge Likhoge",
+   "artist": "Ananya Nanda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa045802e0938b491998886f5cf42380.mp3?hdnea=exp=1787252221~acl=/api/1/1/f/a/0/0/fa045802e0938b491998886f5cf42380.mp3*~data=user_id=0,application_id=42~hmac=02c5058f721fb52b877c1f7dfa0c6a287a5a24b838e1f78ff3f1bb5c7f54f7d7",
+   "deezerUrl": "https://www.deezer.com/track/3180271141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50d41ae42f89466c104373d35c436cd6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "modernbollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kar Gayi Chull (From \"Kapoor & Sons (Since 1921)\")",
+   "artist": "Badshah",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/0/0/8c0d0ec791b31caf89f30ed77dab1f32.mp3?hdnea=exp=1787252221~acl=/api/1/1/8/c/0/0/8c0d0ec791b31caf89f30ed77dab1f32.mp3*~data=user_id=0,application_id=42~hmac=6762f95f9a84e063b2a308b236e7d14bb5561dea669c8eb04785a43356a8268c",
+   "deezerUrl": "https://www.deezer.com/track/119546990",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/717aa0605821d9a8e1ea983a7b6b8597/250x250-000000-80-0-0.jpg",
+   "genreSlug": "modernbollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Zeher",
+   "artist": "Kaam Bhaari",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/5/0/dc5c2cc170fa7342fb52e7d912d4bfa2.mp3?hdnea=exp=1787252221~acl=/api/1/1/d/c/5/0/dc5c2cc170fa7342fb52e7d912d4bfa2.mp3*~data=user_id=0,application_id=42~hmac=704b60c0aa6e7ca54fe570a7e52c5c607282c55ee1c83d1d8fbfc46331e0d04a",
+   "deezerUrl": "https://www.deezer.com/track/657026312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb8ab6cb5ef79105c5abb30fe2cdcbec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindihiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Adams: Hallelujah Junction: 2nd Movement",
+   "artist": "Nicolas Hodges",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/d/0/07d7449a55782972e76088107b8a7c74.mp3?hdnea=exp=1787252222~acl=/api/1/1/0/7/d/0/07d7449a55782972e76088107b8a7c74.mp3*~data=user_id=0,application_id=42~hmac=eb7db9f9f3bc55102ea3ed6ba50a99e30661fb62e420455bd6077e8cbf59bcbb",
+   "deezerUrl": "https://www.deezer.com/track/3928642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c096e464483c58906e6a4b834634748/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Rang De Lal (Oye Oye)",
+   "artist": "Shashwat Sachdev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/a/0/26ad72cf86065f2564a4c3ed928c7ff2.mp3?hdnea=exp=1787252222~acl=/api/1/1/2/6/a/0/26ad72cf86065f2564a4c3ed928c7ff2.mp3*~data=user_id=0,application_id=42~hmac=a05e4cd046aaca03caa3e03a0415b20d10030c78e9de361b7964010a26e03bbd",
+   "deezerUrl": "https://www.deezer.com/track/3918650491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d714691d9603a6b79662c5f0ae63e20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yeh Mera Dil Yaar Ka Diwana (From \"Don\") (Remix)",
+   "artist": "Asha Bhosle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/d/0/f1d11af9106578b52091a0f606d0551b.mp3?hdnea=exp=1787252222~acl=/api/1/1/f/1/d/0/f1d11af9106578b52091a0f606d0551b.mp3*~data=user_id=0,application_id=42~hmac=d1810529311a6e599a7d602a071bca1b6732b7bdb480b8d74a07999f0c795cc0",
+   "deezerUrl": "https://www.deezer.com/track/2342310465",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddde0722a98a28466ef0c2544164ccbb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbollywood",
+   "why": "exemplar"
+  },
+  {
+   "title": "Zuleta",
+   "artist": "Ñanda Mañachi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/e/0/37e9a90e61fef5f425e9d031d1679571.mp3?hdnea=exp=1787252223~acl=/api/1/1/3/7/e/0/37e9a90e61fef5f425e9d031d1679571.mp3*~data=user_id=0,application_id=42~hmac=6c2bd5bbf84950c3e6527264c85ffe99b27c9b0b1aadcbb54e2fa0b717d7bc45",
+   "deezerUrl": "https://www.deezer.com/track/113265474",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb6c9293317a14670bfbc533ff37d351/250x250-000000-80-0-0.jpg",
+   "genreSlug": "marathitraditional",
+   "why": "search"
+  },
+  {
+   "title": "Tostadito",
+   "artist": "Ñanda Mañachi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dcef591afabdd59fb7d6a16bac2ce70c.mp3?hdnea=exp=1787252223~acl=/api/1/1/d/c/e/0/dcef591afabdd59fb7d6a16bac2ce70c.mp3*~data=user_id=0,application_id=42~hmac=ec963ada508f10d5acf294e42c151f90114dddb42d1bb05902c4a84f23d4e1d2",
+   "deezerUrl": "https://www.deezer.com/track/113265476",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb6c9293317a14670bfbc533ff37d351/250x250-000000-80-0-0.jpg",
+   "genreSlug": "marathitraditional",
+   "why": "search"
+  },
+  {
+   "title": "Har Har Shambhu Shiv Mahadeva",
+   "artist": "Jeetu Sharma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/d/0/69d746e5b591e1865326ff89440121d9.mp3?hdnea=exp=1787252224~acl=/api/1/1/6/9/d/0/69d746e5b591e1865326ff89440121d9.mp3*~data=user_id=0,application_id=42~hmac=fee7e2f92a0b8190c9eb987a5503d590129cba42620989625c3573e0a66c9e1a",
+   "deezerUrl": "https://www.deezer.com/track/3428858901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ab924b083a51b1d2e95b7985fa87f0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "modernbhajan",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shri Bajrang Baan",
+   "artist": "Suno Musafir",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/9/0/a694880c630ed9000354f4ffb50d231f.mp3?hdnea=exp=1787252224~acl=/api/1/1/a/6/9/0/a694880c630ed9000354f4ffb50d231f.mp3*~data=user_id=0,application_id=42~hmac=e78ebf9c14b9f7b91c9705439db85df7a5b025c278c1871e8b3fef06491387a0",
+   "deezerUrl": "https://www.deezer.com/track/3459895371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c744bc9568959b4b1d45cb2de9f788f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "modernbhajan",
+   "why": "search"
+  }
+ ]
+}

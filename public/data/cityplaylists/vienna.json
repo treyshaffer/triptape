@@ -1,0 +1,186 @@
+{
+ "citySlug": "vienna",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Nahuel Huapi",
+   "artist": "Bilderbuch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/b/0/01b25772cdb460a8d661486c1b1e7df4.mp3?hdnea=exp=1787252383~acl=/api/1/1/0/1/b/0/01b25772cdb460a8d661486c1b1e7df4.mp3*~data=user_id=0,application_id=42~hmac=65fb44cb518e46b4224152088a4eb5f934ab35a00e7c0d5c7b774c87d1b5533a",
+   "deezerUrl": "https://www.deezer.com/track/1724366537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/51b60e8c2fb5760c28aa9ae9fc94e3a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bungalow",
+   "artist": "Bilderbuch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/d/0/e3d4c1438b19b531da0d9b9cde1591e3.mp3?hdnea=exp=1787252383~acl=/api/1/1/e/3/d/0/e3d4c1438b19b531da0d9b9cde1591e3.mp3*~data=user_id=0,application_id=42~hmac=43494d39e687103a56a78de62af73f07a600cca6dad6f0d4561ed4356b9e553f",
+   "deezerUrl": "https://www.deezer.com/track/391176302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0531ce965d3e25f701fbc78f3ee6b7a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Camouflage",
+   "artist": "Moop Mama",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/4/0/11449d7452753bbb8d0801e0f62b1554.mp3?hdnea=exp=1787252384~acl=/api/1/1/1/1/4/0/11449d7452753bbb8d0801e0f62b1554.mp3*~data=user_id=0,application_id=42~hmac=ec9c2a736877564c9f6ec30bbaf3aa61b89c1787183c94f5a858d118de7e0812",
+   "deezerUrl": "https://www.deezer.com/track/4045192361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/510019d7939fa395525b1a1bb6527bf2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianpop",
+   "why": "related"
+  },
+  {
+   "title": "Die Fledermaus: Act Three, Finale, \"O Fledermaus, o Fledermaus\"",
+   "artist": "Hilde Gueden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/2/0/7922e425f6bdb84c22a1c2ee384fb7bb.mp3?hdnea=exp=1787252384~acl=/api/1/1/7/9/2/0/7922e425f6bdb84c22a1c2ee384fb7bb.mp3*~data=user_id=0,application_id=42~hmac=331c712ff2abe260c2241cd361245c021e762b2dfe3b6724f64558991c11b7ba",
+   "deezerUrl": "https://www.deezer.com/track/63894751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2999f1c68334fd474b2abf769643a6b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianchoir",
+   "why": "exemplar"
+  },
+  {
+   "title": "Verdi: Il trovatore: Stride la vampa! - Azucena, Chorus, Manrico (Act Two)",
+   "artist": "Giuseppe Verdi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/a/0/f2a2333e93d28562f1f6b485dde712b3.mp3?hdnea=exp=1787252384~acl=/api/1/1/f/2/a/0/f2a2333e93d28562f1f6b485dde712b3.mp3*~data=user_id=0,application_id=42~hmac=d95fb9cd4e5447e57b40e6ac2788d648c307899aab67f99c373ef18a4359c2ca",
+   "deezerUrl": "https://www.deezer.com/track/64069839",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37c3b688e1d4643d7c4186ec4144048d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianchoir",
+   "why": "exemplar"
+  },
+  {
+   "title": "Die Fledermaus: Act I, \"Trinke, Liebchen, Trinke Schnell\"",
+   "artist": "Hilde Gueden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/5/0/8c51b9c677720d0ddc6546fbf408cc6c.mp3?hdnea=exp=1787252384~acl=/api/1/1/8/c/5/0/8c51b9c677720d0ddc6546fbf408cc6c.mp3*~data=user_id=0,application_id=42~hmac=dba7f58885d083c08fc585c96f999964877b8c94a101d3606de7c8fb3f05548c",
+   "deezerUrl": "https://www.deezer.com/track/63894727",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2999f1c68334fd474b2abf769643a6b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianchoir",
+   "why": "exemplar"
+  },
+  {
+   "title": "Alles 1 Scheiss",
+   "artist": "Der Nino Aus Wien",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/2/0/6f2553a5716bc5fcd23abdda09ee1779.mp3?hdnea=exp=1787252386~acl=/api/1/1/6/f/2/0/6f2553a5716bc5fcd23abdda09ee1779.mp3*~data=user_id=0,application_id=42~hmac=38545f4e5cdb3e5ea65aaddfe9550565fa62f53239b70cc34338d0a3b8a88a08",
+   "deezerUrl": "https://www.deezer.com/track/2643013592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c73a29f71dac6a12ddc7b5539a89223e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "viennaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tränen machen wach",
+   "artist": "Der Nino Aus Wien",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/2/0/692c6d2e340da737f9a325e247be56da.mp3?hdnea=exp=1787252386~acl=/api/1/1/6/9/2/0/692c6d2e340da737f9a325e247be56da.mp3*~data=user_id=0,application_id=42~hmac=db0da21ed0be7eda248d80e1c92242c84a692dcb12f664f07aa9d8bcded20fa7",
+   "deezerUrl": "https://www.deezer.com/track/1754467717",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68e3831ca0efacd1317658278b56fce1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "viennaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Espresso",
+   "artist": "Ernst Molden",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/a/0/20a2915cb3398726ee367e15435fe79c.mp3?hdnea=exp=1787252386~acl=/api/1/1/2/0/a/0/20a2915cb3398726ee367e15435fe79c.mp3*~data=user_id=0,application_id=42~hmac=9adb109302a86ad18845c3cea1d8001461aa5f783bf1e979bb646b1f49b5ac59",
+   "deezerUrl": "https://www.deezer.com/track/1760454197",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b2f3a62cd2992e98c129f62e40fe681/250x250-000000-80-0-0.jpg",
+   "genreSlug": "viennaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Requiem, K. 626 : Mozart: Requiem, K. 626: IIIb. Tuba mirum",
+   "artist": "Anna Tomowa-Sintow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/f/0/39ff8a1b8bdabb3bc8d2d0f1b3d17e30.mp3?hdnea=exp=1787252387~acl=/api/1/1/3/9/f/0/39ff8a1b8bdabb3bc8d2d0f1b3d17e30.mp3*~data=user_id=0,application_id=42~hmac=5963f0c930b2ea81ee222370566c7b5f5801f34e67e79afc47b0c1f355cbe0cb",
+   "deezerUrl": "https://www.deezer.com/track/67345158",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ac75dcd5933694918e60d17b4e8f69b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "La traviata / Act I : Verdi: La traviata / Act I: \"Libiamo ne'lieti calici\"",
+   "artist": "Rolando Villazón",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/9/0/7e971410070a3cbbfc4b86360d9e3021.mp3?hdnea=exp=1787252387~acl=/api/1/1/7/e/9/0/7e971410070a3cbbfc4b86360d9e3021.mp3*~data=user_id=0,application_id=42~hmac=d1bbbb779b5b9c2f5acfb0ecd9fd0b561cae022a434b2a277a3371237d9f4c4b",
+   "deezerUrl": "https://www.deezer.com/track/65798293",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8397cf78a91c63daddd29e752fcdd832/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianorchestra",
+   "why": "exemplar"
+  },
+  {
+   "title": "Concerto for 2 Violins in D Minor, BWV 1043 : J.S. Bach: Concerto for 2 Violins in D Minor, BWV 1043: II. Largo ma non tanto (Live From Yellow Lounge, 2015)",
+   "artist": "Anne-Sophie Mutter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/2/0/822a8d90b48546e19320680409c166b0.mp3?hdnea=exp=1787252387~acl=/api/1/1/8/2/2/0/822a8d90b48546e19320680409c166b0.mp3*~data=user_id=0,application_id=42~hmac=f282fb1fb2a2d255696d830327a31eb809f1e2a4efe4dc97b31d3174259987bb",
+   "deezerUrl": "https://www.deezer.com/track/109701240",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26dfbdbceeda491288d029f639888ece/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianorchestra",
+   "why": "related"
+  },
+  {
+   "title": "57er Chevy",
+   "artist": "Ostbahn-kurti & Die Chefpartie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/4/b/0/54b851b5bb0ac1f16c3e2d19cda21a8f.mp3?hdnea=exp=1787252388~acl=/api/1/1/5/4/b/0/54b851b5bb0ac1f16c3e2d19cda21a8f.mp3*~data=user_id=0,application_id=42~hmac=985ab981f3a719c6ebc27eaf9bc7a833ad649293424d8411e6c9bcc56cc72eb1",
+   "deezerUrl": "https://www.deezer.com/track/13213938",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c4658c490085992129e2e1cd41f8a272/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austropop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Die Omama",
+   "artist": "Ludwig Hirsch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/f/0/51ff0ee17f3ba9c47615d52ce1f5e97a.mp3?hdnea=exp=1787252388~acl=/api/1/1/5/1/f/0/51ff0ee17f3ba9c47615d52ce1f5e97a.mp3*~data=user_id=0,application_id=42~hmac=2b58202eeec099b30ddbd87689fc2eb5ca3673f6f5fb9d6ca939fb121e15bcd2",
+   "deezerUrl": "https://www.deezer.com/track/3924272661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8368df8a71a7a93137330bcf03cf015/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austropop",
+   "why": "related"
+  },
+  {
+   "title": "Detox",
+   "artist": "Wingz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/1/0/b116b52dca5f3664fa62f38dac894477.mp3?hdnea=exp=1787252389~acl=/api/1/1/b/1/1/0/b116b52dca5f3664fa62f38dac894477.mp3*~data=user_id=0,application_id=42~hmac=af1f3cb5220ed01aa23f04a1e8ab536180ed7c374f6f73866c2059c3d93ac719",
+   "deezerUrl": "https://www.deezer.com/track/2892627962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13f5b678ac3a27e29aabd42e7513b416/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austriandnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Misfits",
+   "artist": "Wingz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/2/0/1220a53367302f1f5a060c13968b70b7.mp3?hdnea=exp=1787252389~acl=/api/1/1/1/2/2/0/1220a53367302f1f5a060c13968b70b7.mp3*~data=user_id=0,application_id=42~hmac=fd3a92bbcc25be5d18afc77b3c497baa6edad76b9602b97503a850cf5cf6eb3e",
+   "deezerUrl": "https://www.deezer.com/track/2892627952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13f5b678ac3a27e29aabd42e7513b416/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austriandnb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nightnoise",
+   "artist": "Specific Objects",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/9/0/c2948b377c69eb9f72e4360e9a614f06.mp3?hdnea=exp=1787252390~acl=/api/1/1/c/2/9/0/c2948b377c69eb9f72e4360e9a614f06.mp3*~data=user_id=0,application_id=42~hmac=90d10888f26f5aa9d4a4b3ae4a7172e3d02958e3d52ce759c992e1e9b7cef697",
+   "deezerUrl": "https://www.deezer.com/track/2291937985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/204ac3fb24d632e3b95d19db2d8e9a10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austriantechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Emperor’s Underground Oath (Austrian Industrial Steampunk, Deep Industrial, Underground Techno, Epic Instruments, Gaming Music",
+   "artist": "Kronomancer | Hard Industrial Techno",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/4/0/b64079b1b0933c04b90c53f1d09a4c62.mp3?hdnea=exp=1787252391~acl=/api/1/1/b/6/4/0/b64079b1b0933c04b90c53f1d09a4c62.mp3*~data=user_id=0,application_id=42~hmac=b72a4012968e50ec7b5870fd5b889031dcdc9ecfb49cd55e5330a6039a653cb7",
+   "deezerUrl": "https://www.deezer.com/track/3919910291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b5ae0a09c9c31388401f6bdaccd8b36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austriantechno",
+   "why": "search"
+  },
+  {
+   "title": "Let Me Go",
+   "artist": "My Ugly Clementine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/f/0/89fe208afa5dca59495d3db9403db56d.mp3?hdnea=exp=1787252391~acl=/api/1/1/8/9/f/0/89fe208afa5dca59495d3db9403db56d.mp3*~data=user_id=0,application_id=42~hmac=5051ba172d80eaae8688dd96150810851db4158fb0a4228cda3ac1ae6b69a38c",
+   "deezerUrl": "https://www.deezer.com/track/3794394992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b102de7a62de7c6aeee0ac76762182f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Confidence",
+   "artist": "My Ugly Clementine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/b/0/81b031e50323eabe1dc3785dbc6dda39.mp3?hdnea=exp=1787252391~acl=/api/1/1/8/1/b/0/81b031e50323eabe1dc3785dbc6dda39.mp3*~data=user_id=0,application_id=42~hmac=5ee25bf0a40cb3ba0909b4fa8578cfe264bf79618d842d6107d1047b9e384b3c",
+   "deezerUrl": "https://www.deezer.com/track/3953137871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd2f26b5b706790059ae68a686e8a5f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "austrianindie",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "cardiff",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Winston",
+   "artist": "CVC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/4/0/bd413cc09b0c22246ceaf576ab41f053.mp3?hdnea=exp=1787252970~acl=/api/1/1/b/d/4/0/bd413cc09b0c22246ceaf576ab41f053.mp3*~data=user_id=0,application_id=42~hmac=9cfac8a485628257c3c75c52f0ef705d02d53c1b0db03b50b032d4887ddd8d9e",
+   "deezerUrl": "https://www.deezer.com/track/2615841542",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/160f737ddf9b6d3ed0125ed9d4389527/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hail Mary",
+   "artist": "CVC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/1/0/8317e909b446ae64e19591a2f60d402e.mp3?hdnea=exp=1787252970~acl=/api/1/1/8/3/1/0/8317e909b446ae64e19591a2f60d402e.mp3*~data=user_id=0,application_id=42~hmac=1b1979e8253c01c20e33d69a152bc765d037788c3e7cb9cebaee5a64198ed881",
+   "deezerUrl": "https://www.deezer.com/track/2615841532",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/160f737ddf9b6d3ed0125ed9d4389527/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Water Underground",
+   "artist": "Real Estate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/b/0/d6b73891268001b8f8cbbbf941c1bf4a.mp3?hdnea=exp=1787252970~acl=/api/1/1/d/6/b/0/d6b73891268001b8f8cbbbf941c1bf4a.mp3*~data=user_id=0,application_id=42~hmac=d99899c8d7e8b3d6e9fda13932e09312d4d8037086024093cfa9914bf82bab47",
+   "deezerUrl": "https://www.deezer.com/track/2515514491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c34c3becbb124e1906adc7c2e4540954/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "related"
+  },
+  {
+   "title": "Kimosabè",
+   "artist": "DOPE LEMON",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/2/0/ac26ce5424d454a93e0007d9e6063543.mp3?hdnea=exp=1787252971~acl=/api/1/1/a/c/2/0/ac26ce5424d454a93e0007d9e6063543.mp3*~data=user_id=0,application_id=42~hmac=2680788f6eadc29825854c4cd2cd2df830a05d402e3c588adb93353d54a5c8f1",
+   "deezerUrl": "https://www.deezer.com/track/3684614262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/866bc5474299055473822df9d2334da8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "related"
+  },
+  {
+   "title": "Darling",
+   "artist": "Real Estate",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/e/0/c3eec2671950c4bc6a13108763c27b88.mp3?hdnea=exp=1787252970~acl=/api/1/1/c/3/e/0/c3eec2671950c4bc6a13108763c27b88.mp3*~data=user_id=0,application_id=42~hmac=b2705938bbf9b2efa0fcd4b4743f8d52c8562883ddd525094d966a3abfa18eab",
+   "deezerUrl": "https://www.deezer.com/track/140718019",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a8055796f9107d03e0280c27b64a849/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "related"
+  },
+  {
+   "title": "Derby Raceway",
+   "artist": "DOPE LEMON",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c904ae2046bc2bc1504266959dc37b81.mp3?hdnea=exp=1787252971~acl=/api/1/1/c/9/0/0/c904ae2046bc2bc1504266959dc37b81.mp3*~data=user_id=0,application_id=42~hmac=aee456441b7a0cf284c9b3d582b1dcb5bd87107e36dde8aab7f126854cd00164",
+   "deezerUrl": "https://www.deezer.com/track/3718509102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/866bc5474299055473822df9d2334da8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "related"
+  },
+  {
+   "title": "Frozen Heart",
+   "artist": "The Indiigo Child",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/c/0/aac153e032fce91f60d76e558b4570be.mp3?hdnea=exp=1787252971~acl=/api/1/1/a/a/c/0/aac153e032fce91f60d76e558b4570be.mp3*~data=user_id=0,application_id=42~hmac=5b3a35db15c30d1d48c527d3be380a1b79d8692afa68bf97f7d8972fc7bb6a0f",
+   "deezerUrl": "https://www.deezer.com/track/3209839871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c150095697f081516dde3302859a142/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "search"
+  },
+  {
+   "title": "Frozen Heart (Extended Mix)",
+   "artist": "The Indiigo Child",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/d/0/1ddbdad29833155774931fb76aca13f1.mp3?hdnea=exp=1787252971~acl=/api/1/1/1/d/d/0/1ddbdad29833155774931fb76aca13f1.mp3*~data=user_id=0,application_id=42~hmac=99c7cf79a580dbbc1b6dadb34147887177844dd821f7f9b243a0e47071da4423",
+   "deezerUrl": "https://www.deezer.com/track/3209839881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c150095697f081516dde3302859a142/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "search"
+  },
+  {
+   "title": "One Thousand Kisses in Cardiff",
+   "artist": "Birds Are Indie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/c/0/15c9c2dbbe80b718c9d4638f741b83b3.mp3?hdnea=exp=1787252971~acl=/api/1/1/1/5/c/0/15c9c2dbbe80b718c9d4638f741b83b3.mp3*~data=user_id=0,application_id=42~hmac=886878be26b3728184858ca7bb9186967c20c2a0410ae3382310cbe9619e759f",
+   "deezerUrl": "https://www.deezer.com/track/1895329447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ae5dbc2e31bb9a350e6ad91e5cce9a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cardiffindie",
+   "why": "search"
+  },
+  {
+   "title": "Cyrff",
+   "artist": "HMS Morris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/e/0/fde8beb74339d78730747e25a405ff04.mp3?hdnea=exp=1787252972~acl=/api/1/1/f/d/e/0/fde8beb74339d78730747e25a405ff04.mp3*~data=user_id=0,application_id=42~hmac=bdba5d52ff019d6de2e8880033543c2604167d9c893e073b8d2754471438e563",
+   "deezerUrl": "https://www.deezer.com/track/656292502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f492a1050b04a9a2fb1d1034fa47bc81/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nos Lun o Flaen y Llun",
+   "artist": "HMS Morris",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/4/0/904accf6020ab8f278e516eac7618f94.mp3?hdnea=exp=1787252972~acl=/api/1/1/9/0/4/0/904accf6020ab8f278e516eac7618f94.mp3*~data=user_id=0,application_id=42~hmac=1054304ad6911d415a6bb47e5b494842dfe374039a11ca348d519f2f15e54c63",
+   "deezerUrl": "https://www.deezer.com/track/4145491522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06349626ce461bf92ed95e725c7624b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Liebe ist nur eine Illusion",
+   "artist": "Silvio Sunshine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/2/0/002e47e91813b6b610aa4c8fba12a502.mp3?hdnea=exp=1787252972~acl=/api/1/1/0/0/2/0/002e47e91813b6b610aa4c8fba12a502.mp3*~data=user_id=0,application_id=42~hmac=f716a0839ad7885ecc6ef7370a50ef4bdfc01fadb14a8302b0b5d4df0efb7c7f",
+   "deezerUrl": "https://www.deezer.com/track/1066738232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebc4bb59bb7bd34b8e8d2e1751d1e071/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "search"
+  },
+  {
+   "title": "Hooked Up",
+   "artist": "Greg Welsh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/4/0/184040f7d7e45751925d4d870978138c.mp3?hdnea=exp=1787252972~acl=/api/1/1/1/8/4/0/184040f7d7e45751925d4d870978138c.mp3*~data=user_id=0,application_id=42~hmac=48e617465a8c3cc2851b51ca8d200cceb36eda09fe9eadff78f3edc94029412a",
+   "deezerUrl": "https://www.deezer.com/track/2333536765",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42434901a9093af13b5dfa04c89b3674/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "search"
+  },
+  {
+   "title": "Deeper Shade Of Indigo",
+   "artist": "SouMix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/e/0/fee97922744ef7c12e1ac14adb394272.mp3?hdnea=exp=1787252972~acl=/api/1/1/f/e/e/0/fee97922744ef7c12e1ac14adb394272.mp3*~data=user_id=0,application_id=42~hmac=4c149b491f1eb16a8885c83e786fb98fb7540ede4335ad8d48acdf6c9b2bbe3e",
+   "deezerUrl": "https://www.deezer.com/track/2670567402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0b6517b0175e3231311ad2a2b04b2ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "search"
+  },
+  {
+   "title": "All Our Yesterdays",
+   "artist": "James Walsh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/b/0/80bda63fe0ba892d0f25e333750ce44d.mp3?hdnea=exp=1787252972~acl=/api/1/1/8/0/b/0/80bda63fe0ba892d0f25e333750ce44d.mp3*~data=user_id=0,application_id=42~hmac=5965c739a7f409eb238dddccf92c9d325237ddafefbc4f3aacbf2e69b738c732",
+   "deezerUrl": "https://www.deezer.com/track/2536066211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3f798da40a62c84e475d8b0ba83db16/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "search"
+  },
+  {
+   "title": "Kapitel 1 (Bei den Indianern Wieso? Weshalb? Warum? Folge 18)",
+   "artist": "Wieso? Weshalb? Warum?",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/8/0/e7889841e457204c98afa4ed79b4c069.mp3?hdnea=exp=1787252972~acl=/api/1/1/e/7/8/0/e7889841e457204c98afa4ed79b4c069.mp3*~data=user_id=0,application_id=42~hmac=565f9b704681d65eeb32115ea9d5d858d034c7b0991d3e867a318edc77d3add4",
+   "deezerUrl": "https://www.deezer.com/track/3735742122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7281d7b305ccf63b2cb11e15d139f9e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshindie",
+   "why": "search"
+  },
+  {
+   "title": "Fel Hyn am Byth",
+   "artist": "Yr Ods",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/e/0/8aefaedd10ce5b054e3960acce555610.mp3?hdnea=exp=1787252973~acl=/api/1/1/8/a/e/0/8aefaedd10ce5b054e3960acce555610.mp3*~data=user_id=0,application_id=42~hmac=90879d1337534d72d09d6b164fe99f928f2e7bebfa7ab119ca00e044e28fa8bd",
+   "deezerUrl": "https://www.deezer.com/track/9891531",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e2a59d2ba9a588ae14ebf36157dbe79/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Y Bêl yn Rowlio",
+   "artist": "Yr Ods",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/4/0/314ff31be6e501cf8bf80dd2b4df3052.mp3?hdnea=exp=1787252973~acl=/api/1/1/3/1/4/0/314ff31be6e501cf8bf80dd2b4df3052.mp3*~data=user_id=0,application_id=42~hmac=717ebfebfed9c3cdc56ed7d02cbcbdcf62dfa75ea47ae68641473d27271bb909",
+   "deezerUrl": "https://www.deezer.com/track/9848441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a081c8707d302354b82fbfce971dc3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "TEAM ROCKET (feat. Akes)",
+   "artist": "Dr. Wesh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/4/0/8f40a67e19851b791b534ebaa45ea32c.mp3?hdnea=exp=1787252974~acl=/api/1/1/8/f/4/0/8f40a67e19851b791b534ebaa45ea32c.mp3*~data=user_id=0,application_id=42~hmac=79a9daf7a66ba59771f4b3c738b3b03cd4c488a620047650c5097538fe4715a0",
+   "deezerUrl": "https://www.deezer.com/track/909999232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/628009feb57a0499002746eaa826cd67/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  },
+  {
+   "title": "I Can Play That Rock & Roll",
+   "artist": "Joe Walsh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/0/0/530b3b80c4554df0daf1fd84977d7dbb.mp3?hdnea=exp=1787252974~acl=/api/1/1/5/3/0/0/530b3b80c4554df0daf1fd84977d7dbb.mp3*~data=user_id=0,application_id=42~hmac=16e88fc0583415bf4a97c8ab9332a194fe09115d56ed5a73a46e989f97fbb4ef",
+   "deezerUrl": "https://www.deezer.com/track/1136488",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/029645ee03727cb261deedc261c07519/250x250-000000-80-0-0.jpg",
+   "genreSlug": "welshrock",
+   "why": "search"
+  }
+ ]
+}

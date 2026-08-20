@@ -1,0 +1,15 @@
+{
+ "citySlug": "fargo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "North Dakota Slate Roof",
+   "artist": "Bruce Hornsby",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/e/0/7fef286ad63ed0e341e394ef5c2bcece.mp3?hdnea=exp=1787253137~acl=/api/1/1/7/f/e/0/7fef286ad63ed0e341e394ef5c2bcece.mp3*~data=user_id=0,application_id=42~hmac=5c68448d577075eb61654e66b6090389ffff73c225be3e8d1e7a5e3461760f9d",
+   "deezerUrl": "https://www.deezer.com/track/3792095802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec0b7ba4885b1e6386135e03fb0ab3dc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "northdakotaindie",
+   "why": "search"
+  }
+ ]
+}

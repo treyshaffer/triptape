@@ -1,5 +1,5 @@
-import { parseExample } from './cityTape';
-import { mulberry32, weightedPick } from './random';
+import { parseExample } from './cityTape.ts';
+import { mulberry32, weightedPick } from './random.ts';
 import type { City, CityTape, GenreInfo, TapeTrack } from './types';
 
 /**

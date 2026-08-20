@@ -1,0 +1,186 @@
+{
+ "citySlug": "lagos",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "SADE",
+   "artist": "Sarz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/3/0/463201250429c917cc14670df17b91c1.mp3?hdnea=exp=1787252931~acl=/api/1/1/4/6/3/0/463201250429c917cc14670df17b91c1.mp3*~data=user_id=0,application_id=42~hmac=b763b57f99ba1bef48496734e091c89f74207ce8e39ae40a13c5d0c23555db2e",
+   "deezerUrl": "https://www.deezer.com/track/764229552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68440cd42fa86751704a2d75be5a7076/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Nobody",
+   "artist": "WurlD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/5/0/56542a68d72cf68e8f8decfcdff44400.mp3?hdnea=exp=1787252931~acl=/api/1/1/5/6/5/0/56542a68d72cf68e8f8decfcdff44400.mp3*~data=user_id=0,application_id=42~hmac=bfe139977aefa36460d4e0455b64b3049acc051c6199da1a15efb24d0166f1c8",
+   "deezerUrl": "https://www.deezer.com/track/923143812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83a743efabcc9b681fcee61c3197843f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "SWEET N FINE",
+   "artist": "WurlD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/1/0/9b1a2c5f9047077fb0a33e7b9f5a634a.mp3?hdnea=exp=1787252931~acl=/api/1/1/9/b/1/0/9b1a2c5f9047077fb0a33e7b9f5a634a.mp3*~data=user_id=0,application_id=42~hmac=fbdb2db21a4896ef0ad0f77cf4b578b639c2b5d24d8da1e7abf96dcca28851ae",
+   "deezerUrl": "https://www.deezer.com/track/1675056807",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d674e3f70ed24c5bc2018c5d4d03413/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "MAD",
+   "artist": "Sarz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/b/0/0db91665109f15500170ed90108747ea.mp3?hdnea=exp=1787252931~acl=/api/1/1/0/d/b/0/0db91665109f15500170ed90108747ea.mp3*~data=user_id=0,application_id=42~hmac=e7e4bf812f90c5f6ac6a35af2c4b3e3d6c09e04f3d86f44f4694a59f80a8cec8",
+   "deezerUrl": "https://www.deezer.com/track/795283952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68440cd42fa86751704a2d75be5a7076/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "One Condition",
+   "artist": "DJ Tunez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/c/0/e7c2ae31c10171b1944470b269c3e516.mp3?hdnea=exp=1787252932~acl=/api/1/1/e/7/c/0/e7c2ae31c10171b1944470b269c3e516.mp3*~data=user_id=0,application_id=42~hmac=2d8ae262dac5b2a0ea9ad4340db678f63fc4dc6581160411523a43abfa11accb",
+   "deezerUrl": "https://www.deezer.com/track/3442011331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e53dccb976a98d09db9a195ce84162f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "related"
+  },
+  {
+   "title": "YBGFA",
+   "artist": "Teni",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/5/0/1a55b69cb344393a8208f75856d932d7.mp3?hdnea=exp=1787252932~acl=/api/1/1/1/a/5/0/1a55b69cb344393a8208f75856d932d7.mp3*~data=user_id=0,application_id=42~hmac=83ebb7fd3118bf57ea577a02ca0729725833102e2367c2a0681a3dfa82f7664f",
+   "deezerUrl": "https://www.deezer.com/track/2514214441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e62a462f77b0c672ab02b4d86d5b5e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nigerianpop",
+   "why": "related"
+  },
+  {
+   "title": "Aboki",
+   "artist": "IcePrince",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/6/0/b6639e3b3713379f0d400f797b61cf2b.mp3?hdnea=exp=1787252932~acl=/api/1/1/b/6/6/0/b6639e3b3713379f0d400f797b61cf2b.mp3*~data=user_id=0,application_id=42~hmac=696cea694815654ec4bd9837b7a91fa2c855217dce5a0ab92221957d5220e42f",
+   "deezerUrl": "https://www.deezer.com/track/62340663",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0bf00d582c9af119b240503de71535fa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrobeats",
+   "why": "exemplar"
+  },
+  {
+   "title": "Urban Oasis Chill",
+   "artist": "Afrobeats Lounge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/4/0/62455ec55d0edb1c9d7e2496bb8926c8.mp3?hdnea=exp=1787252933~acl=/api/1/1/6/2/4/0/62455ec55d0edb1c9d7e2496bb8926c8.mp3*~data=user_id=0,application_id=42~hmac=c9d671d2911d273c6a71350af14ad10b66e16a5febd917ae9caca910a620d077",
+   "deezerUrl": "https://www.deezer.com/track/3582201401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/403ffd681f28b9a1b79556a04c8eefc3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrobeats",
+   "why": "search"
+  },
+  {
+   "title": "Feel (Afrobeats Mix)",
+   "artist": "DUALBOX",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/1/0/af17ec59e09d2e648e8a4241087a81c8.mp3?hdnea=exp=1787252933~acl=/api/1/1/a/f/1/0/af17ec59e09d2e648e8a4241087a81c8.mp3*~data=user_id=0,application_id=42~hmac=ee1d74e5973e401baf41d588e383a7038de315b7650171bd970af4eef705d583",
+   "deezerUrl": "https://www.deezer.com/track/2556070652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/947398e415668bbd144a81032eb36896/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrobeats",
+   "why": "search"
+  },
+  {
+   "title": "Palm Shade Vibes",
+   "artist": "Afrobeats Lounge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/d/0/92dbb0985477bce69bc3927d5c8d57ed.mp3?hdnea=exp=1787252933~acl=/api/1/1/9/2/d/0/92dbb0985477bce69bc3927d5c8d57ed.mp3*~data=user_id=0,application_id=42~hmac=a4023bb490c7769f8a664cff788c427842fd72e5e67017380aa27fc01ee945dc",
+   "deezerUrl": "https://www.deezer.com/track/3582201361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/403ffd681f28b9a1b79556a04c8eefc3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrobeats",
+   "why": "search"
+  },
+  {
+   "title": "Missing You (Afrobeats Mix)",
+   "artist": "Golden Smirk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/4/0/3f452d74e5b388fa74416d692239296b.mp3?hdnea=exp=1787252933~acl=/api/1/1/3/f/4/0/3f452d74e5b388fa74416d692239296b.mp3*~data=user_id=0,application_id=42~hmac=809c2f9844bd29162141d3c2e85c76c8d094a319b8be1f61512d0307ed92e3ab",
+   "deezerUrl": "https://www.deezer.com/track/2542127761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b188fc76612253ae14ca67640643046b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrobeats",
+   "why": "search"
+  },
+  {
+   "title": "Bosi Gbangba",
+   "artist": "eLDee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/e/0/0/5e040c8c4cf18d9121296efe4e62ca59.mp3?hdnea=exp=1787252933~acl=/api/1/1/5/e/0/0/5e040c8c4cf18d9121296efe4e62ca59.mp3*~data=user_id=0,application_id=42~hmac=7556e665c2c2fcec66cb123e7cb048677bf230ce371a734759f2fd25a1191474",
+   "deezerUrl": "https://www.deezer.com/track/74513825",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6551dd293e4a14f096c9be0f1a633a84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "naijaoldschool",
+   "why": "exemplar"
+  },
+  {
+   "title": "Big Boy - Featuring Olu Maintain, Oladele, Banky W",
+   "artist": "eLDee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/e/0/34e2123ea046a57970da9421044a2334.mp3?hdnea=exp=1787252933~acl=/api/1/1/3/4/e/0/34e2123ea046a57970da9421044a2334.mp3*~data=user_id=0,application_id=42~hmac=b3cad4d8a8dc54625bbed79df903f9da0927fab37bd8a64b12212d32b2a8d7e3",
+   "deezerUrl": "https://www.deezer.com/track/74513827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6551dd293e4a14f096c9be0f1a633a84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "naijaoldschool",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cover Me",
+   "artist": "D'Banj",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/b/0/39b6c70490c32670502aa6a610d7efbc.mp3?hdnea=exp=1787252934~acl=/api/1/1/3/9/b/0/39b6c70490c32670502aa6a610d7efbc.mp3*~data=user_id=0,application_id=42~hmac=7cc6f6b4f82b1c2b2e296255e41269d8d2d58522cadc57be1b0b455267279238",
+   "deezerUrl": "https://www.deezer.com/track/1880244437",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b29c3c88c464eb39d2feb39ac7400eff/250x250-000000-80-0-0.jpg",
+   "genreSlug": "naijaoldschool",
+   "why": "related"
+  },
+  {
+   "title": "El Chapo",
+   "artist": "D'Banj",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/b/0/edbbf054c2e108c078cebcdf4a4b2a4f.mp3?hdnea=exp=1787252934~acl=/api/1/1/e/d/b/0/edbbf054c2e108c078cebcdf4a4b2a4f.mp3*~data=user_id=0,application_id=42~hmac=31f5e7fcfbecb717c59efa82a754fd9b178c4dff56fc00383913009c0eea6ba4",
+   "deezerUrl": "https://www.deezer.com/track/1369803712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/755a4d5ea809f1e44bdde00f1e4e2c40/250x250-000000-80-0-0.jpg",
+   "genreSlug": "naijaoldschool",
+   "why": "related"
+  },
+  {
+   "title": "Iskaba",
+   "artist": "Wande Coal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/7/0/e57b1b780d2295dc1d751d16eecdb62b.mp3?hdnea=exp=1787252934~acl=/api/1/1/e/5/7/0/e57b1b780d2295dc1d751d16eecdb62b.mp3*~data=user_id=0,application_id=42~hmac=62309d903f8adf048f21d1ce40103ea4bc9592e84a13fb5974b6c779d7fc484a",
+   "deezerUrl": "https://www.deezer.com/track/1140027742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f48855403e123745e165b464738c17d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "naijaoldschool",
+   "why": "related"
+  },
+  {
+   "title": "Kasala",
+   "artist": "DRB Lasgidi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/c/0/bec665e5c2c568397f6d5a5701f4250f.mp3?hdnea=exp=1787252935~acl=/api/1/1/b/e/c/0/bec665e5c2c568397f6d5a5701f4250f.mp3*~data=user_id=0,application_id=42~hmac=639522b3a0f9c03696cde012ad24fa56fb8728f6486db343ce1ebea9b1c7fb69",
+   "deezerUrl": "https://www.deezer.com/track/914022662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bed3600687134abed1e271d8ce7a7347/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alte",
+   "why": "exemplar"
+  },
+  {
+   "title": "Softly",
+   "artist": "DRB Lasgidi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/1/0/2817731df8a1da7cc3c2cf227bf32e19.mp3?hdnea=exp=1787252935~acl=/api/1/1/2/8/1/0/2817731df8a1da7cc3c2cf227bf32e19.mp3*~data=user_id=0,application_id=42~hmac=60e41e232f649996c7ad1db24010078d18bf6cc1a5fa335375b27acd42bfca71",
+   "deezerUrl": "https://www.deezer.com/track/914022642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bed3600687134abed1e271d8ce7a7347/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alte",
+   "why": "exemplar"
+  },
+  {
+   "title": "Reason 2 Japa",
+   "artist": "Mayorkun",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/e/0/39e7bc0790b3789e5ed628dfc95b20ca.mp3?hdnea=exp=1787252935~acl=/api/1/1/3/9/e/0/39e7bc0790b3789e5ed628dfc95b20ca.mp3*~data=user_id=0,application_id=42~hmac=bacbe3f9ba07ed5d1c03a1bdb51588cdcadbc573d27c8c199be1a7315c5478d5",
+   "deezerUrl": "https://www.deezer.com/track/3281684091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45b3efe39a89962bd8299feb399e782b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alte",
+   "why": "related"
+  },
+  {
+   "title": "Holy Father",
+   "artist": "Mayorkun",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/9/0/1d96675678c3fc865f809e9598cea19d.mp3?hdnea=exp=1787252935~acl=/api/1/1/1/d/9/0/1d96675678c3fc865f809e9598cea19d.mp3*~data=user_id=0,application_id=42~hmac=8bc8cd37fc015ceb4918bce9a12d76667524e2fa4c045097f2ed4370f67d3c6b",
+   "deezerUrl": "https://www.deezer.com/track/1530164322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c44504f57343c69b9a6e2219cb857ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "alte",
+   "why": "related"
+  }
+ ]
+}

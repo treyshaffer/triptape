@@ -1,0 +1,186 @@
+{
+ "citySlug": "belgrade",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Slobodan",
+   "artist": "Mortal Kombat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/d/0/f2ddbfb44db8a01340088ec6302514aa.mp3?hdnea=exp=1787252763~acl=/api/1/1/f/2/d/0/f2ddbfb44db8a01340088ec6302514aa.mp3*~data=user_id=0,application_id=42~hmac=7f423132f8e12d71f9512f83c955b5de585adb0a668bade8104842167b067332",
+   "deezerUrl": "https://www.deezer.com/track/635502142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e06744e285c4510b52b83ba8749daaf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Seljačka buna",
+   "artist": "Mortal Kombat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/7/0/077b9432d566f90566588f8ee9f85f5f.mp3?hdnea=exp=1787252763~acl=/api/1/1/0/7/7/0/077b9432d566f90566588f8ee9f85f5f.mp3*~data=user_id=0,application_id=42~hmac=0e85a614212d4e9d63514be85c81d16c3f2906f6c28aafd05af7dbc4a0b936ad",
+   "deezerUrl": "https://www.deezer.com/track/591549412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43772ab12d17f7f2479e1d3705b09b0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pritilend",
+   "artist": "Atheist Rap",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/6/0/406c9a5b9c6c5684dbf605d47feca181.mp3?hdnea=exp=1787252763~acl=/api/1/1/4/0/6/0/406c9a5b9c6c5684dbf605d47feca181.mp3*~data=user_id=0,application_id=42~hmac=ce5e4f586390cfd9b6e8e7d33cd6e5c7ed1131130b934a0ef096aafcb1677c3a",
+   "deezerUrl": "https://www.deezer.com/track/71792030",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25d8629940f9e80f408c871ac27534d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Teroristi",
+   "artist": "Brkovi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/a/0/3ea2afabc15ae9b91d6b18901f04ba19.mp3?hdnea=exp=1787252763~acl=/api/1/1/3/e/a/0/3ea2afabc15ae9b91d6b18901f04ba19.mp3*~data=user_id=0,application_id=42~hmac=53ebfed5d7a2b723d33f55b05e2a3f2165b4a620b2cac34c2663fc43e4c0fc5b",
+   "deezerUrl": "https://www.deezer.com/track/3944799231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04a8efafaba0c2c3bd6eb646a3e949bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianmetal",
+   "why": "related"
+  },
+  {
+   "title": "Moondance",
+   "artist": "Ilija Djokovic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/d/0/dcde92cb518a5f5fcb57b4dbfaeecc01.mp3?hdnea=exp=1787252764~acl=/api/1/1/d/c/d/0/dcde92cb518a5f5fcb57b4dbfaeecc01.mp3*~data=user_id=0,application_id=42~hmac=1536650ecefdcfdbe52fa86eaaeeb193cb2235c08d380acc17140e8f21281811",
+   "deezerUrl": "https://www.deezer.com/track/567246392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dce594a31f640597d6ea65c6a16d8fee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nebula",
+   "artist": "Ilija Djokovic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/3/0/6430f564317e898b479de61cda04096a.mp3?hdnea=exp=1787252764~acl=/api/1/1/6/4/3/0/6430f564317e898b479de61cda04096a.mp3*~data=user_id=0,application_id=42~hmac=d2e89deaecaa6b680e953fef4bd7cc4853e957a95753388e81c31258229699e1",
+   "deezerUrl": "https://www.deezer.com/track/619395462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abc7394746dd05ffff118626babbed24/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Protocol",
+   "artist": "Wehbba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/1/0/a21932472341b31b18a62fef8db1cc59.mp3?hdnea=exp=1787252764~acl=/api/1/1/a/2/1/0/a21932472341b31b18a62fef8db1cc59.mp3*~data=user_id=0,application_id=42~hmac=b9f70511ce1215a28c4656d0e190aabdc749d93269f9cbbc6d794e107fb57a44",
+   "deezerUrl": "https://www.deezer.com/track/2255921897",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31b85ab3fd6e77df20b00715200b36e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Ticprei",
+   "artist": "Wehbba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/3/0/b431c5496e33b75f786292a13fa06ff4.mp3?hdnea=exp=1787252764~acl=/api/1/1/b/4/3/0/b431c5496e33b75f786292a13fa06ff4.mp3*~data=user_id=0,application_id=42~hmac=1373c6bcf9c01da2a5bf5c6420ed5ef6cdbce658859beb19e9e11e4b7d161e96",
+   "deezerUrl": "https://www.deezer.com/track/2797733882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cbc2ec2fd0edd25419fcfe4fe05ee788/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Čovek Mog Života",
+   "artist": "Mia Borisavljevic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/4/0/e440c11e1381b718a99dccf7819cdf81.mp3?hdnea=exp=1787252765~acl=/api/1/1/e/4/4/0/e440c11e1381b718a99dccf7819cdf81.mp3*~data=user_id=0,application_id=42~hmac=63cec4c1ac21f235766b7f032b6fd309d5056e74c9f32baf3a091d4382543eaf",
+   "deezerUrl": "https://www.deezer.com/track/584119272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb643339a6192875fa046d63c387bd2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turbofolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pricaju Po Gradu",
+   "artist": "Mia Borisavljevic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/b/0/0ebcc30c6de7185ca141496dafc944b3.mp3?hdnea=exp=1787252765~acl=/api/1/1/0/e/b/0/0ebcc30c6de7185ca141496dafc944b3.mp3*~data=user_id=0,application_id=42~hmac=e7fad165b5cd8f74e4e9b5537158928bb276956c607c8573508054ab747ab803",
+   "deezerUrl": "https://www.deezer.com/track/549960682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a326058c75e493248626948d4470f21/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turbofolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mirises na nju (Live)",
+   "artist": "Barbara Bobak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/6/0/1266dd7adb52c9386d525943bb2caa70.mp3?hdnea=exp=1787252766~acl=/api/1/1/1/2/6/0/1266dd7adb52c9386d525943bb2caa70.mp3*~data=user_id=0,application_id=42~hmac=62da31576e553e8f204e072a9f8320a83cf0a4bab00b4c2e9929fb6f8b2e11d7",
+   "deezerUrl": "https://www.deezer.com/track/1817906897",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7264601a54bcd9acc82da322d36b5e1d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turbofolk",
+   "why": "related"
+  },
+  {
+   "title": "Štipaljka",
+   "artist": "Obojeni Program",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/5/0/2e529f75753df884f2e8092ce36984ef.mp3?hdnea=exp=1787252766~acl=/api/1/1/2/e/5/0/2e529f75753df884f2e8092ce36984ef.mp3*~data=user_id=0,application_id=42~hmac=599b04bc4983c7f4ca1f91475dd94b7d816dd399d07157b69b2293bd296b0101",
+   "deezerUrl": "https://www.deezer.com/track/1234685032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84f04c777b96d7e85a8f015ee96ccdb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ona je tu!",
+   "artist": "Obojeni Program",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/8/0/a68c08a447c3f3d32d72b60d72d3573f.mp3?hdnea=exp=1787252766~acl=/api/1/1/a/6/8/0/a68c08a447c3f3d32d72b60d72d3573f.mp3*~data=user_id=0,application_id=42~hmac=b5ef84cfcc17d727994dd9ce4bd8ec5fdf2302f2294b1e673084441463c32e21",
+   "deezerUrl": "https://www.deezer.com/track/1234685082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84f04c777b96d7e85a8f015ee96ccdb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianalternativerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Zvoni Telefon",
+   "artist": "Jarboli",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/5/0/3351c50b546f364eb012deb3a8e6faf4.mp3?hdnea=exp=1787252767~acl=/api/1/1/3/3/5/0/3351c50b546f364eb012deb3a8e6faf4.mp3*~data=user_id=0,application_id=42~hmac=454914a5aa21fc69c7c5587f123b6d3fc2353746e1b4c354374310f94497ec9f",
+   "deezerUrl": "https://www.deezer.com/track/584397152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/696a3e095d4eacc6aff8a8890d035344/250x250-000000-80-0-0.jpg",
+   "genreSlug": "serbianalternativerock",
+   "why": "related"
+  },
+  {
+   "title": "Samo Me Gledaj I Budi Tu",
+   "artist": "IDOLI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/a/0/66a9ae76088ae46263fe3e3478951134.mp3?hdnea=exp=1787252767~acl=/api/1/1/6/6/a/0/66a9ae76088ae46263fe3e3478951134.mp3*~data=user_id=0,application_id=42~hmac=6e94c1cb1d901cb75f64a33d4d87ac2282f5a408c0c16cef18aca178a697e33f",
+   "deezerUrl": "https://www.deezer.com/track/3017817631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fc44d66f878cdd74386e1c93b826430/250x250-000000-80-0-0.jpg",
+   "genreSlug": "yugoslavnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ime Da Da",
+   "artist": "IDOLI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/5/0/555971f0df2928e8c9961a4462d23de7.mp3?hdnea=exp=1787252767~acl=/api/1/1/5/5/5/0/555971f0df2928e8c9961a4462d23de7.mp3*~data=user_id=0,application_id=42~hmac=1e6a1fbf44d3c9be17df74d94db1c3a13a6abf25a44bc9f44b4687ca21d22b16",
+   "deezerUrl": "https://www.deezer.com/track/23797671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2081e7a65262a095d8c3296e572b4bb6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "yugoslavnewwave",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kapetan Esid",
+   "artist": "Električni Orgazam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/7/0/d473e78bf06bc02d103eb71f4369a386.mp3?hdnea=exp=1787252769~acl=/api/1/1/d/4/7/0/d473e78bf06bc02d103eb71f4369a386.mp3*~data=user_id=0,application_id=42~hmac=0a502218387adc5227c5b096f2ee26e5e23642028a9d1979728a1a48c309aa2d",
+   "deezerUrl": "https://www.deezer.com/track/754242882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f454c0543fd65324cd0fbb1a7b20ff6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "yugoslavrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Odvedi me do rupe",
+   "artist": "Električni Orgazam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/a/0/0daea6be40c0430f7a482f057343edc3.mp3?hdnea=exp=1787252769~acl=/api/1/1/0/d/a/0/0daea6be40c0430f7a482f057343edc3.mp3*~data=user_id=0,application_id=42~hmac=00c90adf0792a33c72f1fa5347e8d8351a59220323165425e7f7318c81651deb",
+   "deezerUrl": "https://www.deezer.com/track/504380682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f70d0161d5c6b449a898716bcef6329/250x250-000000-80-0-0.jpg",
+   "genreSlug": "yugoslavrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vatra",
+   "artist": "Ana Nikolić",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/6/0/9f6898411ecdfb38cec893b3bc153117.mp3?hdnea=exp=1787252770~acl=/api/1/1/9/f/6/0/9f6898411ecdfb38cec893b3bc153117.mp3*~data=user_id=0,application_id=42~hmac=b6f95c4f636903ea600b9e0ba585638c2c1fc9dc56f5acf12d32273c2486cdb2",
+   "deezerUrl": "https://www.deezer.com/track/543911042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bca4b8dd13fe71218c504cb8db410bd4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "narodnamuzika",
+   "why": "related"
+  },
+  {
+   "title": "Slavija",
+   "artist": "Mina Kostic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/c/0/45c83ba7c94af71f13dd83db27afcad8.mp3?hdnea=exp=1787252770~acl=/api/1/1/4/5/c/0/45c83ba7c94af71f13dd83db27afcad8.mp3*~data=user_id=0,application_id=42~hmac=08acc4d2effc41aad5479c7e45171db28042d2bcf4dd7e97978d59351172754a",
+   "deezerUrl": "https://www.deezer.com/track/3495638871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/668ab682eeda7bfc968f52ec9ff0ee18/250x250-000000-80-0-0.jpg",
+   "genreSlug": "narodnamuzika",
+   "why": "related"
+  }
+ ]
+}

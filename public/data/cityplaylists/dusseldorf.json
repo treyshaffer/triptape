@@ -1,0 +1,177 @@
+{
+ "citySlug": "dusseldorf",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Wütendes Glas (Maxi Version)",
+   "artist": "Grauzone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/9/0/449c25c883a587ccbc1aa5287ab817f6.mp3?hdnea=exp=1787253059~acl=/api/1/1/4/4/9/0/449c25c883a587ccbc1aa5287ab817f6.mp3*~data=user_id=0,application_id=42~hmac=ec09598ddf9f79c3cc155b4362784215b46d465179ccfcdf9d59142c1f38f476",
+   "deezerUrl": "https://www.deezer.com/track/1285881812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24fa87f3f436e2f6aed25344c647255e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Ricky's Hand",
+   "artist": "Fad Gadget",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/0/0/2003a8c70171002ae3eca9da5bb66091.mp3?hdnea=exp=1787253059~acl=/api/1/1/2/0/0/0/2003a8c70171002ae3eca9da5bb66091.mp3*~data=user_id=0,application_id=42~hmac=8d31fa631b64adc410add861a0452ad701766059c5f1675e89ad4fd001495c2e",
+   "deezerUrl": "https://www.deezer.com/track/75648779",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77ebc9daab4f689b7f346586668a2f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Collapsing New People",
+   "artist": "Fad Gadget",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/b/0/c7bfa71541d61ed5870d1d5c1c712fa6.mp3?hdnea=exp=1787253059~acl=/api/1/1/c/7/b/0/c7bfa71541d61ed5870d1d5c1c712fa6.mp3*~data=user_id=0,application_id=42~hmac=0e1737aa7143af2650d64859f42a7d3e434579db59f8c86d083cd1c7ad107d0a",
+   "deezerUrl": "https://www.deezer.com/track/75648781",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77ebc9daab4f689b7f346586668a2f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Raum",
+   "artist": "Grauzone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/0/0/4a06ba3ed268a0fc21c540bd363fccd3.mp3?hdnea=exp=1787253059~acl=/api/1/1/4/a/0/0/4a06ba3ed268a0fc21c540bd363fccd3.mp3*~data=user_id=0,application_id=42~hmac=56c90cbd83ebb2f135da7704a6744166357803167500a0df4cfffa50a4427e49",
+   "deezerUrl": "https://www.deezer.com/track/1285881822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24fa87f3f436e2f6aed25344c647255e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "If You Ask Me (I Won't Say No)",
+   "artist": "Pete Shelley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/9/0/419a7d8e696eae34a5d3d5f2d2bcbd6b.mp3?hdnea=exp=1787253060~acl=/api/1/1/4/1/9/0/419a7d8e696eae34a5d3d5f2d2bcbd6b.mp3*~data=user_id=0,application_id=42~hmac=5511c79909400e9abce0eb6a38fe195f73467877cc143b864ebbdefc9f0ec967",
+   "deezerUrl": "https://www.deezer.com/track/3364963481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afd23dcdb8b79faeaa63488f9c7500da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Ever Fallen in Love (With Someone You Shouldn't've)?",
+   "artist": "Roger Daltrey",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/b/0/47bbe6a13e1eaaf515260c80927db5cc.mp3?hdnea=exp=1787253060~acl=/api/1/1/4/7/b/0/47bbe6a13e1eaaf515260c80927db5cc.mp3*~data=user_id=0,application_id=42~hmac=4b853f0d47b4a6d93cf0a8ea1127513c22920002db757dd10b5a49528370f920",
+   "deezerUrl": "https://www.deezer.com/track/3119538",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3544f87fbdde60d76d31238dda5cac40/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "You Know Better Than I know",
+   "artist": "Pete Shelley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/3/0/dd33b5a8c7b1c8c2f009cd66a5eab0ee.mp3?hdnea=exp=1787253060~acl=/api/1/1/d/d/3/0/dd33b5a8c7b1c8c2f009cd66a5eab0ee.mp3*~data=user_id=0,application_id=42~hmac=3200a610f1aff55dd5131a4ce01ea432630b661199135bb5538982db1c999963",
+   "deezerUrl": "https://www.deezer.com/track/3364963501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afd23dcdb8b79faeaa63488f9c7500da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Dusseldorf",
+   "artist": "Gunter Adler",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/b/0/eab259a1a30f4d04144e076efac5092b.mp3?hdnea=exp=1787253060~acl=/api/1/1/e/a/b/0/eab259a1a30f4d04144e076efac5092b.mp3*~data=user_id=0,application_id=42~hmac=d2a2bc31a12e432691965cf6bbdedac8cf75eb6552466a4178ae90e5be95b006",
+   "deezerUrl": "https://www.deezer.com/track/484843962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80ceffde81e40889b939bd01b70551b1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "search"
+  },
+  {
+   "title": "\"I THOUGHT I WAS IN DUSSELDORF\"",
+   "artist": "BRITISH ELECTRONIC INSTITUTION",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/6/0/da60341b67c0d34a46a155d8a37e1c3c.mp3?hdnea=exp=1787253060~acl=/api/1/1/d/a/6/0/da60341b67c0d34a46a155d8a37e1c3c.mp3*~data=user_id=0,application_id=42~hmac=d75bcf85c94237c3d9e99abe1fc2e9fc096269b98dd6954b7896d0cc6973fcad",
+   "deezerUrl": "https://www.deezer.com/track/569523172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb2180830644833c44608ee17588e471/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Kein Lied über Düsseldorf (Electronic Indiepop Edit)",
+   "artist": "Out of Düsseldorf",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/1/0/aa11df913d0eef9b30c30a8c8e2e6b17.mp3?hdnea=exp=1787253060~acl=/api/1/1/a/a/1/0/aa11df913d0eef9b30c30a8c8e2e6b17.mp3*~data=user_id=0,application_id=42~hmac=ae16ae0452691ecd157cc22ec19d650261e5f6bb97480acd9ce11d61ec94d2ed",
+   "deezerUrl": "https://www.deezer.com/track/3144370641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac4d58f985c3b59a088c3970018af0b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Cosmica 2 (Sheffield/Detroit/Dusseldorf/Lagos)",
+   "artist": "Electronic Eye",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/5/0/cd513d3c5a4a517312003a251c74caaf.mp3?hdnea=exp=1787253060~acl=/api/1/1/c/d/5/0/cd513d3c5a4a517312003a251c74caaf.mp3*~data=user_id=0,application_id=42~hmac=e90adaa5772a1438c513c4e025fc42dd0d2343a84b2f5d015f03a0b8831f3ada",
+   "deezerUrl": "https://www.deezer.com/track/1856157567",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02ee56570fa42e25e07dec5314716726/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Wie schön du bist",
+   "artist": "DJ Koze",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/0/0/ac04440fd518f432eb6f88c45060c755.mp3?hdnea=exp=1787253060~acl=/api/1/1/a/c/0/0/ac04440fd518f432eb6f88c45060c755.mp3*~data=user_id=0,application_id=42~hmac=0043e06689c46a65fa993a186a7c67675815a24b14ca5b2fbe60fb5387f1f6a8",
+   "deezerUrl": "https://www.deezer.com/track/3140997231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f982758e4eff44f812e3c3862fde3c5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Meine Muse (Rework For The Düsseldorf Düsterboys)",
+   "artist": "Philipp Johann Thimm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/c/0/6ac17e2b0fa67cfa8c33f088166cbcd1.mp3?hdnea=exp=1787253060~acl=/api/1/1/6/a/c/0/6ac17e2b0fa67cfa8c33f088166cbcd1.mp3*~data=user_id=0,application_id=42~hmac=4cbd5d6d396520ec56cafadbb415ea20c5854b7b7c65e66d2ce9c4680036aeaa",
+   "deezerUrl": "https://www.deezer.com/track/3036858921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbf4340edec2dc3f06961f0aa077f643/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ab und zu",
+   "artist": "The Düsseldorf Düsterboys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/9/0/819f9fceae4d0652266fc7de580010db.mp3?hdnea=exp=1787253060~acl=/api/1/1/8/1/9/0/819f9fceae4d0652266fc7de580010db.mp3*~data=user_id=0,application_id=42~hmac=2a6d6856d0577d9cd82872d1d0e1c7be816e0da4f4565a0159105c897a39cdfe",
+   "deezerUrl": "https://www.deezer.com/track/4125794351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edd270e0911333be21e930e8aa945c57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Teneriffa",
+   "artist": "The Düsseldorf Düsterboys",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/7/0/eb71d6a511c404aa38843c80dd0540ff.mp3?hdnea=exp=1787253060~acl=/api/1/1/e/b/7/0/eb71d6a511c404aa38843c80dd0540ff.mp3*~data=user_id=0,application_id=42~hmac=bf9e007bf938c4aa10dd04d941d99fba4a9808512d098407a19fb5ba8f60e6aa",
+   "deezerUrl": "https://www.deezer.com/track/4124932471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4ccfb8a3ccee8574ad65a9897682301/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "ICH WEISS ES NICHT",
+   "artist": "Mine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/a/0/a9a140825ac7b559c22fb7d8b4ff0ea9.mp3?hdnea=exp=1787252541~acl=/api/1/1/a/9/a/0/a9a140825ac7b559c22fb7d8b4ff0ea9.mp3*~data=user_id=0,application_id=42~hmac=327e98cd791a5f373f07ee7435077be07a7e29f2329ab9ba0f6cfa14d3f3e74f",
+   "deezerUrl": "https://www.deezer.com/track/2636113262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5e0dec4e71ff3191bd89203a1e9a5e2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "related"
+  },
+  {
+   "title": "Der Mond lacht",
+   "artist": "Mine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/a/0/59abc6d6efcb61274b9c1a7232927c3b.mp3?hdnea=exp=1787252541~acl=/api/1/1/5/9/a/0/59abc6d6efcb61274b9c1a7232927c3b.mp3*~data=user_id=0,application_id=42~hmac=a0e0b137fada5d6fb8c55a15854b6ab39a92b986802ccca5cb3c23862c46c768",
+   "deezerUrl": "https://www.deezer.com/track/1245309032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/06b78106583453601956d0ed78a6ca30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "related"
+  },
+  {
+   "title": "Raus aufs Land",
+   "artist": "Die höchste Eisenbahn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/b/0/a1b97faa01364d7d2ccbef6cbd7a67e7.mp3?hdnea=exp=1787252384~acl=/api/1/1/a/1/b/0/a1b97faa01364d7d2ccbef6cbd7a67e7.mp3*~data=user_id=0,application_id=42~hmac=11dd3730ab08e5c839855c0465cd703bbf449eeb8cb2899254a6bbe9b481af1b",
+   "deezerUrl": "https://www.deezer.com/track/493470112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/588f655ff5ad0bd891cee8e522b1e156/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "related"
+  },
+  {
+   "title": "Bürotage",
+   "artist": "Die höchste Eisenbahn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/1/0/1c130f34773bad75abea9ce8a8148812.mp3?hdnea=exp=1787252384~acl=/api/1/1/1/c/1/0/1c130f34773bad75abea9ce8a8148812.mp3*~data=user_id=0,application_id=42~hmac=4d520e0717afae12827b32c19e117edc4df8e4521bd212daffa1997c26e268bc",
+   "deezerUrl": "https://www.deezer.com/track/3237200121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6a5adae0c513486ddc1af89231a8721/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dusseldorfindie",
+   "why": "related"
+  }
+ ]
+}

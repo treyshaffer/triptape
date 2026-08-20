@@ -1,0 +1,186 @@
+{
+ "citySlug": "turin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Tsunami",
+   "artist": "Eugenio In Via Di Gioia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/1/0/a71777a6df4388c05963d6291c0b59dc.mp3?hdnea=exp=1787253031~acl=/api/1/1/a/7/1/0/a71777a6df4388c05963d6291c0b59dc.mp3*~data=user_id=0,application_id=42~hmac=d13627db4a1040ea0ee5ef1bac41feeadb06d0ea30ba594fd1af011f0bc64cbe",
+   "deezerUrl": "https://www.deezer.com/track/798360942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/56fb8a0b1025b54efa6211d5226d7371/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cerchi",
+   "artist": "Eugenio In Via Di Gioia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/a/0/48a79e4469c57e64f0423ee2901f96e3.mp3?hdnea=exp=1787253031~acl=/api/1/1/4/8/a/0/48a79e4469c57e64f0423ee2901f96e3.mp3*~data=user_id=0,application_id=42~hmac=216f7429f18842b5cad875e714194a7627e6e8362a364cbff7ec20654c514bab",
+   "deezerUrl": "https://www.deezer.com/track/638484572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b40b8ec2349159b72f9c33c3cf78f28e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tasche tue",
+   "artist": "Ugo Crepa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/a/0/cea38e18a50207f86625b92256813445.mp3?hdnea=exp=1787253031~acl=/api/1/1/c/e/a/0/cea38e18a50207f86625b92256813445.mp3*~data=user_id=0,application_id=42~hmac=487beb09704fedcfa1c7c5e53d73c81592f7570d04f30dfe9915ae1b9dca7236",
+   "deezerUrl": "https://www.deezer.com/track/3346103921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b79a450daa7b922f0351f84b56cd718/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'abbraccio",
+   "artist": "Cosmo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/b/0/3eb1502655d63d75eb3e86b4dab0db0e.mp3?hdnea=exp=1787253031~acl=/api/1/1/3/e/b/0/3eb1502655d63d75eb3e86b4dab0db0e.mp3*~data=user_id=0,application_id=42~hmac=134cd12c74c0e094f07770115d02c3823a30f5a066d05dabe1c305a8eed191ea",
+   "deezerUrl": "https://www.deezer.com/track/3186673161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc232f0faba312f27974172135cf3907/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "Calabi -Yau",
+   "artist": "I Cani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/0/0/25071f1eeb0880065d68bebd30ae78a5.mp3?hdnea=exp=1787253031~acl=/api/1/1/2/5/0/0/25071f1eeb0880065d68bebd30ae78a5.mp3*~data=user_id=0,application_id=42~hmac=9baa0a284d46b3d1dc2c8ca4419cc6621e6417ec4d85f39656c6916ccf34c167",
+   "deezerUrl": "https://www.deezer.com/track/3327571581",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d61eda67e2d4a5b1835526e76b20b73/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "Regata 70",
+   "artist": "Cosmo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/d/0/f6dcc8743208c32378764f5ac127d51b.mp3?hdnea=exp=1787253031~acl=/api/1/1/f/6/d/0/f6dcc8743208c32378764f5ac127d51b.mp3*~data=user_id=0,application_id=42~hmac=c577c869522ec8d4701e215ded7390f5ccc663185258f1b40acc470d024499d0",
+   "deezerUrl": "https://www.deezer.com/track/121695980",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3f13efbfcfb32bbef819cffcae0c4ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "STATO DI NATURA",
+   "artist": "Francesca Michielin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/3/0/79350cce5b5e928438748d5d6b84753a.mp3?hdnea=exp=1787253031~acl=/api/1/1/7/9/3/0/79350cce5b5e928438748d5d6b84753a.mp3*~data=user_id=0,application_id=42~hmac=0ca59192ba465d18b91ee122611ebde0f5d498f7e8cb41c4f961d4ca81ccfcab",
+   "deezerUrl": "https://www.deezer.com/track/898009242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba405489d80474f60f112b42c83cd383/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "Nabucodonosor",
+   "artist": "I Cani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/2/0/2629ba4216fbc480dead6c264377edf7.mp3?hdnea=exp=1787253031~acl=/api/1/1/2/6/2/0/2629ba4216fbc480dead6c264377edf7.mp3*~data=user_id=0,application_id=42~hmac=5fad4a673a406556b6f57423316ec93dbf382c7e4f3dccae16ce4ff5f4629bbb",
+   "deezerUrl": "https://www.deezer.com/track/2643436052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7dd9848070c202e1c0407fbf1f535d5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "L'amore esiste 2025 reloaded",
+   "artist": "Francesca Michielin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/c/0/c4cc64603b844bd748c0cdda68ce1c9e.mp3?hdnea=exp=1787253031~acl=/api/1/1/c/4/c/0/c4cc64603b844bd748c0cdda68ce1c9e.mp3*~data=user_id=0,application_id=42~hmac=dd86427c603bed3451098af4eea9014de8b8bc5856ba70e765a0340486c23091",
+   "deezerUrl": "https://www.deezer.com/track/3210213821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5eab42221e09280f628afae42213481/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "related"
+  },
+  {
+   "title": "Turandot: Act One: Indietro, cani!",
+   "artist": "Zubin Mehta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/f/0/b2f5400f94d218a69ba45397bde7ba6d.mp3?hdnea=exp=1787253032~acl=/api/1/1/b/2/f/0/b2f5400f94d218a69ba45397bde7ba6d.mp3*~data=user_id=0,application_id=42~hmac=6143037f46f754e5536f7424c868eea5cc4403f0e35bce12e9496e7f5049f1b9",
+   "deezerUrl": "https://www.deezer.com/track/123735822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c70c16c3fa89dc2ca006c38c4c68e405/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "INDIFFERENCE",
+   "artist": "TuriaArt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/6/0/b96d14a142bc408d1d8f97b776abcf87.mp3?hdnea=exp=1787253032~acl=/api/1/1/b/9/6/0/b96d14a142bc408d1d8f97b776abcf87.mp3*~data=user_id=0,application_id=42~hmac=1125949b41ee1c4fad67b79ba6d1a2654ae890e0f9bd56cd7d2e64bc7fe9e27b",
+   "deezerUrl": "https://www.deezer.com/track/3264474771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de6eef8232d4c68f0674b3a80a11ef2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "Chakra Tuning",
+   "artist": "Ten Quiet Indians & Sleep Music with Nature Sounds Relaxation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/5/0/4a542b0373ba7677597a6ffe63b7d4f1.mp3?hdnea=exp=1787253032~acl=/api/1/1/4/a/5/0/4a542b0373ba7677597a6ffe63b7d4f1.mp3*~data=user_id=0,application_id=42~hmac=ceb6c12b72d3393e5e36943d861f5a303d85f97070cebdfe3e1386a33310209e",
+   "deezerUrl": "https://www.deezer.com/track/495774812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8023e0d43ad887ce62d07fff11a12c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Stadt",
+   "artist": "Die Türen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/a/0/79acb0a9deb562ef749a24f74145b947.mp3?hdnea=exp=1787253032~acl=/api/1/1/7/9/a/0/79acb0a9deb562ef749a24f74145b947.mp3*~data=user_id=0,application_id=42~hmac=d081ee8d0f462cf7563bdfaa6b61100ca7ce81a7436865f6595b44512f4fa195",
+   "deezerUrl": "https://www.deezer.com/track/716124052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be23dc9ec56beb7145f038719e95a14f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "Indirectas",
+   "artist": "Wisin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/3/0/a73353b9e43966e2fcb6a077a93365c4.mp3?hdnea=exp=1787253032~acl=/api/1/1/a/7/3/0/a73353b9e43966e2fcb6a077a93365c4.mp3*~data=user_id=0,application_id=42~hmac=2851050e5b36d67ead4e62a2f465b8747e276d97ddfa2b698c5fb72dfca2bd35",
+   "deezerUrl": "https://www.deezer.com/track/2824125632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31583ae2f8039430ee2106d1bf877da4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "Tarinaifutari",
+   "artist": "Creepy Nuts",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/4/0/384502aa890d4edac90bc3f11eec201a.mp3?hdnea=exp=1787253032~acl=/api/1/1/3/8/4/0/384502aa890d4edac90bc3f11eec201a.mp3*~data=user_id=0,application_id=42~hmac=6c5ab33782e8b59ea573ccdba5197f4d699ad222be73f6bf1b666bfb33dbf41d",
+   "deezerUrl": "https://www.deezer.com/track/525529622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b23cb9969096d0a8104ee30a5280b23/250x250-000000-80-0-0.jpg",
+   "genreSlug": "turinindie",
+   "why": "search"
+  },
+  {
+   "title": "L'unica (Festival di Sanremo 2014)",
+   "artist": "Perturbazione",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3?hdnea=exp=1787252618~acl=/api/1/1/5/9/9/0/599c425893397d9c353d9ac028934dec.mp3*~data=user_id=0,application_id=42~hmac=c77c658c0177976e854ba717d85b77747eb58251a91e0fbc7d6a4d1f09210cfc",
+   "deezerUrl": "https://www.deezer.com/track/75543109",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0260ebbb6e9e62ecc2e5c7ecc86a0568/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'amore non esiste",
+   "artist": "Niccolò Fabi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/a/0/b6a66d4b927ace7549791b2b9e6470ce.mp3?hdnea=exp=1787252618~acl=/api/1/1/b/6/a/0/b6a66d4b927ace7549791b2b9e6470ce.mp3*~data=user_id=0,application_id=42~hmac=c44d43d6d90dde670e5e235a0aaf947a23525d334da2d5ddeb5ad1d610aa9da4",
+   "deezerUrl": "https://www.deezer.com/track/82414536",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ca836315d7a5c7be50eb7ba9834c302/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "related"
+  },
+  {
+   "title": "Ilenia",
+   "artist": "The Zen Circus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/1/0/371dd512abc8052b461bcd84eb37c8a0.mp3?hdnea=exp=1787252618~acl=/api/1/1/3/7/1/0/371dd512abc8052b461bcd84eb37c8a0.mp3*~data=user_id=0,application_id=42~hmac=c01ec30dd2ca9a3d3708f8a3dda3d4dbded93257d129fd00b043819a52bcc870",
+   "deezerUrl": "https://www.deezer.com/track/1242029032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fcbc2bd2efd8e08caf6af9d6742701a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianalternative",
+   "why": "related"
+  },
+  {
+   "title": "Sabato sera",
+   "artist": "CIMINI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/6/0/ac6675780b7aeaf35e6303d504988e13.mp3?hdnea=exp=1787252615~acl=/api/1/1/a/c/6/0/ac6675780b7aeaf35e6303d504988e13.mp3*~data=user_id=0,application_id=42~hmac=b9d10ed905da79d3418d5835210f56d6e76d1f5620988219695f78f17bed63ab",
+   "deezerUrl": "https://www.deezer.com/track/966791192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7893541ef2cf37516ac70a0f5f73439e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Odio l'inverno",
+   "artist": "svegliaginevra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/a/0/18aa8f176d97236593e68f52dac38471.mp3?hdnea=exp=1787252615~acl=/api/1/1/1/8/a/0/18aa8f176d97236593e68f52dac38471.mp3*~data=user_id=0,application_id=42~hmac=b4a4e524cba64fada2e12edba50617503bfa7de9b6e14f106e313237ba2e407a",
+   "deezerUrl": "https://www.deezer.com/track/2765374921",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/309a27ec29e2f6e8428db3b9d254fed1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianindiepop",
+   "why": "exemplar"
+  }
+ ]
+}

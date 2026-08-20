@@ -1,0 +1,96 @@
+{
+ "citySlug": "dayton",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dalton's Cell",
+   "artist": "Terence Blanchard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/8/5/0/185f6322119a1987d4d514d85164e5aa.mp3?hdnea=exp=1787253162~acl=/api/1/1/1/8/5/0/185f6322119a1987d4d514d85164e5aa.mp3*~data=user_id=0,application_id=42~hmac=dd725fbbfafbf413baa36998c4ef2713d1346d6cc027948094e6a7cf7e304fb1",
+   "deezerUrl": "https://www.deezer.com/track/119438776",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d09e6359d819a47dadf1c452268a0c34/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "De klein indiàner",
+   "artist": "Compagnie Gerard Dalton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/7/0/617dcb7c636adc46742f21973d8217b6.mp3?hdnea=exp=1787253162~acl=/api/1/1/6/1/7/0/617dcb7c636adc46742f21973d8217b6.mp3*~data=user_id=0,application_id=42~hmac=73bcb00e2c92abe2c8847bf4a7cff48312649a22cdf4980ba02ca041761ebdad",
+   "deezerUrl": "https://www.deezer.com/track/59985691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fd44a6f6b51c68a329e6ee7d92aa728/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Daytona Beach",
+   "artist": "Indighost",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/f/0/41f708bfab05f76b7ec114def8fccd5c.mp3?hdnea=exp=1787253162~acl=/api/1/1/4/1/f/0/41f708bfab05f76b7ec114def8fccd5c.mp3*~data=user_id=0,application_id=42~hmac=b6a4cbbe0879b6bf630dc0100158677d68a40f3b1face02632739cc91f0aac36",
+   "deezerUrl": "https://www.deezer.com/track/960884012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f738d96639e01ac4b063e62af403efbe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Le petit indien",
+   "artist": "Gérard Dalton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/7/0/987e29ee4542030af001ab10f5dcd6c8.mp3?hdnea=exp=1787253162~acl=/api/1/1/9/8/7/0/987e29ee4542030af001ab10f5dcd6c8.mp3*~data=user_id=0,application_id=42~hmac=530e4262c7b04fa73d147fab81205f65f8a00608bd980e0ffa3c4345b7ec82c7",
+   "deezerUrl": "https://www.deezer.com/track/12790027",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5111b6fb0d66d2a024400e7cceea24d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "I attempt from love's sickness to fly (from the Indian Queen)",
+   "artist": "Andrew Dalton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/f/0/9ef2791ce4195a3aa9eef5df3cfbe339.mp3?hdnea=exp=1787253162~acl=/api/1/1/9/e/f/0/9ef2791ce4195a3aa9eef5df3cfbe339.mp3*~data=user_id=0,application_id=42~hmac=9a6b2bc86110514f7b5b7a184807e2bb6f56353d6ccf62e1efb8c1dfe957a083",
+   "deezerUrl": "https://www.deezer.com/track/63348149",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1104983e94992a65473c649731d7dea2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Danse indienne",
+   "artist": "Claude Bolling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/f/0/70f4e7a33f61e6794e057e4cdb43cf1a.mp3?hdnea=exp=1787253162~acl=/api/1/1/7/0/f/0/70f4e7a33f61e6794e057e4cdb43cf1a.mp3*~data=user_id=0,application_id=42~hmac=b2b287ff0006beabe37f8a3ef05464ec41c36de859a25840250da17c96f2b96e",
+   "deezerUrl": "https://www.deezer.com/track/3610914592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69869ef21d0d0307f71902ae28c71c61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "La guerre contre les Indiens",
+   "artist": "Claude Bolling",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/f/0/3af15fc468eba785ed626abef0d9373f.mp3?hdnea=exp=1787253162~acl=/api/1/1/3/a/f/0/3af15fc468eba785ed626abef0d9373f.mp3*~data=user_id=0,application_id=42~hmac=e76dbc796e0830ab62fc17e722d42f64eadf2b9b2c628ebddc22cb5e16a2f39e",
+   "deezerUrl": "https://www.deezer.com/track/3610914642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/69869ef21d0d0307f71902ae28c71c61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Été indien",
+   "artist": "Oscar Anton",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/6/0/fc655cbeba298986233db267177a9afb.mp3?hdnea=exp=1787253162~acl=/api/1/1/f/c/6/0/fc655cbeba298986233db267177a9afb.mp3*~data=user_id=0,application_id=42~hmac=25d1be963c3fa270ec4e22da8b38688c1aae326be0bfbfc25707886c6e661288",
+   "deezerUrl": "https://www.deezer.com/track/3994382141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37f4d41bf605908620718c4160924b3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Concerto for Flute and Violin in E Minor, TWV 52:e3: I. [No indication]",
+   "artist": "Ottavio Dantone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/f/0/dfff8ed6bbd24a3f880da9ea597ef675.mp3?hdnea=exp=1787253162~acl=/api/1/1/d/f/f/0/dfff8ed6bbd24a3f880da9ea597ef675.mp3*~data=user_id=0,application_id=42~hmac=3f1e294f3bdb8f3511c01dcba89fe3e0493cd53f1ff5ecc570b491cd2fc1fc0b",
+   "deezerUrl": "https://www.deezer.com/track/3590146421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7b3a6e68b8e803aad1c5e1e46b08898/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  },
+  {
+   "title": "Feuille d'automne",
+   "artist": "Indila",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/0/0/d2039d564589a764b72f218dd70b7982.mp3?hdnea=exp=1787253162~acl=/api/1/1/d/2/0/0/d2039d564589a764b72f218dd70b7982.mp3*~data=user_id=0,application_id=42~hmac=7c19db22dc3f4f27f15487b33a30fee10d01e5b9f26f236ba155c03749a1706c",
+   "deezerUrl": "https://www.deezer.com/track/90270097",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07310358d589aa966497eace2ef40a5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "daytonindie",
+   "why": "search"
+  }
+ ]
+}

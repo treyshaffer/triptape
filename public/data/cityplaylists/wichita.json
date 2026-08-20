@@ -1,0 +1,96 @@
+{
+ "citySlug": "wichita",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Coven In My Oven",
+   "artist": "The Cavves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/4/0/734b8be2dff67e0968e1ef7cb4859be4.mp3?hdnea=exp=1787253147~acl=/api/1/1/7/3/4/0/734b8be2dff67e0968e1ef7cb4859be4.mp3*~data=user_id=0,application_id=42~hmac=5c26a1235cffe80f55f705a068beb392d17e512307d748cfc9f3f09a0dd2885e",
+   "deezerUrl": "https://www.deezer.com/track/450230472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87f881e8967e5df954e60c94499ceacb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get By",
+   "artist": "The Cavves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/4/0/ac45c87ee78ad01d5891c6eae8682cf5.mp3?hdnea=exp=1787253147~acl=/api/1/1/a/c/4/0/ac45c87ee78ad01d5891c6eae8682cf5.mp3*~data=user_id=0,application_id=42~hmac=995529e5e2bccc09fb5f081a77db3be428b56a98e4a31b9fae15a186d9f1c0e2",
+   "deezerUrl": "https://www.deezer.com/track/450230452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87f881e8967e5df954e60c94499ceacb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "We're Not in Kansas Anymore",
+   "artist": "Courage My Love",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/f/0/22fa612981c6a2d3ff0cf7d6f4d5db2e.mp3?hdnea=exp=1787253148~acl=/api/1/1/2/2/f/0/22fa612981c6a2d3ff0cf7d6f4d5db2e.mp3*~data=user_id=0,application_id=42~hmac=de38a27cf34d93c9f0390476f949882e49a5dc3b33b906b4cf6e98246caa3d21",
+   "deezerUrl": "https://www.deezer.com/track/2822706242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9256c0ec7faee08f3ce5ea5732bb6bef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Keinojasi Käytit",
+   "artist": "Charles Plogman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/c/0/bac2af46e6d25dff2641a98b23490664.mp3?hdnea=exp=1787253148~acl=/api/1/1/b/a/c/0/bac2af46e6d25dff2641a98b23490664.mp3*~data=user_id=0,application_id=42~hmac=4fcffb15ead5acf9920a5b6b2cba77d46d3dce3c3dcbc9faba28ca713766d286",
+   "deezerUrl": "https://www.deezer.com/track/1057983512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c1217cb839649ae2d16ee152d7dc5c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "West Indies",
+   "artist": "Patrick Saint-Eloi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/7/0/b27939ea9d34664fc06c91a79db1e19e.mp3?hdnea=exp=1787253148~acl=/api/1/1/b/2/7/0/b27939ea9d34664fc06c91a79db1e19e.mp3*~data=user_id=0,application_id=42~hmac=20b0f7f577d82ed36fa952eef1021ed2d59d022300d532b8fb5d6367d1de6a48",
+   "deezerUrl": "https://www.deezer.com/track/105182756",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97ef337e4c271ef7cd3efe704b93e11c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Kansas",
+   "artist": "Gorillaz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/8/0/658e448a98b81e6a16c00b2bb0b6ff8f.mp3?hdnea=exp=1787253148~acl=/api/1/1/6/5/8/0/658e448a98b81e6a16c00b2bb0b6ff8f.mp3*~data=user_id=0,application_id=42~hmac=9c04e65be7f813b0d2b4caa630b4ac641571ba0a23c019efe48784271d3d855e",
+   "deezerUrl": "https://www.deezer.com/track/2822706362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9256c0ec7faee08f3ce5ea5732bb6bef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Kansas Citys Not for Lovers (Indie Re-Mix)",
+   "artist": "Margo Gossett",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/c/0/7ecdf9ef116505c729ef328d4ed93dee.mp3?hdnea=exp=1787253148~acl=/api/1/1/7/e/c/0/7ecdf9ef116505c729ef328d4ed93dee.mp3*~data=user_id=0,application_id=42~hmac=771e350b73ed727d5414fc67b9b574e17308740c9078050b522309915c3787f9",
+   "deezerUrl": "https://www.deezer.com/track/3545015941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8de91b4693f4f6b1307f89ce2e32352/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Cheatin' Women",
+   "artist": "Kansas City Jimmy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/4/0/5545a8d5c0607c27fa05d688335b9870.mp3?hdnea=exp=1787253148~acl=/api/1/1/5/5/4/0/5545a8d5c0607c27fa05d688335b9870.mp3*~data=user_id=0,application_id=42~hmac=d31e081dc92e98c3516c067bec9b46837a8bb9664179e5f409f8982245721b61",
+   "deezerUrl": "https://www.deezer.com/track/595253192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ad55402a447eec7d6ac5acc96a62de1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "kanashiku naru maeni",
+   "artist": "indigo la End",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/5/0/c758cbef38789042af349236e22a0b30.mp3?hdnea=exp=1787253148~acl=/api/1/1/c/7/5/0/c758cbef38789042af349236e22a0b30.mp3*~data=user_id=0,application_id=42~hmac=f249f69f30ae0e551848345713bd9dcca9d16cbf61f2a95c99ac72fa6f065471",
+   "deezerUrl": "https://www.deezer.com/track/445734522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19fbc11b5068ceafa2b39efd2b0a1255/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Crowns Rise Sky High (Kansas City Royals Chant) [Indie Rock]",
+   "artist": "Baseball Flurries",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/a/0/72ad38d6b82f92b94ff8ca07d8fcb254.mp3?hdnea=exp=1787253148~acl=/api/1/1/7/2/a/0/72ad38d6b82f92b94ff8ca07d8fcb254.mp3*~data=user_id=0,application_id=42~hmac=b05fcad9ea2bc6572e6c8b6fe989df911d5e42c9043a4d10e983916161455145",
+   "deezerUrl": "https://www.deezer.com/track/3827380991",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c643183ee132928b32c12fa7ec80e1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kansasindie",
+   "why": "search"
+  }
+ ]
+}

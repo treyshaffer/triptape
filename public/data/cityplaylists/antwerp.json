@@ -1,0 +1,186 @@
+{
+ "citySlug": "antwerp",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Tekst",
+   "artist": "De Mens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/3/0/573906c451f050f28ba185d85e132269.mp3?hdnea=exp=1787252706~acl=/api/1/1/5/7/3/0/573906c451f050f28ba185d85e132269.mp3*~data=user_id=0,application_id=42~hmac=51581c539979cd625cb7a1e8764c4a0074f902d6e382f664456c062960e6122e",
+   "deezerUrl": "https://www.deezer.com/track/3558487561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b926dabaf15084b6135611d920334fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Binnensmonds",
+   "artist": "Roosbeef",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/6/0/6f6966c3aa2b51c69c87fd4719513b11.mp3?hdnea=exp=1787252707~acl=/api/1/1/6/f/6/0/6f6966c3aa2b51c69c87fd4719513b11.mp3*~data=user_id=0,application_id=42~hmac=797160a324c97c5e40913753022296d777f903e4a152b9f41016c3a9fbc77191",
+   "deezerUrl": "https://www.deezer.com/track/4096835041",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7da3260fca020036f8a2e80e55b8fec9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianrock",
+   "why": "related"
+  },
+  {
+   "title": "Ik heb je rug",
+   "artist": "Roosbeef",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/9/0/ae95bc09f5594a873a97cb7085b9a26b.mp3?hdnea=exp=1787252707~acl=/api/1/1/a/e/9/0/ae95bc09f5594a873a97cb7085b9a26b.mp3*~data=user_id=0,application_id=42~hmac=9a0dc93468879d292b739af67a0a6619e3ad180aedba2708cb113a8eafeec5fa",
+   "deezerUrl": "https://www.deezer.com/track/2042253577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53632349097937c5d0359e90f0bf65a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianrock",
+   "why": "related"
+  },
+  {
+   "title": "Een Klap Op Je Kop",
+   "artist": "Guido Belcanto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/a/0/a5addac6da9d9b2f428081d922d08553.mp3?hdnea=exp=1787252707~acl=/api/1/1/a/5/a/0/a5addac6da9d9b2f428081d922d08553.mp3*~data=user_id=0,application_id=42~hmac=60765343e4238786e1868bf049d91f2985a59459e11a10c0f012ca5c1a38f7a4",
+   "deezerUrl": "https://www.deezer.com/track/3974273891",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10a51a196a25e57f706f8238a93febea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianrock",
+   "why": "related"
+  },
+  {
+   "title": "Sound of Belgium 1987",
+   "artist": "Pagan Struck",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/5/0/f35c6c126d00add0121b13221244e5a1.mp3?hdnea=exp=1787252708~acl=/api/1/1/f/3/5/0/f35c6c126d00add0121b13221244e5a1.mp3*~data=user_id=0,application_id=42~hmac=95750d624b70acd4869bb099a67fa0efad7cbcff13f3358538221cb903b83792",
+   "deezerUrl": "https://www.deezer.com/track/798664882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0952ed24f6cc38515b7dd2621e0b0efb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianedm",
+   "why": "search"
+  },
+  {
+   "title": "Qu'Est-Ce Que Vous Voulez? (Digital Bonus Track)",
+   "artist": "The Amazing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/1/0/1e19dd93cc4c1746aae18b53746f25d5.mp3?hdnea=exp=1787252708~acl=/api/1/1/1/e/1/0/1e19dd93cc4c1746aae18b53746f25d5.mp3*~data=user_id=0,application_id=42~hmac=8b2811795f28321477b0175617b729e2422778a0ce818e2409f900aff1cbe2a0",
+   "deezerUrl": "https://www.deezer.com/track/3466840511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fadef65222d6640c5f0859aa3df31aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianedm",
+   "why": "search"
+  },
+  {
+   "title": "Habibi Nights ('Short Edm Edit')",
+   "artist": "Belgian Dance Radio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/2/0/e925133b53892c8b2b063a09f7e3ce6b.mp3?hdnea=exp=1787252708~acl=/api/1/1/e/9/2/0/e925133b53892c8b2b063a09f7e3ce6b.mp3*~data=user_id=0,application_id=42~hmac=66b127655503ce82af798731cb26f85abf3ea2fce80625a8351b93045fe86e20",
+   "deezerUrl": "https://www.deezer.com/track/4139830031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd2d017ed742c26fbb73ac0f1040ba0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianedm",
+   "why": "search"
+  },
+  {
+   "title": "High voltage",
+   "artist": "EDM METAVERSE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/c/0/40ce96c65bb4aed7fe5f707b00982500.mp3?hdnea=exp=1787252708~acl=/api/1/1/4/0/c/0/40ce96c65bb4aed7fe5f707b00982500.mp3*~data=user_id=0,application_id=42~hmac=9356e9923e6714fb38800bb33e2635804540728264cbe823258f1c7b8d5fc50f",
+   "deezerUrl": "https://www.deezer.com/track/3579789061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ff698cb1dedda51532ce64923d42025/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianedm",
+   "why": "search"
+  },
+  {
+   "title": "De Heuveltjes Van Erika",
+   "artist": "Bart Van Den Bossche",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/a/0/a2a20227e7574a41f21da6174b5a62f1.mp3?hdnea=exp=1787252708~acl=/api/1/1/a/2/a/0/a2a20227e7574a41f21da6174b5a62f1.mp3*~data=user_id=0,application_id=42~hmac=64632d70cee439e684e752eb407d4923be48ab4fee3ca1712098df9dab840db1",
+   "deezerUrl": "https://www.deezer.com/track/1611096682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fda9e58b94672992ed4db0dd59f05b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbelgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Twee Ogen Zo Blauw",
+   "artist": "Jo Vally",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/0/0/0b01ba81ea07daa2941d14eb3e88a187.mp3?hdnea=exp=1787252709~acl=/api/1/1/0/b/0/0/0b01ba81ea07daa2941d14eb3e88a187.mp3*~data=user_id=0,application_id=42~hmac=03e95e085fd346b5af54f00ed7b66200e80976a72a54f4a2e87db9c73b716973",
+   "deezerUrl": "https://www.deezer.com/track/124060484",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/428aeb72cd08a81667c8cc0d3070de2c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbelgianpop",
+   "why": "related"
+  },
+  {
+   "title": "Onder De Toren",
+   "artist": "Christoff",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/7/0/c97d940c063cd1a5353339e841a8b102.mp3?hdnea=exp=1787252709~acl=/api/1/1/c/9/7/0/c97d940c063cd1a5353339e841a8b102.mp3*~data=user_id=0,application_id=42~hmac=37c46822139b39f0a7ac8e6d91d0e800bb3e0a5cd90b0eabc2b02ada73d53154",
+   "deezerUrl": "https://www.deezer.com/track/2683703512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5b8a52c5a84d3da448fff107f7e4d1f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicbelgianpop",
+   "why": "related"
+  },
+  {
+   "title": "Digital Blues",
+   "artist": "Admiral Freebee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/1/0/7011e7fdd66010287035f78ab77c386b.mp3?hdnea=exp=1787252710~acl=/api/1/1/7/0/1/0/7011e7fdd66010287035f78ab77c386b.mp3*~data=user_id=0,application_id=42~hmac=41d9e5a64aa80e0170c0ca82d04eb555da901299e989245b070439491ecf2e2e",
+   "deezerUrl": "https://www.deezer.com/track/1461594112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95011a2dc68155bd1f52563ae68cd26a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Happiness For Beginners",
+   "artist": "Admiral Freebee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/c/0/b6c2ec9421d7a5fb65c39a0bcda65517.mp3?hdnea=exp=1787252710~acl=/api/1/1/b/6/c/0/b6c2ec9421d7a5fb65c39a0bcda65517.mp3*~data=user_id=0,application_id=42~hmac=70d314aed5e2d413fa49347032fba389aa78f8859a778babe84f884019db3b8f",
+   "deezerUrl": "https://www.deezer.com/track/2249103707",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e27ee151dfed6445d4ed59de4143c5c6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Swedish Designer Drugs",
+   "artist": "Daan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/f/0/7ff2d27116219839fe6d10a50b453d56.mp3?hdnea=exp=1787252711~acl=/api/1/1/7/f/f/0/7ff2d27116219839fe6d10a50b453d56.mp3*~data=user_id=0,application_id=42~hmac=0e9bb632213e209657d92b136c89e8f29c9aff8ef474a7368151243bb89f517a",
+   "deezerUrl": "https://www.deezer.com/track/3966983",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/798617c09abd0b6cde6f749cf8c64365/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianindie",
+   "why": "related"
+  },
+  {
+   "title": "Chaos",
+   "artist": "Bazart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/e/0/36e1a63af30aaef5c5d174849ad586d3.mp3?hdnea=exp=1787252711~acl=/api/1/1/3/6/e/0/36e1a63af30aaef5c5d174849ad586d3.mp3*~data=user_id=0,application_id=42~hmac=23e1be72ecc3d3562d158852b3c5bd0bc4bc836f133b3ac939728cff08d65be2",
+   "deezerUrl": "https://www.deezer.com/track/133409762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c22f7c18a796b2ad3e62e7f16074101/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "De Ruis",
+   "artist": "Bazart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/0/0/680586f3313beb37a08dd0a345f2cd49.mp3?hdnea=exp=1787252711~acl=/api/1/1/6/8/0/0/680586f3313beb37a08dd0a345f2cd49.mp3*~data=user_id=0,application_id=42~hmac=51d8cfa09f7d93593c73eb5730183790283d478d117cd61ae25bcd6b995d27ed",
+   "deezerUrl": "https://www.deezer.com/track/3847378391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eeb1a4ce0012ad4b43adb978317666e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "AMBRAS",
+   "artist": "STIKSTOF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/4/0/704d2baa579742f4116444f23d49cef6.mp3?hdnea=exp=1787252713~acl=/api/1/1/7/0/4/0/704d2baa579742f4116444f23d49cef6.mp3*~data=user_id=0,application_id=42~hmac=efbd1ac245461aee0f6ca19704866f33777c49176f312b422c433d78c77a8286",
+   "deezerUrl": "https://www.deezer.com/track/1628349522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1864f5a1a32db807fc5a995a6cd403a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "DEF",
+   "artist": "STIKSTOF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/7/0/ad783431d447188eaf9fdb5aecc97280.mp3?hdnea=exp=1787252713~acl=/api/1/1/a/d/7/0/ad783431d447188eaf9fdb5aecc97280.mp3*~data=user_id=0,application_id=42~hmac=9fceeabe8916693e2b13e09588cefff4ee8ba7e49873c0cbd7d91d78f719ec0d",
+   "deezerUrl": "https://www.deezer.com/track/1446393182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bffbdb98bef49008abb9bbc88484288c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Children (Radio Edit)",
+   "artist": "Deborah De Luca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/e/0/b9e4c68d195d2e9d7e7f8eda68902341.mp3?hdnea=exp=1787252715~acl=/api/1/1/b/9/e/0/b9e4c68d195d2e9d7e7f8eda68902341.mp3*~data=user_id=0,application_id=42~hmac=47dda0ed2d6802f3889eee1ab16ac8be6671a442c9777dac1ebb0e66bd33c58e",
+   "deezerUrl": "https://www.deezer.com/track/1815495577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b87cb8b4f1c8343bac6b032906657710/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgiantechno",
+   "why": "related"
+  },
+  {
+   "title": "Devotion (Show Me Love 2023 Techno Mix - Radio Edit)",
+   "artist": "Deborah De Luca",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/f/0/71f2f26b86cb41d626b63b384a2acc3d.mp3?hdnea=exp=1787252715~acl=/api/1/1/7/1/f/0/71f2f26b86cb41d626b63b384a2acc3d.mp3*~data=user_id=0,application_id=42~hmac=7be545b77babe82611f245d60941cb7d0f5e0bd42dc3290e7f5de669f45384af",
+   "deezerUrl": "https://www.deezer.com/track/2407005405",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5a0f4be6636025bc49c588ffc2894cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belgiantechno",
+   "why": "related"
+  }
+ ]
+}

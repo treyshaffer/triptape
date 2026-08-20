@@ -1,0 +1,186 @@
+{
+ "citySlug": "athens-athens",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Big Green Tractor",
+   "artist": "Jason Aldean",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/6/0/de680946fdda24526697b89c183e0b1e.mp3?hdnea=exp=1787252485~acl=/api/1/1/d/e/6/0/de680946fdda24526697b89c183e0b1e.mp3*~data=user_id=0,application_id=42~hmac=3a690e798a690c870f1d44cf46307cdaef2f98a5aa484bf8a8d3d62b7276aaac",
+   "deezerUrl": "https://www.deezer.com/track/3786154752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cffae8f77c951deba5a73bfe7209719/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektrap",
+   "why": "search"
+  },
+  {
+   "title": "Green Green Dress (bonus track)",
+   "artist": "Andrew Garfield",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/2/0/f921c5eae44d5178aa9500bb7806ff3b.mp3?hdnea=exp=1787252485~acl=/api/1/1/f/9/2/0/f921c5eae44d5178aa9500bb7806ff3b.mp3*~data=user_id=0,application_id=42~hmac=443be3a5037dde4386922c887efbae5827e3f31ecc72b1e08c19b2d62a4e9992",
+   "deezerUrl": "https://www.deezer.com/track/1525464072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad97d066016f28c2870e368d7f91897b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektrap",
+   "why": "search"
+  },
+  {
+   "title": "Trabalhosa",
+   "artist": "Mc Luanna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/c/0/28c46f0a47c8aa5e6b0dfb338354ccbe.mp3?hdnea=exp=1787252485~acl=/api/1/1/2/8/c/0/28c46f0a47c8aa5e6b0dfb338354ccbe.mp3*~data=user_id=0,application_id=42~hmac=7d99a145dfc7fc20ba16e91fdb02f4ab786c85a0306bc41b858e9b0e7466c1f4",
+   "deezerUrl": "https://www.deezer.com/track/2552440492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3b6b7bdea53f3766130969833869eda/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektrap",
+   "why": "search"
+  },
+  {
+   "title": "Like A Prayer (From \"Deadpool & Wolverine Trailer\") (Epic Version)",
+   "artist": "Epic Geek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/d/0/2bd21fdb1fe2e4d3078915d040c0dfe7.mp3?hdnea=exp=1787252485~acl=/api/1/1/2/b/d/0/2bd21fdb1fe2e4d3078915d040c0dfe7.mp3*~data=user_id=0,application_id=42~hmac=adae4018839b9f4ec6a9f477f3f7c7c66dc7a9d27945037b624d8afd24bbd56b",
+   "deezerUrl": "https://www.deezer.com/track/2777664211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/86f5db775ef5a80f320bc4fca3e57d19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektrap",
+   "why": "search"
+  },
+  {
+   "title": "Afto Pou Zome (Tropical Remix)",
+   "artist": "REC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/e/0/1de75fb156f5ee4a61add14afadb0eb9.mp3?hdnea=exp=1787252486~acl=/api/1/1/1/d/e/0/1de75fb156f5ee4a61add14afadb0eb9.mp3*~data=user_id=0,application_id=42~hmac=28c312e63c27038b896c967eaca18d9bdb1e15ff7c780c43fdd2b3053cce59e8",
+   "deezerUrl": "https://www.deezer.com/track/2131554427",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c83cb3825fee9d49e87b9439892bd8ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekpop",
+   "why": "related"
+  },
+  {
+   "title": "Kai Se Thimamai",
+   "artist": "REC",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/b/0/5cbfd21951ceec0fdd0c2471d37a1014.mp3?hdnea=exp=1787252486~acl=/api/1/1/5/c/b/0/5cbfd21951ceec0fdd0c2471d37a1014.mp3*~data=user_id=0,application_id=42~hmac=bded25cc6c7b86ad488f193e89f7c4dc46100071a3c79b5b80ce2f9ccdea3b9c",
+   "deezerUrl": "https://www.deezer.com/track/2135415407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f5a4cb358557ce09139d3fb34fca5e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekpop",
+   "why": "related"
+  },
+  {
+   "title": "מקום לשנינו – A place for both of us",
+   "artist": "Idan Amedi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/3/0/0f3165fef632b640edfedf25e8bec7e2.mp3?hdnea=exp=1787252486~acl=/api/1/1/0/f/3/0/0f3165fef632b640edfedf25e8bec7e2.mp3*~data=user_id=0,application_id=42~hmac=1b613711b0422a70fe364f8bb405ea67da4631e508235fd311da89ff20b03068",
+   "deezerUrl": "https://www.deezer.com/track/2087543767",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f0142514510f4f07a1be1a074751574/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekpop",
+   "why": "related"
+  },
+  {
+   "title": "O Anthropakos",
+   "artist": "Tania Tsanaklidou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/1/0/851137980287f2bad7f6994a7bfb7a5c.mp3?hdnea=exp=1787252487~acl=/api/1/1/8/5/1/0/851137980287f2bad7f6994a7bfb7a5c.mp3*~data=user_id=0,application_id=42~hmac=f18650be2f1210f3f0ea83857a375a616fa65e360792fe35c0869d4439c393d4",
+   "deezerUrl": "https://www.deezer.com/track/3752698482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8443a042351ef6b1b2d92b21f949d916/250x250-000000-80-0-0.jpg",
+   "genreSlug": "entehno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Den Xero Poso S' Agapo (Live)",
+   "artist": "Marinella",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/a/0/e5a84f82c9afee281d896b665181519c.mp3?hdnea=exp=1787252487~acl=/api/1/1/e/5/a/0/e5a84f82c9afee281d896b665181519c.mp3*~data=user_id=0,application_id=42~hmac=632be3cc211c5c0ba59fa8717ca97f3776b37a9330f220cd47b28b0f4178d759",
+   "deezerUrl": "https://www.deezer.com/track/462921332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9eea7923b298ee6ad66c83f0f8288397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "entehno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tsarly Tsaplin",
+   "artist": "Tania Tsanaklidou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/8/0/5f8f742f0739792f6f962d7863fea317.mp3?hdnea=exp=1787252487~acl=/api/1/1/5/f/8/0/5f8f742f0739792f6f962d7863fea317.mp3*~data=user_id=0,application_id=42~hmac=c8e0d9004f906f144082699aec1eba41ff16171c7731182a86c3b9a396da23a9",
+   "deezerUrl": "https://www.deezer.com/track/452636952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/496b39dde77eca2a35f3fd1137c03f19/250x250-000000-80-0-0.jpg",
+   "genreSlug": "entehno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Den Tha Me Xehasis (Live)",
+   "artist": "Antonis Vardis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/3/0/ae3e40cae4c957bc9db04ff3bed86448.mp3?hdnea=exp=1787252488~acl=/api/1/1/a/e/3/0/ae3e40cae4c957bc9db04ff3bed86448.mp3*~data=user_id=0,application_id=42~hmac=b1fbc89c02495661ee2897136bb32a48dce9902876e4c8330b132fa127b6f126",
+   "deezerUrl": "https://www.deezer.com/track/3931011151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/091f82d2f93004c7bdbd9a825e0c2027/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laiko",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stis Zois To Parti",
+   "artist": "Peggy Zina",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/3/0/5b387880d04bef60698ebb51cc2a32a8.mp3?hdnea=exp=1787252488~acl=/api/1/1/5/b/3/0/5b387880d04bef60698ebb51cc2a32a8.mp3*~data=user_id=0,application_id=42~hmac=e4bacd4ad1e478159ea943068b18f558020a1dd948a58feb62565eaf4d033c7d",
+   "deezerUrl": "https://www.deezer.com/track/457284612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8d04ccd43437447049b732d80082f42/250x250-000000-80-0-0.jpg",
+   "genreSlug": "laiko",
+   "why": "exemplar"
+  },
+  {
+   "title": "Modus",
+   "artist": "Nick Devon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/f/0/ddf1b52b42082251cfcd292cd527fc5a.mp3?hdnea=exp=1787252489~acl=/api/1/1/d/d/f/0/ddf1b52b42082251cfcd292cd527fc5a.mp3*~data=user_id=0,application_id=42~hmac=d1ccd69fe5ea5946249a175d47f40c36258c900b0006ab879f6c73cd99b336c0",
+   "deezerUrl": "https://www.deezer.com/track/2906055391",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a65bb466a5e2f44ac38461243551667c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blindlight",
+   "artist": "Nick Devon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/9/0/6297f3176ab3a974681f3549f16911b1.mp3?hdnea=exp=1787252489~acl=/api/1/1/6/2/9/0/6297f3176ab3a974681f3549f16911b1.mp3*~data=user_id=0,application_id=42~hmac=52c56c3588139deaf1e9be4f3f15d2421207870b17ea6e66a791cfe1639dfa91",
+   "deezerUrl": "https://www.deezer.com/track/3354978271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/325b9c1b2eed22542ca6ceac465562de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greektechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gangster",
+   "artist": "Lakis Papadopoulos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/0/0/81095d4d34d14251655d5375eb2d9b8c.mp3?hdnea=exp=1787252490~acl=/api/1/1/8/1/0/0/81095d4d34d14251655d5375eb2d9b8c.mp3*~data=user_id=0,application_id=42~hmac=5545831f55cb0b378ae61476a814c1d5ab9344c69e24f64be4283252fb9b4a14",
+   "deezerUrl": "https://www.deezer.com/track/2344098315",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6cea2e398c02297ec881042190278ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicgreekrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Serenata",
+   "artist": "Arleta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/0/0/7c0fc20fd45d2c0c1f809e7f3eb7c089.mp3?hdnea=exp=1787252490~acl=/api/1/1/7/c/0/0/7c0fc20fd45d2c0c1f809e7f3eb7c089.mp3*~data=user_id=0,application_id=42~hmac=e75f4650a5af70a1b0df2729559d306c56f294204e49706cd9758a4d48161147",
+   "deezerUrl": "https://www.deezer.com/track/101089024",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d6e445cb4a14ea281372e04261f1575/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicgreekrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Give Up",
+   "artist": "Kill Emil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/f/0/80f7cdd08e2749adbaeb6d2373967bee.mp3?hdnea=exp=1787252491~acl=/api/1/1/8/0/f/0/80f7cdd08e2749adbaeb6d2373967bee.mp3*~data=user_id=0,application_id=42~hmac=179dcf29d8cfccd4c97d69ed4328f3a04bbb1f03a1552db86449096e922baf5a",
+   "deezerUrl": "https://www.deezer.com/track/103318366",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9f26ccf024ee3bc4f46357a0cab1b64/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekdowntempo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sound of Mind",
+   "artist": "Kill Emil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/a/0/4ba95bf7c9cf0ac9990d627de53e934f.mp3?hdnea=exp=1787252491~acl=/api/1/1/4/b/a/0/4ba95bf7c9cf0ac9990d627de53e934f.mp3*~data=user_id=0,application_id=42~hmac=3e831e48f33542553d1d11755874e890a16bd6d6f2c352a5dd1f4dc79c65fa38",
+   "deezerUrl": "https://www.deezer.com/track/388578561",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1c3adbaf6c421512a4afeed233b75d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "greekdowntempo",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mila Mou (feat. Christiana)",
+   "artist": "Dakis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/1/0/b51c1a8eb8d1b30d50e6913228432ef0.mp3?hdnea=exp=1787252493~acl=/api/1/1/b/5/1/0/b51c1a8eb8d1b30d50e6913228432ef0.mp3*~data=user_id=0,application_id=42~hmac=24e847bb9aed428e3057553a6b08b71acbd2192e10a306c6a5e002543f0fceef",
+   "deezerUrl": "https://www.deezer.com/track/3752719242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4678a8d59ba4e9015029ce445664c502/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicgreekpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tsai Me Lemoni (Remastered 2005)",
+   "artist": "Dakis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/9/0/88928536f3e0396c6ff9d4af090fdd4a.mp3?hdnea=exp=1787252493~acl=/api/1/1/8/8/9/0/88928536f3e0396c6ff9d4af090fdd4a.mp3*~data=user_id=0,application_id=42~hmac=f592bd609dc85691133b0d58f7b2cc20c688c74d28db54349345c18201b17b04",
+   "deezerUrl": "https://www.deezer.com/track/416074562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaa1005fbb5427b7071c093aab07e4bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicgreekpop",
+   "why": "exemplar"
+  }
+ ]
+}

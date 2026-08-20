@@ -1,0 +1,186 @@
+{
+ "citySlug": "telaviv",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "I Used to Love Her",
+   "artist": "Israeli Punks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/0/0/f2098ad672349c471d6a754822560d39.mp3?hdnea=exp=1787252579~acl=/api/1/1/f/2/0/0/f2098ad672349c471d6a754822560d39.mp3*~data=user_id=0,application_id=42~hmac=2fecfdefaaa50830857d2cf7ac140e8d7bf819f14463889fa12767586d757db1",
+   "deezerUrl": "https://www.deezer.com/track/3077721521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c9092577fedf5d4363bbc85f2a262c2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Demonios Mentales",
+   "artist": "Ysrael Barajas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/f/0/35fa8ec1cac321ce4843b08bc589d8ce.mp3?hdnea=exp=1787252579~acl=/api/1/1/3/5/f/0/35fa8ec1cac321ce4843b08bc589d8ce.mp3*~data=user_id=0,application_id=42~hmac=3adbce4c6a8a79776e81b6e6b63b24d815e3c9feb314abe5c2b59d512b6204e4",
+   "deezerUrl": "https://www.deezer.com/track/2410579345",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d6349f9b4229a97db5fa66a0594c8ed/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "Metal Mountain",
+   "artist": "The Israeli Punks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/0/0/fb0858e103ad376a70ba19a6fd7ce9c0.mp3?hdnea=exp=1787252579~acl=/api/1/1/f/b/0/0/fb0858e103ad376a70ba19a6fd7ce9c0.mp3*~data=user_id=0,application_id=42~hmac=d22bc5615165dd3f3c05c9453fd27f8b1ce398743a2a49c2170290b1fdb98db6",
+   "deezerUrl": "https://www.deezer.com/track/1703309357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec856fd0a9f7f2598060b964189560e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelimetal",
+   "why": "search"
+  },
+  {
+   "title": "הידעת את הדרך",
+   "artist": "Efraim Shamir",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/5/0/f65525699db3a5bb953401e9ddae93b9.mp3?hdnea=exp=1787252580~acl=/api/1/1/f/6/5/0/f65525699db3a5bb953401e9ddae93b9.mp3*~data=user_id=0,application_id=42~hmac=b384d2d7f4aa87982b28748567d33e7f4848256683ea1e32366f6c05283fc3a7",
+   "deezerUrl": "https://www.deezer.com/track/620812142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a93117d2a5d1f9f9ac809cad3bcaf39/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicisraelipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "נכון את יפה",
+   "artist": "Efraim Shamir",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/a/0/50a5f207ff260617d9c9f90cc6ab3fc6.mp3?hdnea=exp=1787252580~acl=/api/1/1/5/0/a/0/50a5f207ff260617d9c9f90cc6ab3fc6.mp3*~data=user_id=0,application_id=42~hmac=f5464206a81525bbe7a3a780da3533ff38588c25fa6172442e0350893d71675e",
+   "deezerUrl": "https://www.deezer.com/track/1397744252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65fc2acbb8847fbfd06b187bddba3c39/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicisraelipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "לילה",
+   "artist": "Gidi Gov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/9/0/b29b9caabddbd7fa4ea5433516014962.mp3?hdnea=exp=1787252580~acl=/api/1/1/b/2/9/0/b29b9caabddbd7fa4ea5433516014962.mp3*~data=user_id=0,application_id=42~hmac=5e17d8ed8069045a1431820b3ea1a96aaf69e859d3c2e3d1cf613c4712ec1422",
+   "deezerUrl": "https://www.deezer.com/track/590702732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63cbc4ee36a3ae9e177c227be50b8dbf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicisraelipop",
+   "why": "related"
+  },
+  {
+   "title": "Prism",
+   "artist": "Khen & Guy J",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/a/0/66a6b74f4e3b17f1df274803501feb05.mp3?hdnea=exp=1787252581~acl=/api/1/1/6/6/a/0/66a6b74f4e3b17f1df274803501feb05.mp3*~data=user_id=0,application_id=42~hmac=a658ab355eb23577a1c81b12224e1e1b9528d2a2b76dc738d15a431327d4d9e0",
+   "deezerUrl": "https://www.deezer.com/track/134097668",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0b89b82c685ea1f940d2b47436431c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Do I Feel",
+   "artist": "Khen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/5/0/97539da0217fba2dd71f66cfe5e75c55.mp3?hdnea=exp=1787252581~acl=/api/1/1/9/7/5/0/97539da0217fba2dd71f66cfe5e75c55.mp3*~data=user_id=0,application_id=42~hmac=b276a715c16dd76be259fc958351b6a5bf31695a6bfa7e97501631e5079e8f66",
+   "deezerUrl": "https://www.deezer.com/track/3929312951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b85be4d569dac26198584e6c6bd4d6f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yellow",
+   "artist": "Khen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/2/0/4322170da76fa95dbc21bdbb1f3c741d.mp3?hdnea=exp=1787252581~acl=/api/1/1/4/3/2/0/4322170da76fa95dbc21bdbb1f3c741d.mp3*~data=user_id=0,application_id=42~hmac=dab68027ff1d1512c14b2439d4dec841f3698a93d24c29292e36078f99be7409",
+   "deezerUrl": "https://www.deezer.com/track/1896472527",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3b8a248f927dd9283a228ed88506d24b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelitechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "הטרגדיה של ווייל אי קויוטי",
+   "artist": "Yehu Yaron",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/3/0/d935683f2d7a3e8614ac9f3073588fca.mp3?hdnea=exp=1787252582~acl=/api/1/1/d/9/3/0/d935683f2d7a3e8614ac9f3073588fca.mp3*~data=user_id=0,application_id=42~hmac=cc48d5a6bfae1d42650efbb4308dc9e48848c45fa88654f55ac433acfd9c386e",
+   "deezerUrl": "https://www.deezer.com/track/1670743652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f948cc858b6834a70f31e6436c229a06/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israeliindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Octuor à cordes in E-Flat Major, Op. 20: III. Scherzo (Allegro leggieressimo)",
+   "artist": "Virginia Majewski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/3/0/ef3bc039d278a20cd853542b379dcf65.mp3?hdnea=exp=1787252583~acl=/api/1/1/e/f/3/0/ef3bc039d278a20cd853542b379dcf65.mp3*~data=user_id=0,application_id=42~hmac=7b1052cedd2b78b3c1bb9c598695d0cd4ae1e7771d4c3e4c96b892e66c49f281",
+   "deezerUrl": "https://www.deezer.com/track/68594885",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b2a978140825e95a6c01e6b8b651a84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israeliindie",
+   "why": "search"
+  },
+  {
+   "title": "Free Indeed (You Said I Am)",
+   "artist": "Israel & New Breed",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/d/0/2fd9f151fcfe45ca0baa73f4d0bc1dfd.mp3?hdnea=exp=1787252583~acl=/api/1/1/2/f/d/0/2fd9f151fcfe45ca0baa73f4d0bc1dfd.mp3*~data=user_id=0,application_id=42~hmac=908dc69e23d26b1f3a3590ca94a6cf91e19be0ca298f26d8f603cc50790d02bf",
+   "deezerUrl": "https://www.deezer.com/track/1232693882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9b0826ebb0c97f7b616c7b80198f125/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israeliindie",
+   "why": "search"
+  },
+  {
+   "title": "את יפה",
+   "artist": "Corinne Allal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/0/c/0/60cc2f26f7b45056b580534018cef4da.mp3?hdnea=exp=1787252583~acl=/api/1/1/6/0/c/0/60cc2f26f7b45056b580534018cef4da.mp3*~data=user_id=0,application_id=42~hmac=c293a68b34b2203ca6934e1a0a80fd70ccff208db98dbb52ffd3bd3b27b5d4bb",
+   "deezerUrl": "https://www.deezer.com/track/1404106232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1a778933e2eea1dfd0caf9653222c43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "תנינענק",
+   "artist": "Corinne Allal",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/f/0/c5ff625649176b6514f4d4ee9fb1e61b.mp3?hdnea=exp=1787252583~acl=/api/1/1/c/5/f/0/c5ff625649176b6514f4d4ee9fb1e61b.mp3*~data=user_id=0,application_id=42~hmac=c24e93b37598f711cad3f6efcd52f56a4515947cc67a139176243f53e16c0e8a",
+   "deezerUrl": "https://www.deezer.com/track/1404106212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1a778933e2eea1dfd0caf9653222c43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yadaim Lemalla",
+   "artist": "Patrick Sebag",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/7/0/507028e02f6436a408fd379393f05a2d.mp3?hdnea=exp=1787252584~acl=/api/1/1/5/0/7/0/507028e02f6436a408fd379393f05a2d.mp3*~data=user_id=0,application_id=42~hmac=2687c38226fb3e3d0bcd1882f8105268d1381024d4083c3ed17896ec1f45f6c9",
+   "deezerUrl": "https://www.deezer.com/track/3613163522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9587a35834090e694329af1342ff3283/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelirock",
+   "why": "related"
+  },
+  {
+   "title": "סלחי לי",
+   "artist": "Harel Skaat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/4/0/a24bcfdb8fa521d98944cac5aa64a62a.mp3?hdnea=exp=1787252584~acl=/api/1/1/a/2/4/0/a24bcfdb8fa521d98944cac5aa64a62a.mp3*~data=user_id=0,application_id=42~hmac=ae1e503f89788c8a58be18a6beacc8d3109486231ee5327c00d787d81215f911",
+   "deezerUrl": "https://www.deezer.com/track/1687887407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e1e99a86691c160cd8e6b85ffa69e0c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "בדידות (שלכת)",
+   "artist": "Harel Skaat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/0/0/910a3e26a4c6893f242166c36d5c7cdd.mp3?hdnea=exp=1787252584~acl=/api/1/1/9/1/0/0/910a3e26a4c6893f242166c36d5c7cdd.mp3*~data=user_id=0,application_id=42~hmac=940edafb35de23c92eccb9daf085fc2a24a98aed3b7fb89195ff1618e10821ab",
+   "deezerUrl": "https://www.deezer.com/track/620747032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f99e86cdbb170050fa847403c7f14e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelipop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tsafdina",
+   "artist": "Omer Avital",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/e/0/bfed70118bf9d0c0492164a70d71215a.mp3?hdnea=exp=1787252586~acl=/api/1/1/b/f/e/0/bfed70118bf9d0c0492164a70d71215a.mp3*~data=user_id=0,application_id=42~hmac=dea023f90842913cce6f3024c171eb32bd51c7ee9bd861f9c643cc09c42bc9df",
+   "deezerUrl": "https://www.deezer.com/track/373935971",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2be99d76bb80771b5c0482831ee3f160/250x250-000000-80-0-0.jpg",
+   "genreSlug": "israelijazz",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mind Altering Technology",
+   "artist": "Laughing Buddha",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/3/0/1530f500e1bc4332ee64a73e1d97b610.mp3?hdnea=exp=1787252587~acl=/api/1/1/1/5/3/0/1530f500e1bc4332ee64a73e1d97b610.mp3*~data=user_id=0,application_id=42~hmac=bcdfa0a9c6a4f57153845402b5138cc3c6316cd4dec1884a87398794ab538599",
+   "deezerUrl": "https://www.deezer.com/track/80086974",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23570e9894b54a662652cb1e6231c848/250x250-000000-80-0-0.jpg",
+   "genreSlug": "psychedelictrance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Euphoria (Original Mix)",
+   "artist": "Space Tribe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/7/0/d27bd611c172166cbcb4bc37da8d22de.mp3?hdnea=exp=1787252587~acl=/api/1/1/d/2/7/0/d27bd611c172166cbcb4bc37da8d22de.mp3*~data=user_id=0,application_id=42~hmac=2818771326f2fe53dd869626cc77927a3a7e08925449650a2f6643aba05cc7d2",
+   "deezerUrl": "https://www.deezer.com/track/991207962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a0ba2e1144dc829d0276a7fe84f2919b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "psychedelictrance",
+   "why": "exemplar"
+  }
+ ]
+}

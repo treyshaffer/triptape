@@ -1,0 +1,186 @@
+{
+ "citySlug": "sanfrancisco",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "My Lady's On Fire",
+   "artist": "Ty Segall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/4/0/004cfa10b550e05afd20b9c6c9b9d76e.mp3?hdnea=exp=1787252627~acl=/api/1/1/0/0/4/0/004cfa10b550e05afd20b9c6c9b9d76e.mp3*~data=user_id=0,application_id=42~hmac=b56550fe4b54806e61ff2d1a59db6abfdf616df7ab7db99b571620c9991557ef",
+   "deezerUrl": "https://www.deezer.com/track/477768792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b169519b60173b8bb82869cb95326e07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "My Sunshine",
+   "artist": "Ty Segall",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/e/0/2fe312660f76defaef9044ca396c0bb2.mp3?hdnea=exp=1787252627~acl=/api/1/1/2/f/e/0/2fe312660f76defaef9044ca396c0bb2.mp3*~data=user_id=0,application_id=42~hmac=fe459fc8fe9c5fd8f417299b3744d3361f712ef4bed2c057c81f07096584fc7d",
+   "deezerUrl": "https://www.deezer.com/track/3266601091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0820a4e5b1860f9a9c1d2327de1f94e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareaindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Uqt",
+   "artist": "King Gizzard & The Lizard Wizard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/f/0/83f462e7d0da2841869ddf7af989d716.mp3?hdnea=exp=1787252628~acl=/api/1/1/8/3/f/0/83f462e7d0da2841869ddf7af989d716.mp3*~data=user_id=0,application_id=42~hmac=59085e127ce87e02d010ebd6461bf3e4388b3bf4301652b95cb0a00adf94c6a7",
+   "deezerUrl": "https://www.deezer.com/track/4220541382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ea2f299e789b8aa546ccd0deeaa012b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareaindie",
+   "why": "related"
+  },
+  {
+   "title": "Vad Hände Med Dem? ",
+   "artist": "The Brian Jonestown Massacre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/b/0/7ab868cc2314d0f408c07a479f46e00b.mp3?hdnea=exp=1787252628~acl=/api/1/1/7/a/b/0/7ab868cc2314d0f408c07a479f46e00b.mp3*~data=user_id=0,application_id=42~hmac=169829ff457ebc65553108c008b1da95ecef228dd32f44f7aeef551693737a62",
+   "deezerUrl": "https://www.deezer.com/track/76375960",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f28b6c6cfea872519fd3c56de9bb5192/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareaindie",
+   "why": "related"
+  },
+  {
+   "title": "Leyelet",
+   "artist": "Hibist Tiruneh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/3/0/0b3036f79a44f5adaee7f075147ef569.mp3?hdnea=exp=1787252629~acl=/api/1/1/0/b/3/0/0b3036f79a44f5adaee7f075147ef569.mp3*~data=user_id=0,application_id=42~hmac=a446fa5a55f9dcc0b371fde09b07e4e8927172a99a5b2d7c60312bb0d50f8f5b",
+   "deezerUrl": "https://www.deezer.com/track/77332587",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a41c27472035bca6b95b51a4d8afe756/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ethiopianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Etebqhalehu",
+   "artist": "Hibist Tiruneh",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/9/0/9a9e1eb6b5a3e38f6bdcbf87a01f155e.mp3?hdnea=exp=1787252629~acl=/api/1/1/9/a/9/0/9a9e1eb6b5a3e38f6bdcbf87a01f155e.mp3*~data=user_id=0,application_id=42~hmac=dde199eee91598e77f7d89a03a447a83deebda5fe8256bbd0ef58da98fd04d69",
+   "deezerUrl": "https://www.deezer.com/track/1795034627",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/195632b9144c50345bb9b1a823a2bb16/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ethiopianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ethiopian Lullaby",
+   "artist": "Sam Sklair",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/1/0/321b7e3ec6587f2ad5c8fea654100d7f.mp3?hdnea=exp=1787252629~acl=/api/1/1/3/2/1/0/321b7e3ec6587f2ad5c8fea654100d7f.mp3*~data=user_id=0,application_id=42~hmac=6db1e7dcb69868eedd853ffae3d78c3ee9e107c2d79b4ff45a2fc3e7437d1fa7",
+   "deezerUrl": "https://www.deezer.com/track/42640701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/297d3a86cfd10cb289c4d8d842bae3d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "ethiopianpop",
+   "why": "search"
+  },
+  {
+   "title": "Love Again",
+   "artist": "Nyles Lannon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/0/0/b707a980139c379f038fbb2b531455e1.mp3?hdnea=exp=1787252629~acl=/api/1/1/b/7/0/0/b707a980139c379f038fbb2b531455e1.mp3*~data=user_id=0,application_id=42~hmac=657e3f3abeb4f4189a1d0bbc5ac035a71e096216e7d2f8fbc6194fd6fca574c1",
+   "deezerUrl": "https://www.deezer.com/track/614315622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0202dfb4888f9e77b5c5a90f7240b45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "janglerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tiny Shell",
+   "artist": "Nyles Lannon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/1/0/03131e98c2c1943481cda0679932f624.mp3?hdnea=exp=1787252629~acl=/api/1/1/0/3/1/0/03131e98c2c1943481cda0679932f624.mp3*~data=user_id=0,application_id=42~hmac=c41b1a4018c0ab60cd1eaa4678a0634741d803a7d1d4848c974b26de8c7569e0",
+   "deezerUrl": "https://www.deezer.com/track/3981849951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/01b800ae419ae5133c4719ac35409900/250x250-000000-80-0-0.jpg",
+   "genreSlug": "janglerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Our Remains",
+   "artist": "Beta Radio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/d/0/50d285575ea175692ac823ca6873eefc.mp3?hdnea=exp=1787252630~acl=/api/1/1/5/0/d/0/50d285575ea175692ac823ca6873eefc.mp3*~data=user_id=0,application_id=42~hmac=7bfe7cbe5e9b1da98237f2e4de1d54999d3621dcfe152363d13f3ddc5c37c449",
+   "deezerUrl": "https://www.deezer.com/track/1689498667",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/98b65c15c504f58c4c3d95483ffe4630/250x250-000000-80-0-0.jpg",
+   "genreSlug": "janglerock",
+   "why": "related"
+  },
+  {
+   "title": "Hubba Rock",
+   "artist": "Turf Talk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/a/0/15a689aaeed163a211e2b29bd749c124.mp3?hdnea=exp=1787252631~acl=/api/1/1/1/5/a/0/15a689aaeed163a211e2b29bd749c124.mp3*~data=user_id=0,application_id=42~hmac=0fa39177e5226cee8536e5f26dbee8feafe8801b1a8bbcac79eff399228a99f0",
+   "deezerUrl": "https://www.deezer.com/track/66222355",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9785b482adf54a593d1612ffe1aeed1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hyphy",
+   "why": "exemplar"
+  },
+  {
+   "title": "Super Sic Wit It",
+   "artist": "Mistah F.A.B.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/9/0/249dfce4778647d59d08d3fe60aa278c.mp3?hdnea=exp=1787252631~acl=/api/1/1/2/4/9/0/249dfce4778647d59d08d3fe60aa278c.mp3*~data=user_id=0,application_id=42~hmac=a36424b9be14100c2f4f09fbeccd94779843f80253340b1b4123498eeaa6de54",
+   "deezerUrl": "https://www.deezer.com/track/3311290471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8b01876cca344d6adc6d4391a96bfa7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hyphy",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Wear Red (feat. Fire)",
+   "artist": "Tito B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/b/0/52b0482371812d53de3b09d17e880ab3.mp3?hdnea=exp=1787252632~acl=/api/1/1/5/2/b/0/52b0482371812d53de3b09d17e880ab3.mp3*~data=user_id=0,application_id=42~hmac=e3c33154eea75997839f7013a1c4ceb56ba74e20333a33220c11bd71e06a9dc4",
+   "deezerUrl": "https://www.deezer.com/track/10897181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/034afe967448c133a7f3974b9024b8d0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Alwayz Feel Like…. (feat. Doc9 & Travieso G)",
+   "artist": "Tito B",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/e/0/5ae322bbf0d1281f21e5161124da8a8d.mp3?hdnea=exp=1787252632~acl=/api/1/1/5/a/e/0/5ae322bbf0d1281f21e5161124da8a8d.mp3*~data=user_id=0,application_id=42~hmac=05f42be1d01596a90587be6a01922d30206185966916dfa0006bc013a9649d5f",
+   "deezerUrl": "https://www.deezer.com/track/67600340",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/975ff86294be0b99105da28aae359693/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bayareahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Pit",
+   "artist": "moe.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/f/0/62fa35136402fec0be6455da177d218b.mp3?hdnea=exp=1787252633~acl=/api/1/1/6/2/f/0/62fa35136402fec0be6455da177d218b.mp3*~data=user_id=0,application_id=42~hmac=cc687568a60a110a597eca41b93e36f95f7c0b1051919570309f8fc047031b5c",
+   "deezerUrl": "https://www.deezer.com/track/1776329997",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9d8df4c57d41d2678fda2b9650a4eaa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jamband",
+   "why": "exemplar"
+  },
+  {
+   "title": "Silver Sun",
+   "artist": "moe.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/6/0/d5663d1b2450039e0a7e6027060d23b1.mp3?hdnea=exp=1787252633~acl=/api/1/1/d/5/6/0/d5663d1b2450039e0a7e6027060d23b1.mp3*~data=user_id=0,application_id=42~hmac=75e1b81dc1949c0dbbf0e856776c1a7d5b832e5edccb2e2d6b33cc1b2310008b",
+   "deezerUrl": "https://www.deezer.com/track/78296131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e549707c67d2a16146117a01349ded5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jamband",
+   "why": "exemplar"
+  },
+  {
+   "title": "Patientiam Mueß Ich Han (A 5)",
+   "artist": "Piffaro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/b/0/29be98d4ca0048bce3ee2024d6923a4a.mp3?hdnea=exp=1787252635~acl=/api/1/1/2/9/b/0/29be98d4ca0048bce3ee2024d6923a4a.mp3*~data=user_id=0,application_id=42~hmac=8468899413f9cea9f611c5b7370240d60df84c2a646858a7dd5b901407fe3256",
+   "deezerUrl": "https://www.deezer.com/track/32479461",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db2d009c2fd51991e8062f4de7584ebf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "americanearlymusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "van Wilder: Une nonnain refaite",
+   "artist": "Piffaro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/d/0/5cd3ca517a1605604bb57a8d15d48446.mp3?hdnea=exp=1787252635~acl=/api/1/1/5/c/d/0/5cd3ca517a1605604bb57a8d15d48446.mp3*~data=user_id=0,application_id=42~hmac=5f3bd4425a81e36cd6daef68fbbd338ad89cce7eac1402c8c03e587e328863ae",
+   "deezerUrl": "https://www.deezer.com/track/67236206",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec83aa8962fba0eb538029536d86cd2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "americanearlymusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drunk Down By First Baptist",
+   "artist": "Arty Hill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/d/0/8bd4d00940e68588a7bf5756471790fa.mp3?hdnea=exp=1787252636~acl=/api/1/1/8/b/d/0/8bd4d00940e68588a7bf5756471790fa.mp3*~data=user_id=0,application_id=42~hmac=4ef3706d23587af42520e4aae27eab6f70a74b374ba543fcfaabdf47a107368f",
+   "deezerUrl": "https://www.deezer.com/track/82244572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72b74c3042e1812963bb285cbc4ca54a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neohonkytonk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Honky Tonk Women Love Red Neck Men",
+   "artist": "Jerry Jaye",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/6/0/36657cb37560fa014e9dd29effd7b7d6.mp3?hdnea=exp=1787252636~acl=/api/1/1/3/6/6/0/36657cb37560fa014e9dd29effd7b7d6.mp3*~data=user_id=0,application_id=42~hmac=4bca87f5af9d62e1c047485a3623c66f4b38586cc012ca72552a4a7105bf363f",
+   "deezerUrl": "https://www.deezer.com/track/142730986",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35b3bc49254f053e23f3cb17b018e5bf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neohonkytonk",
+   "why": "search"
+  }
+ ]
+}

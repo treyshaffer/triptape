@@ -1,0 +1,186 @@
+{
+ "citySlug": "dallas",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Rollerskate Skinny",
+   "artist": "Old 97's",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/c/0/f9ccc3ce681e18694fb61c611f9700b5.mp3?hdnea=exp=1787252726~acl=/api/1/1/f/9/c/0/f9ccc3ce681e18694fb61c611f9700b5.mp3*~data=user_id=0,application_id=42~hmac=f524c8f34f5a92010b343659dfcb6037f46d2f15762ad02c93669b2776af6b91",
+   "deezerUrl": "https://www.deezer.com/track/5611473",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52524fe32ff8d7af5017ddf1e0ff8d95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oppenheimer",
+   "artist": "Old 97's",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/f/0/51f871a0afa566577631ad39b09cde9b.mp3?hdnea=exp=1787252726~acl=/api/1/1/5/1/f/0/51f871a0afa566577631ad39b09cde9b.mp3*~data=user_id=0,application_id=42~hmac=69836beb33b93eff2ee05fdb86d8bc350cb4e065ff6b0bb2335bdd499bf0f19b",
+   "deezerUrl": "https://www.deezer.com/track/5611383",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94d0342c8f8fdbb42bc4221ff4e8e882/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Magic in the Air",
+   "artist": "Badly Drawn Boy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/1/0/23187353620c8f21a3699bac81973c37.mp3?hdnea=exp=1787252727~acl=/api/1/1/2/3/1/0/23187353620c8f21a3699bac81973c37.mp3*~data=user_id=0,application_id=42~hmac=51b5e07f7106a242bc9b24e9e8a8193ef50d53c7841a354cf03ef54990f093b5",
+   "deezerUrl": "https://www.deezer.com/track/950308",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef71ba10dd4d9765cc4302307515697b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "related"
+  },
+  {
+   "title": "You Lied",
+   "artist": "Badly Drawn Boy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/5/0/9e55db3a6552e760b7cd8feac31fb729.mp3?hdnea=exp=1787252727~acl=/api/1/1/9/e/5/0/9e55db3a6552e760b7cd8feac31fb729.mp3*~data=user_id=0,application_id=42~hmac=84780d6cca3ee80a9d874dbb18578cbde19f4b2a3626e0d98843e995149e3f14",
+   "deezerUrl": "https://www.deezer.com/track/3808795352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2b82a12836ace0593225f8408c85952/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "related"
+  },
+  {
+   "title": "Sink to the Bottom",
+   "artist": "Fountains Of Wayne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/0/0/d804329f3e3f911f6a662ffb91165a5f.mp3?hdnea=exp=1787252726~acl=/api/1/1/d/8/0/0/d804329f3e3f911f6a662ffb91165a5f.mp3*~data=user_id=0,application_id=42~hmac=d44d4e5e4552ba39be53f497b0b88c68dc459fd02289325f1e268a220ee6ad9f",
+   "deezerUrl": "https://www.deezer.com/track/725557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87fc6d869ade13697b8d4aacac29f546/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "related"
+  },
+  {
+   "title": "Stacy's Mom",
+   "artist": "Fountains Of Wayne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/f/0/c3ff90b0604a30633f92553bbb865798.mp3?hdnea=exp=1787252726~acl=/api/1/1/c/3/f/0/c3ff90b0604a30633f92553bbb865798.mp3*~data=user_id=0,application_id=42~hmac=7677a64f73ed1f0363d29f6bee27a77c3a54a33681cef58f11a647bb0582f57d",
+   "deezerUrl": "https://www.deezer.com/track/3090887",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f199c359f6be20d2146514b7c421978/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dallasindie",
+   "why": "related"
+  },
+  {
+   "title": "Trap",
+   "artist": "Hollyhood Bay Bay",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/c/0/8fc34d7c326e118f1648ecc6e2224503.mp3?hdnea=exp=1787252728~acl=/api/1/1/8/f/c/0/8fc34d7c326e118f1648ecc6e2224503.mp3*~data=user_id=0,application_id=42~hmac=d687413ff2f66dc1a6968d843a515f474d8e93e303ed1a88721465b7eff3aca6",
+   "deezerUrl": "https://www.deezer.com/track/1108644392",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f7835da9d3cce8e8354bf2d99ce4bc9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dfwrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lil Quita",
+   "artist": "Trapboy Freddy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/5/0/1e57085a732edd3a578ccc1b7ce42143.mp3?hdnea=exp=1787252728~acl=/api/1/1/1/e/5/0/1e57085a732edd3a578ccc1b7ce42143.mp3*~data=user_id=0,application_id=42~hmac=e37b754147f55411c4f0cf30fb469964cb6e0dccc30ac05028f80c9378b7b1fc",
+   "deezerUrl": "https://www.deezer.com/track/756817242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9089d891336a0c744607861dc4e24f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dfwrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gary Payton (feat. Young Dolph)",
+   "artist": "Trapboy Freddy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/b/0/fab3e45157b5f1619321db1a6511fac2.mp3?hdnea=exp=1787252728~acl=/api/1/1/f/a/b/0/fab3e45157b5f1619321db1a6511fac2.mp3*~data=user_id=0,application_id=42~hmac=0023818c576e345d6f9e1ce7295ee0ba3886339faa2da69e1ae6e4086d6a4a8f",
+   "deezerUrl": "https://www.deezer.com/track/1115867882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/219c30fa3ca3d98ca2ad47bc27acd90c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dfwrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "OMG",
+   "artist": "KenTheMan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/2/0/3b28f908a9817b388c26ff888ae4f088.mp3?hdnea=exp=1787252728~acl=/api/1/1/3/b/2/0/3b28f908a9817b388c26ff888ae4f088.mp3*~data=user_id=0,application_id=42~hmac=a66fbb9e20e92c88dd7031bae85001656263e69e1842c6dbe7519fe61c7d46f5",
+   "deezerUrl": "https://www.deezer.com/track/4192338732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b31fecadf1118df0c13d88e2050d147f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dfwrap",
+   "why": "related"
+  },
+  {
+   "title": "We Can't Forget Him (Remix)",
+   "artist": "Bobbi Storm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/5/0/535bcfb2878676ec711876f987557855.mp3?hdnea=exp=1787252728~acl=/api/1/1/5/3/5/0/535bcfb2878676ec711876f987557855.mp3*~data=user_id=0,application_id=42~hmac=7298b917d9b883a0c7e4f8bfde9eedf0821fd7a8872c18b2acf7f9bfc0a75203",
+   "deezerUrl": "https://www.deezer.com/track/2625708112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79bd432ad24bbd77ff52ccc78a4ea76a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dfwrap",
+   "why": "related"
+  },
+  {
+   "title": "Lowlife",
+   "artist": "Nominee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/a/0/b5aa9d19f7c735f3a6e542772b2adb70.mp3?hdnea=exp=1787252729~acl=/api/1/1/b/5/a/0/b5aa9d19f7c735f3a6e542772b2adb70.mp3*~data=user_id=0,application_id=42~hmac=c9023ad90531f60a2815a63e4bae57beaa9abb76faad0586b65ecb5956e42496",
+   "deezerUrl": "https://www.deezer.com/track/2871909512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91114cb07efe011252ca8e8682ea0f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspoppunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hypertension",
+   "artist": "Nominee",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/4/0/7240244138e059087b410bce6eb1a6c2.mp3?hdnea=exp=1787252729~acl=/api/1/1/7/2/4/0/7240244138e059087b410bce6eb1a6c2.mp3*~data=user_id=0,application_id=42~hmac=19e13e5ade8db6e37a40a795e51b904413a9d07e8d66be359ddf2c14821b73f4",
+   "deezerUrl": "https://www.deezer.com/track/2871909462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91114cb07efe011252ca8e8682ea0f1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspoppunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ruminations",
+   "artist": "Stabbing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/1/0/251c6583f53a62d3ddbc86db2fc92c4a.mp3?hdnea=exp=1787252730~acl=/api/1/1/2/5/1/0/251c6583f53a62d3ddbc86db2fc92c4a.mp3*~data=user_id=0,application_id=42~hmac=0faf93fc3317c104eb5bbd969794c73a93c6a08212e1d3192fa995797a7d9286",
+   "deezerUrl": "https://www.deezer.com/track/3601690262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68c04b687c96cf1d3aec81032dbcefe0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texasdeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Inhuman Torture Chamber",
+   "artist": "Stabbing",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/a/0/71a1c8ae057251f71a8fcf2f2048f90d.mp3?hdnea=exp=1787252730~acl=/api/1/1/7/1/a/0/71a1c8ae057251f71a8fcf2f2048f90d.mp3*~data=user_id=0,application_id=42~hmac=54f70e0e3834844894551e91bcc23c5b851f9ff96e78e88d48e568ad59766d11",
+   "deezerUrl": "https://www.deezer.com/track/3601666332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68c04b687c96cf1d3aec81032dbcefe0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texasdeathmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sunshine and Clover",
+   "artist": "Jake Paleschic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/d/0/9ddf00d793a01677609b947c36366200.mp3?hdnea=exp=1787252731~acl=/api/1/1/9/d/d/0/9ddf00d793a01677609b947c36366200.mp3*~data=user_id=0,application_id=42~hmac=eaff15fb6a20ebe9cd3583ddbaa66aa507b53915644b2bdf5f6c6e735c7db98b",
+   "deezerUrl": "https://www.deezer.com/track/2097303957",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b4ec68fd80d143beb042f29b37d013f2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "fortworthindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "(Everybody's Got) Sweet Soul Vibe (Album Version)",
+   "artist": "Jimmie Vaughan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/5/0/975d869325fb6e8be85db71067faba79.mp3?hdnea=exp=1787252732~acl=/api/1/1/9/7/5/0/975d869325fb6e8be85db71067faba79.mp3*~data=user_id=0,application_id=42~hmac=e0d8e0409a2d6d2b01fdfd1f95520178f10d15c9b6a8cd3d3dbb148b4b7b2cd7",
+   "deezerUrl": "https://www.deezer.com/track/1014498",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/786964c0e97f3ec7892e7a50ca1620a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texasblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "Give Me a Night in June",
+   "artist": "Michigan Jake",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/8/0/29867da2d1027077b87c2d4c97f252be.mp3?hdnea=exp=1787252733~acl=/api/1/1/2/9/8/0/29867da2d1027077b87c2d4c97f252be.mp3*~data=user_id=0,application_id=42~hmac=30bb5fc6f0d2c58a3e722270d028ed52d4eab493e3322fc5b10c1618d0ba069b",
+   "deezerUrl": "https://www.deezer.com/track/11702042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36e23a4730002a93eb2a46721343fe9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barbershop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Homer's Barbershop Quartet (Medley)",
+   "artist": "The Simpsons",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/5/b/0/25b32c3640dc8a11a6c7312d40ec8331.mp3?hdnea=exp=1787252734~acl=/api/1/1/2/5/b/0/25b32c3640dc8a11a6c7312d40ec8331.mp3*~data=user_id=0,application_id=42~hmac=ae878d97bcff987a9fe385fbf8b18913229b58ee6a35fc2e8e5a2e22a1788c3a",
+   "deezerUrl": "https://www.deezer.com/track/1574887952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ac6dbf2d395d86f998976ed244e1ac8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "barbershop",
+   "why": "search"
+  },
+  {
+   "title": "Never Turning Back",
+   "artist": "Sniper 66",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/c/0/dfcd7f08931f574b52acb2a6b847a672.mp3?hdnea=exp=1787252578~acl=/api/1/1/d/f/c/0/dfcd7f08931f574b52acb2a6b847a672.mp3*~data=user_id=0,application_id=42~hmac=1cf61a991bd892baa8bf12124ac6c644e67cae5fad65b718181c1e4c8db42b9d",
+   "deezerUrl": "https://www.deezer.com/track/584049742",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb87f16eedf3a8ff411c4382cb02b7b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspunk",
+   "why": "exemplar"
+  }
+ ]
+}

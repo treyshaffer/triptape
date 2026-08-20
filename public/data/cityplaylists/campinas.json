@@ -1,0 +1,33 @@
+{
+ "citySlug": "campinas",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Culto na Roça",
+   "artist": "Campeiros de Cristo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/2/0/762ff41d749a5d45d26ff418ea0d57b9.mp3?hdnea=exp=1787253174~acl=/api/1/1/7/6/2/0/762ff41d749a5d45d26ff418ea0d57b9.mp3*~data=user_id=0,application_id=42~hmac=3bda673f2cd5cb8633c229b7bea9ee87b0efe1c0adaf018c25ceb60010470cd0",
+   "deezerUrl": "https://www.deezer.com/track/2449326225",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10941d89c877b1104fc8f69e2076c5d7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcampineiro",
+   "why": "search"
+  },
+  {
+   "title": "Caminheiro",
+   "artist": "Romano e Rocerí",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/e/0/07eb69f642071459e55e9d44f549457d.mp3?hdnea=exp=1787253174~acl=/api/1/1/0/7/e/0/07eb69f642071459e55e9d44f549457d.mp3*~data=user_id=0,application_id=42~hmac=5225314a9dc555a2f549d77294c4a0b68c652b4657c798d9b941797f3be1ca08",
+   "deezerUrl": "https://www.deezer.com/track/1125726812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce6264cf6c9f6ae53de91a50e7fb18c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcampineiro",
+   "why": "search"
+  },
+  {
+   "title": "Doce Como o Mel (Ao Vivo)",
+   "artist": "Alessandro Vilas Boas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/e/0/b8e22dcc94efd0e9c3d9fbc0308b2b54.mp3?hdnea=exp=1787253174~acl=/api/1/1/b/8/e/0/b8e22dcc94efd0e9c3d9fbc0308b2b54.mp3*~data=user_id=0,application_id=42~hmac=44b058c6e96517279884be5820ced5d5828b7d145d55f5c1f893592a2d3c97a5",
+   "deezerUrl": "https://www.deezer.com/track/1492928362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/defbea03e6966543135ff4dbd78a5392/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rockcampineiro",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "lyon",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Switch 2",
+   "artist": "Gouap RTTCLAN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/6/0/d1609af20460ea3968ed298ab5d1065b.mp3?hdnea=exp=1787252992~acl=/api/1/1/d/1/6/0/d1609af20460ea3968ed298ab5d1065b.mp3*~data=user_id=0,application_id=42~hmac=fea2c764a5f365c17a08af778c0c92933250648490d1b08025ea12eb6647e26c",
+   "deezerUrl": "https://www.deezer.com/track/867365332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c9c7e3361cd97a819e66f4e2daf5819/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drip Comme Kpri",
+   "artist": "Gouap RTTCLAN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/b/0/61bd32c4ea951e019a5feb2a865d036d.mp3?hdnea=exp=1787252992~acl=/api/1/1/6/1/b/0/61bd32c4ea951e019a5feb2a865d036d.mp3*~data=user_id=0,application_id=42~hmac=ec2e72a9ade3e5763ac6784a9d3f43616d4925c9ac8c9eb9ec70d700fc918b5a",
+   "deezerUrl": "https://www.deezer.com/track/772993782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35b4bfee4f9856bddb6de3e5f1821a83/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aaliyah",
+   "artist": "C4000",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/b/0/98ba2a966f7c00e37b3806ee21b8e09b.mp3?hdnea=exp=1787252992~acl=/api/1/1/9/8/b/0/98ba2a966f7c00e37b3806ee21b8e09b.mp3*~data=user_id=0,application_id=42~hmac=2858e127be124c398f05384c1b19346cf18d92b581a05cf00c300b4dbf89cbc7",
+   "deezerUrl": "https://www.deezer.com/track/1792784577",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/610e4d6a64747cdfcd794299225a0bcd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "exemplar"
+  },
+  {
+   "title": "RARRI (feat. Afro S & BU$HI)",
+   "artist": "JMK$",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/f/0/bcf299a1f05965f2860dd569756b5b5f.mp3?hdnea=exp=1787252992~acl=/api/1/1/b/c/f/0/bcf299a1f05965f2860dd569756b5b5f.mp3*~data=user_id=0,application_id=42~hmac=0f5e8fcc558f7dc4d9b270fbbf233509250f493a1a143517f72e4342c03a585f",
+   "deezerUrl": "https://www.deezer.com/track/1702374307",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e49069c74c8e20f3dbc554ac65170e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "1 STEP",
+   "artist": "Zeu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/f/0/fcfd22fa2563cc64a843ee99b167eb94.mp3?hdnea=exp=1787252992~acl=/api/1/1/f/c/f/0/fcfd22fa2563cc64a843ee99b167eb94.mp3*~data=user_id=0,application_id=42~hmac=0c20556d632ab0777e70f0b414ade87706eb4a7abad94c95e920cdbd12c1133b",
+   "deezerUrl": "https://www.deezer.com/track/2871358502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fe9971386c65f4559f629f515bd33bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "MARINO PARIS CHAPTER 2",
+   "artist": "A$AP ANT",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/5/0/5d5b578c2af39b230241156ebda217fa.mp3?hdnea=exp=1787252992~acl=/api/1/1/5/d/5/0/5d5b578c2af39b230241156ebda217fa.mp3*~data=user_id=0,application_id=42~hmac=db8f74d0b895168a0e7deebfbd7267fc338dd0cbc792f7c0136d35a10c3cf371",
+   "deezerUrl": "https://www.deezer.com/track/4027190181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/faad90874eaf258cd00950531c7316b7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "Tah sah",
+   "artist": "Lyonzon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/d/0/4ed7008f8da645c6519a40efdcfc78d9.mp3?hdnea=exp=1787252992~acl=/api/1/1/4/e/d/0/4ed7008f8da645c6519a40efdcfc78d9.mp3*~data=user_id=0,application_id=42~hmac=0caf9bd32395b14d295d055ea80253099f66a664cd5e0ea1e14667a5a0a79837",
+   "deezerUrl": "https://www.deezer.com/track/697409472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61f800a52d3818065c3beb6700bca436/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "La popance",
+   "artist": "Lyonzon",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/e/0/c0e873c454417cd3877c30bd3ec8d09c.mp3?hdnea=exp=1787252992~acl=/api/1/1/c/0/e/0/c0e873c454417cd3877c30bd3ec8d09c.mp3*~data=user_id=0,application_id=42~hmac=d2da580f71a382498c62ee87e95391c5594204aa1f3b3341056c56d0b2dbe7f6",
+   "deezerUrl": "https://www.deezer.com/track/1501831352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4cffad16d2e1970a71960fa844c04bde/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "DEAGLE POURPRE (feat. Epektase, Pandrezz & j'san)",
+   "artist": "Zeu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/3/0/d03a51fcd28ca50f7fd420f063352439.mp3?hdnea=exp=1787252992~acl=/api/1/1/d/0/3/0/d03a51fcd28ca50f7fd420f063352439.mp3*~data=user_id=0,application_id=42~hmac=8370e68a75c972c26c1d0c2d9d9410081cfea99a8071976d1957d5ef6cce0cf6",
+   "deezerUrl": "https://www.deezer.com/track/3059227291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef12b2fad913aa33ad0dda6aeaca384e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "Blueface",
+   "artist": "8ruki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/9/0/8a9292f2dd517fae76a2a3094827d5f9.mp3?hdnea=exp=1787252992~acl=/api/1/1/8/a/9/0/8a9292f2dd517fae76a2a3094827d5f9.mp3*~data=user_id=0,application_id=42~hmac=b6e7ffe00129a481d4e7e72c7ba443c70248aaac662dd1b001003c5a31c2141e",
+   "deezerUrl": "https://www.deezer.com/track/873257312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9afc337275ff315f10ed9eac2b3cae2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "Delfino",
+   "artist": "Le Règlement",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/a/0/e1ac9c7dae72b9fd02fa5bb17720a5f7.mp3?hdnea=exp=1787252992~acl=/api/1/1/e/1/a/0/e1ac9c7dae72b9fd02fa5bb17720a5f7.mp3*~data=user_id=0,application_id=42~hmac=cc2e0930d360605f96b532b635112164a58b448d9f378183ad9de1420ee07d52",
+   "deezerUrl": "https://www.deezer.com/track/2606995702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63a0c5221e150716c86b7ed2b2914f20/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "Barcelone",
+   "artist": "JMK$",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/6/0/b166ee86d573dbb970262bcfa1f7a0f9.mp3?hdnea=exp=1787252992~acl=/api/1/1/b/1/6/0/b166ee86d573dbb970262bcfa1f7a0f9.mp3*~data=user_id=0,application_id=42~hmac=6c81ae45fa53382bb9b12a631b47ad93ff19efbffd2d01da877812b53d8a0567",
+   "deezerUrl": "https://www.deezer.com/track/1490281202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff8039f1fa304fedc7424599fba64f62/250x250-000000-80-0-0.jpg",
+   "genreSlug": "raplyonnais",
+   "why": "related"
+  },
+  {
+   "title": "Nine Lives",
+   "artist": "Mahom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/1/0/5911a2752a37bfe9b82c2613fa8db9c5.mp3?hdnea=exp=1787252993~acl=/api/1/1/5/9/1/0/5911a2752a37bfe9b82c2613fa8db9c5.mp3*~data=user_id=0,application_id=42~hmac=dfac88ab8ebee0854e9bf3a45bdc7f0769e17badb78f346c1871cd58dc3d6887",
+   "deezerUrl": "https://www.deezer.com/track/448077872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e93eafbdbcfc75ccdfab94b03fd4924f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdub",
+   "why": "exemplar"
+  },
+  {
+   "title": "Retrouvailles",
+   "artist": "Mahom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/9/0/e590a5ce6fd20afefb488893f43af68e.mp3?hdnea=exp=1787252993~acl=/api/1/1/e/5/9/0/e590a5ce6fd20afefb488893f43af68e.mp3*~data=user_id=0,application_id=42~hmac=dca9b4cc35231cc863836ca9b0fc50504aec5674749c5ac82e4a5a162b502c5b",
+   "deezerUrl": "https://www.deezer.com/track/95446314",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4133611487e136e158dbf0a2b2ecf92d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdub",
+   "why": "exemplar"
+  },
+  {
+   "title": "Owenga",
+   "artist": "Ashkabad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/a/0/36abd694c91cf2cd6fced9d803181c3b.mp3?hdnea=exp=1787252994~acl=/api/1/1/3/6/a/0/36abd694c91cf2cd6fced9d803181c3b.mp3*~data=user_id=0,application_id=42~hmac=88bbca69630e60ae25fc58222f206646789615205dc06e9a356f98e660366589",
+   "deezerUrl": "https://www.deezer.com/track/1765443827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdb1a0658508a4555ef9023ee1259e37/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdub",
+   "why": "related"
+  },
+  {
+   "title": "Dub 001",
+   "artist": "Ashkabad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/5/0/c059eac197d761691e8a8435115a8959.mp3?hdnea=exp=1787252994~acl=/api/1/1/c/0/5/0/c059eac197d761691e8a8435115a8959.mp3*~data=user_id=0,application_id=42~hmac=ada381c2dfd887179d2da40f51f40958c0b110f0ecd946fc958275481c2fa7c6",
+   "deezerUrl": "https://www.deezer.com/track/10452394",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83db508584b17b2193db07c16ffd0c3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchdub",
+   "why": "related"
+  },
+  {
+   "title": "Watch Out (Ashkabad Remix)",
+   "artist": "THK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/a/0/86a3ca9d1fc565fb8f2a38d7ac62bf7c.mp3?hdnea=exp=1787252994~acl=/api/1/1/8/6/a/0/86a3ca9d1fc565fb8f2a38d7ac62bf7c.mp3*~data=user_id=0,application_id=42~hmac=92112f7ffe034bcf384a8db57a8896f6537bba80c30fcbd9f952ac30d2cd4d52",
+   "deezerUrl": "https://www.deezer.com/track/847429522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9bf03d1098be6482b6bd6bc450e9c609/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electrodub",
+   "why": "exemplar"
+  },
+  {
+   "title": "EchoSysDub",
+   "artist": "Danakil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/4/0/26401027b8fc2fcb41c588568ddabcd1.mp3?hdnea=exp=1787252995~acl=/api/1/1/2/6/4/0/26401027b8fc2fcb41c588568ddabcd1.mp3*~data=user_id=0,application_id=42~hmac=818fc971fda73a42ff2a94f53e7665f82e317553b339bc1586cad5cbec66eb23",
+   "deezerUrl": "https://www.deezer.com/track/1023477132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f229af41f1f38911f5aeeb87001c72f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electrodub",
+   "why": "related"
+  },
+  {
+   "title": "Arabadud",
+   "artist": "THK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/1/0/7913d27d07509edd25f01341b37617fc.mp3?hdnea=exp=1787252994~acl=/api/1/1/7/9/1/0/7913d27d07509edd25f01341b37617fc.mp3*~data=user_id=0,application_id=42~hmac=531ce6fe8fcc84d445015473b9b9309ca9a079173285feebb228f1488afc289d",
+   "deezerUrl": "https://www.deezer.com/track/2448649125",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e0085cacbd13347e9e49c5efe12d3444/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electrodub",
+   "why": "related"
+  },
+  {
+   "title": "Blow with the Wind",
+   "artist": "Danakil",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/1/0/9b1c0ee5912eed3b8602a0b046f2bbd3.mp3?hdnea=exp=1787252995~acl=/api/1/1/9/b/1/0/9b1c0ee5912eed3b8602a0b046f2bbd3.mp3*~data=user_id=0,application_id=42~hmac=c1850343ac18de9756a97eee755c2321a3d41eb5bce1cf460be73c80045722a6",
+   "deezerUrl": "https://www.deezer.com/track/1023477192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f229af41f1f38911f5aeeb87001c72f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "electrodub",
+   "why": "related"
+  }
+ ]
+}

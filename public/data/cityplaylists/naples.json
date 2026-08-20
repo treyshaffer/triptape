@@ -1,0 +1,186 @@
+{
+ "citySlug": "naples",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "bad days",
+   "artist": "Rosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/8/0/1b8c5b26bec9cdea6586b25bd0784ec0.mp3?hdnea=exp=1787252563~acl=/api/1/1/1/b/8/0/1b8c5b26bec9cdea6586b25bd0784ec0.mp3*~data=user_id=0,application_id=42~hmac=39461dabbc11e60de6e9ee9d02dc2b1d05f4fd7be4a4b9eb46d140a7570bf612",
+   "deezerUrl": "https://www.deezer.com/track/2790024342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c5bc078489e66a3f60b6e37127e287f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neapolitanfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "start a fire",
+   "artist": "Rosa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/3/0/ca318ded513a38cea865318924e44dd6.mp3?hdnea=exp=1787252563~acl=/api/1/1/c/a/3/0/ca318ded513a38cea865318924e44dd6.mp3*~data=user_id=0,application_id=42~hmac=e060d76cd6e1f384eea52df3772228b1381006e4be83e36565e3c6db19dd86e9",
+   "deezerUrl": "https://www.deezer.com/track/3607759972",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/822a4758d2758bc1ae81c7c85ee98ef3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neapolitanfunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Addicted",
+   "artist": "Haley Joelle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/e/0/13e198cba6fcad9d2f155ed8a566a057.mp3?hdnea=exp=1787252564~acl=/api/1/1/1/3/e/0/13e198cba6fcad9d2f155ed8a566a057.mp3*~data=user_id=0,application_id=42~hmac=34aed1e073c058e6111cf7e38e148a19cbba260d24efec661bf6cd505bbd7009",
+   "deezerUrl": "https://www.deezer.com/track/3517366161",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eee3da1cfc9df457827d8c6bd9c96e50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neapolitanfunk",
+   "why": "related"
+  },
+  {
+   "title": "retrograde",
+   "artist": "Hanniou",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/0/0/ba0c34f5e0bbe66e3f26d86a40315dac.mp3?hdnea=exp=1787252564~acl=/api/1/1/b/a/0/0/ba0c34f5e0bbe66e3f26d86a40315dac.mp3*~data=user_id=0,application_id=42~hmac=f91b97778edd2e00459abaeae637dd58b1c27e1e6f8599c9d553b4a24ea0ea12",
+   "deezerUrl": "https://www.deezer.com/track/3757087382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/62df51f83c13ce4d46b6dd150290715a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neapolitanfunk",
+   "why": "related"
+  },
+  {
+   "title": "Every Wall Is a Door",
+   "artist": "NTO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/9/0/129780f7646656e2ea8a7bbe5f696347.mp3?hdnea=exp=1787252565~acl=/api/1/1/1/2/9/0/129780f7646656e2ea8a7bbe5f696347.mp3*~data=user_id=0,application_id=42~hmac=4ca7728b95b419cc82ee97f2366071151133957733b10a2533d24cf29f396ce7",
+   "deezerUrl": "https://www.deezer.com/track/402740882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f0ce0ae921c0aa0f95f81d4496698ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnapoletano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Day by Day",
+   "artist": "Teho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/4/0/b04ba49f66ba6d9f8c7643bd8e696b0a.mp3?hdnea=exp=1787252565~acl=/api/1/1/b/0/4/0/b04ba49f66ba6d9f8c7643bd8e696b0a.mp3*~data=user_id=0,application_id=42~hmac=76a70caf58dbd4fd67c5be25d4f46b9abeb204c3900f5ff97c323d91356762cb",
+   "deezerUrl": "https://www.deezer.com/track/4130514191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c53761e1e7f9f6ea81b5d773b674335b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnapoletano",
+   "why": "related"
+  },
+  {
+   "title": "Hysteria",
+   "artist": "Teho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/f/0/36f800368310bd2a3c0c81af0572125c.mp3?hdnea=exp=1787252565~acl=/api/1/1/3/6/f/0/36f800368310bd2a3c0c81af0572125c.mp3*~data=user_id=0,application_id=42~hmac=1317d794d0defd1def378c5b12f28e30bd72d61ec3e30854181cf8d3d8cf7691",
+   "deezerUrl": "https://www.deezer.com/track/718146882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3e3dec9b4f1e4896aac6a54949815a5e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnapoletano",
+   "why": "related"
+  },
+  {
+   "title": "I Cared For You",
+   "artist": "NTO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/a/0/0aa4f7b0c3fddf24da52d74bbc61e5bd.mp3?hdnea=exp=1787252565~acl=/api/1/1/0/a/a/0/0aa4f7b0c3fddf24da52d74bbc61e5bd.mp3*~data=user_id=0,application_id=42~hmac=fe2aeca41797ac429ed4b136ea3ae0f5a9f3912a81c3c2ca0ade29a6ebc6e91b",
+   "deezerUrl": "https://www.deezer.com/track/4045186301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b250e9909c3aa4a6b67911ea6f777d61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapnapoletano",
+   "why": "related"
+  },
+  {
+   "title": "Marechiare",
+   "artist": "Giuseppe Di Stefano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/0/0/3b0e2daeca75bc4c4ed63d00e698432a.mp3?hdnea=exp=1787252567~acl=/api/1/1/3/b/0/0/3b0e2daeca75bc4c4ed63d00e698432a.mp3*~data=user_id=0,application_id=42~hmac=35dbb44b59c66846f41aef8d6f2f579c13035751d2623125084901634d5cbff4",
+   "deezerUrl": "https://www.deezer.com/track/5711105",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/48cb61f8e6c42184590779b8bf6b58b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canzonenapoletana",
+   "why": "search"
+  },
+  {
+   "title": "La danza (tarantella napoletana)",
+   "artist": "Bruno Venturini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/5/f/0/15f3c470d525fab2a4adf68eea5bb799.mp3?hdnea=exp=1787252567~acl=/api/1/1/1/5/f/0/15f3c470d525fab2a4adf68eea5bb799.mp3*~data=user_id=0,application_id=42~hmac=4081803dee61a0adacc5db4ea9eb0cf445fa879e3f41b36d4f2366b22371bbaf",
+   "deezerUrl": "https://www.deezer.com/track/384861951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7faa185135750ca16b67c8939c5bfdc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "canzonenapoletana",
+   "why": "search"
+  },
+  {
+   "title": "Te Voglio Bene Assaje (Canzone Napoletana, Attribuita a Gaetano Donizetti)",
+   "artist": "Carlotta Dalia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/9/0/6a912b1fe914034f5807bb9a9bf12d8d.mp3?hdnea=exp=1787252567~acl=/api/1/1/6/a/9/0/6a912b1fe914034f5807bb9a9bf12d8d.mp3*~data=user_id=0,application_id=42~hmac=ebb65fb7fcbc9dd76c25755349c571aa90f0f8476d2f0608e89508d06356a6c2",
+   "deezerUrl": "https://www.deezer.com/track/4007288391",
+   "cover": null,
+   "genreSlug": "canzonenapoletana",
+   "why": "search"
+  },
+  {
+   "title": "'A chiù bella d'o munno",
+   "artist": "Ciro Renna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/5/5/0/3551c5b9768e47a1543c798361258a38.mp3?hdnea=exp=1787252567~acl=/api/1/1/3/5/5/0/3551c5b9768e47a1543c798361258a38.mp3*~data=user_id=0,application_id=42~hmac=59c0b3f96c740dfc2faec06f907db68887c0d67fa6babf55b59039024f10dd10",
+   "deezerUrl": "https://www.deezer.com/track/1834810387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ec60a2081a9f3cc1db9b1410e5dfd59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neomelodici",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pop Medina",
+   "artist": "Franco Ricciardi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/0/0/980df4f1a6a9d2b3b8d29e5b409306ac.mp3?hdnea=exp=1787252568~acl=/api/1/1/9/8/0/0/980df4f1a6a9d2b3b8d29e5b409306ac.mp3*~data=user_id=0,application_id=42~hmac=26130285abae899354cb72ec68e79f3b23b473903e179d162c59a5899d323bef",
+   "deezerUrl": "https://www.deezer.com/track/3335595601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0118f20edfdc3ca9f0157bbc49a87fb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neomelodici",
+   "why": "related"
+  },
+  {
+   "title": "FULL FULL",
+   "artist": "VMonster",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/b/0/f7b9c42e9089f45e040ad451c763aa32.mp3?hdnea=exp=1787252568~acl=/api/1/1/f/7/b/0/f7b9c42e9089f45e040ad451c763aa32.mp3*~data=user_id=0,application_id=42~hmac=08b5c1670d6c400a239c0909c05b902311332017cb6d1c1d111a6f26f3c43379",
+   "deezerUrl": "https://www.deezer.com/track/3618894882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/478c6b62f08b0234be56e8fd34cdbe43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "neomelodici",
+   "why": "related"
+  },
+  {
+   "title": "Chopin: 12 Études, Op. 10: No. 1 in C Major",
+   "artist": "Maurizio Pollini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/d/0/61d332c760d14b34094fef9a1a9b518b.mp3?hdnea=exp=1787252569~acl=/api/1/1/6/1/d/0/61d332c760d14b34094fef9a1a9b518b.mp3*~data=user_id=0,application_id=42~hmac=b6fba062e4e3108211f70511e51e050250d4c85495fbdb331ee6763b86906719",
+   "deezerUrl": "https://www.deezer.com/track/4096507951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7aab57e181036280baeea67f72576b25/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "12 Études, Op. 25 : Chopin: 12 Études, Op. 25: No. 11 in A Minor \"Winter Wind\"",
+   "artist": "Maurizio Pollini",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/5/0/e65db08214abe1379aedeee625c66c04.mp3?hdnea=exp=1787252569~acl=/api/1/1/e/6/5/0/e65db08214abe1379aedeee625c66c04.mp3*~data=user_id=0,application_id=42~hmac=1d702872a709782da1cd05060f887486973e7b54e72fb54e0b692bfca97418e5",
+   "deezerUrl": "https://www.deezer.com/track/65527516",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fbf2f1a87a140d6967b784f76d6ab6b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Per Amare Questa Donna",
+   "artist": "I Cantori Di Carpino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/2/0/fd20cc9249a45676b960de1bed17827b.mp3?hdnea=exp=1787252570~acl=/api/1/1/f/d/2/0/fd20cc9249a45676b960de1bed17827b.mp3*~data=user_id=0,application_id=42~hmac=5eadc5eec87f8a1777fcc081e1919e3939934ae261b2e673dcdf682aaab829ac",
+   "deezerUrl": "https://www.deezer.com/track/3434751231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9c8d026539c2fd50ff53253224f7f0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianfolk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Arie madrigali et corenti: No. 4, Hor che lungi (Amante lontano dalla sua Donna)",
+   "artist": "Accordone",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/8/0/e48ebe97155aaca31f4e90c66b9ea8d2.mp3?hdnea=exp=1787252571~acl=/api/1/1/e/4/8/0/e48ebe97155aaca31f4e90c66b9ea8d2.mp3*~data=user_id=0,application_id=42~hmac=103662caf8e71f6fb185dc65166382971694563f7dd95b8c0a6021c92196bb32",
+   "deezerUrl": "https://www.deezer.com/track/3402764901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c8738ae0f718074c1dda60590b5316a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianfolk",
+   "why": "related"
+  },
+  {
+   "title": "Sicilia antica",
+   "artist": "Marcella Bella",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/3/0/9732310dadd930e3743130c5c4671e42.mp3?hdnea=exp=1787252571~acl=/api/1/1/9/7/3/0/9732310dadd930e3743130c5c4671e42.mp3*~data=user_id=0,application_id=42~hmac=38e4df76fc2b1018ac28f6c0ae8c109e4d335162a33e31c5f471c1779c5b3d65",
+   "deezerUrl": "https://www.deezer.com/track/74310630",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85b68661a4d64f6265509079128a3a97/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicitalianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'Etna",
+   "artist": "Marcella Bella",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/d/0/39dbab644b270b063bcd740089d32da7.mp3?hdnea=exp=1787252571~acl=/api/1/1/3/9/d/0/39dbab644b270b063bcd740089d32da7.mp3*~data=user_id=0,application_id=42~hmac=ecde2057990bb2b3a70cd2505c733ac3be0471a5c51072666913314d98faf8fb",
+   "deezerUrl": "https://www.deezer.com/track/3785923832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c4e73f4e6f4e665334020676a0b56ab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicitalianpop",
+   "why": "exemplar"
+  }
+ ]
+}

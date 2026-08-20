@@ -1,0 +1,186 @@
+{
+ "citySlug": "sofia",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Zambuk Funk (Original Mix)",
+   "artist": "The Bulgarian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/8/0/738acbfedfdf7894047226cc2817029c.mp3?hdnea=exp=1787253009~acl=/api/1/1/7/3/8/0/738acbfedfdf7894047226cc2817029c.mp3*~data=user_id=0,application_id=42~hmac=5296aec298f7c9d4954eef1cb33b9521000021501969d658d3f14b89088cccfb",
+   "deezerUrl": "https://www.deezer.com/track/12523096",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0065d8d4b76f3e54643b07f5f84c113c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianindie",
+   "why": "search"
+  },
+  {
+   "title": "Boulderdash (The Bulgarian Remix)",
+   "artist": "Disco Trash Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/0/0/64061d6f1aaee088d5b1fa088acac148.mp3?hdnea=exp=1787253009~acl=/api/1/1/6/4/0/0/64061d6f1aaee088d5b1fa088acac148.mp3*~data=user_id=0,application_id=42~hmac=57e2975fb3a4e8a55ed6420269057410d044f6cf5f82f119e95451a4fa4ca850",
+   "deezerUrl": "https://www.deezer.com/track/14102184",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/09404b98d5bff3466ae356443568bee1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianindie",
+   "why": "search"
+  },
+  {
+   "title": "Amor de Indie",
+   "artist": "Boogarins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/c/0/b0c346559e14ff75343e46cbf38b9cd0.mp3?hdnea=exp=1787253009~acl=/api/1/1/b/0/c/0/b0c346559e14ff75343e46cbf38b9cd0.mp3*~data=user_id=0,application_id=42~hmac=943bf8c6bad2a3dcd4e19bf38adbb822ffa953be12a1aa837a6429f3e332189d",
+   "deezerUrl": "https://www.deezer.com/track/3090924951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/422582de1b31e7d298b8b6f74450aadc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianindie",
+   "why": "search"
+  },
+  {
+   "title": "Karai Da Varvi, Tova E Blues",
+   "artist": "Poduene Blues Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/4/0/f349e78edff2afea57756a0f2b31b133.mp3?hdnea=exp=1787253009~acl=/api/1/1/f/3/4/0/f349e78edff2afea57756a0f2b31b133.mp3*~data=user_id=0,application_id=42~hmac=fc51acf6818b6a0936c07239165e3785bd5636a11297249aebd12759527ddb99",
+   "deezerUrl": "https://www.deezer.com/track/12644704",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/82cef4f370d546d2ef469724a9a9822b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "E Ta Bal Un Pleito",
+   "artist": "Buleria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/9/0/799a6add21b4583cf56c3760a357fe9e.mp3?hdnea=exp=1787253010~acl=/api/1/1/7/9/9/0/799a6add21b4583cf56c3760a357fe9e.mp3*~data=user_id=0,application_id=42~hmac=4404322f175496f2c249d4c3a0dedcb9ed60d9a14ef617860b9685754966ae24",
+   "deezerUrl": "https://www.deezer.com/track/1258207642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2cdf580c6a9e4bdde4b0a65216305531/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Bulgarian Rock",
+   "artist": "Lúnasa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/c/0/64caa6c4de03422b6679d4dc169ac3c1.mp3?hdnea=exp=1787253010~acl=/api/1/1/6/4/c/0/64caa6c4de03422b6679d4dc169ac3c1.mp3*~data=user_id=0,application_id=42~hmac=c4837dd5854c622e4423dfe520dabf85ff7b1d538b4e97ff5eb410e464865cfa",
+   "deezerUrl": "https://www.deezer.com/track/115996374",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f2772bd9260cdfa547d4646fc640d89/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Doce",
+   "artist": "Boogarins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/6/0/1b66b9b04c3591825354d85ba3463485.mp3?hdnea=exp=1787253010~acl=/api/1/1/1/b/6/0/1b66b9b04c3591825354d85ba3463485.mp3*~data=user_id=0,application_id=42~hmac=a80336349fed084219669f389479a7bb55acb8e9e5da86e9ba3e5946f83f704a",
+   "deezerUrl": "https://www.deezer.com/track/140300805",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/870c2bfe78e3ff58678f8bcdba760937/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Mikrokosmos 113: Bulgarian Rhythm I",
+   "artist": "Dialeto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/2/0/ce2f87cbfe9a9fa74fcd8f7a6dc4e0cf.mp3?hdnea=exp=1787253010~acl=/api/1/1/c/e/2/0/ce2f87cbfe9a9fa74fcd8f7a6dc4e0cf.mp3*~data=user_id=0,application_id=42~hmac=638e067f24476f354ac6b54cc4ff3dbff79a9b8890d77bf3b7e6e893662d0a60",
+   "deezerUrl": "https://www.deezer.com/track/360824701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/012a44458c53f1bf52a92b692c1d56a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Bulgarian Rock",
+   "artist": "Villa-Lobos-Duo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/3/0/e03c618ed2f42f56c95f3816108ef1cc.mp3?hdnea=exp=1787253010~acl=/api/1/1/e/0/3/0/e03c618ed2f42f56c95f3816108ef1cc.mp3*~data=user_id=0,application_id=42~hmac=a538026cde2ec053e85ec8bfcd91c257a0066bf813d89af08be31d4373d20644",
+   "deezerUrl": "https://www.deezer.com/track/13072592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d753c5c9518d3ca599735d3955d2daee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Bulgarian Rock",
+   "artist": "Jordan Kolev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/1/0/b5122c74eabc5fb080d13e9dffc826a8.mp3?hdnea=exp=1787253010~acl=/api/1/1/b/5/1/0/b5122c74eabc5fb080d13e9dffc826a8.mp3*~data=user_id=0,application_id=42~hmac=24d8527b9b879df437179c9c12a1e563b1ee7008c726f4958d3e36adb6e27ce4",
+   "deezerUrl": "https://www.deezer.com/track/10591572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0302964e15d829492476c5890f9c4164/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Ayahuasca (Original Mix)",
+   "artist": "Pavel Petrov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/d/0/40d0bd8897ea083160058c33d7a90e0a.mp3?hdnea=exp=1787253010~acl=/api/1/1/4/0/d/0/40d0bd8897ea083160058c33d7a90e0a.mp3*~data=user_id=0,application_id=42~hmac=7592ac7d760faaf5db316aed11e8fceb81d840e11052adc445f2394c64a199c4",
+   "deezerUrl": "https://www.deezer.com/track/725383952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c05fb35b655c3216b8ffc5ffcc37a0c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Billennium",
+   "artist": "Pavel Petrov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/1/0/631fbd038061efbc713055f9be6360b2.mp3?hdnea=exp=1787253010~acl=/api/1/1/6/3/1/0/631fbd038061efbc713055f9be6360b2.mp3*~data=user_id=0,application_id=42~hmac=4d436f6724c2d2e1f0e2df62e077f63f36505a3639741037c1dcd4ed2ea26f32",
+   "deezerUrl": "https://www.deezer.com/track/1352398612",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8720925117659ecbea81d15e76083ab2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Move",
+   "artist": "TH;EN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/4/0/34420d55ef82a1404fb5a2d5a7adc387.mp3?hdnea=exp=1787253010~acl=/api/1/1/3/4/4/0/34420d55ef82a1404fb5a2d5a7adc387.mp3*~data=user_id=0,application_id=42~hmac=289e060ab01338b47e0f4635d334eddfedefd6602ff17f3553e9102a45f5913b",
+   "deezerUrl": "https://www.deezer.com/track/3541547681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b687aad5e01ed0144582183fd342dce4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Intelligence (Extended Mix)",
+   "artist": "Rafael Cerato",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/b/0/51b14b69960595fcd2a3204f99adcb66.mp3?hdnea=exp=1787253010~acl=/api/1/1/5/1/b/0/51b14b69960595fcd2a3204f99adcb66.mp3*~data=user_id=0,application_id=42~hmac=41c4305b248c0e1f8e6cba8bda736dc3e3951d58844c1e361aa14dc986809566",
+   "deezerUrl": "https://www.deezer.com/track/2045804087",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14720b3985999ec43dcdcd9568b38ae5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Meia Lua",
+   "artist": "Einmusik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/4/0/7f4ae535a5709eddf461a68e05d3e8ef.mp3?hdnea=exp=1787253011~acl=/api/1/1/7/f/4/0/7f4ae535a5709eddf461a68e05d3e8ef.mp3*~data=user_id=0,application_id=42~hmac=052741203c58661b98e31b7685813f51503375090889404b8d45e763011bb1f7",
+   "deezerUrl": "https://www.deezer.com/track/2735646971",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cb490725c366e569a3a56cd30e1b096b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Midnight (Khainz Remix)",
+   "artist": "Einmusik",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/7/0/dc7aa4be39b466f86aedd811fc1f5237.mp3?hdnea=exp=1787253011~acl=/api/1/1/d/c/7/0/dc7aa4be39b466f86aedd811fc1f5237.mp3*~data=user_id=0,application_id=42~hmac=a1ac8b6fd469fba547fbad0a19e1f0f939be19b9126d4f869269fea5de5fb636",
+   "deezerUrl": "https://www.deezer.com/track/3948748271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ec71ccdaa9447c2545d49f7ee65a8e4e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Nanana (Live)",
+   "artist": "Buleria",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/3/0/cc324fd319b8384cb9231f3dbfd1c2c0.mp3?hdnea=exp=1787253010~acl=/api/1/1/c/c/3/0/cc324fd319b8384cb9231f3dbfd1c2c0.mp3*~data=user_id=0,application_id=42~hmac=5d00af9d5fc397e792d6b318b2f4cafd878492cdf58d0d0c2039290a6c68204f",
+   "deezerUrl": "https://www.deezer.com/track/3188812471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b44c45fbbd6e9298623209997456bb1a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Tanzologia: III. Bulgarian Rock",
+   "artist": "Nebojsa Bugarski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/2/0/8d2ac447775c6c75568caa70338e89f0.mp3?hdnea=exp=1787253010~acl=/api/1/1/8/d/2/0/8d2ac447775c6c75568caa70338e89f0.mp3*~data=user_id=0,application_id=42~hmac=682789403b675100d6101c529e2b909a4ccfc66f9f27e11aa22fa771c7eff1ba",
+   "deezerUrl": "https://www.deezer.com/track/3758879762",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b09b2c26d0f2e1bd442fd39b12e5569/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Tanzologia - Bulgarian Rock",
+   "artist": "Duo Braunov",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/1/0/bc1b806c69ba27540f780e8a191bb3a7.mp3?hdnea=exp=1787253010~acl=/api/1/1/b/c/1/0/bc1b806c69ba27540f780e8a191bb3a7.mp3*~data=user_id=0,application_id=42~hmac=b5d06704cad639f7fafed334138a532fea04444246df52b67f6c80c8f2d32c4e",
+   "deezerUrl": "https://www.deezer.com/track/145200308",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80efbc49dcc6c25318ef14b0aa4e82e0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  },
+  {
+   "title": "Mikrokosmos 149: Six Dances in Bulgarian Rhythm II",
+   "artist": "Dialeto",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/6/0/9d611afe7d602c62f3eb5a82464285b4.mp3?hdnea=exp=1787253010~acl=/api/1/1/9/d/6/0/9d611afe7d602c62f3eb5a82464285b4.mp3*~data=user_id=0,application_id=42~hmac=0c63102d41159047b03f1181dbf547e3fdea671e6b0ea4a0995acc2cea9cf7a9",
+   "deezerUrl": "https://www.deezer.com/track/360824711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/012a44458c53f1bf52a92b692c1d56a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bulgarianrock",
+   "why": "search"
+  }
+ ]
+}

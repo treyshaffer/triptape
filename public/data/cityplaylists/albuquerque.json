@@ -1,0 +1,87 @@
+{
+ "citySlug": "albuquerque",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Albuquerque",
+   "artist": "Manuel Dedonder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/1/0/0f1b114e642302b4296450445ec9c283.mp3?hdnea=exp=1787253108~acl=/api/1/1/0/f/1/0/0f1b114e642302b4296450445ec9c283.mp3*~data=user_id=0,application_id=42~hmac=d73fe48a1a1cfcddc5043158626390523ce1cc7c824027e5bdc376b720bb7ff9",
+   "deezerUrl": "https://www.deezer.com/track/2341897015",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/97c2064c6aff3e8dcf865def36870013/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "search"
+  },
+  {
+   "title": "The General Specific",
+   "artist": "Band Of Horses",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/7/0/8071b2f9321f824ac489a30f58800b3d.mp3?hdnea=exp=1787253108~acl=/api/1/1/8/0/7/0/8071b2f9321f824ac489a30f58800b3d.mp3*~data=user_id=0,application_id=42~hmac=1f16cdd6be81826516cc70b65b9fc3aaca557d7cf411b6b4dfbfbee3bcbee4f7",
+   "deezerUrl": "https://www.deezer.com/track/1137178892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/679ab5b04c0601724530cc9f22acf4a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  },
+  {
+   "title": "Another Sunny Day",
+   "artist": "Belle & Sebastian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/f/0/abfcf5551c65ab27f2279cbba760cd60.mp3?hdnea=exp=1787252751~acl=/api/1/1/a/b/f/0/abfcf5551c65ab27f2279cbba760cd60.mp3*~data=user_id=0,application_id=42~hmac=51c6339f2ef70c844a1c96bc2148998286b1b2239418cae5a86896c7937cce71",
+   "deezerUrl": "https://www.deezer.com/track/105281636",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d549e639b6c5bdcf50f51bcc9d9c1584/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  },
+  {
+   "title": "No One's Gonna Love You",
+   "artist": "Band Of Horses",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7ec0d1f8abb3059a485adf0cb3ead6a.mp3?hdnea=exp=1787253108~acl=/api/1/1/a/7/e/0/a7ec0d1f8abb3059a485adf0cb3ead6a.mp3*~data=user_id=0,application_id=42~hmac=8a1325ad61453b5d4cc397b59cc6f5be6f82213d54d2cae15893345d325da075",
+   "deezerUrl": "https://www.deezer.com/track/1137178872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/679ab5b04c0601724530cc9f22acf4a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  },
+  {
+   "title": "The Boy with the Arab Strap",
+   "artist": "Belle & Sebastian",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/e/0/baed3872b67fb3c4d3a1049e6ed6a632.mp3?hdnea=exp=1787252751~acl=/api/1/1/b/a/e/0/baed3872b67fb3c4d3a1049e6ed6a632.mp3*~data=user_id=0,application_id=42~hmac=6dda741c2017e0739b1122d1534b102f344ec630e6a3e6552a7ee9a67833fde7",
+   "deezerUrl": "https://www.deezer.com/track/2639784",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/168cb26163afb438b78c8a82fa0ebb45/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  },
+  {
+   "title": "No Way Down",
+   "artist": "The Shins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/f/0/7ef43f6433ec4f756cb21dde6ab17f44.mp3?hdnea=exp=1787253108~acl=/api/1/1/7/e/f/0/7ef43f6433ec4f756cb21dde6ab17f44.mp3*~data=user_id=0,application_id=42~hmac=8c692095055a1c6fec3869421d8ca53878a59a69c10238b919c068eee0358b1e",
+   "deezerUrl": "https://www.deezer.com/track/16934954",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad4afdcf620689d548b4fbe9ccff1a3d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Australia",
+   "artist": "The Shins",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/7/0/a07bfc18b48558ede2c2a79d52341f9f.mp3?hdnea=exp=1787253108~acl=/api/1/1/a/0/7/0/a07bfc18b48558ede2c2a79d52341f9f.mp3*~data=user_id=0,application_id=42~hmac=5f482363d9fdc2b23bd21bb0a9112b815d858eaa08f22142c29473caaa8d9fd1",
+   "deezerUrl": "https://www.deezer.com/track/1137186192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5c65a3765fdf37bd67eb553c10e8787/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ada",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/7/0/227903fc1163d4be8cfee51a0e79d9b0.mp3?hdnea=exp=1787252372~acl=/api/1/1/2/2/7/0/227903fc1163d4be8cfee51a0e79d9b0.mp3*~data=user_id=0,application_id=42~hmac=21a2f74dcfe4011e2c64ba7b3d9efccca2e25ddeb402fb2b28f4387851a2f66b",
+   "deezerUrl": "https://www.deezer.com/track/66539292",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b1fade0c56f1a3f09cc447177c7ea64/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  },
+  {
+   "title": "The Alcott (feat. Taylor Swift)",
+   "artist": "The National",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/f/0/adf7e3cffa0b14adb62c90a6213a2993.mp3?hdnea=exp=1787252372~acl=/api/1/1/a/d/f/0/adf7e3cffa0b14adb62c90a6213a2993.mp3*~data=user_id=0,application_id=42~hmac=065a80c299f3c43d05312cd43876e33d6e8fb42f28314f85e5dc61d955427ca0",
+   "deezerUrl": "https://www.deezer.com/track/2229021757",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/757299d4faafd7eab4f6bea02778e5d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "albuquerqueindie",
+   "why": "related"
+  }
+ ]
+}

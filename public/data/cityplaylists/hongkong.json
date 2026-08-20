@@ -1,0 +1,186 @@
+{
+ "citySlug": "hongkong",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "恭喜你",
+   "artist": "文千岁",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/c/0/69c106b1abdaf30423be503f113e4aea.mp3?hdnea=exp=1787252410~acl=/api/1/1/6/9/c/0/69c106b1abdaf30423be503f113e4aea.mp3*~data=user_id=0,application_id=42~hmac=5dca2c50b94cdac660324ff50ff302347cf9a7f21616986b63000692a9dafebf",
+   "deezerUrl": "https://www.deezer.com/track/121473766",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c75b1ab0163d1f71dd0ebc79a2670aee/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "exemplar"
+  },
+  {
+   "title": "Act VI",
+   "artist": "Enping Cantonese Opera Troupe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/4/0/de466bbb086c591382fa8923d09280e6.mp3?hdnea=exp=1787252411~acl=/api/1/1/d/e/4/0/de466bbb086c591382fa8923d09280e6.mp3*~data=user_id=0,application_id=42~hmac=b0d7209290b31541b6f5475135f77b495fd6756b67f7931e1a592bccc3541cb6",
+   "deezerUrl": "https://www.deezer.com/track/11830529",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1ac1d34018ca35aafd29cc9fd1cb4f9c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "search"
+  },
+  {
+   "title": "The Princess Chang Ping (Cantonese Opera)",
+   "artist": "Jiandong Deng",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/9/0/b19ea23bbb3efaa6e8a25c09194db18f.mp3?hdnea=exp=1787252411~acl=/api/1/1/b/1/9/0/b19ea23bbb3efaa6e8a25c09194db18f.mp3*~data=user_id=0,application_id=42~hmac=b320b2362cf6779cc4bba01f20d3349bfa9ca2cb0b687da79e0e763605cc1a50",
+   "deezerUrl": "https://www.deezer.com/track/1642188772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea11048d5834b213a805598d5606e2da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "search"
+  },
+  {
+   "title": "起初的愛 (Cantonese)",
+   "artist": "For His Glory Worship",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/0/0/520610004d7adf6dc36bed40d2b3a6af.mp3?hdnea=exp=1787252412~acl=/api/1/1/5/2/0/0/520610004d7adf6dc36bed40d2b3a6af.mp3*~data=user_id=0,application_id=42~hmac=0b1987d2a11c76db21266df55251111a625679f38e72d0790b1de506e4ffcb10",
+   "deezerUrl": "https://www.deezer.com/track/3860254511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d800eb4f2d7ab9846a9513172bdf135/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseworship",
+   "why": "search"
+  },
+  {
+   "title": "欢欢喜喜这一天 Rejoice and Be Glad (粤语 Cantonese)",
+   "artist": "黄燕萍 Carmen Sarah Chung",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d69a3c8e5c4f802f5da049f1bebb5af8.mp3?hdnea=exp=1787252412~acl=/api/1/1/d/6/9/0/d69a3c8e5c4f802f5da049f1bebb5af8.mp3*~data=user_id=0,application_id=42~hmac=5193b70ea517eb87015c2c92fa7e76369e8f66a034e88ef943fdc6aa5e314191",
+   "deezerUrl": "https://www.deezer.com/track/463666812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fc40f9b097c74477c9219cfd34d41a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseworship",
+   "why": "search"
+  },
+  {
+   "title": "Charité populaire",
+   "artist": "Alexis HK",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/4/0/2845c6443c56ac404f50bdb14698d276.mp3?hdnea=exp=1787252412~acl=/api/1/1/2/8/4/0/2845c6443c56ac404f50bdb14698d276.mp3*~data=user_id=0,application_id=42~hmac=1b094f25334f7c8aab70a8867a662d2b15c1ee98bc37ee93f791ec60c0bbc005",
+   "deezerUrl": "https://www.deezer.com/track/60496601",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d51ada53fa99b64ca218f683fbe157c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hkpop",
+   "why": "search"
+  },
+  {
+   "title": "Pepe",
+   "artist": "Kardenas HK3",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/d/0/e3d0cacaaa6980922d9aaf57de1f778d.mp3?hdnea=exp=1787252412~acl=/api/1/1/e/3/d/0/e3d0cacaaa6980922d9aaf57de1f778d.mp3*~data=user_id=0,application_id=42~hmac=4ed7b4305746935c463c8a246de70839d3f7f265083f7b676269a8be200e7382",
+   "deezerUrl": "https://www.deezer.com/track/3433459641",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a14d757d76fa029283dd9047fc9104b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hkpop",
+   "why": "search"
+  },
+  {
+   "title": "Paper 2",
+   "artist": "Freeman HKD",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/8/0/a6886a313237fa9ba36a0fc58f2ccb3d.mp3?hdnea=exp=1787252412~acl=/api/1/1/a/6/8/0/a6886a313237fa9ba36a0fc58f2ccb3d.mp3*~data=user_id=0,application_id=42~hmac=f2556e9b76bdc0c5ac4fa42207f5be16df264e704a43ccebd53cab2ddfc378a5",
+   "deezerUrl": "https://www.deezer.com/track/3055833421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c3b598f94914dee659cb0da655db1d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hkpop",
+   "why": "search"
+  },
+  {
+   "title": "Against the Current (Interlude from TV Drama \"Hong Kong Love Stories\")",
+   "artist": "Brian Tse",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/3/0/343a9771c656f7fa3280b9bef759cf4c.mp3?hdnea=exp=1787252413~acl=/api/1/1/3/4/3/0/343a9771c656f7fa3280b9bef759cf4c.mp3*~data=user_id=0,application_id=42~hmac=8f269be20236038cbcad99160fd095eec007218f568a927bdd07368d65e68f09",
+   "deezerUrl": "https://www.deezer.com/track/1452086412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de9038bde5c2cb876502edef8416c6cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongtvdrama",
+   "why": "search"
+  },
+  {
+   "title": "환청 (feat. 나쑈)",
+   "artist": "Jang Jane",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/3/0/483dc5c76259c0ab87575b84a9abf3c2.mp3?hdnea=exp=1787252413~acl=/api/1/1/4/8/3/0/483dc5c76259c0ab87575b84a9abf3c2.mp3*~data=user_id=0,application_id=42~hmac=206e518daf23a025362936aebfe13a626efaf8b6b42484a2a07c9b762264d22d",
+   "deezerUrl": "https://www.deezer.com/track/1710476477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4606ea6c7ae5181196c75718697241e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongtvdrama",
+   "why": "search"
+  },
+  {
+   "title": "Life Is a Drama (From \"Gone with the Wind\")",
+   "artist": "Takako Nishizaki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/6/0/bf68ff79d87598aab0a2b9adbf917648.mp3?hdnea=exp=1787252413~acl=/api/1/1/b/f/6/0/bf68ff79d87598aab0a2b9adbf917648.mp3*~data=user_id=0,application_id=42~hmac=84d59059ac2919f45e12bee14e22dfe61901f5220fab5e6eb698a7b5b12e097b",
+   "deezerUrl": "https://www.deezer.com/track/2779348031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53abebb1e099e733485a262e20741b70/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongtvdrama",
+   "why": "search"
+  },
+  {
+   "title": "梅花",
+   "artist": "李香蘭",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/2/0/0828c580584ce3d150448b5208edcc80.mp3?hdnea=exp=1787252413~acl=/api/1/1/0/8/2/0/0828c580584ce3d150448b5208edcc80.mp3*~data=user_id=0,application_id=42~hmac=2ebfaf3faa9c44fecb96ec18573f272b6bff3613df6768d10de4b2d3c25e43b4",
+   "deezerUrl": "https://www.deezer.com/track/3178231771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6bca114225b81072def8e1fb92e99d74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagecantonesepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lounge Hip Hop",
+   "artist": "Hong Kong Sunset Lounge Bar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/a/0/17a26792d747f637e502dd717f12d145.mp3?hdnea=exp=1787252415~acl=/api/1/1/1/7/a/0/17a26792d747f637e502dd717f12d145.mp3*~data=user_id=0,application_id=42~hmac=bcdebea4e8d676d8f4c75627339afdf704585cc006f7a90c3df0c98d9ce754a8",
+   "deezerUrl": "https://www.deezer.com/track/2119312157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/32d683b01864ca10e05b1bd6ff2100c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkonghiphop",
+   "why": "search"
+  },
+  {
+   "title": "God Needs The Devil",
+   "artist": "Jonah Kagen",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/5/0/b15c11b8f2806876db659c9444688efc.mp3?hdnea=exp=1787252415~acl=/api/1/1/b/1/5/0/b15c11b8f2806876db659c9444688efc.mp3*~data=user_id=0,application_id=42~hmac=97afb341edc1fd24621c3022b32cdb672a1191c73082bd7939fd714e5712930d",
+   "deezerUrl": "https://www.deezer.com/track/2737863551",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/030541080679d2eedbeeea58356310ec/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkonghiphop",
+   "why": "search"
+  },
+  {
+   "title": "Stop Talking",
+   "artist": "Maniac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/1/0/b117dab7ecb5b618198c8b881130f7bb.mp3?hdnea=exp=1787252415~acl=/api/1/1/b/1/1/0/b117dab7ecb5b618198c8b881130f7bb.mp3*~data=user_id=0,application_id=42~hmac=ad92d34f78f2aa5b60e66621fb6e5e69d5af1e04c4039669ca34d0a87e980c14",
+   "deezerUrl": "https://www.deezer.com/track/1689612267",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d37eef2b196b64c7a290a5706b28e3e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Soapbox",
+   "artist": "Maniac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/9/0/2a9a60a6495568d540df3f473ffcec39.mp3?hdnea=exp=1787252415~acl=/api/1/1/2/a/9/0/2a9a60a6495568d540df3f473ffcec39.mp3*~data=user_id=0,application_id=42~hmac=f00b2bac3277dc019ace479eb38081930603a545abe762651c2b7155d4563777",
+   "deezerUrl": "https://www.deezer.com/track/3355731711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35577efe52c9f2fac130ab8142c2149e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "L'été indien",
+   "artist": "Jonathan Dassin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/a/0/c3a36c0a90f8e9d2ae867d8d9c4b8be1.mp3?hdnea=exp=1787252416~acl=/api/1/1/c/3/a/0/c3a36c0a90f8e9d2ae867d8d9c4b8be1.mp3*~data=user_id=0,application_id=42~hmac=8d29e77d72a649cc59e99190b41c6198a5763b8895d7f5f7990d6a8e21297939",
+   "deezerUrl": "https://www.deezer.com/track/3574605121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b18c5ed94559d54edbed877387f5ea4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hongkongindie",
+   "why": "search"
+  },
+  {
+   "title": "Act I",
+   "artist": "Enping Cantonese Opera Troupe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/6/0/726bdcf2f9f6b107bebf14c39ceafaab.mp3?hdnea=exp=1787252411~acl=/api/1/1/7/2/6/0/726bdcf2f9f6b107bebf14c39ceafaab.mp3*~data=user_id=0,application_id=42~hmac=cfba48e72309cf9c811d280ada1d82cef1c39d99804b19d166f7593c1691d745",
+   "deezerUrl": "https://www.deezer.com/track/11657465",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fe15062524896491ac6f3da748a0319/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "search"
+  },
+  {
+   "title": "Gweilo love Cantonese Opera",
+   "artist": "Kchung",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/0/0/92092332f7de217b0cb918de245e3ff9.mp3?hdnea=exp=1787252411~acl=/api/1/1/9/2/0/0/92092332f7de217b0cb918de245e3ff9.mp3*~data=user_id=0,application_id=42~hmac=7786b214df61b59c4a31f5d2ddb94c44ef11c7f26871bc81dec42383554110c1",
+   "deezerUrl": "https://www.deezer.com/track/2839020402",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b1ff684200fe5737198485670c1ddd0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "search"
+  },
+  {
+   "title": "Cantonese Opera Aria",
+   "artist": "Miissoo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/c/0/0/1c00ff32503f6615bfc6137d2b3ca2ad.mp3?hdnea=exp=1787252411~acl=/api/1/1/1/c/0/0/1c00ff32503f6615bfc6137d2b3ca2ad.mp3*~data=user_id=0,application_id=42~hmac=af890bb8d10df0b00f0c7f81799d2bae4217a85d7214463082997f1d09713d3f",
+   "deezerUrl": "https://www.deezer.com/track/3645926792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9895efec0334e330e443b163830f92b5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cantoneseopera",
+   "why": "search"
+  }
+ ]
+}

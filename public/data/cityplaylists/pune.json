@@ -1,0 +1,186 @@
+{
+ "citySlug": "pune",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Pot-Pourri: Punhal de prata / O medo / Quanto é grande o autor da natureza / Cabelos longos / Índio quer apito",
+   "artist": "Alceu Valença",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/b/0/efb535a1967a12fc39b9b3c778ba3e95.mp3?hdnea=exp=1787253080~acl=/api/1/1/e/f/b/0/efb535a1967a12fc39b9b3c778ba3e95.mp3*~data=user_id=0,application_id=42~hmac=9825e6424e36cf5e5f4df73c506db1827deff25546eef1c1d45fa09a0c9f7085",
+   "deezerUrl": "https://www.deezer.com/track/11492819",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa4444d88627e674acf7dbe39f2706d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Indifference",
+   "artist": "Punched Orange",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/1/0/db1fb033e93cbb207883e0f3332e322c.mp3?hdnea=exp=1787253080~acl=/api/1/1/d/b/1/0/db1fb033e93cbb207883e0f3332e322c.mp3*~data=user_id=0,application_id=42~hmac=5283fa9378d2f5ce75dfd6a6acc89968d53a1ce9f2465de49602b768ce1de572",
+   "deezerUrl": "https://www.deezer.com/track/3335788011",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c8e3d9c76953f4ed02cded447d48801a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Convite",
+   "artist": "Dk47",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/5/0/3a572761ff4cf94da5dfee88d2cabfe2.mp3?hdnea=exp=1787253080~acl=/api/1/1/3/a/5/0/3a572761ff4cf94da5dfee88d2cabfe2.mp3*~data=user_id=0,application_id=42~hmac=443e7f0df764704623a2eb23716cfc9a67ecdd3718e5ccc797fb098df63a7fdf",
+   "deezerUrl": "https://www.deezer.com/track/2794771012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15a48a4bd901b7f10ac315c2b78f94e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Oye Como Va (South Beach Rockstars Radio Remix)",
+   "artist": "Tito Puente Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/b/0/69bcc0fe0c3b6fbbc82e3cf47ef52878.mp3?hdnea=exp=1787253080~acl=/api/1/1/6/9/b/0/69bcc0fe0c3b6fbbc82e3cf47ef52878.mp3*~data=user_id=0,application_id=42~hmac=2b9a1c6d963bf73d95662acc211e9bdcf2169542862cd0a40976b575ab9ee0d7",
+   "deezerUrl": "https://www.deezer.com/track/72591380",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e30a770a15d568b7dc0811f9c9e7895/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Javier Milei: El Último Punk",
+   "artist": "Una Bandita Indie de la Plata",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/d/0/b3d65bbcfc0130686be0049df709189a.mp3?hdnea=exp=1787253080~acl=/api/1/1/b/3/d/0/b3d65bbcfc0130686be0049df709189a.mp3*~data=user_id=0,application_id=42~hmac=0cd4831da99e6bb6b8c5bd18faeca3f07f2f6dc017b8be9be308fe5ea0b1e677",
+   "deezerUrl": "https://www.deezer.com/track/822167982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5be7be425dec792beb45b6f15566798f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Sem Final Feliz",
+   "artist": "Dk47",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/c/0/5fccc2c94c0c91397562a4b6b259c115.mp3?hdnea=exp=1787253080~acl=/api/1/1/5/f/c/0/5fccc2c94c0c91397562a4b6b259c115.mp3*~data=user_id=0,application_id=42~hmac=20d2e2d700e2092ac1c7e612e106f0b3a25af4cb952da3d4c6245409d2bb3299",
+   "deezerUrl": "https://www.deezer.com/track/2794770992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15a48a4bd901b7f10ac315c2b78f94e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Field Holler / Piney Woods / Lost Indian (Medley)",
+   "artist": "Bruce Molsky",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/0/0/56001ac38a119147b105398ec378862a.mp3?hdnea=exp=1787253080~acl=/api/1/1/5/6/0/0/56001ac38a119147b105398ec378862a.mp3*~data=user_id=0,application_id=42~hmac=05074f52603b970c68733aa60561d0835ff14d7671d1b851426dc98b5c3188a7",
+   "deezerUrl": "https://www.deezer.com/track/669995982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bfc23d4f82cc9037fec075d6e85bbb6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "¿Acaso las Gallinas Ponen Huevos?",
+   "artist": "El Cantante Tímido",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/2/0/242e436752d826fa1b5c19b01576aed1.mp3?hdnea=exp=1787253080~acl=/api/1/1/2/4/2/0/242e436752d826fa1b5c19b01576aed1.mp3*~data=user_id=0,application_id=42~hmac=ea8679baf4093455dff31ac43555d753294a3c731e917898acec93e0d4d73b5a",
+   "deezerUrl": "https://www.deezer.com/track/2590980642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f018dd76558454a0a166bc03c46d98fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Oye Como Va (Flip Le Frick Dub Remix)",
+   "artist": "Tito Puente Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/a/0/85a74011edf4bdd2ad4b2ddb1baf166e.mp3?hdnea=exp=1787253080~acl=/api/1/1/8/5/a/0/85a74011edf4bdd2ad4b2ddb1baf166e.mp3*~data=user_id=0,application_id=42~hmac=2a4517fb82fc348557bff338965815a627ed5830ee860dedf66608a8505b158e",
+   "deezerUrl": "https://www.deezer.com/track/16284855",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e899577c7b70415fd623d8c26a4bb8a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Home (EP Version)",
+   "artist": "Roo Panes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/5/0/295d1952d78fb40112059a6fc11414f5.mp3?hdnea=exp=1787253080~acl=/api/1/1/2/9/5/0/295d1952d78fb40112059a6fc11414f5.mp3*~data=user_id=0,application_id=42~hmac=c3446850893546d01d501864c1e0b0499a4cd49868935e4cf4c7103ba95d1a7f",
+   "deezerUrl": "https://www.deezer.com/track/630816122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dda1a244ccee35e414db985309cfbbe4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Indigo Home",
+   "artist": "Roo Panes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/6/0/4267b80fe6aa609793ec424f745bec2e.mp3?hdnea=exp=1787253080~acl=/api/1/1/4/2/6/0/4267b80fe6aa609793ec424f745bec2e.mp3*~data=user_id=0,application_id=42~hmac=d297bd1543d2ffd10aa5e5e5fc9fa6fa5bfda5176566a7b41b6b7a282066bcef",
+   "deezerUrl": "https://www.deezer.com/track/630816302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ce1c27ce6cfdee7380d4edb9a958be0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Going Out Of My Head",
+   "artist": "La India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/f/0/56f1d287a8ee8e9ddc4fd7eee9d27e6a.mp3?hdnea=exp=1787253080~acl=/api/1/1/5/6/f/0/56f1d287a8ee8e9ddc4fd7eee9d27e6a.mp3*~data=user_id=0,application_id=42~hmac=24e13ee9b87fc5e99057697577dcec6f9a3307a8a2cba5f6733611b539a190e2",
+   "deezerUrl": "https://www.deezer.com/track/2292707",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0466f2f30c84c19222edb313bc20294f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "pa ti toa <3",
+   "artist": "Ana Mena",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/7/0/f27d1d684f0c0818a6a3eac0f00a9702.mp3?hdnea=exp=1787253080~acl=/api/1/1/f/2/7/0/f27d1d684f0c0818a6a3eac0f00a9702.mp3*~data=user_id=0,application_id=42~hmac=768c76546bad946359cdcd5a1188e3f4d385d2089367aac8aa34d3c2bdf57d3c",
+   "deezerUrl": "https://www.deezer.com/track/4052755441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e42a9f2be99c7185d06b22b6fba3cf2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Penelope",
+   "artist": "Los Indios Tabajaras",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/5/0/b25c0bf1e2248b50e5da84b010de1bde.mp3?hdnea=exp=1787253080~acl=/api/1/1/b/2/5/0/b25c0bf1e2248b50e5da84b010de1bde.mp3*~data=user_id=0,application_id=42~hmac=799a17c15951b85a68a9a8278502c6c978e9e77cffcd7269eb4ac909dfeaf9ea",
+   "deezerUrl": "https://www.deezer.com/track/13237367",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07093612215362094a499b159fede1d2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Punchis, Punchis",
+   "artist": "Musicalísimo Fuego Indio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/c/0/5dcd54f638d8d23454942c81c9c342e3.mp3?hdnea=exp=1787253080~acl=/api/1/1/5/d/c/0/5dcd54f638d8d23454942c81c9c342e3.mp3*~data=user_id=0,application_id=42~hmac=eac4e527021983b0aaf0d291276893e77c5d621b10d83c0600a67633b531dffe",
+   "deezerUrl": "https://www.deezer.com/track/1012450372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f3e813fdb86e09240f609776fd0f45c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "puneindie",
+   "why": "search"
+  },
+  {
+   "title": "Deewana Kar Raha Hai",
+   "artist": "Javed Ali",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/7/0/e47aff3f087090a23f8ee62c9ba6c5b5.mp3?hdnea=exp=1787253080~acl=/api/1/1/e/4/7/0/e47aff3f087090a23f8ee62c9ba6c5b5.mp3*~data=user_id=0,application_id=42~hmac=a75104e063035969143f13df8953ec7b39a56c5c29539df906f79f27ab7160d7",
+   "deezerUrl": "https://www.deezer.com/track/3166512881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a811f45c5bf40ad4a06eab8d909e9440/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustanivocal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Brindavani Saarang - Brindavani Saarang - Jhaptal - Khayal",
+   "artist": "M. Venkatesh Kumar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/e/a/0/aeaeb8d32d43b5222d29e9988e74e32d.mp3?hdnea=exp=1787253081~acl=/api/1/1/a/e/a/0/aeaeb8d32d43b5222d29e9988e74e32d.mp3*~data=user_id=0,application_id=42~hmac=c41d97ac0200db0b4d4dcd63f5201db4d4e82d308667d3659fd253428e192b89",
+   "deezerUrl": "https://www.deezer.com/track/447008962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c06ab46b4284eaafe56236e9d11bc94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustanivocal",
+   "why": "search"
+  },
+  {
+   "title": "Raga Abhogi - Raga Abhogi - Drut Ektaal",
+   "artist": "Veena Sahasrabuddhe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/b/0/0/eb02fabc1f1021ead587f461b47f3f00.mp3?hdnea=exp=1787253081~acl=/api/1/1/e/b/0/0/eb02fabc1f1021ead587f461b47f3f00.mp3*~data=user_id=0,application_id=42~hmac=4ce0f00842d0b61a9e2a071b84bdb0cf120c577f7928b8a7d296e729260bae37",
+   "deezerUrl": "https://www.deezer.com/track/1595679",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e228dcefe19283ca321c4495681dd24f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustanivocal",
+   "why": "search"
+  },
+  {
+   "title": "Poorvi Drut Khayal",
+   "artist": "Arijit Mahalanabis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/e/0/91e21e874994924c597c4d9c3b6de3b7.mp3?hdnea=exp=1787253081~acl=/api/1/1/9/1/e/0/91e21e874994924c597c4d9c3b6de3b7.mp3*~data=user_id=0,application_id=42~hmac=d0300f549f90a09b7dddab5a2157053a53fb64a7f4e85af66adf1af1bc4666b6",
+   "deezerUrl": "https://www.deezer.com/track/64949951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6bebcdda1a9dd457dfe2897d28527c01/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustanivocal",
+   "why": "search"
+  },
+  {
+   "title": "Shree - Shree - Ektal-Khayal",
+   "artist": "M. Venkatesh Kumar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/c/0/beca9249a1e5ebf0917bea3656998bee.mp3?hdnea=exp=1787253081~acl=/api/1/1/b/e/c/0/beca9249a1e5ebf0917bea3656998bee.mp3*~data=user_id=0,application_id=42~hmac=b84cb52f5231f41d37f525ee432dee37275e15856c3cca8eeaa3a5a40eae14ba",
+   "deezerUrl": "https://www.deezer.com/track/447008992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c06ab46b4284eaafe56236e9d11bc94/250x250-000000-80-0-0.jpg",
+   "genreSlug": "hindustanivocal",
+   "why": "search"
+  }
+ ]
+}

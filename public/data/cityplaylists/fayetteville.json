@@ -1,0 +1,51 @@
+{
+ "citySlug": "fayetteville",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Backwoods",
+   "artist": "Arkansauce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/9/0/9993c1da5f4495fbad9eca36192ba982.mp3?hdnea=exp=1787252986~acl=/api/1/1/9/9/9/0/9993c1da5f4495fbad9eca36192ba982.mp3*~data=user_id=0,application_id=42~hmac=3614374d650d27ff1b7b365bc78d27e314f022a22fe5e8ab03fe8737dc1b47c8",
+   "deezerUrl": "https://www.deezer.com/track/387368861",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/081f34fd5f7b4b811a36b251fc29a194/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arkansasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Is A Dangerous Game",
+   "artist": "Arkansauce",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/b/c/0/1bc944afb7a84ed10da26da8dcb9b855.mp3?hdnea=exp=1787252986~acl=/api/1/1/1/b/c/0/1bc944afb7a84ed10da26da8dcb9b855.mp3*~data=user_id=0,application_id=42~hmac=4345b7b7bc974182b968d3621d6cc0e27e7e46791b15e6b3ef1b06ca54df5686",
+   "deezerUrl": "https://www.deezer.com/track/379816241",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24125593638eaacc9c46e6d15ddbe262/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arkansasindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Indignados",
+   "artist": "Keny Arkana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/1/0/e81cf80ed56614f1de9e71a3a2a40c3e.mp3?hdnea=exp=1787252986~acl=/api/1/1/e/8/1/0/e81cf80ed56614f1de9e71a3a2a40c3e.mp3*~data=user_id=0,application_id=42~hmac=8c13c4bcecdf0e7a2eaa51f7d504c1787863d3a07a8178909ed272f464b7256c",
+   "deezerUrl": "https://www.deezer.com/track/62594604",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab6faa8ce2f8d9cfa753dd06e4a04905/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arkansasindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Rock & Roll My Arkansas Soul",
+   "artist": "blackbearsix",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/8/0/db8eebff0663648a72fa9b64ce701081.mp3?hdnea=exp=1787252986~acl=/api/1/1/d/b/8/0/db8eebff0663648a72fa9b64ce701081.mp3*~data=user_id=0,application_id=42~hmac=afdace8df2043c79b9a77f4d6247d84f0e8477e33ab225852ee8e6364b784cf3",
+   "deezerUrl": "https://www.deezer.com/track/3221948881",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad4a2d964259ea39277fb87f9628a38d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arkansasindie",
+   "why": "search"
+  },
+  {
+   "title": "İzin Ver Yeter (feat. 1 Arkadaş)",
+   "artist": "Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/8/0/2c86e619269f3ea78dc40a90b78f8d55.mp3?hdnea=exp=1787252986~acl=/api/1/1/2/c/8/0/2c86e619269f3ea78dc40a90b78f8d55.mp3*~data=user_id=0,application_id=42~hmac=02e049504ff26b64dc3ea2b19347939f2acd70f070ae6148b9701548f1ac7878",
+   "deezerUrl": "https://www.deezer.com/track/693632252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47d4a2f1b2007d1d2fd30c5a09a16b9a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "arkansasindie",
+   "why": "search"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "citySlug": "victoriabc",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Clear in the Eye",
+   "artist": "Ocie Elliott",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/1/0/5918e4eae185ab749682007bb6102b80.mp3?hdnea=exp=1787253163~acl=/api/1/1/5/9/1/0/5918e4eae185ab749682007bb6102b80.mp3*~data=user_id=0,application_id=42~hmac=f24446e72fe4b38f7e0c507963d41d4e223cb0e5b32dcacbf7e1d4a121401cef",
+   "deezerUrl": "https://www.deezer.com/track/1611841192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce225334b2fd6c8864792ae5d53667e8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Run to You ",
+   "artist": "Ocie Elliott",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/8/0/1a80bf1a188e95ee3c976158530491f1.mp3?hdnea=exp=1787253163~acl=/api/1/1/1/a/8/0/1a80bf1a188e95ee3c976158530491f1.mp3*~data=user_id=0,application_id=42~hmac=2dafbc8b4023fb6e1d3f0c60e90e8e79f02379ebd776476ec5ce8d5ec4bf7ffc",
+   "deezerUrl": "https://www.deezer.com/track/1611841312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d01dc6857625fb77e56a32b61394acc9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tender love",
+   "artist": "Mounika.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/2/0/a3201a69bf1a402071ed21580475252c.mp3?hdnea=exp=1787253163~acl=/api/1/1/a/3/2/0/a3201a69bf1a402071ed21580475252c.mp3*~data=user_id=0,application_id=42~hmac=bbb95323eec6c4407f57d12024aa6242292ac2756e1ef3b99348d63d640c4ef3",
+   "deezerUrl": "https://www.deezer.com/track/2847302212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bdd6a687687a5a2e974b5e158c24878a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blessings",
+   "artist": "Hollow Coves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/5/0/935491e472a7f4612593c0eef645d527.mp3?hdnea=exp=1787253163~acl=/api/1/1/9/3/5/0/935491e472a7f4612593c0eef645d527.mp3*~data=user_id=0,application_id=42~hmac=62d181c641cd2730b0ecac06bf7509af28bf17a3d2d3aa51c44db6d66ec13ee4",
+   "deezerUrl": "https://www.deezer.com/track/1647874352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37254211ff46207257ae00560a856f6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  },
+  {
+   "title": "Love Brought Weight",
+   "artist": "Old Sea Brigade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/b/0/58b724b6c2359598fce6e5b013a507e8.mp3?hdnea=exp=1787253163~acl=/api/1/1/5/8/b/0/58b724b6c2359598fce6e5b013a507e8.mp3*~data=user_id=0,application_id=42~hmac=8beb05b27a3fdbfe75f950da04696af5ee529afa36247ebfcf02b4d8306dcbbf",
+   "deezerUrl": "https://www.deezer.com/track/1611904052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c6b12357acb1da634970aee1fa42d99/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  },
+  {
+   "title": "The Woods",
+   "artist": "Hollow Coves",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/4/0/464d3324f65142200649772ada54bdb6.mp3?hdnea=exp=1787253163~acl=/api/1/1/4/6/4/0/464d3324f65142200649772ada54bdb6.mp3*~data=user_id=0,application_id=42~hmac=54c7e912aa4bed5d18deb3771336faa73c161719c9d51bf0a4ccda90045c4365",
+   "deezerUrl": "https://www.deezer.com/track/1647876022",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/694999b0e2c9c832d2ab406f861f9a96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  },
+  {
+   "title": "Call Me When You Land",
+   "artist": "Old Sea Brigade",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/6/0/cc60d69d523a65784ec70a586fd4d3d3.mp3?hdnea=exp=1787253163~acl=/api/1/1/c/c/6/0/cc60d69d523a65784ec70a586fd4d3d3.mp3*~data=user_id=0,application_id=42~hmac=2c190e542f2be0e9f516021055510971dc568bdf1bcdde836c16a817329d1c96",
+   "deezerUrl": "https://www.deezer.com/track/1611910472",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49a6f8e6358f88b5d61effb0827afa5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  },
+  {
+   "title": "Resin",
+   "artist": "Dustin Tebbutt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/6/0/7768dc2dc5ed9831eb447127e36bae06.mp3?hdnea=exp=1787252630~acl=/api/1/1/7/7/6/0/7768dc2dc5ed9831eb447127e36bae06.mp3*~data=user_id=0,application_id=42~hmac=e26f21a20d987989c8c3a700441846a2fcb366f13ab464aa7f79009054c65546",
+   "deezerUrl": "https://www.deezer.com/track/1087579002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f83aa7399f738920bacef4643919e478/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  },
+  {
+   "title": "The Breach",
+   "artist": "Dustin Tebbutt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/0/0/7906a582850982f8342b9664c5c6c699.mp3?hdnea=exp=1787252630~acl=/api/1/1/7/9/0/0/7906a582850982f8342b9664c5c6c699.mp3*~data=user_id=0,application_id=42~hmac=e0e0e2d14547ba5fe1db8fb2e3558fedbd4c618d901a9039df660664a1c01c8e",
+   "deezerUrl": "https://www.deezer.com/track/90006587",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea2e194df472e4f86b7aab05ba27946d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "victoriabcindie",
+   "why": "related"
+  }
+ ]
+}

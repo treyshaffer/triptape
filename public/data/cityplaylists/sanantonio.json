@@ -1,0 +1,186 @@
+{
+ "citySlug": "sanantonio",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Slaughter Lane",
+   "artist": "Girl In A Coma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/1/0/b21622446fd898c3c39b622bdae4dc15.mp3?hdnea=exp=1787252936~acl=/api/1/1/b/2/1/0/b21622446fd898c3c39b622bdae4dc15.mp3*~data=user_id=0,application_id=42~hmac=b0fb15bb830aa3e8111c59f2d5e5c1cf590fcd45b86779464744626875884e8b",
+   "deezerUrl": "https://www.deezer.com/track/759458282",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88e70f8ab9de603dfa6b71f76b993fb1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yo Oigo",
+   "artist": "Girl In A Coma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/1/0/a312732e253d2c2030e598c70118ce45.mp3?hdnea=exp=1787252936~acl=/api/1/1/a/3/1/0/a312732e253d2c2030e598c70118ce45.mp3*~data=user_id=0,application_id=42~hmac=5f5aa89d25192493c19820673b272fcf47d3570ebe3d737149e4070db8b7464b",
+   "deezerUrl": "https://www.deezer.com/track/759252942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da812b2b39188cc8045c7ea3577707af/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Who Do You Dance For ?",
+   "artist": "Sahara Hotnights",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/1/0/e312ba15e26c26863b6b17ff31135d86.mp3?hdnea=exp=1787252937~acl=/api/1/1/e/3/1/0/e312ba15e26c26863b6b17ff31135d86.mp3*~data=user_id=0,application_id=42~hmac=ae297300bad8e73737ecc3f720a8dc32a887ab835c99dae3d7ef238e8c8f45d9",
+   "deezerUrl": "https://www.deezer.com/track/603693",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce08fb54f4347a44be0a97f95c603148/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "A Little Respect",
+   "artist": "Wheatus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/d/0/7ad25491a7e657b88645f8fd75ab46e5.mp3?hdnea=exp=1787252937~acl=/api/1/1/7/a/d/0/7ad25491a7e657b88645f8fd75ab46e5.mp3*~data=user_id=0,application_id=42~hmac=2dac45a7725b187fba0dd34a2ea54a85d5112f85d716418178c4496c333db221",
+   "deezerUrl": "https://www.deezer.com/track/870042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d49aa5d2e2917a46f6d1ad1fb7c2584b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "Alright Alright (Here's My Fist Where's the Fight ?)",
+   "artist": "Sahara Hotnights",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/4/0/4d4f55cd14eb85ac9e4d7d7d05e1447a.mp3?hdnea=exp=1787252937~acl=/api/1/1/4/d/4/0/4d4f55cd14eb85ac9e4d7d7d05e1447a.mp3*~data=user_id=0,application_id=42~hmac=95e2e4e75a350dd15541bff4ee3ab69d399a09b339cec0f1f3af2b99a63559f0",
+   "deezerUrl": "https://www.deezer.com/track/986252",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/094d8c968b11170756af00351977f10d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "Goodbye Earl",
+   "artist": "Me First and the Gimme Gimmes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/3/0/d23dd819d6b5214b2469d2a81251b613.mp3?hdnea=exp=1787252936~acl=/api/1/1/d/2/3/0/d23dd819d6b5214b2469d2a81251b613.mp3*~data=user_id=0,application_id=42~hmac=89da95dfb8d30119d07d637f058c592cf06370f6193362993a4e801df9846ee2",
+   "deezerUrl": "https://www.deezer.com/track/3471633101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9927958e273fd7c797bca2a94408fe96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "Country Roads",
+   "artist": "Me First and the Gimme Gimmes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/9/0/4a93f9a040a04a16c4f3ea938b57c918.mp3?hdnea=exp=1787252936~acl=/api/1/1/4/a/9/0/4a93f9a040a04a16c4f3ea938b57c918.mp3*~data=user_id=0,application_id=42~hmac=a1b89490c286c0b2d96cbb850a6c3708c4f96cf3f4f19e143359eb42a9d64861",
+   "deezerUrl": "https://www.deezer.com/track/3472334431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29fa01d2272b31dca8f8a876426ab31f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "Teenage Dirtbag (2020)",
+   "artist": "Wheatus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/f/0/a6f5edb99d7b46e32380a02817e45c3a.mp3?hdnea=exp=1787252937~acl=/api/1/1/a/6/f/0/a6f5edb99d7b46e32380a02817e45c3a.mp3*~data=user_id=0,application_id=42~hmac=9e1f3ff4c333f0874e07d925f9855117c1c925952b8c37409a3a1b663ba9ef25",
+   "deezerUrl": "https://www.deezer.com/track/1025590352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaff8566e85137a232e26609e0fe8a90/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "related"
+  },
+  {
+   "title": "Verdi: Otello: Atto Secondo: Tu?! Indietro! Fuggi!!",
+   "artist": "Jonas Kaufmann",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/d/0/72df3800983565cf0b3f596a43e9b260.mp3?hdnea=exp=1787252937~acl=/api/1/1/7/2/d/0/72df3800983565cf0b3f596a43e9b260.mp3*~data=user_id=0,application_id=42~hmac=a6784cccfffce20465b181750796abf39d648543fe0f7f499afd706092d4bb65",
+   "deezerUrl": "https://www.deezer.com/track/970466162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/11e72cfb596024e7c71cbcf40f3629a1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "search"
+  },
+  {
+   "title": "Himno A La Alegría",
+   "artist": "Aitana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3?hdnea=exp=1787252937~acl=/api/1/1/9/d/5/0/9d5aa8f4742b6cc111e904796c0f98c5.mp3*~data=user_id=0,application_id=42~hmac=ad16d955c45476f5a7d15f419a4dc28c90efe1e980e828134fc46c87c7607e9c",
+   "deezerUrl": "https://www.deezer.com/track/1340888672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/522228204f8a58857fb53618c7285d5c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sanantonioindie",
+   "why": "search"
+  },
+  {
+   "title": "Trato y Trato",
+   "artist": "Shelly Lares",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/e/0/1aefeebe0de878feb91838fb2b87fce4.mp3?hdnea=exp=1787252937~acl=/api/1/1/1/a/e/0/1aefeebe0de878feb91838fb2b87fce4.mp3*~data=user_id=0,application_id=42~hmac=a207b6582bab880f0d741e341d0ad356ae662d1f3419253b928ae4e0b065fc40",
+   "deezerUrl": "https://www.deezer.com/track/639225412",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/461645ed752516ebd815c5129be87e4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tejano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Baby Don't Go (feat. Ram Herrera)",
+   "artist": "Shelly Lares",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/9/0/3396c3ffa189e638d69527bfe9c3ffeb.mp3?hdnea=exp=1787252937~acl=/api/1/1/3/3/9/0/3396c3ffa189e638d69527bfe9c3ffeb.mp3*~data=user_id=0,application_id=42~hmac=2bd94cc60ddba5c48020d352a5840ea4394cea9b68edc57cd2f106484ef42df2",
+   "deezerUrl": "https://www.deezer.com/track/692638712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/54d204b9a2dad334cb00610d31dbdba4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tejano",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Monito (Retírate)",
+   "artist": "Jaime y los Chamacos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/2/0/da209859935bf3fb2006b03f91f55e9f.mp3?hdnea=exp=1787252938~acl=/api/1/1/d/a/2/0/da209859935bf3fb2006b03f91f55e9f.mp3*~data=user_id=0,application_id=42~hmac=8bc06731447dd62e7f39dd3d1bd4e150acc34823ac7b65457d720c2686d21e52",
+   "deezerUrl": "https://www.deezer.com/track/139694773",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3bf7aa9c7b5f7327f5bae6e7b26de6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tejano",
+   "why": "related"
+  },
+  {
+   "title": "X Novia",
+   "artist": "Jaime y los Chamacos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/d/0/9cdcd1b4d922a9b24856bf473cb925da.mp3?hdnea=exp=1787252938~acl=/api/1/1/9/c/d/0/9cdcd1b4d922a9b24856bf473cb925da.mp3*~data=user_id=0,application_id=42~hmac=581fc0a8b54ce8b7066632d58bfac119b7c33eb33556a61fe7b5ac3caa06c3c0",
+   "deezerUrl": "https://www.deezer.com/track/139694771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3bf7aa9c7b5f7327f5bae6e7b26de6f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tejano",
+   "why": "related"
+  },
+  {
+   "title": "That’s All I’ve Got to Say",
+   "artist": "Rebecca Valadez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/5/0/75532b31130ce100f23bd31f683e5dde.mp3?hdnea=exp=1787252939~acl=/api/1/1/7/5/5/0/75532b31130ce100f23bd31f683e5dde.mp3*~data=user_id=0,application_id=42~hmac=2edc47e10a690f282caecf92d2f752cb9b2f25829a2177534a908650e77d5217",
+   "deezerUrl": "https://www.deezer.com/track/1671300552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57607c2802b5aa7ed219072de58920bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newtejano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sabor Cowboy",
+   "artist": "Marco Brasil Filho",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/2/0/8320381bdd7b77f2917b305efac08b91.mp3?hdnea=exp=1787252939~acl=/api/1/1/8/3/2/0/8320381bdd7b77f2917b305efac08b91.mp3*~data=user_id=0,application_id=42~hmac=39de7b8d855f886abe1bafec685c40d98c8aab5178842a9e459db10464654f09",
+   "deezerUrl": "https://www.deezer.com/track/3835169431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/92ec720338cf1f327c00ddf9f03fc6c8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newtejano",
+   "why": "search"
+  },
+  {
+   "title": "Let's Go Cowboy",
+   "artist": "João Nelore & Texano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/7/0/fb73ce733fb52446463a152eb9aa33bf.mp3?hdnea=exp=1787252939~acl=/api/1/1/f/b/7/0/fb73ce733fb52446463a152eb9aa33bf.mp3*~data=user_id=0,application_id=42~hmac=0bd167c898759f5dab2ae51528239ca54ca516419b245afe33e80a99a5376e86",
+   "deezerUrl": "https://www.deezer.com/track/3115128931",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57aa0be351b01a44605a5cf8239f1914/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newtejano",
+   "why": "search"
+  },
+  {
+   "title": "Make It Mine",
+   "artist": "Sniper 66",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/0/0/550023994a8b8fd8b6a2547c64065b9f.mp3?hdnea=exp=1787252578~acl=/api/1/1/5/5/0/0/550023994a8b8fd8b6a2547c64065b9f.mp3*~data=user_id=0,application_id=42~hmac=dd483d750d1d740384fd4513811191b88459cf972ae7fe07e4fb64c676c9649e",
+   "deezerUrl": "https://www.deezer.com/track/584049682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb87f16eedf3a8ff411c4382cb02b7b0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Doesn't Matter Anymore",
+   "artist": "Sniper 66",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/3/0/d93d5bc4603d5451d745d0a9450403b4.mp3?hdnea=exp=1787252578~acl=/api/1/1/d/9/3/0/d93d5bc4603d5451d745d0a9450403b4.mp3*~data=user_id=0,application_id=42~hmac=59bc937417d1825d1fe672ef83505387dbf01244872381f4967ba33f0eb20d0e",
+   "deezerUrl": "https://www.deezer.com/track/140155247",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5102026eb894c6e0d67bc0ce4781b669/250x250-000000-80-0-0.jpg",
+   "genreSlug": "texaspunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Las Miradas",
+   "artist": "Gary Hobbs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/0/0/510a0308fa3a6668ae6bc162fceb5d03.mp3?hdnea=exp=1787252938~acl=/api/1/1/5/1/0/0/510a0308fa3a6668ae6bc162fceb5d03.mp3*~data=user_id=0,application_id=42~hmac=86d5b9e1bdd2edb1f945308fb0fa01fce0b1345a0d2201c8ea05800a8f083155",
+   "deezerUrl": "https://www.deezer.com/track/3466937",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef2ec4b59ade73ba6ddb9a266f9af5f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tejano",
+   "why": "related"
+  }
+ ]
+}

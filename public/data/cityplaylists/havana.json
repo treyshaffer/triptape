@@ -1,0 +1,186 @@
+{
+ "citySlug": "havana",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Mariposita de Primavera",
+   "artist": "Los Guaracheros de Oriente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/3/0/b8322ed92fce01004487dada24ec22cf.mp3?hdnea=exp=1787252716~acl=/api/1/1/b/8/3/0/b8322ed92fce01004487dada24ec22cf.mp3*~data=user_id=0,application_id=42~hmac=6e2258591d7249904bc887b6550c613ad7908303e5b22542aac672c5106ecc56",
+   "deezerUrl": "https://www.deezer.com/track/81615666",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/942385e91981b58426f37f27ea03184f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicatradicionalcubana",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Pagaré",
+   "artist": "Los Guaracheros de Oriente",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/0/0/090493a583ff27fb2c821aad4e920e95.mp3?hdnea=exp=1787252716~acl=/api/1/1/0/9/0/0/090493a583ff27fb2c821aad4e920e95.mp3*~data=user_id=0,application_id=42~hmac=3aed3e443eb555298b5008a96cf4dd999da768b873beacc24e07400ca8447e4e",
+   "deezerUrl": "https://www.deezer.com/track/81615674",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/942385e91981b58426f37f27ea03184f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicatradicionalcubana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Maria Cristina",
+   "artist": "Ñico Saquito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/e/0/dce6cf358534a5235dc446c587574ff8.mp3?hdnea=exp=1787252716~acl=/api/1/1/d/c/e/0/dce6cf358534a5235dc446c587574ff8.mp3*~data=user_id=0,application_id=42~hmac=0b39c05d3907a7378ef47b0caccf2bf2552794f1c5b2ccbbefc2e998fd96b23d",
+   "deezerUrl": "https://www.deezer.com/track/123624604",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c5a452f7611cc85fbe0d49edfd49f7d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "musicatradicionalcubana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Solos Tú y Yo",
+   "artist": "Salsa Cubana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/2/0/ec2fbe92cf6f09a408d13337ebd30d76.mp3?hdnea=exp=1787252718~acl=/api/1/1/e/c/2/0/ec2fbe92cf6f09a408d13337ebd30d76.mp3*~data=user_id=0,application_id=42~hmac=2a6e8c213f9bb594193e5807de7546248b8263a82d4bc2f763f4343a90e73873",
+   "deezerUrl": "https://www.deezer.com/track/1703565417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e507daa7c1fac61c971ee879438e8c38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsacubana",
+   "why": "search"
+  },
+  {
+   "title": "Salsa Cubana",
+   "artist": "PMOL Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/5/0/e15e1e40abe825c8f28c1178ec48b79e.mp3?hdnea=exp=1787252718~acl=/api/1/1/e/1/5/0/e15e1e40abe825c8f28c1178ec48b79e.mp3*~data=user_id=0,application_id=42~hmac=60eaa817198a21526b71c6b4d3b301a00f91bba7727bbbe906ec840ded3f6c5a",
+   "deezerUrl": "https://www.deezer.com/track/2592882662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/afaaaa25385c1af597c4427698b0a556/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsacubana",
+   "why": "search"
+  },
+  {
+   "title": "Sueno Contigo",
+   "artist": "Salsa Cubana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/b/0/d9bd314f48813b52d41637457928b02d.mp3?hdnea=exp=1787252718~acl=/api/1/1/d/9/b/0/d9bd314f48813b52d41637457928b02d.mp3*~data=user_id=0,application_id=42~hmac=0e93466cbcaf966ab6b0bf2726fff29eb320024b253dead1efc64a5274168305",
+   "deezerUrl": "https://www.deezer.com/track/1703565397",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e507daa7c1fac61c971ee879438e8c38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "salsacubana",
+   "why": "search"
+  },
+  {
+   "title": "Gloria's Step",
+   "artist": "Joe Lovano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/a/b/0/2ab89482c0fd8052839f6024e538335b.mp3?hdnea=exp=1787252718~acl=/api/1/1/2/a/b/0/2ab89482c0fd8052839f6024e538335b.mp3*~data=user_id=0,application_id=42~hmac=3e074445c678795d3454f3108e7c26b0fee2c6a890c78271520bdf136be59f6c",
+   "deezerUrl": "https://www.deezer.com/track/3508865",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fca402fa676691c360a4f8e19b7ba74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jazzcubano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hot House",
+   "artist": "Joe Lovano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/e/0/d0e25bf55e9176cea0500f0a29c7950f.mp3?hdnea=exp=1787252718~acl=/api/1/1/d/0/e/0/d0e25bf55e9176cea0500f0a29c7950f.mp3*~data=user_id=0,application_id=42~hmac=95ce5fbcceeb66a13d37edacaebd4ac1343502e09ecc62ff6c911c70b16ceba5",
+   "deezerUrl": "https://www.deezer.com/track/3508864",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fca402fa676691c360a4f8e19b7ba74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jazzcubano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Quite Place",
+   "artist": "Ron Carter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/d/0/9cdd8c1c9f415bb341afe30fda955028.mp3?hdnea=exp=1787252718~acl=/api/1/1/9/c/d/0/9cdd8c1c9f415bb341afe30fda955028.mp3*~data=user_id=0,application_id=42~hmac=63193ba3ac1fe64e32ec98121af01c13f8953bd6f7bfd54fc2b76626be4ce491",
+   "deezerUrl": "https://www.deezer.com/track/1497996372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b630bd6cf49a3ad2e33179691df7a15/250x250-000000-80-0-0.jpg",
+   "genreSlug": "jazzcubano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mi Quinto",
+   "artist": "Los Papines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/b/0/22b76445b8ec4cfb5a1eff6ebdaedde3.mp3?hdnea=exp=1787252719~acl=/api/1/1/2/2/b/0/22b76445b8ec4cfb5a1eff6ebdaedde3.mp3*~data=user_id=0,application_id=42~hmac=e73e867ba128dce8b26e7b549edd414b08427a01ac98042f21d029fc752e8492",
+   "deezerUrl": "https://www.deezer.com/track/3223839441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07f3f387d6005738261d38d823aa9c07/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cubanrumba",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Bodeguero",
+   "artist": "Orquesta Aragón",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/f/1/0/7f1b5b6af48a2ad8c7d16c0640de0541.mp3?hdnea=exp=1787252719~acl=/api/1/1/7/f/1/0/7f1b5b6af48a2ad8c7d16c0640de0541.mp3*~data=user_id=0,application_id=42~hmac=0b5d6e3c7c99b2c67ca08b4fbf6d34bd08c788d72d5b4f9aa654ec1f99f39302",
+   "deezerUrl": "https://www.deezer.com/track/3440720951",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2df798d8093518ee65ca45d95a8178f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cubanrumba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Qué linda va",
+   "artist": "Los Papines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/f/0/bdf487bc0b43c8ac06f5ad8afb97632b.mp3?hdnea=exp=1787252719~acl=/api/1/1/b/d/f/0/bdf487bc0b43c8ac06f5ad8afb97632b.mp3*~data=user_id=0,application_id=42~hmac=9bf48e7853a4aee01910649b3a2f4e60c5bc10386236f97fe18ffbc06745fc8a",
+   "deezerUrl": "https://www.deezer.com/track/507871192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ea5edeaff606733aba252181012cbdd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cubanrumba",
+   "why": "exemplar"
+  },
+  {
+   "title": "Llegue Pa Quedarme Con To",
+   "artist": "DJ Unic",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/f/0/86ffbb3b51822d877bbec57c75237acd.mp3?hdnea=exp=1787252721~acl=/api/1/1/8/6/f/0/86ffbb3b51822d877bbec57c75237acd.mp3*~data=user_id=0,application_id=42~hmac=8f2910ad6bc47de6e418bbfea7dc5d27e9988a0d151b2d78d6d400c9a43bb24a",
+   "deezerUrl": "https://www.deezer.com/track/455768912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/089e758d7b096043fc429799c7cc7f5a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cubaton",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Que Me Hago El Yonki",
+   "artist": "El Yonki",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/c/d/0/9cd7e668a86244b5c60e53e999ca18c9.mp3?hdnea=exp=1787252721~acl=/api/1/1/9/c/d/0/9cd7e668a86244b5c60e53e999ca18c9.mp3*~data=user_id=0,application_id=42~hmac=bb9cb099c9b910778249b24e9d76c148c453bd74e741ff5f8b28ac4bd83948c4",
+   "deezerUrl": "https://www.deezer.com/track/63066273",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aca8fc265a64db18f42430bab3027223/250x250-000000-80-0-0.jpg",
+   "genreSlug": "cubaton",
+   "why": "exemplar"
+  },
+  {
+   "title": "La Mujer Piropo",
+   "artist": "Giraldo Piloto Y Klimax",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/8/0/e781c60f9aa178480d460eaecc50c079.mp3?hdnea=exp=1787252722~acl=/api/1/1/e/7/8/0/e781c60f9aa178480d460eaecc50c079.mp3*~data=user_id=0,application_id=42~hmac=b72cbd0d3ef378e4bf78b7acfc518fe72bfee96d66286222e2fc4c19287a1744",
+   "deezerUrl": "https://www.deezer.com/track/3811684852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e922dce75af14b94b5bee24bec300c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "timba",
+   "why": "exemplar"
+  },
+  {
+   "title": "No Queda Nada",
+   "artist": "Giraldo Piloto Y Klimax",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/c/c/0/5ccbee200f8abd66f8f0652cc8e5d77f.mp3?hdnea=exp=1787252722~acl=/api/1/1/5/c/c/0/5ccbee200f8abd66f8f0652cc8e5d77f.mp3*~data=user_id=0,application_id=42~hmac=c633a026da69d20113e5891e960e02857a043bd92d49948ba8d8858b3aad3348",
+   "deezerUrl": "https://www.deezer.com/track/4091843001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/453382f6ecb8977966a354b6f13820e9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "timba",
+   "why": "exemplar"
+  },
+  {
+   "title": "El Camino",
+   "artist": "Tata Guines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/9/0/7b9ec07ed831fceda24313deff6ae846.mp3?hdnea=exp=1787252723~acl=/api/1/1/7/b/9/0/7b9ec07ed831fceda24313deff6ae846.mp3*~data=user_id=0,application_id=42~hmac=32fdc03b98024cc473406dd26518e5b72aeb6a215db0ff236a0e29b3fbe21bd4",
+   "deezerUrl": "https://www.deezer.com/track/14567748",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a921131e7e04cddeab6a4023ea28dc1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrocubanpercussion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Columbia",
+   "artist": "Tata Guines",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/f/0/1df3762353594731f7fa0ec218658e3b.mp3?hdnea=exp=1787252723~acl=/api/1/1/1/d/f/0/1df3762353594731f7fa0ec218658e3b.mp3*~data=user_id=0,application_id=42~hmac=1a0a5f98637add82826537924e62caca23a26d2165a6ba1907f45cf187dc7f12",
+   "deezerUrl": "https://www.deezer.com/track/95896230",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ae4124bfd61e8fc493771cb38c628c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "afrocubanpercussion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ella y él (En Vivo)",
+   "artist": "Santiago Feliú",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/d/0/19d141257f091085a881aa9994df6fb5.mp3?hdnea=exp=1787252725~acl=/api/1/1/1/9/d/0/19d141257f091085a881aa9994df6fb5.mp3*~data=user_id=0,application_id=42~hmac=08487b0c0741003ba51bf1a4b5bca6864b5ce8a14dd7432d99bcd63688d8b88c",
+   "deezerUrl": "https://www.deezer.com/track/948552952",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee06a82c86cf11b729f59799b689b0ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trova",
+   "why": "exemplar"
+  },
+  {
+   "title": "Canción de la CJC (En Vivo)",
+   "artist": "Santiago Feliú",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/1/0/751d919569d04c6dcdccbc3b097fa686.mp3?hdnea=exp=1787252725~acl=/api/1/1/7/5/1/0/751d919569d04c6dcdccbc3b097fa686.mp3*~data=user_id=0,application_id=42~hmac=6463a546ba0bd9228209fe6989d7093536466fb5d308c09623adfceb7f17cae7",
+   "deezerUrl": "https://www.deezer.com/track/948553002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee06a82c86cf11b729f59799b689b0ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trova",
+   "why": "exemplar"
+  }
+ ]
+}

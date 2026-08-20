@@ -1,0 +1,186 @@
+{
+ "citySlug": "providence",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Come My Way",
+   "artist": "Brown Bird",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/f/0/bcf8988ba7263da3f7354d1190900f20.mp3?hdnea=exp=1787252978~acl=/api/1/1/b/c/f/0/bcf8988ba7263da3f7354d1190900f20.mp3*~data=user_id=0,application_id=42~hmac=e7a6d989989d376838f67fa5f9121280e287e1ca1c27f83a654a251ff32b2d9a",
+   "deezerUrl": "https://www.deezer.com/track/16372678",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44227d056a5e6bee90fc35ef3a2ba40d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ragged Old Town",
+   "artist": "Brown Bird",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/4/0/5b473bc44f33dee11d0bc0aa16599828.mp3?hdnea=exp=1787252978~acl=/api/1/1/5/b/4/0/5b473bc44f33dee11d0bc0aa16599828.mp3*~data=user_id=0,application_id=42~hmac=d38dfb10d2a00e6b6ce3e79d2d92024c27db2867a3a92ada80fc9a78580e9c72",
+   "deezerUrl": "https://www.deezer.com/track/12361902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87a83d8e73b0b0d42603f7e81108f2bc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Yes Indeed! (Live at Newport Jazz Festival, Rhode Island, 7/5/1958)",
+   "artist": "Ray Charles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/4/0/bc474510d26867f5ccd8c659d5f7c2a8.mp3?hdnea=exp=1787252979~acl=/api/1/1/b/c/4/0/bc474510d26867f5ccd8c659d5f7c2a8.mp3*~data=user_id=0,application_id=42~hmac=b754f4811e91e4e09119e1c192b2649fac7478ca523a1956356bc83bddac2052",
+   "deezerUrl": "https://www.deezer.com/track/688221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72c040d28fb132ad916886ece3f0c8b2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "search"
+  },
+  {
+   "title": "Savages",
+   "artist": "The Bones of J.R. Jones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/3/0/e33470f8f250dedc48c015a61cbf7604.mp3?hdnea=exp=1787252859~acl=/api/1/1/e/3/3/0/e33470f8f250dedc48c015a61cbf7604.mp3*~data=user_id=0,application_id=42~hmac=0fc8aab9bb275c8a5e3aba259f6ff5e02dcc17a58360324db078b2759ea56c2c",
+   "deezerUrl": "https://www.deezer.com/track/3315013821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53f7ed26f4cb8d55cfd3fcc29e3b2112/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "St. James Infirmary",
+   "artist": "The Bridge City Sinners",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/3/6/0/d3644dfe564a140dcc755f8985cdac54.mp3?hdnea=exp=1787252859~acl=/api/1/1/d/3/6/0/d3644dfe564a140dcc755f8985cdac54.mp3*~data=user_id=0,application_id=42~hmac=91f8c5739b6356cc39763166a7f4c64745f17c2ae33f5d315d2af0a5f6172ae8",
+   "deezerUrl": "https://www.deezer.com/track/395095902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0866bd975481571d2300ff42bd4311c0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "Bad Moves",
+   "artist": "The Bones of J.R. Jones",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/9/0/539c25502fa3002d630c7861dd844456.mp3?hdnea=exp=1787252859~acl=/api/1/1/5/3/9/0/539c25502fa3002d630c7861dd844456.mp3*~data=user_id=0,application_id=42~hmac=de0969c759b3ae62b316c0e4bc963667e004debb06d00b96fa343676808e2f3c",
+   "deezerUrl": "https://www.deezer.com/track/1192830342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a75a616890df4c7052060d0d6721a31/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "Kreacher",
+   "artist": "The Bridge City Sinners",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/4/b/0/d4b00a295a5bf79210a52f57dee977e6.mp3?hdnea=exp=1787252859~acl=/api/1/1/d/4/b/0/d4b00a295a5bf79210a52f57dee977e6.mp3*~data=user_id=0,application_id=42~hmac=176e1796b96a20ca686537e7895bda876c09e2cd0f7b501b5af46aa0c6ebcc5d",
+   "deezerUrl": "https://www.deezer.com/track/667952372",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0011910f57dea31ac5fa52c6333b5aa9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "The Plank",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3?hdnea=exp=1787252860~acl=/api/1/1/1/a/9/0/1a9c31d4d640ad12829491701ce3a583.mp3*~data=user_id=0,application_id=42~hmac=149ba6b48e35e87cd66f5783258c5720ae883da7685ba8e7b8d23038158e62dd",
+   "deezerUrl": "https://www.deezer.com/track/62435616",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "Old Number Seven",
+   "artist": "The Devil Makes Three",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/7/4/0/2741a392e8a2a58db4b8d2de627a89fc.mp3?hdnea=exp=1787252860~acl=/api/1/1/2/7/4/0/2741a392e8a2a58db4b8d2de627a89fc.mp3*~data=user_id=0,application_id=42~hmac=7a6ef772eef7f6f55af934357e807cb6c941103d1e98d73f120134abd927467d",
+   "deezerUrl": "https://www.deezer.com/track/62435621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78fc4a0e2779605a2e349fabbd4c090d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandindie",
+   "why": "related"
+  },
+  {
+   "title": "You Can't Get out of My Heart",
+   "artist": "Mike Francis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/c/0/79cde7f8b50419449c64ec9623ee1cf9.mp3?hdnea=exp=1787252979~acl=/api/1/1/7/9/c/0/79cde7f8b50419449c64ec9623ee1cf9.mp3*~data=user_id=0,application_id=42~hmac=19608b54ddb289ce9e196949b5d2b8524d9d24af6b24cbd3b13246cd546ce8fa",
+   "deezerUrl": "https://www.deezer.com/track/3202305091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c73724a9cf3a605ef4b3b14a3d9c6640/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Friends",
+   "artist": "Mike Francis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/7/0/597f704fd6b14c80e9586ee88c6b50e2.mp3?hdnea=exp=1787252979~acl=/api/1/1/5/9/7/0/597f704fd6b14c80e9586ee88c6b50e2.mp3*~data=user_id=0,application_id=42~hmac=3b3c5d752177c715f6485cf30924164a1e1908bbf6d97498029691b7919d5477",
+   "deezerUrl": "https://www.deezer.com/track/357496331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/875fef53554fc78be42cb0b664d39328/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Together (Extended Version)",
+   "artist": "Amii Stewart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/4/0/8845de30663d43150475b83d765f11e6.mp3?hdnea=exp=1787252979~acl=/api/1/1/8/8/4/0/8845de30663d43150475b83d765f11e6.mp3*~data=user_id=0,application_id=42~hmac=db072f71f288cc20bbe7353f8b9650298d15602264c8200b1d2c5c1dc91b0498",
+   "deezerUrl": "https://www.deezer.com/track/7665420",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d352714b2e42a78b0ec17b3e8bebafc9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "exemplar"
+  },
+  {
+   "title": "Half a Minute (Joey Negro Remix)",
+   "artist": "Matt Bianco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/d/0/80d8d1d97034cc9b5b33630acf5d6295.mp3?hdnea=exp=1787252980~acl=/api/1/1/8/0/d/0/80d8d1d97034cc9b5b33630acf5d6295.mp3*~data=user_id=0,application_id=42~hmac=c157cbb24a9f7671e26a48c8588993f4026945523e0ef14ff4cc73e4f2758a0f",
+   "deezerUrl": "https://www.deezer.com/track/1708614067",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4394fb44b61bc4cf66b7ff85af3fbf2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  },
+  {
+   "title": "If You Don't Know Me by Now (2008 Remaster)",
+   "artist": "Simply Red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/a/0/1ea628075d071785b7270899165d27db.mp3?hdnea=exp=1787252979~acl=/api/1/1/1/e/a/0/1ea628075d071785b7270899165d27db.mp3*~data=user_id=0,application_id=42~hmac=40a8ff99950dd3b63b236af5c420e620e2c5dbeb01615078db3f7b25771a68ab",
+   "deezerUrl": "https://www.deezer.com/track/2477046",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a54a3f7dca98a52cbaaeed00ae2e3937/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  },
+  {
+   "title": "Cowboys and Angels (2010 Remastered Version)",
+   "artist": "George Michael",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/5/0/935dc82d89fa79c191159410c5cc5415.mp3?hdnea=exp=1787252980~acl=/api/1/1/9/3/5/0/935dc82d89fa79c191159410c5cc5415.mp3*~data=user_id=0,application_id=42~hmac=16416fe835ace60d395a1aa45dad2af106ba463b53e5545e81a5c53767bc9883",
+   "deezerUrl": "https://www.deezer.com/track/10392080",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c9fd7e1257024bff5be2a795fc7e5ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  },
+  {
+   "title": "More Than I Can Bear (Without Basia)",
+   "artist": "Matt Bianco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/2/6/0/32604263aa52a0edb7715605070e7788.mp3?hdnea=exp=1787252980~acl=/api/1/1/3/2/6/0/32604263aa52a0edb7715605070e7788.mp3*~data=user_id=0,application_id=42~hmac=860a0358168cb928918c70440b7fb8ff5f152bdf30654b03585b13c8f058b78a",
+   "deezerUrl": "https://www.deezer.com/track/498321942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f51aad54ff9ac5662ffb690877177d4f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  },
+  {
+   "title": "Freedom! '90 (Remastered)",
+   "artist": "George Michael",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d69e9e0521f5c8c4d07c718f4e4e4c1d.mp3?hdnea=exp=1787252980~acl=/api/1/1/d/6/9/0/d69e9e0521f5c8c4d07c718f4e4e4c1d.mp3*~data=user_id=0,application_id=42~hmac=e64691ad5571617caa1e9c47085681e2ba9e5b536385ce576d3a527f5646a09a",
+   "deezerUrl": "https://www.deezer.com/track/10392088",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c9fd7e1257024bff5be2a795fc7e5ca/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  },
+  {
+   "title": "Sarcophagi of the Soul",
+   "artist": "Revocation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/4/0/b943d98dea1e0cc498f3363882f0d02a.mp3?hdnea=exp=1787252980~acl=/api/1/1/b/9/4/0/b943d98dea1e0cc498f3363882f0d02a.mp3*~data=user_id=0,application_id=42~hmac=ecdbfcec245102debe52b88544a5ff961f18bed44793f31dd52bf1ec16e45064",
+   "deezerUrl": "https://www.deezer.com/track/3339133801",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1aa76cae1d5bb73d2c04f78890bf553f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newenglandmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dystopian Vermin",
+   "artist": "Revocation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/c/0/c7c7b4d762c9cc410192d2e5dcc1957f.mp3?hdnea=exp=1787252980~acl=/api/1/1/c/7/c/0/c7c7b4d762c9cc410192d2e5dcc1957f.mp3*~data=user_id=0,application_id=42~hmac=886622ad247f53d221a2c8b4df41c5765fa8fd59444522bbc316889706a634be",
+   "deezerUrl": "https://www.deezer.com/track/3339133821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1aa76cae1d5bb73d2c04f78890bf553f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "newenglandmetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Holding Back the Years (2008 Remaster)",
+   "artist": "Simply Red",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/4/0/4549456bf8d5d0ca779344ceed0f393c.mp3?hdnea=exp=1787252979~acl=/api/1/1/4/5/4/0/4549456bf8d5d0ca779344ceed0f393c.mp3*~data=user_id=0,application_id=42~hmac=279e875a135cf111026641be950692c1e481d049021fc216ab3f34742c989546",
+   "deezerUrl": "https://www.deezer.com/track/2477001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2030cf7bbb1ed65712a2b567f24029a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rhodeislandrap",
+   "why": "related"
+  }
+ ]
+}

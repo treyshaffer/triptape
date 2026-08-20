@@ -1,0 +1,168 @@
+{
+ "citySlug": "jakarta",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Jumătate",
+   "artist": "Sore",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/5/0/2351b1983c5a09523baf5a4a269cafda.mp3?hdnea=exp=1787253232~acl=/api/1/1/2/3/5/0/2351b1983c5a09523baf5a4a269cafda.mp3*~data=user_id=0,application_id=42~hmac=d252a6db7c00b3c559e9e1b2bbceafb537511b40c11d6b4cc2afd73b6ea2879a",
+   "deezerUrl": "https://www.deezer.com/track/631807962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4f70b52ce7b5e91c7bcf1a44cd435be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Power Of Love",
+   "artist": "Lala Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/a/0/78a9cb0114c8c6a0798ca473c7bc94ca.mp3?hdnea=exp=1787253232~acl=/api/1/1/7/8/a/0/78a9cb0114c8c6a0798ca473c7bc94ca.mp3*~data=user_id=0,application_id=42~hmac=a6c5e6871588d6293dda873e9edde461c5a80e8e7298d7a9d9004282110f7db2",
+   "deezerUrl": "https://www.deezer.com/track/1797179537",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84cc594fabc4669792226cd7add409e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "E OK",
+   "artist": "Mark Stam",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/6/0/cf6e008acecb0160a32a392c7ea6dc8d.mp3?hdnea=exp=1787253232~acl=/api/1/1/c/f/6/0/cf6e008acecb0160a32a392c7ea6dc8d.mp3*~data=user_id=0,application_id=42~hmac=4303f090e9e2c8b5be3c8e4b4c785bace6044212593812e8a6f2693d3a3f484e",
+   "deezerUrl": "https://www.deezer.com/track/1172832782",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/89005bf1ca95563bcf730c3e086286ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Nu mă întorc (12.09.2024)",
+   "artist": "Mario",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/8/0/068b1b9a6e89ac3c2bba43de76da9b34.mp3?hdnea=exp=1787253233~acl=/api/1/1/0/6/8/0/068b1b9a6e89ac3c2bba43de76da9b34.mp3*~data=user_id=0,application_id=42~hmac=827ca68a8da99e6421a70d871cfefbd51a01757f283c494db84f2955a7cf4e62",
+   "deezerUrl": "https://www.deezer.com/track/3134441301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a647e2a88bc6afcda70109123b081484/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Gresesc",
+   "artist": "Antonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/7/0/9174ac133d35b11f0a50f47ea5cbf5cb.mp3?hdnea=exp=1787253233~acl=/api/1/1/9/1/7/0/9174ac133d35b11f0a50f47ea5cbf5cb.mp3*~data=user_id=0,application_id=42~hmac=a97fd091c7096852b50c3a19be024abd3c826933d6ce64beeb0f3225f5e7977d",
+   "deezerUrl": "https://www.deezer.com/track/138341237",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4d1eb4ecba1647cd03316bffcf3ca481/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Marionette",
+   "artist": "Antonia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/8/0/5b817b65e5d81095229f47d423cf3f15.mp3?hdnea=exp=1787253233~acl=/api/1/1/5/b/8/0/5b817b65e5d81095229f47d423cf3f15.mp3*~data=user_id=0,application_id=42~hmac=bf8bf81940b66832efdb81eaac185466439ce353b0ade241f8abdca15267edc2",
+   "deezerUrl": "https://www.deezer.com/track/68985231",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8050004248d99f4a579828820cad6310/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Una Favela",
+   "artist": "Qodës",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/4/0/8b452aa3def01371eb7541fc7dd2254b.mp3?hdnea=exp=1787253233~acl=/api/1/1/8/b/4/0/8b452aa3def01371eb7541fc7dd2254b.mp3*~data=user_id=0,application_id=42~hmac=3ce042a4a826f238cf96a66a8fedd9f3b5fe2e80b01ce29032933d77d463080b",
+   "deezerUrl": "https://www.deezer.com/track/1687667047",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/51b5ddbfa638d15048dbe339f78f969a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Scumpă foc",
+   "artist": "Smiley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/2/0/e52d881874a21473d06340a841fa9510.mp3?hdnea=exp=1787253233~acl=/api/1/1/e/5/2/0/e52d881874a21473d06340a841fa9510.mp3*~data=user_id=0,application_id=42~hmac=ea1b0a6dea61af384599e80bad7782576af913ee67d292f5cf56e51c01520aa4",
+   "deezerUrl": "https://www.deezer.com/track/3374196311",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e090db591891fe3821eddb6a5c8a5e32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "În alte vieți",
+   "artist": "Emaa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/8/9/0/6897cfd7abc9544aeb5afe85d319abae.mp3?hdnea=exp=1787253233~acl=/api/1/1/6/8/9/0/6897cfd7abc9544aeb5afe85d319abae.mp3*~data=user_id=0,application_id=42~hmac=3daf928e8aca2e8360f9ae7717ac8b7993d73f7e7fd2957347869ca331b31dcc",
+   "deezerUrl": "https://www.deezer.com/track/2649899642",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa95c4e4fdaa00b9a983f9eca7c336a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Inimă stai",
+   "artist": "Mario",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/f/0/01fe5322ac3bcd7fe82ccdd5f4f00c35.mp3?hdnea=exp=1787253233~acl=/api/1/1/0/1/f/0/01fe5322ac3bcd7fe82ccdd5f4f00c35.mp3*~data=user_id=0,application_id=42~hmac=af1f722e5f4982b68754154ade8564409d9b313f1e9366c634524ebd0fd6b6ae",
+   "deezerUrl": "https://www.deezer.com/track/1994483827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bcec965c140e791f54a5d3f76a13b650/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Days of Summer (Toesup Remix)",
+   "artist": "Smiley",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/a/0/99aed5e95e7e44ba370c566e1a123519.mp3?hdnea=exp=1787253233~acl=/api/1/1/9/9/a/0/99aed5e95e7e44ba370c566e1a123519.mp3*~data=user_id=0,application_id=42~hmac=bb7d2afc090d6356bb5ac2951b16fafabc98456ea52001c89ef83adae8a2a34f",
+   "deezerUrl": "https://www.deezer.com/track/2585827802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f624603708080a2eaf08cc200a7b2b2a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "S-a furat mireasa",
+   "artist": "Damian & Brothers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/8/0/e98dd57c91d9240489e4e05afc6f56a9.mp3?hdnea=exp=1787253233~acl=/api/1/1/e/9/8/0/e98dd57c91d9240489e4e05afc6f56a9.mp3*~data=user_id=0,application_id=42~hmac=1ffb2ea81f352ca8ed06b02c89d3e123a88670835925c2df201094d1b3cfb109",
+   "deezerUrl": "https://www.deezer.com/track/3549857721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d7d65ee5ef31612e0c63e0f98a72d6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Combinația",
+   "artist": "Alex Velea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/e/0/ede2726e48fd9fa29e67c6df62ebf0a8.mp3?hdnea=exp=1787253233~acl=/api/1/1/e/d/e/0/ede2726e48fd9fa29e67c6df62ebf0a8.mp3*~data=user_id=0,application_id=42~hmac=9c4a6a983a5a229571e11944a1bc1326c2765ab8eba0d95bf2ad6ad3196d067f",
+   "deezerUrl": "https://www.deezer.com/track/3476112441",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df2eca168f832e798ec832ff0893e4e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "related"
+  },
+  {
+   "title": "Lalayaran",
+   "artist": "Ono Sukarna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/7/0/0b7488d38df9860790e6050cc307773c.mp3?hdnea=exp=1787253233~acl=/api/1/1/0/b/7/0/0b7488d38df9860790e6050cc307773c.mp3*~data=user_id=0,application_id=42~hmac=e21296860525252e51f9879a0c0b52a49083829a0850fc1775dc32ffed405909",
+   "deezerUrl": "https://www.deezer.com/track/121905538",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53e2628173c4472193b55847e064fd9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indonesian Fantasies",
+   "artist": "Sonder",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/a/0/23af134c3dc3bce3123ec6f3c1e3fde3.mp3?hdnea=exp=1787253233~acl=/api/1/1/2/3/a/0/23af134c3dc3bce3123ec6f3c1e3fde3.mp3*~data=user_id=0,application_id=42~hmac=fee3b910aefcc1d06eebf3631a7a8be7be592cb213cf543f5e6b65f1fc16ba23",
+   "deezerUrl": "https://www.deezer.com/track/1910545737",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1371012824f568a2a0841afae2822ca8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "search"
+  },
+  {
+   "title": "Jipang Parwa",
+   "artist": "Enip Sukanda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/6/0/8b6013dd76d690a720ebffe76305ab43.mp3?hdnea=exp=1787253233~acl=/api/1/1/8/b/6/0/8b6013dd76d690a720ebffe76305ab43.mp3*~data=user_id=0,application_id=42~hmac=294fabb7e38ada833912389a7031e036a5f9ab96b9c32106b8a49956b0d92ceb",
+   "deezerUrl": "https://www.deezer.com/track/121905550",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53e2628173c4472193b55847e064fd9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "search"
+  },
+  {
+   "title": "Catrik",
+   "artist": "Ono Sukarna",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/0/0/c900e2ca0031ee41e4d63348c1df8d3d.mp3?hdnea=exp=1787253233~acl=/api/1/1/c/9/0/0/c900e2ca0031ee41e4d63348c1df8d3d.mp3*~data=user_id=0,application_id=42~hmac=38ea1690c3d9eac7edc60f0f122a5de891fe7ae9a398bb3a39f97588d0a3a87a",
+   "deezerUrl": "https://www.deezer.com/track/121905534",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/53e2628173c4472193b55847e064fd9d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "search"
+  },
+  {
+   "title": "Indonesian Indie Electropop",
+   "artist": "Michael Berman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/a/0/97af4b45f71ff9f9659169f4d4e77a94.mp3?hdnea=exp=1787253233~acl=/api/1/1/9/7/a/0/97af4b45f71ff9f9659169f4d4e77a94.mp3*~data=user_id=0,application_id=42~hmac=418855bb23f7a0573214eeab4df551a71b13173b3b0ea0ac4194049938644fdd",
+   "deezerUrl": "https://www.deezer.com/track/4059084431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e932b2b548a5f9375585e3ae50173b1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indonesianindie",
+   "why": "search"
+  }
+ ]
+}

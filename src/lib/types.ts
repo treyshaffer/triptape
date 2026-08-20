@@ -65,6 +65,15 @@ export interface ComboOptions {
   perLegLimit?: number;
   /** RNG seed; same seed + same trip => identical playlist. */
   seed?: number;
+  /**
+   * Taste Lens: keep only genres whose super-genre id is in this list.
+   * Requires `supers`. Undefined/empty => identical output to no lens at all.
+   * A leg left with <2 in-lens candidates falls back to its full pool —
+   * a chapter is never empty just because a city doesn't match your taste.
+   */
+  lens?: string[];
+  /** genre slug -> super-genre id lookup (AppData.supers). */
+  supers?: Record<string, string>;
 }
 
 /** One track on a generated City Tape, with provenance. */
@@ -85,3 +94,23 @@ export interface CityTape {
   seed: number;
   tracks: TapeTrack[];
 }
+
+/** A playable waypoint on the walk between two cities' chapters (Journey Tape). */
+export interface TransitStop {
+  /** City slugs of the seam this transit belongs to. */
+  fromCity: string;
+  toCity: string;
+  genreSlug: string;
+  name: string;
+  color: string;
+  previewUrl: string;
+  example: string | null;
+  playlistId: string | null;
+  /** 0..1 position along the seam walk (endpoints excluded). */
+  t: number;
+}
+
+/** The full journey: city stops interleaved with transit walks at the seams. */
+export type JourneyItem =
+  | { kind: 'stop'; stop: TripStop }
+  | { kind: 'transit'; transit: TransitStop };

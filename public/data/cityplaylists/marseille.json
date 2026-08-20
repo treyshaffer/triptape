@@ -1,0 +1,186 @@
+{
+ "citySlug": "marseille",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Allez L’Om",
+   "artist": "Paga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/1/0/531a47ee2c621acdbee88b5502780f6a.mp3?hdnea=exp=1787252885~acl=/api/1/1/5/3/1/0/531a47ee2c621acdbee88b5502780f6a.mp3*~data=user_id=0,application_id=42~hmac=49431fee9ba8d52fc2ec496658cb95fd8768ca08685274c196cfe3c65be5fcff",
+   "deezerUrl": "https://www.deezer.com/track/1738093117",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0fafe6d27b492b7bfd7afbf594795c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Homme à terre",
+   "artist": "Elams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/a/0/e5a6352e9c0f5287665436a5d7dee0b9.mp3?hdnea=exp=1787252885~acl=/api/1/1/e/5/a/0/e5a6352e9c0f5287665436a5d7dee0b9.mp3*~data=user_id=0,application_id=42~hmac=2fc71fd13e3ffdba1435dcba5f7ac315b1d63e3b2dd2740c776e2d5df8a4a218",
+   "deezerUrl": "https://www.deezer.com/track/107667964",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b538c379463e475dabffc0e78f7d3817/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Joanna",
+   "artist": "Skales",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/9/0/41947ba2574fdde9ba6aa4fbfbb635cd.mp3?hdnea=exp=1787252885~acl=/api/1/1/4/1/9/0/41947ba2574fdde9ba6aa4fbfbb635cd.mp3*~data=user_id=0,application_id=42~hmac=5ac64de284b9b17f86589ca08642fceb7d6d1c999d92e4a920fee68be1134f9d",
+   "deezerUrl": "https://www.deezer.com/track/4048999371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65c457282427cd8420d60e875f0cd5b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vous avez faim",
+   "artist": "SAF",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/6/0/7262e491cd534e6cd6458ae0480cb47b.mp3?hdnea=exp=1787252885~acl=/api/1/1/7/2/6/0/7262e491cd534e6cd6458ae0480cb47b.mp3*~data=user_id=0,application_id=42~hmac=628c468a849517431105e7fa00f8bdd33f607521e3aa1ec07b7557ba033f20ca",
+   "deezerUrl": "https://www.deezer.com/track/3592541692",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83fc860b3c91390a3c97e5073560c503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bande organisée",
+   "artist": "Kofs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/d/0/4bd97b1a2a6322a7ad927205555be490.mp3?hdnea=exp=1787252885~acl=/api/1/1/4/b/d/0/4bd97b1a2a6322a7ad927205555be490.mp3*~data=user_id=0,application_id=42~hmac=ba19ef7c81697dd726a010c824982fcdcd666ab109ae36b221ec161dd319c4d6",
+   "deezerUrl": "https://www.deezer.com/track/1049999812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d26b907ad10293b61b3d1b4b845e153b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tata",
+   "artist": "Elams",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/9/0/11967517c653c89173201c328e8af242.mp3?hdnea=exp=1787252885~acl=/api/1/1/1/1/9/0/11967517c653c89173201c328e8af242.mp3*~data=user_id=0,application_id=42~hmac=e1470994b36c608d66a603f046400fe5c179ca8bc38141c10dceed5818ad27e3",
+   "deezerUrl": "https://www.deezer.com/track/4114701631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/670b6975a7a47a3a0081a88973803996/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "exemplar"
+  },
+  {
+   "title": "Comme tu es",
+   "artist": "Jok'air",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/c/0/adc66317931120a6de66000a5979955a.mp3?hdnea=exp=1787252885~acl=/api/1/1/a/d/c/0/adc66317931120a6de66000a5979955a.mp3*~data=user_id=0,application_id=42~hmac=69cb7dc1fbd92657ac572ca1e085702c63abf15bc54b27578e17379cb61bcde0",
+   "deezerUrl": "https://www.deezer.com/track/654839482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/105f755e65f62e3379ccbe254d668b3c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "Royal",
+   "artist": "Benab",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/5/0/0857889664e6064918fa34b33af52da5.mp3?hdnea=exp=1787252885~acl=/api/1/1/0/8/5/0/0857889664e6064918fa34b33af52da5.mp3*~data=user_id=0,application_id=42~hmac=cafff80585d0db875ce6468d64818854b76599e2732d16d113bea82cbc72004a",
+   "deezerUrl": "https://www.deezer.com/track/2086366957",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19cab38ed1ca0fbe3af120ad55e68a12/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "TOUT VA BIEN (feat. Ninho & Naps)",
+   "artist": "Alonzo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/7/0/dd747749fc4ade50c6763856641ad4d1.mp3?hdnea=exp=1787252885~acl=/api/1/1/d/d/7/0/dd747749fc4ade50c6763856641ad4d1.mp3*~data=user_id=0,application_id=42~hmac=a9920ddf5e6879bec6d31bade110aa0084bf2ea2261f2a15940a678cd62cf204",
+   "deezerUrl": "https://www.deezer.com/track/1738308487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/444dfc082c5570458c36f0268b5a206e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "Tu m’en veux",
+   "artist": "YL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/e/0/26edb8440df4d3a9f4f1c2752b20b80b.mp3?hdnea=exp=1787252885~acl=/api/1/1/2/6/e/0/26edb8440df4d3a9f4f1c2752b20b80b.mp3*~data=user_id=0,application_id=42~hmac=d474e2e5cd49895071e5ed42b1d305cd6938ea4a9a36cb75bf3517a680d8080f",
+   "deezerUrl": "https://www.deezer.com/track/630799882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fed96c63ac3f07ded07759c0f36fe31e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "Larlar 3 (Copenhague)",
+   "artist": "YL",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/f/0/e6f15ae652c1f38631e55a2601cc7ad5.mp3?hdnea=exp=1787252885~acl=/api/1/1/e/6/f/0/e6f15ae652c1f38631e55a2601cc7ad5.mp3*~data=user_id=0,application_id=42~hmac=5d981088d99c25e93e7cbbf4a433476b5aba9846fdb1a5d3644f87ff358066c7",
+   "deezerUrl": "https://www.deezer.com/track/3718172042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a06ef0128429602bef67d1b952494c6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "Automatique",
+   "artist": "Benab",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/7/0/f47b03768c12fd0f28d97b7b5ea84e57.mp3?hdnea=exp=1787252885~acl=/api/1/1/f/4/7/0/f47b03768c12fd0f28d97b7b5ea84e57.mp3*~data=user_id=0,application_id=42~hmac=59da17dd8e98d14bc8cc0f03b57846fe444937386971c1f56e7142788ca7c090",
+   "deezerUrl": "https://www.deezer.com/track/1900285607",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44b6849a525a1d0aa999fe0ff80bf48d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapmarseille",
+   "why": "related"
+  },
+  {
+   "title": "Booby Trap",
+   "artist": "Poesia Urbana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/a/0/dda53a448016c38e425049c4f8a815dc.mp3?hdnea=exp=1787251907~acl=/api/1/1/d/d/a/0/dda53a448016c38e425049c4f8a815dc.mp3*~data=user_id=0,application_id=42~hmac=9b670094042915acf441e49a874a8abf5b9682f55effa7c7b9741430f4873402",
+   "deezerUrl": "https://www.deezer.com/track/678341192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e1a9c293f1893ce6d661f79cb6e8470/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popurbaine",
+   "why": "search"
+  },
+  {
+   "title": "Urbaine poésie",
+   "artist": "Rim'K",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/4/0/724028739760d531dc1bae2425749305.mp3?hdnea=exp=1787251907~acl=/api/1/1/7/2/4/0/724028739760d531dc1bae2425749305.mp3*~data=user_id=0,application_id=42~hmac=4e9ea9ed23488c879d0b148846694385c36dd8c78a1aad07de3df877eaae11eb",
+   "deezerUrl": "https://www.deezer.com/track/2937102941",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/147668e1ca4c6d798690816ba0416dbf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popurbaine",
+   "why": "search"
+  },
+  {
+   "title": "RAP CONSCIENT",
+   "artist": "HOUDI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/2/0/292835f117401b7b08b55472d8094fbc.mp3?hdnea=exp=1787252887~acl=/api/1/1/2/9/2/0/292835f117401b7b08b55472d8094fbc.mp3*~data=user_id=0,application_id=42~hmac=2128ac96732b10c2fba2265b8a5d16b3a51a882fc22d600da5b6dce3161cc3ea",
+   "deezerUrl": "https://www.deezer.com/track/2856776622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c222069a521bf5c3e43dfb8f515f3817/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapconscient",
+   "why": "search"
+  },
+  {
+   "title": "Lembrança",
+   "artist": "Consciência Humana",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/7/0/c07dadec37a54fc533a2e6ba22aa40e7.mp3?hdnea=exp=1787252887~acl=/api/1/1/c/0/7/0/c07dadec37a54fc533a2e6ba22aa40e7.mp3*~data=user_id=0,application_id=42~hmac=664408172fb9776fe505db98c6d912fbe23a955426ee83404591d7bfea1a5cef",
+   "deezerUrl": "https://www.deezer.com/track/2702335732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aed22cdc44a0295364776f0daa6766b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rapconscient",
+   "why": "search"
+  },
+  {
+   "title": "Ma conscience le morceau",
+   "artist": "Tunisiano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/2/0/bd2a650813ddcd9fb70f2247ba945be5.mp3?hdnea=exp=1787252887~acl=/api/1/1/b/d/2/0/bd2a650813ddcd9fb70f2247ba945be5.mp3*~data=user_id=0,application_id=42~hmac=6b63c840c6a8eb240ab716f5f732076a8ad94dea0060cd5289c649f63eb8f656",
+   "deezerUrl": "https://www.deezer.com/track/4696423",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/04867ec3a0d82e2d5c3cf289f93c6970/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolrapfrancais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rap musique que j'aime",
+   "artist": "Zoxea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/4/8/0/e48ae6ffbd019304e09bec2d6dff17b6.mp3?hdnea=exp=1787252887~acl=/api/1/1/e/4/8/0/e48ae6ffbd019304e09bec2d6dff17b6.mp3*~data=user_id=0,application_id=42~hmac=943f06b20037a421bd9c2d5371b12129e99dd6e735349994fb94673a740b7904",
+   "deezerUrl": "https://www.deezer.com/track/3887342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1546ed5ca440968fb256559b56d09bc9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "oldschoolrapfrancais",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mélanine",
+   "artist": "Heuss L'enfoiré",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/a/0/f5ace8293c1fb6607df32586cab89697.mp3?hdnea=exp=1787252889~acl=/api/1/1/f/5/a/0/f5ace8293c1fb6607df32586cab89697.mp3*~data=user_id=0,application_id=42~hmac=2ddcc30618c9e7249e959eb29a144dd64939e2a711fd5298cbd17e65812e73ff",
+   "deezerUrl": "https://www.deezer.com/track/2778994151",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1309daa7b268b478a8fccab5aac16567/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Zéro stress",
+   "artist": "Heuss L'enfoiré",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/9/0/c19e226b05b0bc427e1a5557f525b36a.mp3?hdnea=exp=1787252889~acl=/api/1/1/c/1/9/0/c19e226b05b0bc427e1a5557f525b36a.mp3*~data=user_id=0,application_id=42~hmac=c1252f1f77f0b797d035784d8fc87f3939179398f674edda966e018d7cafb540",
+   "deezerUrl": "https://www.deezer.com/track/4006965351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d60d37ceb98ee07ad47613024e22cee4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "frenchhiphop",
+   "why": "exemplar"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "citySlug": "dublin",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "When You're Gone",
+   "artist": "Pillow Queens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/1/0/261721933e2bf2575fee13468262c7bd.mp3?hdnea=exp=1787252329~acl=/api/1/1/2/6/1/0/261721933e2bf2575fee13468262c7bd.mp3*~data=user_id=0,application_id=42~hmac=9303eccaded1d0c69b523247c46ed04cb3219061dc6a063f76d6b47e201634ae",
+   "deezerUrl": "https://www.deezer.com/track/1361507142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f93080721677c6a20f777ae59178a960/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dublinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rats",
+   "artist": "Pillow Queens",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/7/0/d67fb111835c29768482d9f5519afd20.mp3?hdnea=exp=1787252329~acl=/api/1/1/d/6/7/0/d67fb111835c29768482d9f5519afd20.mp3*~data=user_id=0,application_id=42~hmac=9eafa2dc1dbb5f63b724ac7adb6f295eaf62d5b78bf667417bffea539c40f523",
+   "deezerUrl": "https://www.deezer.com/track/3682592942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/233fbab9ae6b4586d1542c9c06de37f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dublinindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "En Forma",
+   "artist": "Hinds",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/8/0/5d89bd2a275e2b9bbe0d86f5f9317508.mp3?hdnea=exp=1787252330~acl=/api/1/1/5/d/8/0/5d89bd2a275e2b9bbe0d86f5f9317508.mp3*~data=user_id=0,application_id=42~hmac=42cba8e66c68311c25ba803b092d266b0c92adf866970cd626a675fca30f58b9",
+   "deezerUrl": "https://www.deezer.com/track/2973328001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/286794109fa01ffae6c4aecc529c040d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dublinindie",
+   "why": "related"
+  },
+  {
+   "title": "Coming Alive",
+   "artist": "Sprints",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/1/0/6b167485548cd3455a794b2d4ba57847.mp3?hdnea=exp=1787252330~acl=/api/1/1/6/b/1/0/6b167485548cd3455a794b2d4ba57847.mp3*~data=user_id=0,application_id=42~hmac=af4755255291ba7349db11bef15c870dad38bc13747c4185f93f6be7357696f9",
+   "deezerUrl": "https://www.deezer.com/track/3387719301",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f66844a1caa2bdd637599b746b49491/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Descartes",
+   "artist": "Sprints",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/5/0/4152cc2b69e2de0d76d8e84aa9eb60f1.mp3?hdnea=exp=1787252330~acl=/api/1/1/4/1/5/0/4152cc2b69e2de0d76d8e84aa9eb60f1.mp3*~data=user_id=0,application_id=42~hmac=e6ea5dcfc43fbec0e2374f31ad2dafa9dc9a29c84d2eb3f4b94f46bb61cb9ca4",
+   "deezerUrl": "https://www.deezer.com/track/3387723261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/648e0f3bce07ff01e85a007fc819bc17/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpostpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Stars Will Leave Their Stage",
+   "artist": "The Murder Capital",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/5/0/3b5315d3abcb97df254a159768146d2e.mp3?hdnea=exp=1787252330~acl=/api/1/1/3/b/5/0/3b5315d3abcb97df254a159768146d2e.mp3*~data=user_id=0,application_id=42~hmac=20190ba5b6f631c4e0a233e435fc239076c096503228399cd32ba03cf0f0bff0",
+   "deezerUrl": "https://www.deezer.com/track/1893078207",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb4fa8ef2b79c085073b2c1fee399aac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpostpunk",
+   "why": "related"
+  },
+  {
+   "title": "Like I Love You / Slow",
+   "artist": "Bell X1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/9/0/2198d5c8bd1b9cca01718af35e7fee01.mp3?hdnea=exp=1787252332~acl=/api/1/1/2/1/9/0/2198d5c8bd1b9cca01718af35e7fee01.mp3*~data=user_id=0,application_id=42~hmac=95004216b01b62c70f618d9830332f8f21c6b7ba0a129430ad3f06bd3a77054c",
+   "deezerUrl": "https://www.deezer.com/track/130445718",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/14ba59d853a70aa5f5a3bf649de588aa/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Rocky Took A Lover",
+   "artist": "Bell X1",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/f/0/96f697562cbb3e23de05bcf611f2471f.mp3?hdnea=exp=1787252332~acl=/api/1/1/9/6/f/0/96f697562cbb3e23de05bcf611f2471f.mp3*~data=user_id=0,application_id=42~hmac=17cb99181c7b623b034d09235d679a8d4c8eb4d623f3b5fc6fc8cd43786f397b",
+   "deezerUrl": "https://www.deezer.com/track/2284290",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef8cfea14ac77f46d9451c27af125a8d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lay Me Down",
+   "artist": "The Frames",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/7/0/427ca135f66172f390f83ebffcd12548.mp3?hdnea=exp=1787252332~acl=/api/1/1/4/2/7/0/427ca135f66172f390f83ebffcd12548.mp3*~data=user_id=0,application_id=42~hmac=295a69aaba87617407daecb146cb9ce12788cf9572f6060351dad4999e7cea2d",
+   "deezerUrl": "https://www.deezer.com/track/13115763",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/885ab74f131a6f48a90e5c0065b8a921/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishrock",
+   "why": "related"
+  },
+  {
+   "title": "Unwritten",
+   "artist": "THUMPER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/d/0/4ad278d44d48d9e3291ea54ebe88aa39.mp3?hdnea=exp=1787252333~acl=/api/1/1/4/a/d/0/4ad278d44d48d9e3291ea54ebe88aa39.mp3*~data=user_id=0,application_id=42~hmac=c74c119ee9a719e7ca8a7e8a08af303fde6ae44930da7805c574ae4089f7934c",
+   "deezerUrl": "https://www.deezer.com/track/2132814287",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db59e0c3aca0eacfa628a5ead9094c8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Fear of Art (Radio Edit)",
+   "artist": "THUMPER",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/6/0/3a614b739b87cb939b2f03ed8ec3ce95.mp3?hdnea=exp=1787252333~acl=/api/1/1/3/a/6/0/3a614b739b87cb939b2f03ed8ec3ce95.mp3*~data=user_id=0,application_id=42~hmac=46aa0e48baa83338d5bf07451d65ce8aff38a6894df65f5b85e71cd391348ef0",
+   "deezerUrl": "https://www.deezer.com/track/1666575382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45ea5760a8c3e142578080b152ed4ed3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishindierock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Have A Little Mercy",
+   "artist": "The Radiators",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/5/0/9152e3d0ad11e5888abe6acee2561271.mp3?hdnea=exp=1787252333~acl=/api/1/1/9/1/5/0/9152e3d0ad11e5888abe6acee2561271.mp3*~data=user_id=0,application_id=42~hmac=4c34bcb62dd256340f777b8f513f60f32b7f699ff61e1141018fc87e3637afbd",
+   "deezerUrl": "https://www.deezer.com/track/30472631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/165a53c0b42250a5f3233d00d40fbc05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishindierock",
+   "why": "related"
+  },
+  {
+   "title": "Orange Glow",
+   "artist": "Le Boom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/4/0/fa4bfb6c2866c20e6a393a651d5aeb19.mp3?hdnea=exp=1787252334~acl=/api/1/1/f/a/4/0/fa4bfb6c2866c20e6a393a651d5aeb19.mp3*~data=user_id=0,application_id=42~hmac=1f008f09d58af12477e6f5351d610f90697aed01f651fd063027f5f4b3c17619",
+   "deezerUrl": "https://www.deezer.com/track/2517455471",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/395aa0048e56c3441bac03027b4189f7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Friday Night (feat. Æ MAK) (Radio Edit)",
+   "artist": "Le Boom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/4/0/f7421c98682ed36e504ed1c2a6a35a59.mp3?hdnea=exp=1787252334~acl=/api/1/1/f/7/4/0/f7421c98682ed36e504ed1c2a6a35a59.mp3*~data=user_id=0,application_id=42~hmac=595843dcaf2e0c8cce96867c860f2bf1b0615bf87e21445b2abb9a9af8157dd3",
+   "deezerUrl": "https://www.deezer.com/track/1647500192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8604eb6177049b96841c5a7d9c7ef03a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "You Never Call (James Vincent McMorrow Remix)",
+   "artist": "Saint Sister",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/0/0/a30f761582f1b5fa03623477ce2cf953.mp3?hdnea=exp=1787252335~acl=/api/1/1/a/3/0/0/a30f761582f1b5fa03623477ce2cf953.mp3*~data=user_id=0,application_id=42~hmac=23893c652935635afd1311df6c771f80eb306295502234522fdf8bf77f176e97",
+   "deezerUrl": "https://www.deezer.com/track/547371882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21d4a627dbfc64b9982f80ce399167cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blood Moon",
+   "artist": "Saint Sister",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/7/0/d07243a030ea7e9215153e70e9c9e440.mp3?hdnea=exp=1787252335~acl=/api/1/1/d/0/7/0/d07243a030ea7e9215153e70e9c9e440.mp3*~data=user_id=0,application_id=42~hmac=95a32a7993cb603d87afb1afa0ba752d93a566e4fe235e7e3ef622963850c791",
+   "deezerUrl": "https://www.deezer.com/track/683643112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cadd48e503c81130da5af153a79d3a55/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Having a Coke with You",
+   "artist": "New Jackson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/f/0/e8f074abc4fc6eee546397c1d61254f3.mp3?hdnea=exp=1787252337~acl=/api/1/1/e/8/f/0/e8f074abc4fc6eee546397c1d61254f3.mp3*~data=user_id=0,application_id=42~hmac=1cb0ad43a64bf0823e28d4782e386ae6c9c1276398b427ce34f6613c384d6d8b",
+   "deezerUrl": "https://www.deezer.com/track/1753937487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2942ec751bc784cb6ef8f14ddab12a2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishexperimentalelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Like",
+   "artist": "New Jackson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/4/0/3f49620644a12ce590ca0528dee46268.mp3?hdnea=exp=1787252337~acl=/api/1/1/3/f/4/0/3f49620644a12ce590ca0528dee46268.mp3*~data=user_id=0,application_id=42~hmac=fd9629389fd9acccdc091ac12e3bc3c334483e3832979f70a7ff5b753e865dfc",
+   "deezerUrl": "https://www.deezer.com/track/2690061382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0036a706326a91e58375f0c3af0d095d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishexperimentalelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Shamrock Circuit Dance",
+   "artist": "Emma P.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/0/0/a60f6cc8907ba26a41817b6b1e7929c6.mp3?hdnea=exp=1787252338~acl=/api/1/1/a/6/0/0/a60f6cc8907ba26a41817b6b1e7929c6.mp3*~data=user_id=0,application_id=42~hmac=20b5834f74358e8930e4294fadd01f1ea43daaf72a6cadd13e461fc1302adbcd",
+   "deezerUrl": "https://www.deezer.com/track/3956556691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4533a4ce6fe0d6b0a399b6e772e64f6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishtechno",
+   "why": "search"
+  },
+  {
+   "title": "Wires in the Heather",
+   "artist": "Emma P.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/7/0/4e7bce1b71b6a05d27dfe4c69ffc4a3d.mp3?hdnea=exp=1787252338~acl=/api/1/1/4/e/7/0/4e7bce1b71b6a05d27dfe4c69ffc4a3d.mp3*~data=user_id=0,application_id=42~hmac=23f20dfa06584d645cdb5670efb66f410c6ad618c7a2a41736e39d07b2c2ca5a",
+   "deezerUrl": "https://www.deezer.com/track/3956556711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4533a4ce6fe0d6b0a399b6e772e64f6d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "irishtechno",
+   "why": "search"
+  }
+ ]
+}

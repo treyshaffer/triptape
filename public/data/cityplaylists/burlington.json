@@ -1,0 +1,96 @@
+{
+ "citySlug": "burlington",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Cry!",
+   "artist": "Caroline Rose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/9/0/4592de4cf4291eeee86b74a27d072250.mp3?hdnea=exp=1787253134~acl=/api/1/1/4/5/9/0/4592de4cf4291eeee86b74a27d072250.mp3*~data=user_id=0,application_id=42~hmac=d68b5e5fac352d5162810a1315dd00ee330f0f2569e78b707e82d5ca4361d48b",
+   "deezerUrl": "https://www.deezer.com/track/561644892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3283b4d01d2d8094a6ec065bdd129d84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "More of the Same",
+   "artist": "Caroline Rose",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/2/0/c52fe58c231685b19c690a6ceb933128.mp3?hdnea=exp=1787253134~acl=/api/1/1/c/5/2/0/c52fe58c231685b19c690a6ceb933128.mp3*~data=user_id=0,application_id=42~hmac=9fe789568c13e153a245fc2e3c66d02432420ee545fcbcef449f78caeeb835a8",
+   "deezerUrl": "https://www.deezer.com/track/561644882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3283b4d01d2d8094a6ec065bdd129d84/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Freedom",
+   "artist": "Jadu Heart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/3/0/1f3849e5e5378e14042dfb2864a5d302.mp3?hdnea=exp=1787253134~acl=/api/1/1/1/f/3/0/1f3849e5e5378e14042dfb2864a5d302.mp3*~data=user_id=0,application_id=42~hmac=ab4e6cd4e3531c786f3437293b83a09e9f5b6d3c2e0e7fffa19ad6bdf9ffe3e3",
+   "deezerUrl": "https://www.deezer.com/track/1842054937",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/adebf08a32d6e322faf2b3b70146b57b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Sway",
+   "artist": "Jadu Heart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/1/0/e618925f17fc6a24776be1900a5b9422.mp3?hdnea=exp=1787253134~acl=/api/1/1/e/6/1/0/e618925f17fc6a24776be1900a5b9422.mp3*~data=user_id=0,application_id=42~hmac=52c09a64c56ce0eec2674198673ddce532092409695276ed2ffe488973a6ca94",
+   "deezerUrl": "https://www.deezer.com/track/1842054977",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/adebf08a32d6e322faf2b3b70146b57b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Crush (It's Late, Just Stay)",
+   "artist": "Yumi Zouma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/b/0/e1b364af980e7305b4384ff54c45161b.mp3?hdnea=exp=1787253134~acl=/api/1/1/e/1/b/0/e1b364af980e7305b4384ff54c45161b.mp3*~data=user_id=0,application_id=42~hmac=3e0eb466ff38ec9317e6d72c4bf5520e6d9e5c34e20d4b45258dd95bb928241f",
+   "deezerUrl": "https://www.deezer.com/track/1528183082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0de3dbcad7b3c907b04f47d90d6dbf4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Astral Projection",
+   "artist": "Yumi Zouma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/4/0/ec4343fccd8593fb7b8971b288ea956b.mp3?hdnea=exp=1787253134~acl=/api/1/1/e/c/4/0/ec4343fccd8593fb7b8971b288ea956b.mp3*~data=user_id=0,application_id=42~hmac=23867d780160b14702e4a5865049a39de8423384d28cb716775e048eebe9fadf",
+   "deezerUrl": "https://www.deezer.com/track/1982189357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d98b0b3a9104a6e293ffb1476e5672a5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Multi-Love",
+   "artist": "Unknown Mortal Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/f/0/d5f5afbc5d8052cf06d163f02a9e6ebe.mp3?hdnea=exp=1787252971~acl=/api/1/1/d/5/f/0/d5f5afbc5d8052cf06d163f02a9e6ebe.mp3*~data=user_id=0,application_id=42~hmac=6eb4dbf5858d4d1fdcf564d412613dd88d69a69ff558e379a5d2810917e42605",
+   "deezerUrl": "https://www.deezer.com/track/99241562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fcc851af502269efbd246157dc13a86/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Hunnybee",
+   "artist": "Unknown Mortal Orchestra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/d/0/2cd8871b28bd1c2cf4483700169eb57f.mp3?hdnea=exp=1787252971~acl=/api/1/1/2/c/d/0/2cd8871b28bd1c2cf4483700169eb57f.mp3*~data=user_id=0,application_id=42~hmac=c2b74a7852a3df710241ef4ab03da69d405bde468471ba5c027a98ea7c685281",
+   "deezerUrl": "https://www.deezer.com/track/468638852",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/342d32010ffd4be133b9229d00e957a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "related"
+  },
+  {
+   "title": "Ceremonia (Live)",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/9/0/b39cad233e962b59ba4ae65511393d6d.mp3?hdnea=exp=1787253134~acl=/api/1/1/b/3/9/0/b39cad233e962b59ba4ae65511393d6d.mp3*~data=user_id=0,application_id=42~hmac=fb76c34d94f5514f144b6227f4c6c45126232298fff39b7b33ff814318e7a7c1",
+   "deezerUrl": "https://www.deezer.com/track/10322431",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d2537a95512f3bb5ba69ee33b6c0f50/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "search"
+  },
+  {
+   "title": "Ceremonia",
+   "artist": "Indochine",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/0/0/d60e731361dd8d78638e019507598f86.mp3?hdnea=exp=1787253134~acl=/api/1/1/d/6/0/0/d60e731361dd8d78638e019507598f86.mp3*~data=user_id=0,application_id=42~hmac=c9df3776d0bf9e6c7a4a6ce18f03bd814b75b2ebf577bfe16068d626995add78",
+   "deezerUrl": "https://www.deezer.com/track/105052152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b806b5641263ee855ba6b4222c3b310e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vermontindie",
+   "why": "search"
+  }
+ ]
+}

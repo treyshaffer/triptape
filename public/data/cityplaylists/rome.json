@@ -1,0 +1,186 @@
+{
+ "citySlug": "rome",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Controtempo",
+   "artist": "Calcutta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/8/0/4a8439f580cc590a47d08d1f09e51c7c.mp3?hdnea=exp=1787252375~acl=/api/1/1/4/a/8/0/4a8439f580cc590a47d08d1f09e51c7c.mp3*~data=user_id=0,application_id=42~hmac=4ccd54ac72e7ed9a10cffe88470614c0be9d633b33d49121284dc1e587e07cc2",
+   "deezerUrl": "https://www.deezer.com/track/2506157821",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f398d3c8cab3ef9dabe07b20509d7b4b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Frosinone",
+   "artist": "Calcutta",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/1/f/0/31f606769aacbff2da5ff96bd922585d.mp3?hdnea=exp=1787252375~acl=/api/1/1/3/1/f/0/31f606769aacbff2da5ff96bd922585d.mp3*~data=user_id=0,application_id=42~hmac=d97124afe8775ded4f71d69fabd3deee2c27e16548d244b87133a0772b3bf9cd",
+   "deezerUrl": "https://www.deezer.com/track/125970419",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47a6b748aed1b61df7aa3716513de816/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "9am",
+   "artist": "Myd",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/5/0/005a55c9c45e79d87723f2e08e00e3bc.mp3?hdnea=exp=1787252375~acl=/api/1/1/0/0/5/0/005a55c9c45e79d87723f2e08e00e3bc.mp3*~data=user_id=0,application_id=42~hmac=35aa46f01228720f10f3dc4f30eb5a433e6fb9adaa3c182c577658fe990fdc76",
+   "deezerUrl": "https://www.deezer.com/track/3313938101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a346334d1fa70088cffcadd951f5b0f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Se Piovesse Il Tuo Nome",
+   "artist": "Elisa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/3/0/ac3c9ca34a411b1da5bb5589d9d01348.mp3?hdnea=exp=1787252375~acl=/api/1/1/a/c/3/0/ac3c9ca34a411b1da5bb5589d9d01348.mp3*~data=user_id=0,application_id=42~hmac=07bd353e98267fd35044a34442b05e58f41c6b6b00e388e2cd110bacb3d15386",
+   "deezerUrl": "https://www.deezer.com/track/603164872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffb098ea6a92928752414486849071be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "LAUREA AD HONOREM",
+   "artist": "Marracash",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/8/4/0/a84788e3563cf297fec8233572a00730.mp3?hdnea=exp=1787252375~acl=/api/1/1/a/8/4/0/a84788e3563cf297fec8233572a00730.mp3*~data=user_id=0,application_id=42~hmac=dc5130bc783fd6d965096c0f3b6e9548066814200d5f016214834083a5954814",
+   "deezerUrl": "https://www.deezer.com/track/1625163002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88e5e8f32f0c449c01e32646a78866ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "La musica non c'è",
+   "artist": "Coez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/7/0/667a6b46b68bff7824d638d51dc5e758.mp3?hdnea=exp=1787252376~acl=/api/1/1/6/6/7/0/667a6b46b68bff7824d638d51dc5e758.mp3*~data=user_id=0,application_id=42~hmac=d78a612675128a928d90d9cc681baa13dd04e6ffa2704f24501d98585e159a61",
+   "deezerUrl": "https://www.deezer.com/track/3191550611",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f5a3ceebd3d9df879aeaef4bdbffddc5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "related"
+  },
+  {
+   "title": "Direzione",
+   "artist": "Jack Out",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/3/0/633ca9f30a15ad02d46746fa6f681ebc.mp3?hdnea=exp=1787252376~acl=/api/1/1/6/3/3/0/633ca9f30a15ad02d46746fa6f681ebc.mp3*~data=user_id=0,application_id=42~hmac=0c150854b4a41523a71c9300376e3f5a3f388ff662a81ff1a5fcfe20e0963a47",
+   "deezerUrl": "https://www.deezer.com/track/3264939631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6eee9c725ac02dbd415c94f2ede3656c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "emorapitaliano",
+   "why": "exemplar"
+  },
+  {
+   "title": "A Man... A Story I",
+   "artist": "Gianni Ferrio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/f/0/c9f7caf9e4d9da1904ab9b85978c827d.mp3?hdnea=exp=1787252378~acl=/api/1/1/c/9/f/0/c9f7caf9e4d9da1904ab9b85978c827d.mp3*~data=user_id=0,application_id=42~hmac=3ec989d523dfee381a2f8fc9e730e87ea5b863d1b792d2234ba175939562655e",
+   "deezerUrl": "https://www.deezer.com/track/1200450552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a3af77f8a7a3dbdec5836c1cf497137/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintageitaliansoundtrack",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pistoleros in agguato III",
+   "artist": "Gianni Ferrio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/2/0/532349a46d7d4de6f120001de9240e00.mp3?hdnea=exp=1787252378~acl=/api/1/1/5/3/2/0/532349a46d7d4de6f120001de9240e00.mp3*~data=user_id=0,application_id=42~hmac=6f3c4a95461f04248537ee0a0231ebef00c79af20d3748b9927e2c2aa82358cc",
+   "deezerUrl": "https://www.deezer.com/track/1200450672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1a3af77f8a7a3dbdec5836c1cf497137/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintageitaliansoundtrack",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Get You in My Mind (Instrumental)",
+   "artist": "Alessandro Alessandroni",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/c/0/23c36b35a7472e693b0eec69abd9169a.mp3?hdnea=exp=1787252378~acl=/api/1/1/2/3/c/0/23c36b35a7472e693b0eec69abd9169a.mp3*~data=user_id=0,application_id=42~hmac=c55d84a447ce6cadf1be894effd8329804d858c01dfee8cf8eeb7c8f82bf2af9",
+   "deezerUrl": "https://www.deezer.com/track/596817322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08a91ea8383fc03df0856cc73486bccb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintageitaliansoundtrack",
+   "why": "related"
+  },
+  {
+   "title": "Accept My Flaws Pt. 2",
+   "artist": "Dizzy Wright",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/6/0/806bfeb8cc43d9be467739919bbbd57f.mp3?hdnea=exp=1787252380~acl=/api/1/1/8/0/6/0/806bfeb8cc43d9be467739919bbbd57f.mp3*~data=user_id=0,application_id=42~hmac=e957901acc939b88eb1502777e60232e48cd0a33fcfbaae62f83a028472ced1f",
+   "deezerUrl": "https://www.deezer.com/track/1696420597",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eb30d2d4d3a58594d51c114c85cf893/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianundergroundhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Sippin Slow (Radio Edit)",
+   "artist": "Fashawn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/a/0/dda6466fa6b9550aded8b285c9c68418.mp3?hdnea=exp=1787252379~acl=/api/1/1/d/d/a/0/dda6466fa6b9550aded8b285c9c68418.mp3*~data=user_id=0,application_id=42~hmac=a5a86d7195d9b7d723cc50b32f5725bf3f11ddd1e35454b5195ff4c333590f00",
+   "deezerUrl": "https://www.deezer.com/track/2875676332",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d3e933b4b18a502d7ffde7747fbe160b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianundergroundhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Close Your Eyes (And Count to Fuck)",
+   "artist": "Run The Jewels",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/c/6/0/0c6674e3ae9121f48e5c232661212cf9.mp3?hdnea=exp=1787252380~acl=/api/1/1/0/c/6/0/0c6674e3ae9121f48e5c232661212cf9.mp3*~data=user_id=0,application_id=42~hmac=4dbc06d1746a6720e885af9e99a0d4e196ef6dffad2750522d83b1cced167f3b",
+   "deezerUrl": "https://www.deezer.com/track/3727365602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30656a0d51679a91dac0437f14c14949/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianundergroundhiphop",
+   "why": "related"
+  },
+  {
+   "title": "La Luna e la Gatta (feat. Tommaso Paradiso, Jovanotti & Calcutta)",
+   "artist": "Takagi & Ketra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/c/0/20ccdfcce54cf72cfe65f89eadce1ce3.mp3?hdnea=exp=1787252381~acl=/api/1/1/2/0/c/0/20ccdfcce54cf72cfe65f89eadce1ce3.mp3*~data=user_id=0,application_id=42~hmac=cb5cf85b62a14801cf68f926478683c1e118334e65a8b8f3d418d60226180a88",
+   "deezerUrl": "https://www.deezer.com/track/639923672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e42d404c2aaa1bedeb193778859d56d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ciclone (feat. Gipsy Kings, Nicolás Reyes & Tonino Baliardo)",
+   "artist": "Takagi & Ketra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/8/0/248bd5671bea0a6700dad5554edb01bf.mp3?hdnea=exp=1787252381~acl=/api/1/1/2/4/8/0/248bd5671bea0a6700dad5554edb01bf.mp3*~data=user_id=0,application_id=42~hmac=54a59628ef512191cd88d229c81c6c5ce09f56b39ce637eac76e91f8237394b9",
+   "deezerUrl": "https://www.deezer.com/track/989302002",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3a091014fa53c8d2a721263b820d356/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Manhattan",
+   "artist": "Tedua",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/8/0/1e80a236d327245036dfc137e2451414.mp3?hdnea=exp=1787252382~acl=/api/1/1/1/e/8/0/1e80a236d327245036dfc137e2451414.mp3*~data=user_id=0,application_id=42~hmac=ff072decd7e8d3e559d39b203d67f9a865e090e63d752a6df6d69c126394215a",
+   "deezerUrl": "https://www.deezer.com/track/974694722",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93ee106f016858d14b66f0b99acfcea1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Magic Hip",
+   "artist": "DJ Italia",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/c/0/bacb309b832c7ee2f678f946cf77795a.mp3?hdnea=exp=1787252383~acl=/api/1/1/b/a/c/0/bacb309b832c7ee2f678f946cf77795a.mp3*~data=user_id=0,application_id=42~hmac=35bd4e9dbb6564134c8071d641688e50bbb28ec820180d29db0db33ce2776f78",
+   "deezerUrl": "https://www.deezer.com/track/111958662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a09bfd38ce30b6b0d2eb80f684724d5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "italianhiphop",
+   "why": "search"
+  },
+  {
+   "title": "Occhi rossi",
+   "artist": "Coez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/6/0/1962b4c6cd0e444feb90791b162b457d.mp3?hdnea=exp=1787252376~acl=/api/1/1/1/9/6/0/1962b4c6cd0e444feb90791b162b457d.mp3*~data=user_id=0,application_id=42~hmac=ed154c812340f0eecc494a7d94533b733bf1fdba7e30af352f2ee59ff3469abe",
+   "deezerUrl": "https://www.deezer.com/track/1745704947",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6f7c4fcdecdbe36b36db78c5eb4b7cc3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "related"
+  },
+  {
+   "title": "Stanza Singola",
+   "artist": "Franco126",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/c/0/b7ca6a8d0ceccc1491fa96b5314ba7cb.mp3?hdnea=exp=1787252375~acl=/api/1/1/b/7/c/0/b7ca6a8d0ceccc1491fa96b5314ba7cb.mp3*~data=user_id=0,application_id=42~hmac=61e263cff0bfde3790e01f14051bf3e925411f04643006a5474555c9dd686a3d",
+   "deezerUrl": "https://www.deezer.com/track/620281522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94d5ea2343650b92671a5cddb7d67846/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "related"
+  },
+  {
+   "title": "Chicchi di riso",
+   "artist": "Frah Quintale",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/8/0/f48fa5c19bf4acee39d93ebb9a6cfaeb.mp3?hdnea=exp=1787252375~acl=/api/1/1/f/4/8/0/f48fa5c19bf4acee39d93ebb9a6cfaeb.mp3*~data=user_id=0,application_id=42~hmac=0b80a734fee275f5cb968b47902e60d92cc8123bfabee430a2675598a58a4eb1",
+   "deezerUrl": "https://www.deezer.com/track/1389220152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2b2da1935e76553ef7d9c294da8b6f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "romeindie",
+   "why": "related"
+  }
+ ]
+}

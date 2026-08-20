@@ -1,0 +1,186 @@
+{
+ "citySlug": "denhaag",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Indierock & AC/DC",
+   "artist": "Chefdenker",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/e/0/62e588c3d54e966f31855772247702b1.mp3?hdnea=exp=1787252949~acl=/api/1/1/6/2/e/0/62e588c3d54e966f31855772247702b1.mp3*~data=user_id=0,application_id=42~hmac=71ae3cc38eafab73680377f2713e85b17356a0b4eb849d6a704c0e2bbe225a84",
+   "deezerUrl": "https://www.deezer.com/track/2045467157",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ea6bf9342fafdb9bc127c7a5720608f6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Chèque",
+   "artist": "Les Anticipateurs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/5/d/0/a5df96ed3e3f3b6fabc559f2e2c27634.mp3?hdnea=exp=1787252949~acl=/api/1/1/a/5/d/0/a5df96ed3e3f3b6fabc559f2e2c27634.mp3*~data=user_id=0,application_id=42~hmac=af46d26712340c106bbd1ff2e206d1d600d50e72fd58eca0553350ef6d528ec6",
+   "deezerUrl": "https://www.deezer.com/track/350698681",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d74e26cc3808a476cf21ff460f3a6d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Blonde",
+   "artist": "Les Anticipateurs",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/7/0/e67891a02dd94aa1ed35296ae2d9201f.mp3?hdnea=exp=1787252949~acl=/api/1/1/e/6/7/0/e67891a02dd94aa1ed35296ae2d9201f.mp3*~data=user_id=0,application_id=42~hmac=4aea0e949a25b898c7deba9488ae5c25ea17d737a81f84ea43fbba7bba871108",
+   "deezerUrl": "https://www.deezer.com/track/350698731",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d74e26cc3808a476cf21ff460f3a6d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Indoro (feat. Big Fizzo)",
+   "artist": "Charly Na Nina Rwanda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/4/d/0/b4d07967429b5a8b01d8ae0ac19b0988.mp3?hdnea=exp=1787252949~acl=/api/1/1/b/4/d/0/b4d07967429b5a8b01d8ae0ac19b0988.mp3*~data=user_id=0,application_id=42~hmac=00abd3835ce0ee44f6166854f0faf588baaf68cfde2cfb642c885b8431e221fe",
+   "deezerUrl": "https://www.deezer.com/track/699444962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b33a19546162ef87d19a3e888abeab7b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Getaway (Remix)",
+   "artist": "Palm City",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/2/0/e82690c5ad9bd85c8a76e20414da5c9b.mp3?hdnea=exp=1787252949~acl=/api/1/1/e/8/2/0/e82690c5ad9bd85c8a76e20414da5c9b.mp3*~data=user_id=0,application_id=42~hmac=1e5c5d22d847eeec06439e1db87b2c49c7a3a2aef271e045b91b4e3fb1c05533",
+   "deezerUrl": "https://www.deezer.com/track/1774715037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20db899b87931b648b8f06ac144197c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Introck",
+   "artist": "MAC 'N SPY",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/3/2/0/f32892f3738a06954cebdc751475d0bb.mp3?hdnea=exp=1787252949~acl=/api/1/1/f/3/2/0/f32892f3738a06954cebdc751475d0bb.mp3*~data=user_id=0,application_id=42~hmac=e052c770d7986f0f92518dd89045a392ac055e85fa16054b31251187bac911f9",
+   "deezerUrl": "https://www.deezer.com/track/3295347401",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6ec02122b73d9ba633f98341929d894/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Interock",
+   "artist": "dDamage",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/a/5/0/6a50261fb32524cf7d0aff4c1e8bc0bd.mp3?hdnea=exp=1787252949~acl=/api/1/1/6/a/5/0/6a50261fb32524cf7d0aff4c1e8bc0bd.mp3*~data=user_id=0,application_id=42~hmac=312a02f565a8a75f9d547270c5659590157cac9ec9b31adfa96944d788d9fb8b",
+   "deezerUrl": "https://www.deezer.com/track/14951942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49bfe24fdffd6a3928af0658fba21b26/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Introck",
+   "artist": "Sadek",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/3/0/8333fc857504115281e55602d60dc3c7.mp3?hdnea=exp=1787252949~acl=/api/1/1/8/3/3/0/8333fc857504115281e55602d60dc3c7.mp3*~data=user_id=0,application_id=42~hmac=097331391ce96ad629a43e44f8ecf21d6aaa8c3bcdddc1d5428d63047f8a95e2",
+   "deezerUrl": "https://www.deezer.com/track/17011723",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdab9dae48cb612507b47caa71c008f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "A Career In Indierock",
+   "artist": "Turbonegro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/8/8/0/4887ab5fe612291f1cc368572ea06644.mp3?hdnea=exp=1787252949~acl=/api/1/1/4/8/8/0/4887ab5fe612291f1cc368572ea06644.mp3*~data=user_id=0,application_id=42~hmac=531094a40911b6445d2b59694f3cdc885425f4a33507ebad3f88dce08ba4ec74",
+   "deezerUrl": "https://www.deezer.com/track/476268672",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b4ec46012ade56773348af50b0d2335/250x250-000000-80-0-0.jpg",
+   "genreSlug": "indorock",
+   "why": "search"
+  },
+  {
+   "title": "Stip Aan De Hemel",
+   "artist": "Van Dik Hout",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/f/0/6df51a58e205f4c3ac58b97c5c1ae505.mp3?hdnea=exp=1787252950~acl=/api/1/1/6/d/f/0/6df51a58e205f4c3ac58b97c5c1ae505.mp3*~data=user_id=0,application_id=42~hmac=468f8b881467757d96f5299daebcc893ce2c064baf1935070a710bea7661f5ca",
+   "deezerUrl": "https://www.deezer.com/track/15143647",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3f0416a2c562aa1a8a69bbe0274852c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stil In Mij",
+   "artist": "Van Dik Hout",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/5/0/115944b4a951409763f199bed1981a7a.mp3?hdnea=exp=1787252950~acl=/api/1/1/1/1/5/0/115944b4a951409763f199bed1981a7a.mp3*~data=user_id=0,application_id=42~hmac=4de237d7b2f7deb1d11e74c2637cc91539049e4fdcc6663883aa19bdb9e182ce",
+   "deezerUrl": "https://www.deezer.com/track/15103477",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d302c188d270d019f52e9f2e0d97c488/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Op Jou Heb Ik Gewacht",
+   "artist": "De Poema'S",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/4/0/c54a2551406a217c5008c3139d79d3db.mp3?hdnea=exp=1787252950~acl=/api/1/1/c/5/4/0/c54a2551406a217c5008c3139d79d3db.mp3*~data=user_id=0,application_id=42~hmac=9ce387078ce81be7f19b525b1259211108e27c8a031c27bdb070ca71b7d8cd88",
+   "deezerUrl": "https://www.deezer.com/track/3118487571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/21d68aae2ee9adbd3de0836a51ab765f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Echte Mannen",
+   "artist": "Guus Meeuwis",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/4/0/e7438d95a75401cb6c28e43d0f2307dc.mp3?hdnea=exp=1787252950~acl=/api/1/1/e/7/4/0/e7438d95a75401cb6c28e43d0f2307dc.mp3*~data=user_id=0,application_id=42~hmac=330a966aaee35975c162a2dd1845305e9771c6c20f0d2e33521b3d32d07f0740",
+   "deezerUrl": "https://www.deezer.com/track/1009395042",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b8750cbe4e246cf2a428317b9ea6281c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrock",
+   "why": "related"
+  },
+  {
+   "title": "Leven",
+   "artist": "Maan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/b/0/80bd039e4cb698e2b8f5b1a437a93e7b.mp3?hdnea=exp=1787252774~acl=/api/1/1/8/0/b/0/80bd039e4cb698e2b8f5b1a437a93e7b.mp3*~data=user_id=0,application_id=42~hmac=899199f58eec2c965f86f6c64aa7d5072dd1f7102f6d46af8d2780ffdfdc6827",
+   "deezerUrl": "https://www.deezer.com/track/1562690872",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cee72fab007b883e86a8f15fddb3161/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lilly",
+   "artist": "Maan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/e/0/cfe1c1bcfbe402d99f203973b06bfd6c.mp3?hdnea=exp=1787252774~acl=/api/1/1/c/f/e/0/cfe1c1bcfbe402d99f203973b06bfd6c.mp3*~data=user_id=0,application_id=42~hmac=4e108b94fa85d0fa86576c46accc15fadaadf9e5b51eda7ca14fcd313e113109",
+   "deezerUrl": "https://www.deezer.com/track/3606659582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a1ae41aec2c766337e7d5a2585b5e2a6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Blijven Slapen",
+   "artist": "Snelle",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/1/f/0/b1f5e94b464fbe0bcd2c8ef30be95677.mp3?hdnea=exp=1787252774~acl=/api/1/1/b/1/f/0/b1f5e94b464fbe0bcd2c8ef30be95677.mp3*~data=user_id=0,application_id=42~hmac=6935b4330438f8ec96734f3b3e4101eedee498d9e48692a5bb8c40ba21bc205a",
+   "deezerUrl": "https://www.deezer.com/track/3571500871",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/91f24196b3fc6abdcdb144943420cb96/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Allang Hard",
+   "artist": "Equalz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/c/0/1ec4a026398478963b5674598e57b6de.mp3?hdnea=exp=1787251912~acl=/api/1/1/1/e/c/0/1ec4a026398478963b5674598e57b6de.mp3*~data=user_id=0,application_id=42~hmac=c62357d0eb479fc8de9ac7165cbc6c8586557614ace3a24e8f17be60cb63f82f",
+   "deezerUrl": "https://www.deezer.com/track/1374796222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/357dd3a87f82430477ae20743f106595/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Love Song (feat. Frenna)",
+   "artist": "Equalz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/e/0/dfe83ddc6dfa3de6df24090cc53ad75f.mp3?hdnea=exp=1787251912~acl=/api/1/1/d/f/e/0/dfe83ddc6dfa3de6df24090cc53ad75f.mp3*~data=user_id=0,application_id=42~hmac=cf0c6c34c1e04837cac32cd6041c7d654d3da20aba02cf0ba68abb4b3bbd9040",
+   "deezerUrl": "https://www.deezer.com/track/420062222",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4bdda9ba1b0d0c0429671ca2a11b41ac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Officieel",
+   "artist": "Broederliefde",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/6/0/a36c5c22e1cb0a33a27cdc5f0681c766.mp3?hdnea=exp=1787251912~acl=/api/1/1/a/3/6/0/a36c5c22e1cb0a33a27cdc5f0681c766.mp3*~data=user_id=0,application_id=42~hmac=2d7b3e4149e33571c36c0920a84209a5f9bb2a58e9e2ba6609702a0552776ac3",
+   "deezerUrl": "https://www.deezer.com/track/426003262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49e1ba4008206c80ee39c55455844db6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrappop",
+   "why": "related"
+  },
+  {
+   "title": "Wakker In Een Vreemde Wereld",
+   "artist": "De Dijk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/5/0/f9560bffa867777f84b725bbdf1afeda.mp3?hdnea=exp=1787252950~acl=/api/1/1/f/9/5/0/f9560bffa867777f84b725bbdf1afeda.mp3*~data=user_id=0,application_id=42~hmac=dd621d828f8d0e99535abf874a142f5f5402cc66e5dcd43f52e92a055a4520a7",
+   "deezerUrl": "https://www.deezer.com/track/2543447",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4df168226944811046ef61991e21582f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "dutchrock",
+   "why": "related"
+  }
+ ]
+}

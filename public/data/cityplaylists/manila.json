@@ -1,0 +1,186 @@
+{
+ "citySlug": "manila",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Gilid",
+   "artist": "Moonstar88",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/3/9/0/839969889d4cee3f32f6bff1e4b07076.mp3?hdnea=exp=1787253051~acl=/api/1/1/8/3/9/0/839969889d4cee3f32f6bff1e4b07076.mp3*~data=user_id=0,application_id=42~hmac=25dd71672b6b2be7cfc3a4fdb34df7c4626e9c1557e212c8389525b30be5588c",
+   "deezerUrl": "https://www.deezer.com/track/74229467",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d9f947af62336db79ab4793687fc0a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Next Week",
+   "artist": "Moonstar88",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/6/0/3c69f0565d56a81a38a88e074c02d9e9.mp3?hdnea=exp=1787253051~acl=/api/1/1/3/c/6/0/3c69f0565d56a81a38a88e074c02d9e9.mp3*~data=user_id=0,application_id=42~hmac=49ed691ddba363363c9b5816c26d4112e9275ba135dfbeecef109c343614b506",
+   "deezerUrl": "https://www.deezer.com/track/1868625197",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eea5d63b8777b08eb82490d53cc6315d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sandalan",
+   "artist": "6CycleMind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/1/0/5618d24d944156f23290d6e26c547489.mp3?hdnea=exp=1787253052~acl=/api/1/1/5/6/1/0/5618d24d944156f23290d6e26c547489.mp3*~data=user_id=0,application_id=42~hmac=ab2151f32b908708789aafd529352434965c456018a51e72f8952021be5a62ed",
+   "deezerUrl": "https://www.deezer.com/track/13318700",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0020d1d063ddbc9896fb8f2a65296e1b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Hawak Kamay",
+   "artist": "Yeng Constantino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/1/0/e21241b01fc022f456e3ef066094db88.mp3?hdnea=exp=1787253052~acl=/api/1/1/e/2/1/0/e21241b01fc022f456e3ef066094db88.mp3*~data=user_id=0,application_id=42~hmac=e3a6af6e7e269e908fcb02f1333067419a3c90b9822caac04414c087dd31892d",
+   "deezerUrl": "https://www.deezer.com/track/2309710345",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f7f3d783309b95d0af6705d119040bea/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Upside Down",
+   "artist": "6CycleMind",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e332e55761506f3f89a864584c7c6a.mp3?hdnea=exp=1787253052~acl=/api/1/1/a/7/e/0/a7e332e55761506f3f89a864584c7c6a.mp3*~data=user_id=0,application_id=42~hmac=5a3a115ef55a985634de17219a8252556260527d3198200f7f982aecc97183f1",
+   "deezerUrl": "https://www.deezer.com/track/13334339",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccfb949c41b9b235e6b908c3dadbf8be/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Lapit",
+   "artist": "Yeng Constantino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/c/0/d2c2c91df127fb32424a60966282931d.mp3?hdnea=exp=1787253052~acl=/api/1/1/d/2/c/0/d2c2c91df127fb32424a60966282931d.mp3*~data=user_id=0,application_id=42~hmac=6dd2cc3fa0027034d50dd7cf3924bc258ed1fac72dd5419f6ace07b716ac80a3",
+   "deezerUrl": "https://www.deezer.com/track/2287545617",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ecc8aebfd41ec795a8cba9096555f324/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Torres",
+   "artist": "Mayonnaise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/d/0/2ed96d26ce30165a2f2c0059924a5082.mp3?hdnea=exp=1787253052~acl=/api/1/1/2/e/d/0/2ed96d26ce30165a2f2c0059924a5082.mp3*~data=user_id=0,application_id=42~hmac=415abf6ad135e983994571a8b7dd42b8b4b265d5163d453cc90d5f291f4d7ff3",
+   "deezerUrl": "https://www.deezer.com/track/658082352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99b21a8db90bd6eeb3f2843ca1a23e9b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Jopay (2014 Version)",
+   "artist": "Mayonnaise",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/3/0/203d8d3649d35f4f3685a98f10ce6083.mp3?hdnea=exp=1787253052~acl=/api/1/1/2/0/3/0/203d8d3649d35f4f3685a98f10ce6083.mp3*~data=user_id=0,application_id=42~hmac=a28d447a8c7df76b1e441c2f968f9636e0a7673e0577bee2ab2621c67666c091",
+   "deezerUrl": "https://www.deezer.com/track/91201388",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2b21802339a83ed56681d7f11269892/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "related"
+  },
+  {
+   "title": "Stash Up",
+   "artist": "OPM",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/e/0/77e1e062bb79ccab19ca44f38a4a004e.mp3?hdnea=exp=1787253052~acl=/api/1/1/7/7/e/0/77e1e062bb79ccab19ca44f38a4a004e.mp3*~data=user_id=0,application_id=42~hmac=8799f99bd7d63b10b31763a3b1718ac52593fc50f13f8f852f4201121c215a4e",
+   "deezerUrl": "https://www.deezer.com/track/4086980",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bcb9b6bd3cdf46348ef33acdc60ec8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "Brighter Side",
+   "artist": "OPM",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/5/0/845692c8a83f2021597cdab25ec36c01.mp3?hdnea=exp=1787253052~acl=/api/1/1/8/4/5/0/845692c8a83f2021597cdab25ec36c01.mp3*~data=user_id=0,application_id=42~hmac=f8f5fbcb8cd710856f3a72e8a7bc24b81c6fe005d702260854d3537055fc0d34",
+   "deezerUrl": "https://www.deezer.com/track/4086985",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3bcb9b6bd3cdf46348ef33acdc60ec8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "FREESTYLE OPM",
+   "artist": "LA MENTALITE",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/e/0/8ceb45148a41b822f913db32fa6a1880.mp3?hdnea=exp=1787253052~acl=/api/1/1/8/c/e/0/8ceb45148a41b822f913db32fa6a1880.mp3*~data=user_id=0,application_id=42~hmac=4b1a1053ac7898992857ccea2726fcd6a72e15a3d5c88de886c9ae49b8364d09",
+   "deezerUrl": "https://www.deezer.com/track/3285059131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40155b489f040dfb43e52c42ad6abb65/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "Губы шепчут (Club Mix Version)",
+   "artist": "OPM Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/7/0/c178e9dafca192ce2444541e0bcf7913.mp3?hdnea=exp=1787253052~acl=/api/1/1/c/1/7/0/c178e9dafca192ce2444541e0bcf7913.mp3*~data=user_id=0,application_id=42~hmac=a733a42a49dfb6f27ebe5a4f91d58da3b4c77cb6bf1a1986e24c8d85022f7b93",
+   "deezerUrl": "https://www.deezer.com/track/120127738",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b87219b084769517e9cdd18e2e5d0f48/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "Чёрные глаза",
+   "artist": "opm.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/a/0/bca908a898b9d4a6266cdaa394aeb5d9.mp3?hdnea=exp=1787253052~acl=/api/1/1/b/c/a/0/bca908a898b9d4a6266cdaa394aeb5d9.mp3*~data=user_id=0,application_id=42~hmac=89b17ef951078151ae007f4e564431b10b0d0e62b4b80b62205198d5b2b4c6b1",
+   "deezerUrl": "https://www.deezer.com/track/3412376661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c35f32c1c55255bbccd352cda142a24a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "Мамасита",
+   "artist": "opm.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/1/0/f11bafbbd34cd3b2908a15c320cc5383.mp3?hdnea=exp=1787253052~acl=/api/1/1/f/1/1/0/f11bafbbd34cd3b2908a15c320cc5383.mp3*~data=user_id=0,application_id=42~hmac=2f2d1c51eb04056adbbfeb5d1e073ae907f36e7c8fea0363f2d3fcf8eca6005c",
+   "deezerUrl": "https://www.deezer.com/track/3466331621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b8ea6279b5acda58693e0db8f8f53d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "opm",
+   "why": "search"
+  },
+  {
+   "title": "Palaisipan",
+   "artist": "Loonie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/0/0/8d07cf39fc8e66b700ab77734ee6a432.mp3?hdnea=exp=1787253053~acl=/api/1/1/8/d/0/0/8d07cf39fc8e66b700ab77734ee6a432.mp3*~data=user_id=0,application_id=42~hmac=24fc7045147bad9f56754ea375b3cb9ca3ee6cbc00c371a7b33b54c103ef0015",
+   "deezerUrl": "https://www.deezer.com/track/3518701371",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d128adacb5143d8c92a1ebd3ec51f95/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Balewala",
+   "artist": "Loonie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/8/0/c3806542dc3e8b61f1827a724e6d7371.mp3?hdnea=exp=1787253053~acl=/api/1/1/c/3/8/0/c3806542dc3e8b61f1827a724e6d7371.mp3*~data=user_id=0,application_id=42~hmac=3691c8ebb0c0a67d188e48aa26193853db0ecd2f3f2fcae8ef219f96b48e1866",
+   "deezerUrl": "https://www.deezer.com/track/654738122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/020d6bad19e9b217ca41c9b8a4e6e4f0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sasamahan Kita (Araw-Araw Ng Puso), Pt. 2",
+   "artist": "Jom",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/0/0/ca0042a2de756088115f368a9f3ec314.mp3?hdnea=exp=1787253053~acl=/api/1/1/c/a/0/0/ca0042a2de756088115f368a9f3ec314.mp3*~data=user_id=0,application_id=42~hmac=7587260a37ab5b46a9e1d5ba57af22b22d953e43f669454929d650e9a669bfd6",
+   "deezerUrl": "https://www.deezer.com/track/1238129712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d29667a650b73a077dd9589b25ba9c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Space Coup",
+   "artist": "Nephew531",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/a/0/73a9cae97b0c82473541cd0e3b786a13.mp3?hdnea=exp=1787253053~acl=/api/1/1/7/3/a/0/73a9cae97b0c82473541cd0e3b786a13.mp3*~data=user_id=0,application_id=42~hmac=fb16ac9ec0d10a834de8461be0d86d860593375fb072b803c38f1a1d033bb931",
+   "deezerUrl": "https://www.deezer.com/track/942061982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b9f4ac22b941d54f15e2f66a5c23f59a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "Neneng B",
+   "artist": "Nik Makino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/c/0/4acae481d72bd2be635cbfa6bf37bd0f.mp3?hdnea=exp=1787253053~acl=/api/1/1/4/a/c/0/4acae481d72bd2be635cbfa6bf37bd0f.mp3*~data=user_id=0,application_id=42~hmac=d6280c3dd410c6dcc9fb428e578fe591baa42f221101138b934d500ebda8eea2",
+   "deezerUrl": "https://www.deezer.com/track/1041620382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee0e56d2acb290a44e6df74e88b703db/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "related"
+  },
+  {
+   "title": "SOBRANG SOLID",
+   "artist": "Nik Makino",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/e/0/ede00b86818b57e48a15dc3ce6c2580f.mp3?hdnea=exp=1787253053~acl=/api/1/1/e/d/e/0/ede00b86818b57e48a15dc3ce6c2580f.mp3*~data=user_id=0,application_id=42~hmac=806227df2f570113cb3411e75164d48d0cbb27f0bbd5e0faa9bd5c5766592f2a",
+   "deezerUrl": "https://www.deezer.com/track/2679686522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ce30dabd70a9a58607134857c04e9c2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "pinoyhiphop",
+   "why": "related"
+  }
+ ]
+}

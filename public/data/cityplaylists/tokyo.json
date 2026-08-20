@@ -1,0 +1,186 @@
+{
+ "citySlug": "tokyo",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Violin Concerto in G Minor, Op. 8, No. 2, RV 315 \"L'estate\" : Vivaldi: Violin Concerto in G Minor, Op. 8, No. 2, RV 315 \"L'estate\": II. Adagio",
+   "artist": "Mariko Senju",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/9/0/299b736b8cc5aeb165083b8dd156c7a6.mp3?hdnea=exp=1787252926~acl=/api/1/1/2/9/9/0/299b736b8cc5aeb165083b8dd156c7a6.mp3*~data=user_id=0,application_id=42~hmac=ef0538078d625667e13f882cc0543d1512263776591a9193472c24a3e9ae1e19",
+   "deezerUrl": "https://www.deezer.com/track/4088765571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b41fbdd4a16882e60cb71cd86ef50098/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "exemplar"
+  },
+  {
+   "title": "Herr Jesu Christ, du höchstes Gut, BWV 113: IV. Recitativo. Jedoch dein heilsam Wort (Basso)",
+   "artist": "Bas Ramselaar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/0/0/c508f3ccbb590e0f7aac0da6ce8ba170.mp3?hdnea=exp=1787252926~acl=/api/1/1/c/5/0/0/c508f3ccbb590e0f7aac0da6ce8ba170.mp3*~data=user_id=0,application_id=42~hmac=2de9421483e3d00a6eefbc4fd34083560651f2c71c6d809acc446e82563d9469",
+   "deezerUrl": "https://www.deezer.com/track/67808152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a24daed6c7ce110a188d93ff90589a54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Herr Jesu Christ, du höchstes Gut, BWV 113: VI. Recitativo. Der Heiland nimmt die Sünder an (Tenore)",
+   "artist": "Knut Schoch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/b/0/52ba47cbb4e0c943f06bf83b2edbb807.mp3?hdnea=exp=1787252926~acl=/api/1/1/5/2/b/0/52ba47cbb4e0c943f06bf83b2edbb807.mp3*~data=user_id=0,application_id=42~hmac=aa661d09eefdb71cdde78939fcae2a0d1c654afd3f735e3f67013443fd735176",
+   "deezerUrl": "https://www.deezer.com/track/67808154",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a24daed6c7ce110a188d93ff90589a54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Serenade No. 10 in B-Flat Major, K. 361, \"Gran Partita\": V. Romance. Adagio",
+   "artist": "Ensemble Zefiro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/e/0/06ed03cea5ab0ec8bfd2be082aee8a9f.mp3?hdnea=exp=1787252926~acl=/api/1/1/0/6/e/0/06ed03cea5ab0ec8bfd2be082aee8a9f.mp3*~data=user_id=0,application_id=42~hmac=22b3c856c0beab6cafd2ef7d01891a44fce6b922616b59fd7aa3f3d50c132adb",
+   "deezerUrl": "https://www.deezer.com/track/101505826",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2383f3556a089a42c47dee0cf05b87f3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Concerto in D Minor, RV 454 : Allegro",
+   "artist": "Ensemble Zefiro",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/a/0/57a91b84113d2a94ea8a84efddcef8b4.mp3?hdnea=exp=1787252926~acl=/api/1/1/5/7/a/0/57a91b84113d2a94ea8a84efddcef8b4.mp3*~data=user_id=0,application_id=42~hmac=0c1adf70742662f4b75bb38f9fedcee679a931290cd26b9a573e0652a1639de8",
+   "deezerUrl": "https://www.deezer.com/track/527579491",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67128585995ed30e0b9aa56e24aaf2ba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Herr Jesu Christ, du höchstes Gut, BWV 113: V. Aria. Jesus nimmt die Sünder an (Tenore)",
+   "artist": "Knut Schoch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/6/0/ff6afd38dca39e05cb0997b9375558bd.mp3?hdnea=exp=1787252926~acl=/api/1/1/f/f/6/0/ff6afd38dca39e05cb0997b9375558bd.mp3*~data=user_id=0,application_id=42~hmac=e09063e2233470a49d27d1babd13ab37b6e4b63b223a4e3e4a829dea7c87e081",
+   "deezerUrl": "https://www.deezer.com/track/67808153",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a24daed6c7ce110a188d93ff90589a54/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Dowland: Come, Heavy Sleep",
+   "artist": "Iestyn Davies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/3/0/be3e844e142935a53277f8ef34cb2123.mp3?hdnea=exp=1787252926~acl=/api/1/1/b/e/3/0/be3e844e142935a53277f8ef34cb2123.mp3*~data=user_id=0,application_id=42~hmac=0467aa23dc2302fb733efab8ae1f582adc901ac65eca172991c54c3a752a28bb",
+   "deezerUrl": "https://www.deezer.com/track/2780823331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ee17995c2d984554523325c7f2c0b32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Dowland: I Saw My Lady Weep",
+   "artist": "Iestyn Davies",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/d/0/bcd00d2fadb7a607ab9bfb3b90e4c335.mp3?hdnea=exp=1787252926~acl=/api/1/1/b/c/d/0/bcd00d2fadb7a607ab9bfb3b90e4c335.mp3*~data=user_id=0,application_id=42~hmac=2fed8134d70b634b50d208bb8a6955e66ea8aa3d75d035a3ae31f15b5928338e",
+   "deezerUrl": "https://www.deezer.com/track/2780823031",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0ee17995c2d984554523325c7f2c0b32/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseclassicalperformance",
+   "why": "related"
+  },
+  {
+   "title": "Les enfants du paradis",
+   "artist": "World's End Girlfriend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/8/0/708adec7aff285c8f1745553b41d6d46.mp3?hdnea=exp=1787252927~acl=/api/1/1/7/0/8/0/708adec7aff285c8f1745553b41d6d46.mp3*~data=user_id=0,application_id=42~hmac=bdf00dffc34bc78399affac2e78905635503f8ec9941608b8300bf2722bd434a",
+   "deezerUrl": "https://www.deezer.com/track/625655112",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc060e90e91f258ed185af4127a991d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesepostrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "LAST BLINK",
+   "artist": "World's End Girlfriend",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/6/0/266aaac1d8dbde84080ee085f033aa35.mp3?hdnea=exp=1787252927~acl=/api/1/1/2/6/6/0/266aaac1d8dbde84080ee085f033aa35.mp3*~data=user_id=0,application_id=42~hmac=e54201d63b504b427ab75bbb4add4eb612edee1edac9a2b51392677bf2d2424c",
+   "deezerUrl": "https://www.deezer.com/track/461012812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c13eb4e27b50db119584f35ba0c6904/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesepostrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Papaya",
+   "artist": "Stelvio Cipriani",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/8/0/1687acbf00530b5cdb1c94ac17f209c5.mp3?hdnea=exp=1787252927~acl=/api/1/1/1/6/8/0/1687acbf00530b5cdb1c94ac17f209c5.mp3*~data=user_id=0,application_id=42~hmac=088bbe3ac6a6bbf1d741dbca83eed980205ea8d7c2324c72dab31a05f7a66ed9",
+   "deezerUrl": "https://www.deezer.com/track/7991251",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64c813d55dfd52b9514205bb617706b1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesepostrock",
+   "why": "related"
+  },
+  {
+   "title": "Hand of Fatima",
+   "artist": "Muslimgauze",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/8/0/79859ab839d29b8826fd9ed071f9aa42.mp3?hdnea=exp=1787252927~acl=/api/1/1/7/9/8/0/79859ab839d29b8826fd9ed071f9aa42.mp3*~data=user_id=0,application_id=42~hmac=6041e5cae623b497b8840a692b7b68c1c98e4e575d476a8355b77b1a70ec2ff8",
+   "deezerUrl": "https://www.deezer.com/track/64566989",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d50570d01f407ec4853ce5d704c5f7d0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesepostrock",
+   "why": "related"
+  },
+  {
+   "title": "Hallelujah (Susumu Yokota Mix)",
+   "artist": "Susumu Yokota",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/9/0/0b971dfeec42be9afa9232bd4183b1ca.mp3?hdnea=exp=1787252928~acl=/api/1/1/0/b/9/0/0b971dfeec42be9afa9232bd4183b1ca.mp3*~data=user_id=0,application_id=42~hmac=74575932c7754f9be192a3f328c874a2a82b1f6e50c0f9c268d0b3feb28c7f2e",
+   "deezerUrl": "https://www.deezer.com/track/1158188592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e6fe7c0c55bf9696ce13edea94050e3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gekkoh",
+   "artist": "Susumu Yokota",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/f/0/80ff786519273f7c18d33120259b5433.mp3?hdnea=exp=1787252928~acl=/api/1/1/8/0/f/0/80ff786519273f7c18d33120259b5433.mp3*~data=user_id=0,application_id=42~hmac=e9389550bf4235eb04946dc88187a3a02f6a59b5a792db0dded892c7b2326f43",
+   "deezerUrl": "https://www.deezer.com/track/1705117937",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8801bef264520cbea524d75a79474ed5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tear Vial",
+   "artist": "William Basinski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/e/0/96ec52b99d94dce6947c654eb45934ca.mp3?hdnea=exp=1787252928~acl=/api/1/1/9/6/e/0/96ec52b99d94dce6947c654eb45934ca.mp3*~data=user_id=0,application_id=42~hmac=30e61a1b28b88d916fcfdf6c81547d087d1203f38ca9742bd4278ee81228ec46",
+   "deezerUrl": "https://www.deezer.com/track/1041128572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e87ef473de52e90cb0e4e6d1796f365/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseelectronic",
+   "why": "related"
+  },
+  {
+   "title": "TEEVEE",
+   "artist": "Hiroshi Yoshimura",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/3/a/0/33afa22669ba5836bf86b2461f108225.mp3?hdnea=exp=1787252929~acl=/api/1/1/3/3/a/0/33afa22669ba5836bf86b2461f108225.mp3*~data=user_id=0,application_id=42~hmac=497547bb876912b5e0a826a62d14847a193e80f2919d0ce19757c8496034542f",
+   "deezerUrl": "https://www.deezer.com/track/3185163901",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a6f36deea5c6789e17c85fba36a634e6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japaneseelectronic",
+   "why": "related"
+  },
+  {
+   "title": "P",
+   "artist": "Denki Groove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/8/0/b98618462dfed7b8de4360c81979b326.mp3?hdnea=exp=1787252929~acl=/api/1/1/b/9/8/0/b98618462dfed7b8de4360c81979b326.mp3*~data=user_id=0,application_id=42~hmac=d367c4c5dc66813f9ef24c8c0399651c68c6e05868e179a2438cbdbb336f797b",
+   "deezerUrl": "https://www.deezer.com/track/467172592",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/873a4a9c092af13a5e09e43e409e90f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesetechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oyster",
+   "artist": "Denki Groove",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/3/0/9730e3e1319f789b482e08019ce144e7.mp3?hdnea=exp=1787252929~acl=/api/1/1/9/7/3/0/9730e3e1319f789b482e08019ce144e7.mp3*~data=user_id=0,application_id=42~hmac=21db2404838b7ddd792c3ea453ae447986937d81207af2492adf141f61a63ff1",
+   "deezerUrl": "https://www.deezer.com/track/467172632",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/873a4a9c092af13a5e09e43e409e90f9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesetechno",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tetsu no Ori",
+   "artist": "GRANRODEO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/3/0/ef30272e6b730dac6f6f39d39f0fecd4.mp3?hdnea=exp=1787252930~acl=/api/1/1/e/f/3/0/ef30272e6b730dac6f6f39d39f0fecd4.mp3*~data=user_id=0,application_id=42~hmac=a7cdb3d357ef5ec0654b14603c23a7d97104259a4a7adddc7c4482d61c5af4c2",
+   "deezerUrl": "https://www.deezer.com/track/3681430962",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddfcbc9c1c073baaa085e98fc1316176/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesetechno",
+   "why": "related"
+  },
+  {
+   "title": "Sign",
+   "artist": "Flow",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/8/0/c086f92874b05242abb0bef1aa3addf9.mp3?hdnea=exp=1787252930~acl=/api/1/1/c/0/8/0/c086f92874b05242abb0bef1aa3addf9.mp3*~data=user_id=0,application_id=42~hmac=f2843d331fc7c31ce4decfcf1387ec92018daad3aa29bb5568d2ead45f437a8f",
+   "deezerUrl": "https://www.deezer.com/track/976146912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb855c0177889b88d052440c681eb5f5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "japanesetechno",
+   "why": "related"
+  }
+ ]
+}

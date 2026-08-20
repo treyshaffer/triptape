@@ -1,0 +1,186 @@
+{
+ "citySlug": "wellington",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Blood on My Hands",
+   "artist": "The Phoenix Foundation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/1/0/cb1402fbc894bee114b848a13722345c.mp3?hdnea=exp=1787252944~acl=/api/1/1/c/b/1/0/cb1402fbc894bee114b848a13722345c.mp3*~data=user_id=0,application_id=42~hmac=0c47b42d0b1e87f2e034b3743ddb1403d9c309a3c9567a4de3d188aecb3bf839",
+   "deezerUrl": "https://www.deezer.com/track/1283570842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5b27d9aac9f5a86b38b9b1b51fe6659/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "40 Years",
+   "artist": "The Phoenix Foundation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/c/0/2dc73557b01f5e6e4bf82f0f0c4aeaa4.mp3?hdnea=exp=1787252944~acl=/api/1/1/2/d/c/0/2dc73557b01f5e6e4bf82f0f0c4aeaa4.mp3*~data=user_id=0,application_id=42~hmac=acb55b91c6141961daa5904522d4125679a26c0d46325cdb25f35a29f2efe968",
+   "deezerUrl": "https://www.deezer.com/track/3666261622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a38106e51829b01e97f3483cae32f57a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "All Fall Down",
+   "artist": "Bic Runga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/0/0/0b09d56dd255417e43b6d68abbe2b07b.mp3?hdnea=exp=1787252945~acl=/api/1/1/0/b/0/0/0b09d56dd255417e43b6d68abbe2b07b.mp3*~data=user_id=0,application_id=42~hmac=02b1cffc27edd0679039feb5b00ba36a898ad1cc155e6e6928a3d5e9113b034d",
+   "deezerUrl": "https://www.deezer.com/track/14887349",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d828042fbe7b9b96d286cedf181dd376/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Where the Wild Roses Grow (Remastered 2011)",
+   "artist": "Kylie Minogue",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/9/0/619c1eec4bcfb4f0aa415c6e5ab69018.mp3?hdnea=exp=1787252944~acl=/api/1/1/6/1/9/0/619c1eec4bcfb4f0aa415c6e5ab69018.mp3*~data=user_id=0,application_id=42~hmac=db5077af07af07362dae975acc3beb6423916f1829a49e1f77536abbf5fabf6a",
+   "deezerUrl": "https://www.deezer.com/track/3786435062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a9b66c03e0b9fbc3beaef9acb86a3b4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Red Sunset",
+   "artist": "Bic Runga",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/9/0/a3905eb68a648b4988246dd25e574fca.mp3?hdnea=exp=1787252945~acl=/api/1/1/a/3/9/0/a3905eb68a648b4988246dd25e574fca.mp3*~data=user_id=0,application_id=42~hmac=8f853414c85de8888bdd3663c87a78bb76b9179d9c292c04157be86c760bacf7",
+   "deezerUrl": "https://www.deezer.com/track/3642621812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc5442be39663beebc53b17266989d2d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Twenty One",
+   "artist": "The Apartments",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/b/0/19b51c103a4cea76cfbd144b1715cbe3.mp3?hdnea=exp=1787252945~acl=/api/1/1/1/9/b/0/19b51c103a4cea76cfbd144b1715cbe3.mp3*~data=user_id=0,application_id=42~hmac=b47713ddfe0a5146641ac42d3926b58b5364031b7457b6b46d5ecb67e2d08d63",
+   "deezerUrl": "https://www.deezer.com/track/641432172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce82d2fe5477d31268cbf7fa1695f663/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "No Song No Spell No Madrigal",
+   "artist": "The Apartments",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/8/0/e18062786283e2dcf7dbb4445876a84c.mp3?hdnea=exp=1787252945~acl=/api/1/1/e/1/8/0/e18062786283e2dcf7dbb4445876a84c.mp3*~data=user_id=0,application_id=42~hmac=a9a756fca11fdcea57c677a3fe0b7f0fb9646b5a4469b70b85c9b708082dd299",
+   "deezerUrl": "https://www.deezer.com/track/641433212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6bb68a469ac7b1e2e3d6b845a649c279/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Into My Arms (Remastered 2011)",
+   "artist": "Nick Cave & The Bad Seeds",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/9/0/d096c28fb1cf6847010ecd681b40e12c.mp3?hdnea=exp=1787252944~acl=/api/1/1/d/0/9/0/d096c28fb1cf6847010ecd681b40e12c.mp3*~data=user_id=0,application_id=42~hmac=94895a69800c22ced2729891ba3f639dbe35af09163012d44b618880cce3a9c6",
+   "deezerUrl": "https://www.deezer.com/track/3785988452",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/23c3d528c55ab9bec99feffdce5a6d57/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Higgs Boson Blues",
+   "artist": "Nick Cave & The Bad Seeds",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/e/0/d8e439dea6ef1fe4adc76fed1c8e04c4.mp3?hdnea=exp=1787252944~acl=/api/1/1/d/8/e/0/d8e439dea6ef1fe4adc76fed1c8e04c4.mp3*~data=user_id=0,application_id=42~hmac=8180be2c1d0aa274e7ee2d2c1bb9de80f09d2121f4ba93a2ec74c96fba0df10e",
+   "deezerUrl": "https://www.deezer.com/track/1952169327",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a31e26192423da989c00623863dc007/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "related"
+  },
+  {
+   "title": "Afro Beat",
+   "artist": "Wellington Lora Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/0/0/850cb4d13c785c8f7e698ea4591e840a.mp3?hdnea=exp=1787252945~acl=/api/1/1/8/5/0/0/850cb4d13c785c8f7e698ea4591e840a.mp3*~data=user_id=0,application_id=42~hmac=1bbdbf94bfefa35c1244a387afe1eeb12cc7b300b5955dabb29b87bca01c84f0",
+   "deezerUrl": "https://www.deezer.com/track/1155395172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e9fffdf80999e214c795e86bf074093/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Electro Pop",
+   "artist": "Wellington Lora Jr.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/e/0/e0e1046d9ffe78b70d1b1a5303810f5f.mp3?hdnea=exp=1787252945~acl=/api/1/1/e/0/e/0/e0e1046d9ffe78b70d1b1a5303810f5f.mp3*~data=user_id=0,application_id=42~hmac=d056dab776114d87189d0b5616d9c69649ed020459a630bfb936eaed15056330",
+   "deezerUrl": "https://www.deezer.com/track/1155395322",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e9fffdf80999e214c795e86bf074093/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "search"
+  },
+  {
+   "title": "New Wellington",
+   "artist": "Soundfile Music",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/6/0/4260ca21e9aa5db98598de46e12adea5.mp3?hdnea=exp=1787252945~acl=/api/1/1/4/2/6/0/4260ca21e9aa5db98598de46e12adea5.mp3*~data=user_id=0,application_id=42~hmac=e11187d2ee49d02542a7005ce01edd95d741e1741926ae27d04b55381f5eed23",
+   "deezerUrl": "https://www.deezer.com/track/1874728827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c719030f778a9d8c3b5bacb4d429e29b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "wellingtonindie",
+   "why": "search"
+  },
+  {
+   "title": "All This Time",
+   "artist": "Drax Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/a/0/b6a00148f6d5dfd3b763ae48ceff854e.mp3?hdnea=exp=1787252299~acl=/api/1/1/b/6/a/0/b6a00148f6d5dfd3b763ae48ceff854e.mp3*~data=user_id=0,application_id=42~hmac=4c5c5a2764132519429e92212c81408d0bfa35473c2ad763deaf6d9e2ec024be",
+   "deezerUrl": "https://www.deezer.com/track/694220082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02790b9d7bc55e3f8da5a96244b6374f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Smart Love",
+   "artist": "Drax Project",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/e/0/cee300374f01580067248145f3406797.mp3?hdnea=exp=1787252299~acl=/api/1/1/c/e/e/0/cee300374f01580067248145f3406797.mp3*~data=user_id=0,application_id=42~hmac=c4a96156b8ed2180adf706a9d0fc078cd3b7157ed9bea96a9b14c0c91bad28b8",
+   "deezerUrl": "https://www.deezer.com/track/761972702",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2db356cc410eaf55aa0c626d87c15ee2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lunae Veritatis (Stay)",
+   "artist": "The Avener",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3?hdnea=exp=1787252299~acl=/api/1/1/0/b/2/0/0b2b7ab95a082a5ef3e5ace60f5033ad.mp3*~data=user_id=0,application_id=42~hmac=50f64206c612f96010169a019bdcacbaeb98ac19f0d90b5c0affcb202d87a60d",
+   "deezerUrl": "https://www.deezer.com/track/3309660181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e4b548dc2c099d37689b059c30dd339/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "2am",
+   "artist": "The Beths",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/8/0/ec803c45db839b7f4ccce9c6343f53f6.mp3?hdnea=exp=1787252946~acl=/api/1/1/e/c/8/0/ec803c45db839b7f4ccce9c6343f53f6.mp3*~data=user_id=0,application_id=42~hmac=ba17485a912a1f94618885582c2d5346c4e8bd810982a757f8816944422cf177",
+   "deezerUrl": "https://www.deezer.com/track/1725460917",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/349ac5f573c3777d1e91507067aa7cab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Straight Line Was A Lie",
+   "artist": "The Beths",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/a/0/36ad0f607818e153aafdbe711d444260.mp3?hdnea=exp=1787252946~acl=/api/1/1/3/6/a/0/36ad0f607818e153aafdbe711d444260.mp3*~data=user_id=0,application_id=42~hmac=d3c5799404e8863bbfd0e3df744f8fed1b9877433f1f2b46393f65656c41d0eb",
+   "deezerUrl": "https://www.deezer.com/track/3387409331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3624a084ee96229a2477b860ac6e2de0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pick Up That Knife",
+   "artist": "Wednesday",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/1/0/fa1621b51f06faf2caee26c3a874b59c.mp3?hdnea=exp=1787252946~acl=/api/1/1/f/a/1/0/fa1621b51f06faf2caee26c3a874b59c.mp3*~data=user_id=0,application_id=42~hmac=302b411182a96980f4c43e93393b439f3a54f80dd88573c07deaacc238226d98",
+   "deezerUrl": "https://www.deezer.com/track/3319539521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc488d422c501a34198475ac742c8982/250x250-000000-80-0-0.jpg",
+   "genreSlug": "nzindie",
+   "why": "related"
+  },
+  {
+   "title": "Empty Shell",
+   "artist": "Shihad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/5/0/4351cbde7169225a75313eba801c1517.mp3?hdnea=exp=1787252295~acl=/api/1/1/4/3/5/0/4351cbde7169225a75313eba801c1517.mp3*~data=user_id=0,application_id=42~hmac=ec10cb9a8ff28f242d1f8a7b547c00463d67c8aafdb0926885d8fd8dc8498b49",
+   "deezerUrl": "https://www.deezer.com/track/1195558832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bc6a428174b62d6169f2833ae08868f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kiwirock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Think You're So Free",
+   "artist": "Shihad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/0/0/810ef3d7b8cff5bcae49c09bc1a4b305.mp3?hdnea=exp=1787252295~acl=/api/1/1/8/1/0/0/810ef3d7b8cff5bcae49c09bc1a4b305.mp3*~data=user_id=0,application_id=42~hmac=a7b6f64b9ffb7da52d8a44f9a740012692282663303a1dee3dd60d19ec2393b7",
+   "deezerUrl": "https://www.deezer.com/track/104715232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/45f461ebc021be8e677b8e65d4406ee0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "kiwirock",
+   "why": "exemplar"
+  }
+ ]
+}

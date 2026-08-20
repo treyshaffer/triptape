@@ -1,0 +1,186 @@
+{
+ "citySlug": "paisvasco",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Las Drogas",
+   "artist": "Segismundo Toxicómano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/b/0/d6bf877e713425c8b457d91c716a3cdf.mp3?hdnea=exp=1787253105~acl=/api/1/1/d/6/b/0/d6bf877e713425c8b457d91c716a3cdf.mp3*~data=user_id=0,application_id=42~hmac=94974eb7d660623a3dfea01f627d3ef523e5c0352ec290a0ca3155469b4dac48",
+   "deezerUrl": "https://www.deezer.com/track/1942810557",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5acc580c5eec5ea95b4fe3dcf4c7c663/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Contra el Muro",
+   "artist": "Segismundo Toxicómano",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/7/0/8f7c51f4e0b000a9d745a437fddbe6e3.mp3?hdnea=exp=1787253105~acl=/api/1/1/8/f/7/0/8f7c51f4e0b000a9d745a437fddbe6e3.mp3*~data=user_id=0,application_id=42~hmac=c141c79ccf7ed768b815e33b28d06632827a1e4042aaecd31ed8d2fe24dda662",
+   "deezerUrl": "https://www.deezer.com/track/1942706417",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/12f7ffb0e1d8ba21a39f420212d27566/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "Carne para la Picadora",
+   "artist": "La Polla Records",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/5/3/0/4536e13ee4d1bfc6a11beabdfb332779.mp3?hdnea=exp=1787253105~acl=/api/1/1/4/5/3/0/4536e13ee4d1bfc6a11beabdfb332779.mp3*~data=user_id=0,application_id=42~hmac=6595d022cd0f5fedf2c4bac46b458fb3820b0e8e8504b768c0a22bd6610e52b5",
+   "deezerUrl": "https://www.deezer.com/track/507798352",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e05fe3fad1f7656baa5b48f1a64992f4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Malos Pensamientos",
+   "artist": "Envidia Kotxina",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/9/0/419676cfbda9f17ce8c028d034d4cd58.mp3?hdnea=exp=1787253106~acl=/api/1/1/4/1/9/0/419676cfbda9f17ce8c028d034d4cd58.mp3*~data=user_id=0,application_id=42~hmac=a86495525f937d668e6113ef6486cc0c6b41b59a37aee2722c2e4865707862db",
+   "deezerUrl": "https://www.deezer.com/track/3266756701",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c12952cfc215b6f051fbdbe78bb1ef47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Cristales Rotos",
+   "artist": "Sons of Aguirre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/e/0/43ed3b94c6b2cdd3aa25a625f970a84d.mp3?hdnea=exp=1787253106~acl=/api/1/1/4/3/e/0/43ed3b94c6b2cdd3aa25a625f970a84d.mp3*~data=user_id=0,application_id=42~hmac=048985207ab45a419d6e030a65d3f01cc3510016b052e6e20856ea847584922a",
+   "deezerUrl": "https://www.deezer.com/track/4018879121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9f9cb85b1f4828decb86040004c8555e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Come Libertad",
+   "artist": "The Kagas",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/4/2/0/44203107980259267294f6d905ed3723.mp3?hdnea=exp=1787253105~acl=/api/1/1/4/4/2/0/44203107980259267294f6d905ed3723.mp3*~data=user_id=0,application_id=42~hmac=08e4ac1b98473b35c7c447e4e3b42e2c82741e098de8bdaffb98d78395e34577",
+   "deezerUrl": "https://www.deezer.com/track/2930841181",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cececbd48a3be2601e6da1a43de52699/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Mundo Cabron",
+   "artist": "La Polla Records",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/0/0/560e5eadb853e14d3624f8844bd8051b.mp3?hdnea=exp=1787253105~acl=/api/1/1/5/6/0/0/560e5eadb853e14d3624f8844bd8051b.mp3*~data=user_id=0,application_id=42~hmac=e9866644651d768fdce49c343e5bea94087a51503539ca66c3b50523fc4ad755",
+   "deezerUrl": "https://www.deezer.com/track/536898422",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7856f5683771a901bb5cad84bdc10495/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "A.c.a.b.",
+   "artist": "Non Servium",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/b/0/1fb65aa6a70e90bdbd5489885ad9f972.mp3?hdnea=exp=1787253105~acl=/api/1/1/1/f/b/0/1fb65aa6a70e90bdbd5489885ad9f972.mp3*~data=user_id=0,application_id=42~hmac=6038db2d70eabe9fa9b258245f42c1329135439124c9902dace095e81dca5815",
+   "deezerUrl": "https://www.deezer.com/track/3250714571",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0be6ccd28e33be5cefab5bd8267724b3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Si Cojo el Fusil",
+   "artist": "Sons of Aguirre",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/f/e/0/afed928dc68d9f7d76d143657cdb3001.mp3?hdnea=exp=1787253106~acl=/api/1/1/a/f/e/0/afed928dc68d9f7d76d143657cdb3001.mp3*~data=user_id=0,application_id=42~hmac=2496d9bc31d005a986f6b57951b4f2afd537ed15edb58aa7a2c072ec93972dc6",
+   "deezerUrl": "https://www.deezer.com/track/4016102661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5293560a034d6f2458826bbc2d0c3847/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "Por Lo Visto",
+   "artist": "Envidia Kotxina",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/6/0/a068d41b9340667a1b898cf154f6dfcb.mp3?hdnea=exp=1787253106~acl=/api/1/1/a/0/6/0/a068d41b9340667a1b898cf154f6dfcb.mp3*~data=user_id=0,application_id=42~hmac=a93db3de97ed06f488711f5a4cb35f4472cc51cb592341c5ce03c273b0fde53d",
+   "deezerUrl": "https://www.deezer.com/track/3251228761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3568628ca203bf35558edd9ae98b046/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "related"
+  },
+  {
+   "title": "BATIDAO FUNK",
+   "artist": "ZXKAI",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/b/0/5dbe0d989c3efd54f36d7e317e40b94c.mp3?hdnea=exp=1787253106~acl=/api/1/1/5/d/b/0/5dbe0d989c3efd54f36d7e317e40b94c.mp3*~data=user_id=0,application_id=42~hmac=8706c34fd34c1487efae3ca01aa25d5496bf03b87b00f80bab9bbeae0368e12b",
+   "deezerUrl": "https://www.deezer.com/track/3809680942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d1668c30f2611048b19ce06c176aaf7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "spanishpunk",
+   "why": "search"
+  },
+  {
+   "title": "EH Sukarra",
+   "artist": "EH Sukarra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/1/0/0f13c02ebc0deb3d2bd6d6ac8b27337d.mp3?hdnea=exp=1787253106~acl=/api/1/1/0/f/1/0/0f13c02ebc0deb3d2bd6d6ac8b27337d.mp3*~data=user_id=0,application_id=42~hmac=14caf59866c0a19285e155eeb146369089ae80232a8005f159670f0fa156e2b8",
+   "deezerUrl": "https://www.deezer.com/track/13167761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd1be5c29694090ec0933d9cc484d5b9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Aspaldiko loreak",
+   "artist": "EH Sukarra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/3/0/6c30993d70268281dffea5c9a7addd76.mp3?hdnea=exp=1787253106~acl=/api/1/1/6/c/3/0/6c30993d70268281dffea5c9a7addd76.mp3*~data=user_id=0,application_id=42~hmac=5758f500d5a690ad7690ed7ea515d340cd29ec8795d0c8afe5e618caadd1e759",
+   "deezerUrl": "https://www.deezer.com/track/109741680",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/702d7664a8b537b1d241ac3d25d52d4d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bisai berriak",
+   "artist": "Berri Txarrak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/2/0/1f2fb59bf51ab1da39632e16cf8ea990.mp3?hdnea=exp=1787253107~acl=/api/1/1/1/f/2/0/1f2fb59bf51ab1da39632e16cf8ea990.mp3*~data=user_id=0,application_id=42~hmac=e32007e9682549580731f993b0abc8ed3c43dcb1e6674e5f3befc4e4156ab076",
+   "deezerUrl": "https://www.deezer.com/track/1624280662",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33f17a9183957d884f9ca79f19809998/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Gezur Bat Mila Aldiz",
+   "artist": "Berri Txarrak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/8/0/298c01187c1dce975242f711b8a25583.mp3?hdnea=exp=1787253107~acl=/api/1/1/2/9/8/0/298c01187c1dce975242f711b8a25583.mp3*~data=user_id=0,application_id=42~hmac=0881f07738cdfbc27c7eb5e6e3598f57e82817f5a5afb693846feb957e4bc743",
+   "deezerUrl": "https://www.deezer.com/track/1242670902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ebe7274aff563a762bc5a4e73e776d0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Loretxoa",
+   "artist": "Gatibu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/3/0/7930a6d89fe1ac48aa780bcffac07152.mp3?hdnea=exp=1787253107~acl=/api/1/1/7/9/3/0/7930a6d89fe1ac48aa780bcffac07152.mp3*~data=user_id=0,application_id=42~hmac=97f99965b07f44fb00088f4f71c0ae7b301e1bbff47ab07afdbb1c698549cff9",
+   "deezerUrl": "https://www.deezer.com/track/3250719061",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8787d590bb28510d99820257eaa4e889/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Inpernuen ate joka",
+   "artist": "Gatibu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/8/0/518f8dfb08a875805e1060effc202f21.mp3?hdnea=exp=1787253107~acl=/api/1/1/5/1/8/0/518f8dfb08a875805e1060effc202f21.mp3*~data=user_id=0,application_id=42~hmac=64e81d2004277cbdaacf8c1818b68a491fa7923a43004368c580bd858e23090d",
+   "deezerUrl": "https://www.deezer.com/track/1713490",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d88c0227f2399cc2cb5479196ae8e30d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Julai",
+   "artist": "Baldin Bada",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/6/0/0a6b075501258de40aeebb43ceeed832.mp3?hdnea=exp=1787253107~acl=/api/1/1/0/a/6/0/0a6b075501258de40aeebb43ceeed832.mp3*~data=user_id=0,application_id=42~hmac=eb1ea2dabc8d22ce62452fd75c2bab0057172262024ecbd31f51e84fc4470f38",
+   "deezerUrl": "https://www.deezer.com/track/4440711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5defc02e4c1e7d6d8556f307a28c4169/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Ibilaldia",
+   "artist": "Baldin Bada",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/f/0/13fca9510a70b04bb36fb8326cbbae77.mp3?hdnea=exp=1787253107~acl=/api/1/1/1/3/f/0/13fca9510a70b04bb36fb8326cbbae77.mp3*~data=user_id=0,application_id=42~hmac=58059f6582e027a0d4794198495229218a79052478f0f03428f7c9ac69638fbc",
+   "deezerUrl": "https://www.deezer.com/track/4440714",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5defc02e4c1e7d6d8556f307a28c4169/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "related"
+  },
+  {
+   "title": "Euskal Rock&Roll",
+   "artist": "Kaleko Urdangak",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/9/0/649d671e4018ec4a0b61d4ce0a63bc6d.mp3?hdnea=exp=1787253107~acl=/api/1/1/6/4/9/0/649d671e4018ec4a0b61d4ce0a63bc6d.mp3*~data=user_id=0,application_id=42~hmac=5ecf27e1c9dccc127f0300580a4c52821c630c37fafcc0386218adcc1f21a7e7",
+   "deezerUrl": "https://www.deezer.com/track/500235502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3a9c7b0e4a0ba36fa370c2bf7e900262/250x250-000000-80-0-0.jpg",
+   "genreSlug": "euskalrock",
+   "why": "search"
+  }
+ ]
+}

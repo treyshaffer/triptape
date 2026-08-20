@@ -1,0 +1,186 @@
+{
+ "citySlug": "miami",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "So Gone",
+   "artist": "Desloc Piccalo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/6/b/0/a6bbb8995d34561735fbbe89039a9510.mp3?hdnea=exp=1787252554~acl=/api/1/1/a/6/b/0/a6bbb8995d34561735fbbe89039a9510.mp3*~data=user_id=0,application_id=42~hmac=38f7de9b241039bd25fed5c35766f961b1175cb52a415d3cce4c2c13d72920f2",
+   "deezerUrl": "https://www.deezer.com/track/2632017382",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42b3f692b5c93dffbffeff35ea8cc248/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamihiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drums",
+   "artist": "Desloc Piccalo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/d/0/37d49481a3fd0c195d7067e9dc5b51a5.mp3?hdnea=exp=1787252554~acl=/api/1/1/3/7/d/0/37d49481a3fd0c195d7067e9dc5b51a5.mp3*~data=user_id=0,application_id=42~hmac=cf516e11d93ea922f5888a53bc2e3ce47f44e6687894b559600811bcde1ba290",
+   "deezerUrl": "https://www.deezer.com/track/540171682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd6e5e3ce2013b23f700bddb45eb3e76/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamihiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Make You Happy (Miami Edit)",
+   "artist": "MIKA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/e/0/b5ec0ea242fc1db731043183d12931bd.mp3?hdnea=exp=1787252555~acl=/api/1/1/b/5/e/0/b5ec0ea242fc1db731043183d12931bd.mp3*~data=user_id=0,application_id=42~hmac=0fe3244081b8577cde3691592a028a113f7ba9a04d6ca727fbfad2c72bb2d939",
+   "deezerUrl": "https://www.deezer.com/track/60716242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/068384192aba5d1bd3f8166f1a965af1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Miami Hip Hop Waltz",
+   "artist": "Soul Shaker Pie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/e/0/39e5d16657d95f8d84cc8f255e1d95d0.mp3?hdnea=exp=1787252555~acl=/api/1/1/3/9/e/0/39e5d16657d95f8d84cc8f255e1d95d0.mp3*~data=user_id=0,application_id=42~hmac=83889455c4fbde81543b53e0bbd838f635d0e1ee2684d0911ff55ec0aabde370",
+   "deezerUrl": "https://www.deezer.com/track/1663530062",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af7f0427db0666acac97b237a6ca8b62/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Snakes Are Charmed",
+   "artist": "Torche",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/9/0/d699b3c3145d01e86a3767562c25b630.mp3?hdnea=exp=1787252555~acl=/api/1/1/d/6/9/0/d699b3c3145d01e86a3767562c25b630.mp3*~data=user_id=0,application_id=42~hmac=b9c3a68a4286faa736d0fa0fb8a446c042d16117896ab1c2859904b6e5a3e20a",
+   "deezerUrl": "https://www.deezer.com/track/17163082",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c07d35d2837d8ea299c8cee67b7621c3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamimetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Speed of the Nail",
+   "artist": "Torche",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/d/0/b6d48159ebdfe5f74e50ac288f3562e7.mp3?hdnea=exp=1787252555~acl=/api/1/1/b/6/d/0/b6d48159ebdfe5f74e50ac288f3562e7.mp3*~data=user_id=0,application_id=42~hmac=e3128c9be3bc19eb0f9182d0d158d049fa86d7d288d8af42442d4c7fde49647d",
+   "deezerUrl": "https://www.deezer.com/track/696589792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8cdd97fe9731f99c1809764a9394e51a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamimetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stormy Monday",
+   "artist": "Stoned Jesus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/7/0/b77f20d10749e136b3d9a6f815b5d8d6.mp3?hdnea=exp=1787252555~acl=/api/1/1/b/7/7/0/b77f20d10749e136b3d9a6f815b5d8d6.mp3*~data=user_id=0,application_id=42~hmac=477c3ad02df89bd50e01b7903acc47878871f535ec53cf0a7202b94cbf921cca",
+   "deezerUrl": "https://www.deezer.com/track/2742611661",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8bacdec4389a1bb10d059859720f377/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamimetal",
+   "why": "related"
+  },
+  {
+   "title": "Electric Mistress",
+   "artist": "Stoned Jesus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/a/0/2faff5f99be0fb0b3cf2dea23f5f7b4d.mp3?hdnea=exp=1787252555~acl=/api/1/1/2/f/a/0/2faff5f99be0fb0b3cf2dea23f5f7b4d.mp3*~data=user_id=0,application_id=42~hmac=592285dc7e267b9662d3bec9b85ee4f46592fc838f9bebeff74ebb45d204b253",
+   "deezerUrl": "https://www.deezer.com/track/2742611631",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d8bacdec4389a1bb10d059859720f377/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamimetal",
+   "why": "related"
+  },
+  {
+   "title": "Da Freak",
+   "artist": "Da Shortiez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/e/d/0/6edd9a3f30332dcc1cb5a0552196af30.mp3?hdnea=exp=1787252556~acl=/api/1/1/6/e/d/0/6edd9a3f30332dcc1cb5a0552196af30.mp3*~data=user_id=0,application_id=42~hmac=4b55bf8738187ca4dc5c653dd852897e0a33356a2c117da042e8efcdf8d53723",
+   "deezerUrl": "https://www.deezer.com/track/15212289",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aade8ab6555692bff0c20bf58f88eae9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamibass",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tootsee Roll LP Version",
+   "artist": "69 Boyz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/a/c/0/aac039f2616e91145794cb6364d465c7.mp3?hdnea=exp=1787252556~acl=/api/1/1/a/a/c/0/aac039f2616e91145794cb6364d465c7.mp3*~data=user_id=0,application_id=42~hmac=be4d4492e71686ba498b5e36ee350e5413cb6e0f5b410c7b0e4d3432791a2b0e",
+   "deezerUrl": "https://www.deezer.com/track/143733876",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8125ff11c6b4181e84cfabf885281e05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamibass",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tootsee Roll Set It Off Club Mix",
+   "artist": "69 Boyz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/a/0/38a61433a6728eb7c585884d9dd44a24.mp3?hdnea=exp=1787252556~acl=/api/1/1/3/8/a/0/38a61433a6728eb7c585884d9dd44a24.mp3*~data=user_id=0,application_id=42~hmac=4816d5a3ebd712ad3b1804c2c84584d589da88f30528641a9fa154649edcc822",
+   "deezerUrl": "https://www.deezer.com/track/143733874",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8125ff11c6b4181e84cfabf885281e05/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamibass",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chiral",
+   "artist": "Cannibal Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/7/0/0171c80c709de35396f0cfab08b402f4.mp3?hdnea=exp=1787252557~acl=/api/1/1/0/1/7/0/0171c80c709de35396f0cfab08b402f4.mp3*~data=user_id=0,application_id=42~hmac=23b6326da696e37651749c84d1e7ec1d6c9b9467fa08a15f3ad9c831c77e53f1",
+   "deezerUrl": "https://www.deezer.com/track/3032463591",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cc449c91fea02077f2db54e9c867b7e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Niceboysweetgirl",
+   "artist": "Casey Conroy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/4/0/4f45bb355b4a4a9d0422632b0a94ae4b.mp3?hdnea=exp=1787252557~acl=/api/1/1/4/f/4/0/4f45bb355b4a4a9d0422632b0a94ae4b.mp3*~data=user_id=0,application_id=42~hmac=274082809d852479bc8a76d177476e588db7d03e323e0508f169b0cf428c6d24",
+   "deezerUrl": "https://www.deezer.com/track/3181853141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c7b8bfd799006c92f9446c655cbb631/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Voicemail",
+   "artist": "Cannibal Kids",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/4/0/614bdcd36386858bd0c08d97862181d1.mp3?hdnea=exp=1787252557~acl=/api/1/1/6/1/4/0/614bdcd36386858bd0c08d97862181d1.mp3*~data=user_id=0,application_id=42~hmac=8564ac5800699ba96716a52193e0570f89ad1b18cee4e2e49569fd609ea4ce09",
+   "deezerUrl": "https://www.deezer.com/track/848772892",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c86be7f2cf5c9d34f2dbdc93230eded/250x250-000000-80-0-0.jpg",
+   "genreSlug": "miamiindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hittin' Bottom",
+   "artist": "Bass Cube",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/3/0/4231011cb886fb37214fb0b0c0322b11.mp3?hdnea=exp=1787252559~acl=/api/1/1/4/2/3/0/4231011cb886fb37214fb0b0c0322b11.mp3*~data=user_id=0,application_id=42~hmac=eeb4d59560e9d7fb9de6fce058ec892f21446d8a8b2b918b0163110788fd44f2",
+   "deezerUrl": "https://www.deezer.com/track/571049572",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/131268c9994aa6bf99bf8577bfe54da9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bassmusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Basswerk",
+   "artist": "Bass Cube",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/4/0/714c199ce4229359cb02a6d179d6f699.mp3?hdnea=exp=1787252559~acl=/api/1/1/7/1/4/0/714c199ce4229359cb02a6d179d6f699.mp3*~data=user_id=0,application_id=42~hmac=808b8fe811f1f9f7427b38b006d9842775c797fd58a84812e79655cbe54f911f",
+   "deezerUrl": "https://www.deezer.com/track/571049622",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/131268c9994aa6bf99bf8577bfe54da9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bassmusic",
+   "why": "exemplar"
+  },
+  {
+   "title": "The Music's Got Me",
+   "artist": "Bass Bumpers",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/7/9/0/b79d5d66ac44ab28f8afdc9115e98e0a.mp3?hdnea=exp=1787252559~acl=/api/1/1/b/7/9/0/b79d5d66ac44ab28f8afdc9115e98e0a.mp3*~data=user_id=0,application_id=42~hmac=b7e477c9d9847714e4d0e6de23258c337493b3ed8c5078ec987b0264e6a81623",
+   "deezerUrl": "https://www.deezer.com/track/3511196141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5713af1ac0e074a46be3d4ae7411e288/250x250-000000-80-0-0.jpg",
+   "genreSlug": "bassmusic",
+   "why": "search"
+  },
+  {
+   "title": "No Vuelvas Más",
+   "artist": "Darell",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/1/0/ac1cc5fc90c743ba60e9bcc546dc3c73.mp3?hdnea=exp=1787252560~acl=/api/1/1/a/c/1/0/ac1cc5fc90c743ba60e9bcc546dc3c73.mp3*~data=user_id=0,application_id=42~hmac=e4005a17916dd1588c0219ddaf4867c2412b21371f0d6fea5e9c84d969df99b4",
+   "deezerUrl": "https://www.deezer.com/track/819973902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/429cd5d77fb6f75328455d37dd8bf5d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "urbanolatino",
+   "why": "exemplar"
+  },
+  {
+   "title": "SSHOOTTAZZ (Dispara ya)",
+   "artist": "Kyne",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/4/0/8047e292b8a2a5538385db4b136e5c1f.mp3?hdnea=exp=1787252561~acl=/api/1/1/8/0/4/0/8047e292b8a2a5538385db4b136e5c1f.mp3*~data=user_id=0,application_id=42~hmac=97c0e425372660d116fc6aeeaa7470cf3ac05f5df5d6b0350008e33ce0d79d83",
+   "deezerUrl": "https://www.deezer.com/track/2267614607",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68edb5aff08cd06426f13ec938f3dbbd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "rbenespanol",
+   "why": "exemplar"
+  },
+  {
+   "title": "Let Me In",
+   "artist": "Zion",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/7/0/ff73bfce4e1203e2efbf56607b58c1a1.mp3?hdnea=exp=1787252562~acl=/api/1/1/f/f/7/0/ff73bfce4e1203e2efbf56607b58c1a1.mp3*~data=user_id=0,application_id=42~hmac=b259e40ea5209eff0d407466f0d73bb1e8ed6b03b8f481e8fa83c7ef01816e74",
+   "deezerUrl": "https://www.deezer.com/track/8182724",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42d7a8e351d2df17c24b7417d8884432/250x250-000000-80-0-0.jpg",
+   "genreSlug": "reggaeton",
+   "why": "exemplar"
+  }
+ ]
+}

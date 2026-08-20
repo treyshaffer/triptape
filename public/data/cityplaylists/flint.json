@@ -1,0 +1,186 @@
+{
+ "citySlug": "flint",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Back Again / Liquor Store",
+   "artist": "Rio Da Yung OG",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/1/0/b913a7ab3215d39aad1747f4aa1685fe.mp3?hdnea=exp=1787253176~acl=/api/1/1/b/9/1/0/b913a7ab3215d39aad1747f4aa1685fe.mp3*~data=user_id=0,application_id=42~hmac=6bbb2bdce82862d32f0ae84f57f4b8e0fe8d693944a6aaa972bcda83a659257d",
+   "deezerUrl": "https://www.deezer.com/track/3627873822",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a167d4b07f7a4f4c45ddcbfd585bcadc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "S.O.T.B.",
+   "artist": "Rio Da Yung OG",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/8/0/c18ef0bffb695fc27372a18d60f19abb.mp3?hdnea=exp=1787253176~acl=/api/1/1/c/1/8/0/c18ef0bffb695fc27372a18d60f19abb.mp3*~data=user_id=0,application_id=42~hmac=e8ef8e4dcc105801e4ab874ccea1a087d5f2fb7e5634ff5b027bf6ba5e3fd66d",
+   "deezerUrl": "https://www.deezer.com/track/1441575682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6b17a8708604992dd9be4f7e9a0299e7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Cherry Cola",
+   "artist": "RMC Mike",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/0/0/ed05d77a9b0a3f876c36b07db05e95a8.mp3?hdnea=exp=1787253176~acl=/api/1/1/e/d/0/0/ed05d77a9b0a3f876c36b07db05e95a8.mp3*~data=user_id=0,application_id=42~hmac=0d9065bb4c999fabf1a3d036aec585930efb620a593104096eb5155f172fdc8f",
+   "deezerUrl": "https://www.deezer.com/track/2905257671",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0531efbd7834d8c1ca94ea1dea755474/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Donda Bag",
+   "artist": "Babyface Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/c/0/fbc6937fffdc49d413c81018339293b6.mp3?hdnea=exp=1787253176~acl=/api/1/1/f/b/c/0/fbc6937fffdc49d413c81018339293b6.mp3*~data=user_id=0,application_id=42~hmac=3acde5c4e398100f586872e1cdedb75d26fc9e35375d9d3a7c02cc576d3a1837",
+   "deezerUrl": "https://www.deezer.com/track/2356520395",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0662205a4edefdda4cc52c81e63ddc18/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "related"
+  },
+  {
+   "title": "Dirty Dan",
+   "artist": "Remble",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/4/0/5942d2a9bdb5b8860b7dac6e3e1ee35d.mp3?hdnea=exp=1787253177~acl=/api/1/1/5/9/4/0/5942d2a9bdb5b8860b7dac6e3e1ee35d.mp3*~data=user_id=0,application_id=42~hmac=e44bc67c487cacf4fee0bfb5d7150515af0e17e4e206d191684c77efff6ef4c2",
+   "deezerUrl": "https://www.deezer.com/track/604324562",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d6da30637b983646428d5882513177b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "related"
+  },
+  {
+   "title": "No Limit Soldiers",
+   "artist": "Babyface Ray",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/d/0/28ddfe99a65212c915cf7fe644865ec5.mp3?hdnea=exp=1787253176~acl=/api/1/1/2/8/d/0/28ddfe99a65212c915cf7fe644865ec5.mp3*~data=user_id=0,application_id=42~hmac=bdba7768c8dcdfcf2b35f40885a5e02b152d554b959bd87f860165686c31be78",
+   "deezerUrl": "https://www.deezer.com/track/800142102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0901f48ba2c9fc03f2176a062c44608c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "related"
+  },
+  {
+   "title": "Ruth’s Chris Freestyle (feat. Drakeo the Ruler)",
+   "artist": "Remble",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/8/0/1486e95bbc1d135fb517ef527337c0da.mp3?hdnea=exp=1787253177~acl=/api/1/1/1/4/8/0/1486e95bbc1d135fb517ef527337c0da.mp3*~data=user_id=0,application_id=42~hmac=1e10ac04ddfe751bf54e0842c69d353a35703a6bb1f2ce345fb536ef58b397e4",
+   "deezerUrl": "https://www.deezer.com/track/1430432992",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba5a0f83d15d5ecca7fe54640d9646ef/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "related"
+  },
+  {
+   "title": "STUPID",
+   "artist": "YG",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/5/c/0/05cdbeb5a2bf789e1f45ac632cc3eb4d.mp3?hdnea=exp=1787253176~acl=/api/1/1/0/5/c/0/05cdbeb5a2bf789e1f45ac632cc3eb4d.mp3*~data=user_id=0,application_id=42~hmac=b3def38ef2cabd2eb2b3f4b58fcadac2e78dd9aea61bcba93713671fc2e7cbca",
+   "deezerUrl": "https://www.deezer.com/track/3694398652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a74cc51e22da7f17ea7376212f3f0a3b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "related"
+  },
+  {
+   "title": "Rap théorie",
+   "artist": "Flynt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/8/a/0/08a1ca5c424d27e9c1afc4f6c4d1af3d.mp3?hdnea=exp=1787253177~acl=/api/1/1/0/8/a/0/08a1ca5c424d27e9c1afc4f6c4d1af3d.mp3*~data=user_id=0,application_id=42~hmac=9f6007532c721c73008393d0d3bbd78de5f214b5cbf518ee24efc5e0c007dc69",
+   "deezerUrl": "https://www.deezer.com/track/107696856",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6dec4f1cc509818e56d48fb1163524f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Zivimo Hip-Hop (feat. Cap One, Finti & Oka)",
+   "artist": "Profetesa Beats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/e/0/99eafd82c44f6c1f1c52400466f4eb1e.mp3?hdnea=exp=1787253177~acl=/api/1/1/9/9/e/0/99eafd82c44f6c1f1c52400466f4eb1e.mp3*~data=user_id=0,application_id=42~hmac=8d8f151b1c242900d6872f2250987111019c0ef28089a2465c6b0b33c1d94f52",
+   "deezerUrl": "https://www.deezer.com/track/587241652",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2a29311e3c55001a106be7f33b0060b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "PROČ HIP HOP PROČ RAP (feat. JOHNY BOSSS, FLINT & CRONIK)",
+   "artist": "HELAKNIERO",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/e/0/11eca5c11c09dfeea7c9e256e102b241.mp3?hdnea=exp=1787253177~acl=/api/1/1/1/1/e/0/11eca5c11c09dfeea7c9e256e102b241.mp3*~data=user_id=0,application_id=42~hmac=29da21339d30c9e4a923f830b4a96b353eaf3e624e2777a91a0038aa5e91d03e",
+   "deezerUrl": "https://www.deezer.com/track/3104319331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/edc0efe3c43369cf36ff1b8656869008/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Immer wenn du Geld brauchst (Happy AUA)",
+   "artist": "Flinte",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/3/0/d6332fd4f295305b18383ed24b67a63c.mp3?hdnea=exp=1787253177~acl=/api/1/1/d/6/3/0/d6332fd4f295305b18383ed24b67a63c.mp3*~data=user_id=0,application_id=42~hmac=684533ffb66178b522dc5af8cc0cb9d0015168d4f9f45dbf6821827a5ae36163",
+   "deezerUrl": "https://www.deezer.com/track/2440674645",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab1866f7549c0ba7376b3039aa9bb21e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Dreams (2004 Remaster)",
+   "artist": "Fleetwood Mac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/3/0/9f3c661f9f58a75fe6e7aeb77b1b314c.mp3?hdnea=exp=1787253177~acl=/api/1/1/9/f/3/0/9f3c661f9f58a75fe6e7aeb77b1b314c.mp3*~data=user_id=0,application_id=42~hmac=9848ef80701e5b3886911277cf4c4bda89213ad1850873b327edd2dd4d4a595b",
+   "deezerUrl": "https://www.deezer.com/track/63480987",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9732751ce91d786dcf30069853697078/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Happy Endlos",
+   "artist": "Lord Folter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/b/0/0/5b07987aee569c8fe64b579aa791df4a.mp3?hdnea=exp=1787253177~acl=/api/1/1/5/b/0/0/5b07987aee569c8fe64b579aa791df4a.mp3*~data=user_id=0,application_id=42~hmac=07ffae09a3d3e8528b2935e2abceca1c601af0eacddbe98e8e9d7b786e9a713a",
+   "deezerUrl": "https://www.deezer.com/track/1760881057",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9eeaf4e275df152564c21b124f128bb/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Anything Could Happen (Flinch Remix)",
+   "artist": "Ellie Goulding",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/9/0/a79a55c3395a5711fb1ad73d3991a612.mp3?hdnea=exp=1787253177~acl=/api/1/1/a/7/9/0/a79a55c3395a5711fb1ad73d3991a612.mp3*~data=user_id=0,application_id=42~hmac=a3b0725924401f4f0f520c7bbaf0e7e339b1de32e124a30beb736d4ce7ad4950",
+   "deezerUrl": "https://www.deezer.com/track/392041772",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6a31554905e16167c8caee55ae26d2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Objection!",
+   "artist": "Finn Wolfhard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/4/0/a44a2026d369269efa56f4a264438e1f.mp3?hdnea=exp=1787253177~acl=/api/1/1/a/4/4/0/a44a2026d369269efa56f4a264438e1f.mp3*~data=user_id=0,application_id=42~hmac=f208aa98cf03c65238db1d6f894240d0ffc231fc6c81b95e96977f3164d66efb",
+   "deezerUrl": "https://www.deezer.com/track/3242008841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c999287ab68944a12ff53895a566384/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Lights Go Down",
+   "artist": "Finn Wolfhard",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/c/b/0/dcbb679e3673a0d2d02ec778b95273a5.mp3?hdnea=exp=1787253177~acl=/api/1/1/d/c/b/0/dcbb679e3673a0d2d02ec778b95273a5.mp3*~data=user_id=0,application_id=42~hmac=101b7c78095df6e0161035a6ca49cea6709e26ed1846e5ab496cda7c12f03d27",
+   "deezerUrl": "https://www.deezer.com/track/3950073771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00fd692060badc593789ac21945ed875/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hippies",
+   "artist": "Flipturn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/5/0/2f50bc292515c214cf91c6c8fe9decd6.mp3?hdnea=exp=1787253177~acl=/api/1/1/2/f/5/0/2f50bc292515c214cf91c6c8fe9decd6.mp3*~data=user_id=0,application_id=42~hmac=1f3244504932ba3811c10e41d1103955df38bcb173d5f0fbbf9a80ed1fb704d6",
+   "deezerUrl": "https://www.deezer.com/track/485144122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/51eea18c74a43f0a142326fce9d7500d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Roman Holiday",
+   "artist": "Fontaines D.C.",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/1/0/ac13969d523c2f516f35246056eb8b89.mp3?hdnea=exp=1787253177~acl=/api/1/1/a/c/1/0/ac13969d523c2f516f35246056eb8b89.mp3*~data=user_id=0,application_id=42~hmac=b7bf1a39a5e82a4262a5bb92622cd847631f8a4a5d948174c1f1b6b680a3ad76",
+   "deezerUrl": "https://www.deezer.com/track/3124676291",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dbf4be70179ad4f9341741c207f1cc60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hippies (Audiotree Live Version)",
+   "artist": "Flipturn",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/2/0/a12644a3ad1c824c42c3e52cda4e79a5.mp3?hdnea=exp=1787253177~acl=/api/1/1/a/1/2/0/a12644a3ad1c824c42c3e52cda4e79a5.mp3*~data=user_id=0,application_id=42~hmac=e600e39258bfb43a73d4afb0aec77737a2dae902a9f633cfde415b275edd3e79",
+   "deezerUrl": "https://www.deezer.com/track/1532407792",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0132de82ee494338139e20f042119c40/250x250-000000-80-0-0.jpg",
+   "genreSlug": "flinthiphop",
+   "why": "search"
+  }
+ ]
+}

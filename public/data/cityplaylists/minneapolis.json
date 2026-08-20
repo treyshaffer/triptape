@@ -1,0 +1,186 @@
+{
+ "citySlug": "minneapolis",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Dread Inna Babylon",
+   "artist": "BLUETECH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/0/0/690fe8e258f6a88e151a501721da8109.mp3?hdnea=exp=1787252916~acl=/api/1/1/6/9/0/0/690fe8e258f6a88e151a501721da8109.mp3*~data=user_id=0,application_id=42~hmac=d5403f0a02b513d3aa625f5b8e56808fc61e9cc1c625f930f7bf6b544216a4b1",
+   "deezerUrl": "https://www.deezer.com/track/3249093451",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6d038f866aaf48c2e3bb3498c4d71a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "twincitiesindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Counting Out Stones",
+   "artist": "BLUETECH",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/6/0/4f61ebdab2a027f848907b3aae63f68c.mp3?hdnea=exp=1787252916~acl=/api/1/1/4/f/6/0/4f61ebdab2a027f848907b3aae63f68c.mp3*~data=user_id=0,application_id=42~hmac=df65517638cdd715077684356c73a3b1114d1c67087f0972db4bb9fefb15c1ec",
+   "deezerUrl": "https://www.deezer.com/track/3249093501",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6d038f866aaf48c2e3bb3498c4d71a4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "twincitiesindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Laurentian Ghosts",
+   "artist": "After The Burial",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/c/0/8dca50dff467a49f2e8049e0ef0abbca.mp3?hdnea=exp=1787252917~acl=/api/1/1/8/d/c/0/8dca50dff467a49f2e8049e0ef0abbca.mp3*~data=user_id=0,application_id=42~hmac=455932314a67b8782ecc02400fee0aa7bdf4971398f050adea95ae2eca5fcc1b",
+   "deezerUrl": "https://www.deezer.com/track/3390317721",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be832b9c27e6033acac80eb9aa8aaac3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "bad luck",
+   "artist": "We Came As Romans",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/d/0/11d79bce71ad31c6865e9690e60d002b.mp3?hdnea=exp=1787252917~acl=/api/1/1/1/1/d/0/11d79bce71ad31c6865e9690e60d002b.mp3*~data=user_id=0,application_id=42~hmac=fb6d36b6645af9f9c0c2ac15c0f318b2d20b40f0ce766e860439decfaaebf043",
+   "deezerUrl": "https://www.deezer.com/track/3521612621",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dfa4490a0141a17cf9cd4e57a1e81193/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Catacombs",
+   "artist": "After The Burial",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/b/0/f7b52d69fd97500abfca3213b0518fbc.mp3?hdnea=exp=1787252917~acl=/api/1/1/f/7/b/0/f7b52d69fd97500abfca3213b0518fbc.mp3*~data=user_id=0,application_id=42~hmac=b346ce88780b02b59ceaa2ca6b256de542cd752500e65d716d2be6482e033995",
+   "deezerUrl": "https://www.deezer.com/track/3390317741",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be832b9c27e6033acac80eb9aa8aaac3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "exemplar"
+  },
+  {
+   "title": "Hickory Creek (Acoustic)",
+   "artist": "Whitechapel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/3/0/d03e56cec3297ac87e855fcb5459e7bb.mp3?hdnea=exp=1787252918~acl=/api/1/1/d/0/3/0/d03e56cec3297ac87e855fcb5459e7bb.mp3*~data=user_id=0,application_id=42~hmac=2900380ab2a6cec2c71c6ebf89c9c508505f0b5f75d0263e24bcb34f585100a8",
+   "deezerUrl": "https://www.deezer.com/track/901419072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93450c75c18aef09c6d60f6ff026f20e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Crewcabanger",
+   "artist": "Chelsea Grin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/a/0/40aeed5f43563e0201720acd403b8341.mp3?hdnea=exp=1787252917~acl=/api/1/1/4/0/a/0/40aeed5f43563e0201720acd403b8341.mp3*~data=user_id=0,application_id=42~hmac=a0633d9637e7f7ccee4923e9902fba33b23e09d22f3723e38108a4f93820971c",
+   "deezerUrl": "https://www.deezer.com/track/69532585",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7a20a3dacda5ae30c7f9f71553d9be3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Diabolic Slumber",
+   "artist": "Whitechapel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/a/0/43a9194397ec80ab45af685da48fb34c.mp3?hdnea=exp=1787252918~acl=/api/1/1/4/3/a/0/43a9194397ec80ab45af685da48fb34c.mp3*~data=user_id=0,application_id=42~hmac=eff376b7b105cf1fb3ba54ca0d3e236008089effccd86813e14807319841966a",
+   "deezerUrl": "https://www.deezer.com/track/3122684131",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43126da976a25fd14bb12bdf21e70c69/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Prizefight",
+   "artist": "Mike Mictlan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/a/0/53a38211a60be78dce609a8d8dc9af32.mp3?hdnea=exp=1787252918~acl=/api/1/1/5/3/a/0/53a38211a60be78dce609a8d8dc9af32.mp3*~data=user_id=0,application_id=42~hmac=1dbce3647630cec89b74fc64f6810fa1fec336e4db60220aabbc5f0e36b01d65",
+   "deezerUrl": "https://www.deezer.com/track/910883802",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a19cd2b2d31d37b1076444fdfcf84955/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minnesotahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Super’Merica",
+   "artist": "Mike Mictlan",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/3/0/c03825bba79185f50940ef58eb1b163c.mp3?hdnea=exp=1787252918~acl=/api/1/1/c/0/3/0/c03825bba79185f50940ef58eb1b163c.mp3*~data=user_id=0,application_id=42~hmac=e2f14255ea57fc0fa36247b526201671eef3bf6a39f06335bde3cae2dae3954a",
+   "deezerUrl": "https://www.deezer.com/track/1694868387",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a114f7c527cfb4244fa03e3753813748/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minnesotahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Get Down (feat. Mike Mictlan)",
+   "artist": "P.O.S",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/6/0/696bd5845c77f8ba183d562c19af1405.mp3?hdnea=exp=1787252918~acl=/api/1/1/6/9/6/0/696bd5845c77f8ba183d562c19af1405.mp3*~data=user_id=0,application_id=42~hmac=9d1b81adf52072e1fe47774ed52fae70a3de4a211fc656b9c9e043e6075cd105",
+   "deezerUrl": "https://www.deezer.com/track/980939842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cfb805af863f597a5d02ae4e5a932cf/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minnesotahiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "MINNESOTA (feat. Rock Ali & Olemanjoe)",
+   "artist": "Rock Ali Beats",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/d/0/7ddf2e5f732022c75d73cf7d038f62d3.mp3?hdnea=exp=1787252919~acl=/api/1/1/7/d/d/0/7ddf2e5f732022c75d73cf7d038f62d3.mp3*~data=user_id=0,application_id=42~hmac=5178a5fcb3af0a5ea39e8863e9399f1470ed70c2c01e03fb67041504d8d70716",
+   "deezerUrl": "https://www.deezer.com/track/2561092302",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50219b390482e8055b6c5d5abef601f8/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minnesotahiphop",
+   "why": "search"
+  },
+  {
+   "title": "On My Radio (Live, Minneapolis 1991)",
+   "artist": "The Selecter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/0/0/8b0b09def5fcd4de78b8e46ab506517d.mp3?hdnea=exp=1787252920~acl=/api/1/1/8/b/0/0/8b0b09def5fcd4de78b8e46ab506517d.mp3*~data=user_id=0,application_id=42~hmac=68a5941683427001b4a07a3d3139d3591df10ed2e995ae7235fde9615ec58c89",
+   "deezerUrl": "https://www.deezer.com/track/1625971512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcf9e525fe6e937866d7507ef11b5ac1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Missing Words (Live, Minneapolis 1991)",
+   "artist": "The Selecter",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/4/6/0/14637fefa2956cffb4f06b996f91a428.mp3?hdnea=exp=1787252920~acl=/api/1/1/1/4/6/0/14637fefa2956cffb4f06b996f91a428.mp3*~data=user_id=0,application_id=42~hmac=45c235ebb2e28d8e13a1a32cd5ecd0874339247c6c17fd699e2d367cb18ac89b",
+   "deezerUrl": "https://www.deezer.com/track/1625971522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fcf9e525fe6e937866d7507ef11b5ac1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Indie Game Loading Screen",
+   "artist": "Beat Generation",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/3/0/5d339ec1087ddb3f18e78cd0d2d836a6.mp3?hdnea=exp=1787252920~acl=/api/1/1/5/d/3/0/5d339ec1087ddb3f18e78cd0d2d836a6.mp3*~data=user_id=0,application_id=42~hmac=49bc3e6b19da30a7b26f1afc6aab071d22d76aab7d12c2be66e58287ff5be835",
+   "deezerUrl": "https://www.deezer.com/track/1279761272",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15730923b0d5c72f8d683ab30460dd59/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolisindie",
+   "why": "search"
+  },
+  {
+   "title": "Recreant",
+   "artist": "Chelsea Grin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/7/0/1a79719bf7a9546828fdd0caf9faf0e5.mp3?hdnea=exp=1787252917~acl=/api/1/1/1/a/7/0/1a79719bf7a9546828fdd0caf9faf0e5.mp3*~data=user_id=0,application_id=42~hmac=974e094bc8eba81882498cca55f987f81c454bb48ce71b077f614e7bb77b44ca",
+   "deezerUrl": "https://www.deezer.com/track/1761335127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/858aa0646b62e0d72920d4c5c215445d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Argent Justice (feat. Suicide Silence, Emmure, Abbie Falls, Acranius, Angelmaker, Bodysnatcher, CABAL, Carcosa, Crown Magnetar, Pa",
+   "artist": "Distant",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/0/0/c50135a9607ffedd04c672caa5b54dcd.mp3?hdnea=exp=1787252917~acl=/api/1/1/c/5/0/0/c50135a9607ffedd04c672caa5b54dcd.mp3*~data=user_id=0,application_id=42~hmac=63592545f52864eb17b7e7e95d121f51cff4fca757073b2e8e5a19e277bea128",
+   "deezerUrl": "https://www.deezer.com/track/2048846017",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b416b5954ca4347e202522b60d8fa397/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Pigs Ear",
+   "artist": "Emmure",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/f/1/0/0f12cb1c2a3f08b22496d061f013ea03.mp3?hdnea=exp=1787252917~acl=/api/1/1/0/f/1/0/0f12cb1c2a3f08b22496d061f013ea03.mp3*~data=user_id=0,application_id=42~hmac=426ad1e103532d811727ff0ed78426c21ce16ecdb125e7ba2c573611f67181bd",
+   "deezerUrl": "https://www.deezer.com/track/954370172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9301cc7443a23f2cdd0c748ac5882333/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "Rusted Over Wet Dreams",
+   "artist": "Emmure",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/1/0/ab1543856036984cfcc6b96f96a83ef4.mp3?hdnea=exp=1787252917~acl=/api/1/1/a/b/1/0/ab1543856036984cfcc6b96f96a83ef4.mp3*~data=user_id=0,application_id=42~hmac=96359ec94c8aea0020e7bc84a339454d7b88e4e9ea9697e9865079ef80e4b0d2",
+   "deezerUrl": "https://www.deezer.com/track/1286069232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79095f7075019d52265941b42832343d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minneapolismetal",
+   "why": "related"
+  },
+  {
+   "title": "whats hip hop",
+   "artist": "Fat C",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/6/0/46614fe4d24daf67afa99e18eb0ea9d3.mp3?hdnea=exp=1787252919~acl=/api/1/1/4/6/6/0/46614fe4d24daf67afa99e18eb0ea9d3.mp3*~data=user_id=0,application_id=42~hmac=c7077345e4ec3461b9ea2f4eae4b0e5c8bc9bdc2d3874a599190e39ed5ecfb11",
+   "deezerUrl": "https://www.deezer.com/track/1729130817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/79d638ce3be5372b2af490569fd150a9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "minnesotahiphop",
+   "why": "search"
+  }
+ ]
+}

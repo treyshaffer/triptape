@@ -1,7 +1,7 @@
 import type { Track } from '../types';
 import type { AppData } from '../data';
 import type { MusicProvider } from './MusicProvider';
-import { LocalProvider } from './LocalProvider';
+import { LocalProvider } from './LocalProvider.ts';
 
 /**
  * Live-API provider: resolves multiple real tracks per genre from Deezer's

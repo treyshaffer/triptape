@@ -1,0 +1,186 @@
+{
+ "citySlug": "melbourne",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Airport",
+   "artist": "Scott & Charlene's Wedding",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/9/2/0/1929a3b27500d960a0581942341d4f78.mp3?hdnea=exp=1787252183~acl=/api/1/1/1/9/2/0/1929a3b27500d960a0581942341d4f78.mp3*~data=user_id=0,application_id=42~hmac=561f43ede1d042c707e4282dbd4ea893409101c73f44537ef654aa350033a6a2",
+   "deezerUrl": "https://www.deezer.com/track/2126258487",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e015aa1bf6173f163b3d77ebecf8d025/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbourneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Epping Line",
+   "artist": "Scott & Charlene's Wedding",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/f/e/0/dfe615b7195cbd5aae88b6921e95f8b7.mp3?hdnea=exp=1787252183~acl=/api/1/1/d/f/e/0/dfe615b7195cbd5aae88b6921e95f8b7.mp3*~data=user_id=0,application_id=42~hmac=df2989f89c3b3621b1256dfb16c4b64f57759f78c773ab95e9e06e3fa23a90ff",
+   "deezerUrl": "https://www.deezer.com/track/2122909177",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4f2cf7c888ad6c9c1b528d928c3f1004/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbourneindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Green Light (Live at the Forum)",
+   "artist": "Melbourne Indie Voices",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/1/0/69120cd13028dae6fc8376f192f276b5.mp3?hdnea=exp=1787252184~acl=/api/1/1/6/9/1/0/69120cd13028dae6fc8376f192f276b5.mp3*~data=user_id=0,application_id=42~hmac=5626cf21e29a0ecd335a8e9f519751242d278c8f64741551ae8986272d5ce983",
+   "deezerUrl": "https://www.deezer.com/track/1122379262",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ecfb9d86cb7166278481e8545bcf537/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbourneindie",
+   "why": "search"
+  },
+  {
+   "title": "The Seed (Live at the Forum)",
+   "artist": "Melbourne Indie Voices",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/2/0/2c21e95345ece8d38bb44ed5f5720428.mp3?hdnea=exp=1787252184~acl=/api/1/1/2/c/2/0/2c21e95345ece8d38bb44ed5f5720428.mp3*~data=user_id=0,application_id=42~hmac=dfa578939b2e32195a265ba4fb7d215560da21067528cf63d7b7f4a3482ab1d4",
+   "deezerUrl": "https://www.deezer.com/track/1092740192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1333cb21b179026adf0161ebb5d9272f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbourneindie",
+   "why": "search"
+  },
+  {
+   "title": "Damp Morning Light (Rainy Day Study)",
+   "artist": "Melbourne Lofi Cafe",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/9/0/2b9cad576615db1407af10360aca1863.mp3?hdnea=exp=1787252185~acl=/api/1/1/2/b/9/0/2b9cad576615db1407af10360aca1863.mp3*~data=user_id=0,application_id=42~hmac=51ea7e7656b9f3b5b170fd287b240f470c436e3fffdce99e4591ae0dbd06902f",
+   "deezerUrl": "https://www.deezer.com/track/4134535511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19c0b733e2820e9b0883751175bce39f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Melbourne",
+   "artist": "Summet",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/4/a/0/94acbda7351638b4af132dac94786b7f.mp3?hdnea=exp=1787252185~acl=/api/1/1/9/4/a/0/94acbda7351638b4af132dac94786b7f.mp3*~data=user_id=0,application_id=42~hmac=69bed18f0dbd351d3ab20ccea569233294a10f6f41763fa95d96698903d830f1",
+   "deezerUrl": "https://www.deezer.com/track/127511101",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c35271afd39f611bb98e19e4ee77cce3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Hip Hop (Single)",
+   "artist": "Royal Dynamic ft. Mr. X",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/6/1/0/b61739628439f471a011fcb2fcb5b6dc.mp3?hdnea=exp=1787252185~acl=/api/1/1/b/6/1/0/b61739628439f471a011fcb2fcb5b6dc.mp3*~data=user_id=0,application_id=42~hmac=f6c6f9ea830ebc96b089716fa3254f324c224f9814f56301ebbed569adb5b8d1",
+   "deezerUrl": "https://www.deezer.com/track/68624482",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ae6e26bd33270181b1acfc9d0b08dbb4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournehiphop",
+   "why": "search"
+  },
+  {
+   "title": "Outta Melbourne",
+   "artist": "Disco Junk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/c/0/5dcbb8800adbf5d21bf9845b9fa4c11c.mp3?hdnea=exp=1787252185~acl=/api/1/1/5/d/c/0/5dcbb8800adbf5d21bf9845b9fa4c11c.mp3*~data=user_id=0,application_id=42~hmac=8ba6e8629d42b267265ad284f510754eecb7c899fceaa0293351bf78eaff4c5b",
+   "deezerUrl": "https://www.deezer.com/track/741946812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c26bf30150c91e5fbdf4067f0c5579e4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournepunk",
+   "why": "search"
+  },
+  {
+   "title": "Look At Your Sun (Live in Melbourne)",
+   "artist": "Ash Ra Tempel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/b/b/0/dbbd9a0f606f6b54ad1b053f40180eb2.mp3?hdnea=exp=1787252185~acl=/api/1/1/d/b/b/0/dbbd9a0f606f6b54ad1b053f40180eb2.mp3*~data=user_id=0,application_id=42~hmac=558d24734a15d89336bbf192441ffddeb7561d5da42e2a3161e21a79187a2c80",
+   "deezerUrl": "https://www.deezer.com/track/2651142192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c4dd858146623c55a76717bfba1d15d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournepunk",
+   "why": "search"
+  },
+  {
+   "title": "Downtown (Live in Melbourne)",
+   "artist": "Ash Ra Tempel",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/d/0/bcd37ea6863813f125cd73e6b95fccdf.mp3?hdnea=exp=1787252185~acl=/api/1/1/b/c/d/0/bcd37ea6863813f125cd73e6b95fccdf.mp3*~data=user_id=0,application_id=42~hmac=94b98a44fb9f1489ea6773ee44d05f90a68202ca27cc550601cea6152d81094d",
+   "deezerUrl": "https://www.deezer.com/track/2651142212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c4dd858146623c55a76717bfba1d15d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournepunk",
+   "why": "search"
+  },
+  {
+   "title": "Crush (Original Mix)",
+   "artist": "Slice N Dice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/c/0/f0cf3bb74446dc3cb1ad3ccaaed4e21f.mp3?hdnea=exp=1787252185~acl=/api/1/1/f/0/c/0/f0cf3bb74446dc3cb1ad3ccaaed4e21f.mp3*~data=user_id=0,application_id=42~hmac=83db92d1a0eebc2b557fecc20f5afb06690a28a067a7141346bd242f16f9bf56",
+   "deezerUrl": "https://www.deezer.com/track/69443323",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27ed33848c4d77eb4d18c09f7af9c9d1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournebounce",
+   "why": "exemplar"
+  },
+  {
+   "title": "Open Your Eyes",
+   "artist": "Slice N Dice",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/0/0/4c09a15511a9c9148dd97451fd7f4dba.mp3?hdnea=exp=1787252185~acl=/api/1/1/4/c/0/0/4c09a15511a9c9148dd97451fd7f4dba.mp3*~data=user_id=0,application_id=42~hmac=006b661964ac03835045932e97c758670c9aed260e3b526a4f8b997a71c89744",
+   "deezerUrl": "https://www.deezer.com/track/2854409132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd8db05a8026e297327ea529d0d68201/250x250-000000-80-0-0.jpg",
+   "genreSlug": "melbournebounce",
+   "why": "exemplar"
+  },
+  {
+   "title": "Apricot's Dream",
+   "artist": "The Particles",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/c/0/a9cd0025434aa0021d3587c1024f9c2c.mp3?hdnea=exp=1787252187~acl=/api/1/1/a/9/c/0/a9cd0025434aa0021d3587c1024f9c2c.mp3*~data=user_id=0,application_id=42~hmac=8db260ee53ccd0e2c49ff63640f3f2f52cf70e80b4d97534135e34932892d759",
+   "deezerUrl": "https://www.deezer.com/track/444576682",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8098d50e7003bfad4aa08d019d2dfd0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianpostpunk",
+   "why": "search"
+  },
+  {
+   "title": "Summer",
+   "artist": "The Take",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/4/0/e54f364d64062d55d6b4fffacd65986e.mp3?hdnea=exp=1787252187~acl=/api/1/1/e/5/4/0/e54f364d64062d55d6b4fffacd65986e.mp3*~data=user_id=0,application_id=42~hmac=3f35c64e2aaa78b22905db5d08bc50d5ab1ffc092ffa6d59cfb75df4072d4876",
+   "deezerUrl": "https://www.deezer.com/track/444576552",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8098d50e7003bfad4aa08d019d2dfd0f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianpostpunk",
+   "why": "search"
+  },
+  {
+   "title": "Start Making sense",
+   "artist": "Area-7",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/4/0/1f4e91bea791dc6ecb758dab16ee796e.mp3?hdnea=exp=1787252188~acl=/api/1/1/1/f/4/0/1f4e91bea791dc6ecb758dab16ee796e.mp3*~data=user_id=0,application_id=42~hmac=55f56cd04c31f1f2c7614a861f4a774e7f3745fe30ca0a2f220463cae697d3fa",
+   "deezerUrl": "https://www.deezer.com/track/1638100",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5308e2dda27b8422de48818079eec0d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianska",
+   "why": "exemplar"
+  },
+  {
+   "title": "Individuality",
+   "artist": "Area-7",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/1/6/0/2168bb3d70977176feddcd36d77e5fc2.mp3?hdnea=exp=1787252188~acl=/api/1/1/2/1/6/0/2168bb3d70977176feddcd36d77e5fc2.mp3*~data=user_id=0,application_id=42~hmac=c65041d6daeffb21b691535ec0f7fb131a457ea76edd739a94d6ff090c83afd7",
+   "deezerUrl": "https://www.deezer.com/track/1761800",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78e37644be2f111f1c6c801d019e775a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianska",
+   "why": "exemplar"
+  },
+  {
+   "title": "Dreaming",
+   "artist": "Milan Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/9/d/0/79d4d38fd6065dad8942b8ec5cc6a375.mp3?hdnea=exp=1787252189~acl=/api/1/1/7/9/d/0/79d4d38fd6065dad8942b8ec5cc6a375.mp3*~data=user_id=0,application_id=42~hmac=14c93064460787a452a8253a850f388819004b6141c8ab01bfc8d6f8988e52fa",
+   "deezerUrl": "https://www.deezer.com/track/1480998072",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/044847c2ae4bb16855722a85a6d763c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pick Me Up",
+   "artist": "Milan Ring",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/2/8/0/8285f692d3264ff03ccf4dfd7c7ca188.mp3?hdnea=exp=1787252189~acl=/api/1/1/8/2/8/0/8285f692d3264ff03ccf4dfd7c7ca188.mp3*~data=user_id=0,application_id=42~hmac=8426a459082085958c2867018a2df83eaccd10e4dac349af57e66c1daece7ee8",
+   "deezerUrl": "https://www.deezer.com/track/1480998052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/044847c2ae4bb16855722a85a6d763c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianrb",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bach, JS: Siehe, ich will viel Fischer aussenden, BWV 88: No. 1, Aria. \"Siehe, ich will viel Fischer aussenden\"",
+   "artist": "Gustav Leonhardt",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/5/0/c35d450aef2eeb5294d9807a7c9d5073.mp3?hdnea=exp=1787252190~acl=/api/1/1/c/3/5/0/c35d450aef2eeb5294d9807a7c9d5073.mp3*~data=user_id=0,application_id=42~hmac=5b58216bd7e57353476478c29b1088c0033e580590df4c4b57e3cbaf131f1964",
+   "deezerUrl": "https://www.deezer.com/track/12254346",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c966e0ef93086fce09199b4ff0e61813/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussieemo",
+   "why": "search"
+  },
+  {
+   "title": "Assieds toi et écoutes",
+   "artist": "Baro Syntax",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/f/0/6cf2d287152e4ffc1ed65391eea6de28.mp3?hdnea=exp=1787252190~acl=/api/1/1/6/c/f/0/6cf2d287152e4ffc1ed65391eea6de28.mp3*~data=user_id=0,application_id=42~hmac=a53eb17d84b14b1c70426a714f23a1c932a3c655f3210fc77bf7747384adf588",
+   "deezerUrl": "https://www.deezer.com/track/3146182081",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/883273c96496b167d3f24a9d6f00afd2/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussieemo",
+   "why": "search"
+  }
+ ]
+}

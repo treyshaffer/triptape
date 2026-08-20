@@ -1,0 +1,186 @@
+{
+ "citySlug": "memphis",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Not Far Away",
+   "artist": "Reigning Sound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/7/0/9974d6e12f87e047132eae0487028056.mp3?hdnea=exp=1787252512~acl=/api/1/1/9/9/7/0/9974d6e12f87e047132eae0487028056.mp3*~data=user_id=0,application_id=42~hmac=3005b516a7ae1cb4e2fe24d95269a1e10750d93e853be885da9ac67d24ea3c78",
+   "deezerUrl": "https://www.deezer.com/track/3551482521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26e3145545ef3372d1f8ac9968a640c4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Brown Paper Sack (Remastered)",
+   "artist": "Reigning Sound",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/a/0/09a023af3b5f06d36c5550121ec5c1a2.mp3?hdnea=exp=1787252512~acl=/api/1/1/0/9/a/0/09a023af3b5f06d36c5550121ec5c1a2.mp3*~data=user_id=0,application_id=42~hmac=73571731760f9ab6df2cb9e300a108d32f1647666a848b65b83fd2062fddbfa7",
+   "deezerUrl": "https://www.deezer.com/track/4111623001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e9b2775ed40e583338b83d0e1be3bc7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Who Are You To Her",
+   "artist": "The Long Blondes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/c/e/0/bce94bd08d9dc6fc48f053aacfd97c4c.mp3?hdnea=exp=1787252513~acl=/api/1/1/b/c/e/0/bce94bd08d9dc6fc48f053aacfd97c4c.mp3*~data=user_id=0,application_id=42~hmac=97bf4c8a5680f34d0645f81efb9f33eac6411a2e21fab710c4f8236c71921416",
+   "deezerUrl": "https://www.deezer.com/track/1558039602",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c002937c2f20c63586b9282fc5347a6b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisindie",
+   "why": "related"
+  },
+  {
+   "title": "Good Weekend",
+   "artist": "Art Brut",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/a/b/0/5ab5bacf9516c0773f0e3aafdf93d17d.mp3?hdnea=exp=1787252513~acl=/api/1/1/5/a/b/0/5ab5bacf9516c0773f0e3aafdf93d17d.mp3*~data=user_id=0,application_id=42~hmac=3d64261aa15683640071fa41c4ab28156334f7884efc95f4709f47bf739eab65",
+   "deezerUrl": "https://www.deezer.com/track/897932102",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e8a9a6071174705d0c5b60abc26f9add/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisindie",
+   "why": "related"
+  },
+  {
+   "title": "Things Ain't Fine",
+   "artist": "Mark Edgar Stuart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/b/d/0/9bdb1b47a1b9168a2539c92c50710c8e.mp3?hdnea=exp=1787252514~acl=/api/1/1/9/b/d/0/9bdb1b47a1b9168a2539c92c50710c8e.mp3*~data=user_id=0,application_id=42~hmac=4028f579538aebca6ebb38716d52b63ed4ecd75f923130e267be87a87a4bd2a1",
+   "deezerUrl": "https://www.deezer.com/track/64004069",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ffcd41c6f7fb55b30ea202bfc38f9cd/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Stuck in a Rut",
+   "artist": "Mark Edgar Stuart",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/9/5/0/f95461b08e3e9f72784b3c3a648db22f.mp3?hdnea=exp=1787252514~acl=/api/1/1/f/9/5/0/f95461b08e3e9f72784b3c3a648db22f.mp3*~data=user_id=0,application_id=42~hmac=4c85955a93c05a8c8ed788564cc8842030272b15e03b684117d973ee74ea6dfa",
+   "deezerUrl": "https://www.deezer.com/track/542302882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc104b860b5fcb1bc1daccf5a703c282/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisamericana",
+   "why": "exemplar"
+  },
+  {
+   "title": "Leaving Memphis",
+   "artist": "Alberto Iglesias",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/2/0/ea2aae5a01755cb3b35b34e63e0cf14a.mp3?hdnea=exp=1787252514~acl=/api/1/1/e/a/2/0/ea2aae5a01755cb3b35b34e63e0cf14a.mp3*~data=user_id=0,application_id=42~hmac=fb806ed6501db6fb7bf182302811f4610b2c4efa68afc5e517ad46f9d5d3e7ac",
+   "deezerUrl": "https://www.deezer.com/track/90558539",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e3007418ef1d51a31971c893e7460dfe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisamericana",
+   "why": "search"
+  },
+  {
+   "title": "The Memory of a Wife",
+   "artist": "Millie Jackson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/4/1/0/241a6d7f6d0a78e8d6b2955058f0177a.mp3?hdnea=exp=1787252515~acl=/api/1/1/2/4/1/0/241a6d7f6d0a78e8d6b2955058f0177a.mp3*~data=user_id=0,application_id=42~hmac=e6dbf32676baa38631bbf23706f4b1868c6ae40663e643d05be3a7c508152c3b",
+   "deezerUrl": "https://www.deezer.com/track/1733786337",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd7fd67bb19c27579b035841e56bd491/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphissoul",
+   "why": "related"
+  },
+  {
+   "title": "The Rap",
+   "artist": "Millie Jackson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/7/0/9a71804ab30b833fe31558998214dc73.mp3?hdnea=exp=1787252515~acl=/api/1/1/9/a/7/0/9a71804ab30b833fe31558998214dc73.mp3*~data=user_id=0,application_id=42~hmac=774b1720831dc9ad6f9437e5c2ebb6f5bceaa70b1dc50a53ba3afd04e45c34b7",
+   "deezerUrl": "https://www.deezer.com/track/1734042037",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f9ca2839e65f300d8f47a1ca5b04d371/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphissoul",
+   "why": "related"
+  },
+  {
+   "title": "California Dreamin'",
+   "artist": "Bobby Womack",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/f/0/00f7530d4b97882376a25ca33065555a.mp3?hdnea=exp=1787252515~acl=/api/1/1/0/0/f/0/00f7530d4b97882376a25ca33065555a.mp3*~data=user_id=0,application_id=42~hmac=f10f4c289ada83b5cfbf021d743271ec371a8446373ac2af3ae36e195273a87e",
+   "deezerUrl": "https://www.deezer.com/track/3403716",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe53ed12043fb01ea765ca705432ce3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphissoul",
+   "why": "related"
+  },
+  {
+   "title": "S.O.U.T.H. Parkway",
+   "artist": "Gangsta Blac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/c/0/f2cbb30a7adba8c9d9081fae9a2b5de5.mp3?hdnea=exp=1787252516~acl=/api/1/1/f/2/c/0/f2cbb30a7adba8c9d9081fae9a2b5de5.mp3*~data=user_id=0,application_id=42~hmac=c546a57136f529fc0497346aee3f324e6719f52a67ec1411603ecfbd12920b2c",
+   "deezerUrl": "https://www.deezer.com/track/3694649232",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaa3d05352f9491043083a1c78327c43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphishiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Big Ole Moves",
+   "artist": "Gangsta Blac",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/c/0/81cfc292e3ce422b5d0b8c9a745b311a.mp3?hdnea=exp=1787252516~acl=/api/1/1/8/1/c/0/81cfc292e3ce422b5d0b8c9a745b311a.mp3*~data=user_id=0,application_id=42~hmac=a0e8813bf89155a01aee3e1ed8404523dec0701bd1fb2494675a5012c9815e96",
+   "deezerUrl": "https://www.deezer.com/track/3694649192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaa3d05352f9491043083a1c78327c43/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphishiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Scary Garry",
+   "artist": "Kaito Shoma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/3/1/0/2314592d2b55934c3002f374f8f9d88a.mp3?hdnea=exp=1787252516~acl=/api/1/1/2/3/1/0/2314592d2b55934c3002f374f8f9d88a.mp3*~data=user_id=0,application_id=42~hmac=7d01cdae2fb45efa726f02ee265a64cf34cb76dc4e3f34076b79db0e2daf4372",
+   "deezerUrl": "https://www.deezer.com/track/1195948812",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa5f4496c8b49b42980966653de7a49/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphishiphop",
+   "why": "related"
+  },
+  {
+   "title": "Major",
+   "artist": "Young Dolph",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/8/0/b98e07adebfffd8c98b433a4ab118b2f.mp3?hdnea=exp=1787252517~acl=/api/1/1/b/9/8/0/b98e07adebfffd8c98b433a4ab118b2f.mp3*~data=user_id=0,application_id=42~hmac=6eb40da9b0a69f11847a9e0c73c1d527cba10d7f7f411fd56c64a4252a55c215",
+   "deezerUrl": "https://www.deezer.com/track/555272052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9c36ee35b1c4970cf27d660d024bf308/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tennesseehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Play Wit Yo' Bitch",
+   "artist": "Young Dolph",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/d/0/34df9e8c99376a315f1f26940205aef4.mp3?hdnea=exp=1787252517~acl=/api/1/1/3/4/d/0/34df9e8c99376a315f1f26940205aef4.mp3*~data=user_id=0,application_id=42~hmac=490ac702f9c8140046a4c68a136dfbe860be32f94c659a6efcc75d79bb8a20ae",
+   "deezerUrl": "https://www.deezer.com/track/141232759",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f431fd16816e2902594087962776d42e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tennesseehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Someday Baby Blues",
+   "artist": "Sleepy John Estes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/9/d/0/59d340d814e162fa0a0de03b57167c51.mp3?hdnea=exp=1787252519~acl=/api/1/1/5/9/d/0/59d340d814e162fa0a0de03b57167c51.mp3*~data=user_id=0,application_id=42~hmac=91df0293cc83c41c32de3f9926bb040560aac0a0c12a826d3d605d27f6628556",
+   "deezerUrl": "https://www.deezer.com/track/353601211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eda6954dd2a58a0283849852b06be12e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "Drop Down Mama",
+   "artist": "Sleepy John Estes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/d/0/37d222ecdaa76de808d8e754d1f8a337.mp3?hdnea=exp=1787252519~acl=/api/1/1/3/7/d/0/37d222ecdaa76de808d8e754d1f8a337.mp3*~data=user_id=0,application_id=42~hmac=ecb7bf275e302ca1a9822cbe379b979b462bf18db648957e61f507da6533d702",
+   "deezerUrl": "https://www.deezer.com/track/1712985357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3978066b1a3b6778b664c177f956885/250x250-000000-80-0-0.jpg",
+   "genreSlug": "memphisblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "For The Streets",
+   "artist": "Bone Crusher",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/f/5/0/2f563f7b22b28ce192363f5b2ac484d4.mp3?hdnea=exp=1787252520~acl=/api/1/1/2/f/5/0/2f563f7b22b28ce192363f5b2ac484d4.mp3*~data=user_id=0,application_id=42~hmac=e26197133276935427fd2ed0779fda324db4e797ffe06c4683874b77a9896cf6",
+   "deezerUrl": "https://www.deezer.com/track/13187052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8d804a4950f5749f115a2f7c22845d13/250x250-000000-80-0-0.jpg",
+   "genreSlug": "crunk",
+   "why": "exemplar"
+  },
+  {
+   "title": "I Want To Be Like Jesus In My Heart",
+   "artist": "Blind Lemon Jefferson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/2/2/0/e22289a87e80f7f95578620c9b72ee19.mp3?hdnea=exp=1787252521~acl=/api/1/1/e/2/2/0/e22289a87e80f7f95578620c9b72ee19.mp3*~data=user_id=0,application_id=42~hmac=16001065fb1eca1b584fe1d3160c61e3292715586b4150c543efe7ca2ff2d3eb",
+   "deezerUrl": "https://www.deezer.com/track/1314362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33be4ad7cad8dc7a7edcbe482f078873/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traditionalblues",
+   "why": "exemplar"
+  },
+  {
+   "title": "Match Box Blues (4446)",
+   "artist": "Blind Lemon Jefferson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/1/0/4019855bc832365f0f8bdbaead5f98be.mp3?hdnea=exp=1787252521~acl=/api/1/1/4/0/1/0/4019855bc832365f0f8bdbaead5f98be.mp3*~data=user_id=0,application_id=42~hmac=245299ed20d37d7674d789e9320646b8b0a065a909643ae2925a221c60f487d5",
+   "deezerUrl": "https://www.deezer.com/track/2022155",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4994ca5d6347d7206e5308b970450973/250x250-000000-80-0-0.jpg",
+   "genreSlug": "traditionalblues",
+   "why": "exemplar"
+  }
+ ]
+}

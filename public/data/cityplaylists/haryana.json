@@ -1,0 +1,186 @@
+{
+ "citySlug": "haryana",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Sun O Gori",
+   "artist": "Sapna Awasthi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/3/0/0/9308b63264545bc5aaea93efba543d7c.mp3?hdnea=exp=1787253041~acl=/api/1/1/9/3/0/0/9308b63264545bc5aaea93efba543d7c.mp3*~data=user_id=0,application_id=42~hmac=74e406a978e9f4fd69c79a55aa80b09efc1bfdc0903473352aed18f4553b9484",
+   "deezerUrl": "https://www.deezer.com/track/1386674522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77ef4dea0a8e4c01d7cd2955bda1503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Maar Entry",
+   "artist": "Jyoti Jiya",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/1/0/da1d487939b4837a72cae00882c65dc4.mp3?hdnea=exp=1787253041~acl=/api/1/1/d/a/1/0/da1d487939b4837a72cae00882c65dc4.mp3*~data=user_id=0,application_id=42~hmac=6ba0ad776e9ffdd42ae6243aad53b3041a4b5dc6e054e0a7d96985e87c86e899",
+   "deezerUrl": "https://www.deezer.com/track/3812505832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fe6eed1faa7f67f55f6964c59ef1e9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Challa",
+   "artist": "Dada Sadhu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/b/0/53b79c0fc10e61a3a3de673c648a1464.mp3?hdnea=exp=1787253041~acl=/api/1/1/5/3/b/0/53b79c0fc10e61a3a3de673c648a1464.mp3*~data=user_id=0,application_id=42~hmac=b693ff3ae2a8cd93340eeb56da6229295befd2558e2458c73097913e696625d8",
+   "deezerUrl": "https://www.deezer.com/track/3812505842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fe6eed1faa7f67f55f6964c59ef1e9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Ud Jaiye Re",
+   "artist": "Richa Sharma",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e0fc22f69b05dd6f5464f46883a3c9.mp3?hdnea=exp=1787253041~acl=/api/1/1/a/7/e/0/a7e0fc22f69b05dd6f5464f46883a3c9.mp3*~data=user_id=0,application_id=42~hmac=9a0f1c3cef295a97564d3f9975d2283f135a57d949d167a8c4876ba2aaee9ec5",
+   "deezerUrl": "https://www.deezer.com/track/1386674512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77ef4dea0a8e4c01d7cd2955bda1503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Haryanvi POP Bawan Gaj Ki",
+   "artist": "Dheeraj Nagda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/5/0/815237b50ed880b1f572785857469e1c.mp3?hdnea=exp=1787253040~acl=/api/1/1/8/1/5/0/815237b50ed880b1f572785857469e1c.mp3*~data=user_id=0,application_id=42~hmac=02d57b69c39b9695d5b00bbf5a044a8f50edcb6720ce75856e1203c01d3349dd",
+   "deezerUrl": "https://www.deezer.com/track/3861515111",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e3ce1179cf79c154a60b6a0698b2ae06/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Hold My Hand - Feel The True Love (Haryanvi Pop)",
+   "artist": "Ajay Jangra",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/4/0/8843a74dc096feab219a636c6621910c.mp3?hdnea=exp=1787253041~acl=/api/1/1/8/8/4/0/8843a74dc096feab219a636c6621910c.mp3*~data=user_id=0,application_id=42~hmac=4b360a48a69eda73baaa120a15abed1207a21e184eb7ef35dca10875d166171e",
+   "deezerUrl": "https://www.deezer.com/track/3513464481",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/870e1146dddf8a2eec965ba1cb332d37/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Haryanvi Bande (feat. Pop Homie & Darcy)",
+   "artist": "Geong 08",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/4/0/0340cf446d869eca390d75b8db26bcdf.mp3?hdnea=exp=1787253041~acl=/api/1/1/0/3/4/0/0340cf446d869eca390d75b8db26bcdf.mp3*~data=user_id=0,application_id=42~hmac=977d814687db1cfe7c638d5b36854f388ecde80b54f4fa69cada43adc7e9d8a0",
+   "deezerUrl": "https://www.deezer.com/track/2814947882",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bdcbcaeaad5763b382ae7b876fb645e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Mad Kar Diye",
+   "artist": "G.P. Ji",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/9/0/b9987395e01a8d211a2dec40ac4545a8.mp3?hdnea=exp=1787253041~acl=/api/1/1/b/9/9/0/b9987395e01a8d211a2dec40ac4545a8.mp3*~data=user_id=0,application_id=42~hmac=dc31a519a8b1bb54121dc5966aa01c996adc237d4ebb9390ba4fb2f0e096121b",
+   "deezerUrl": "https://www.deezer.com/track/1386674442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77ef4dea0a8e4c01d7cd2955bda1503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Party Haryana Walo Ki",
+   "artist": "Nini Thakur",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/1/0/f71b4ce1e8efc322d192fb0031e45d41.mp3?hdnea=exp=1787253041~acl=/api/1/1/f/7/1/0/f71b4ce1e8efc322d192fb0031e45d41.mp3*~data=user_id=0,application_id=42~hmac=71640c5ca7799cf61819c0a4f3a2198fc53471a4d8da24f8213a11ac43836277",
+   "deezerUrl": "https://www.deezer.com/track/1386674432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77ef4dea0a8e4c01d7cd2955bda1503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Sajana Main Jaangi Mele Mein",
+   "artist": "Poornima",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/7/0/e1781a62c25662914cc2c18cfd9f7147.mp3?hdnea=exp=1787253041~acl=/api/1/1/e/1/7/0/e1781a62c25662914cc2c18cfd9f7147.mp3*~data=user_id=0,application_id=42~hmac=95e1cfc86bfcfcbb1ec712d58b521ccebd698ea451bd3783c471b9faf571f9b3",
+   "deezerUrl": "https://www.deezer.com/track/1386674502",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a77ef4dea0a8e4c01d7cd2955bda1503/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvipop",
+   "why": "search"
+  },
+  {
+   "title": "Naam Tera",
+   "artist": "Ndee Kundu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/b/d/0/8bd7b9a5150bb615c4740467797532bb.mp3?hdnea=exp=1787253041~acl=/api/1/1/8/b/d/0/8bd7b9a5150bb615c4740467797532bb.mp3*~data=user_id=0,application_id=42~hmac=ffefa8ed7250a05e8ce3d18580ec32a313d38d869bb7491afcd0126396d3e597",
+   "deezerUrl": "https://www.deezer.com/track/4055798091",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fec8b2c7d52a55081be403a0ddfd01b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Jaat Ki Shaan | Haryanvi Hip-Hop Anthem | Desi Swagger & Pride",
+   "artist": "Kuldeep Goyat",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/3/0/d633393aa6167a73b8038006a79a0aec.mp3?hdnea=exp=1787253041~acl=/api/1/1/d/6/3/0/d633393aa6167a73b8038006a79a0aec.mp3*~data=user_id=0,application_id=42~hmac=9faf4db3d170ca80d8439c11ee12b0845745205c3fbb631e4a75028776abfb92",
+   "deezerUrl": "https://www.deezer.com/track/3245720511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/396a6e6fe71c196c110fef962081184b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "DHH (Desi Hip Hop Haryanvi)",
+   "artist": "Aimm Wrld",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/5/0/b95df35b6dcb551abb9466179c04a8e6.mp3?hdnea=exp=1787253041~acl=/api/1/1/b/9/5/0/b95df35b6dcb551abb9466179c04a8e6.mp3*~data=user_id=0,application_id=42~hmac=e55014731947916543a66ebe55c7429f64e3d6c5fe2bb086541f7fc2a758f683",
+   "deezerUrl": "https://www.deezer.com/track/4059844911",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bf07b4fb017f8f108808cce9e9618255/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "9-2-11 (Haryanvi Hip-Hop) (feat. Mintu Saini)",
+   "artist": "illsahill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/7/2/0/6720b897978eccfa81af54df58c9bf61.mp3?hdnea=exp=1787253041~acl=/api/1/1/6/7/2/0/6720b897978eccfa81af54df58c9bf61.mp3*~data=user_id=0,application_id=42~hmac=beedc29736cfb5171d10d3c001c705f142ffb36433ac3f253117da9f13c3e4ea",
+   "deezerUrl": "https://www.deezer.com/track/3695494842",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e43dd8483d2c962aeb8dec4ddb423895/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Haryanvi Hip Hop",
+   "artist": "Power",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/8/0/e580516dc9967cb0e3b937503c89cbe7.mp3?hdnea=exp=1787253041~acl=/api/1/1/e/5/8/0/e580516dc9967cb0e3b937503c89cbe7.mp3*~data=user_id=0,application_id=42~hmac=a4895b3b86bf13176b2f69e714a19c96e62248ae334742f2e4647f4b4ce425b3",
+   "deezerUrl": "https://www.deezer.com/track/3557062361",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/490737e9765da3e80fb3e9210e792bc0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "HR TRAP (feat. Mintu Saini) (HARYANVI HIP-HOP)",
+   "artist": "illsahill",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/6/1/0/6613e7c3c217bbfdad9e591bb8591f17.mp3?hdnea=exp=1787253041~acl=/api/1/1/6/6/1/0/6613e7c3c217bbfdad9e591bb8591f17.mp3*~data=user_id=0,application_id=42~hmac=90490ecf8605e92f934ee16fe53bc015ecb9bf06bc7ed32730de0b6e13c59483",
+   "deezerUrl": "https://www.deezer.com/track/3299810141",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/376c864d86ad6d3d0627561ee8aa5825/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Haryanvi Hip Hop Revolution",
+   "artist": "Its Aghori",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/5/0/7c5c99db83be60898d5132c362201eb8.mp3?hdnea=exp=1787253041~acl=/api/1/1/7/c/5/0/7c5c99db83be60898d5132c362201eb8.mp3*~data=user_id=0,application_id=42~hmac=bb7e053565b84f792ed8c2f0b568d1044df8e1e06f6685f8ed9588ad3968ec8c",
+   "deezerUrl": "https://www.deezer.com/track/4107130841",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c6a5afed48d97945e046e90f34fa9442/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Bijali Ki Dukan (New DJ Haryanvi Hip Hop Song) (feat. Sahil Khan, Rukhsar Shaikh, Kajal Saini & Kamal Bakshi)",
+   "artist": "Mr. Vicky",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/6/0/986f06b1240797c0356e2b8980d61610.mp3?hdnea=exp=1787253041~acl=/api/1/1/9/8/6/0/986f06b1240797c0356e2b8980d61610.mp3*~data=user_id=0,application_id=42~hmac=4e566ea2d5be1ddf4c0e6f208789e51c8f88fcd9e8dd78c126ebff0646f8d631",
+   "deezerUrl": "https://www.deezer.com/track/1844004407",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c38ce255c6dfa479353bac0499600e1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Desi Thumke Haryanvi Hip Hop",
+   "artist": "Dheeraj Nagda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/3/0/743d07e4b909082e3e31c31ead42929c.mp3?hdnea=exp=1787253041~acl=/api/1/1/7/4/3/0/743d07e4b909082e3e31c31ead42929c.mp3*~data=user_id=0,application_id=42~hmac=924de3893295bcf9c3ca8e8565d0d224c1f5994acc467666bebd6b4815fdf2e6",
+   "deezerUrl": "https://www.deezer.com/track/3969555331",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9c56e4ea2fdd4456ada920b1ab8ed88/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  },
+  {
+   "title": "Awaaz Utha | Neeraj Mandothi & Indra Arjun | Hindi Haryanvi Hip Hop Rap | Anti-Corruption Song 2026 | Official Music Video",
+   "artist": "Neeraj Mandothi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/a/0/98a975a7515aefb7f0e85e51e666ac23.mp3?hdnea=exp=1787253041~acl=/api/1/1/9/8/a/0/98a975a7515aefb7f0e85e51e666ac23.mp3*~data=user_id=0,application_id=42~hmac=87a02fd9e4e4c66aa7ca6a9e52c5378bcfdc4322dd546171aa88c3dc5ae39ce0",
+   "deezerUrl": "https://www.deezer.com/track/4167271922",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1645e5d1643538cc3d8d62719af7362/250x250-000000-80-0-0.jpg",
+   "genreSlug": "haryanvihiphop",
+   "why": "search"
+  }
+ ]
+}

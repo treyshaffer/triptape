@@ -1,0 +1,186 @@
+{
+ "citySlug": "malm",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "En gång är ingen gång",
+   "artist": "Björn Rosenström",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/8/0/fd849bc1749b2db2dc16dff3b948a584.mp3?hdnea=exp=1787253067~acl=/api/1/1/f/d/8/0/fd849bc1749b2db2dc16dff3b948a584.mp3*~data=user_id=0,application_id=42~hmac=93687b03b1c1ea93f79ffa83965363e239725c0d0ac68a291cba01780d067574",
+   "deezerUrl": "https://www.deezer.com/track/5108894",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a3d1c6f22bf75bb3814b9e0405676e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "related"
+  },
+  {
+   "title": "Raggarrock (Pojkarna som busar)",
+   "artist": "Björn Rosenström",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/0/8/0/1080e03bbc2f0b247e28f59ddb0561b2.mp3?hdnea=exp=1787253067~acl=/api/1/1/1/0/8/0/1080e03bbc2f0b247e28f59ddb0561b2.mp3*~data=user_id=0,application_id=42~hmac=cd607d340fd79e07f01d65316e0959fb9c27d07fc734e1e7d620472480f773c7",
+   "deezerUrl": "https://www.deezer.com/track/5108730",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c620d237e1ef1f6217ca264a852a9304/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "related"
+  },
+  {
+   "title": "Sommarnatt (1999)",
+   "artist": "Snowstorm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/1/0/01145ffd9f4f7f3a6f42cca25b7801a2.mp3?hdnea=exp=1787253066~acl=/api/1/1/0/1/1/0/01145ffd9f4f7f3a6f42cca25b7801a2.mp3*~data=user_id=0,application_id=42~hmac=5f34e0429a4fdde5d9238c52ca444af5bb59bbd344cf487e4cf003652c18c8a5",
+   "deezerUrl": "https://www.deezer.com/track/3867039",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a4de6686d60d4d980cbc794ceeb585fe/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "related"
+  },
+  {
+   "title": "Sommarnatt",
+   "artist": "Snowstorm",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/3/e/0/c3e09f43658be6d46b56b450eb1e0a2d.mp3?hdnea=exp=1787253066~acl=/api/1/1/c/3/e/0/c3e09f43658be6d46b56b450eb1e0a2d.mp3*~data=user_id=0,application_id=42~hmac=dc051ea87e3cca08436a6a7fc58168da9bcc5c0fba18e1f8596712c0f410f371",
+   "deezerUrl": "https://www.deezer.com/track/3615362",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fdffc44edfef92105b0306a3fb9eedba/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "related"
+  },
+  {
+   "title": "Kronhjortspolska",
+   "artist": "SkåneFolk",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/7/0/f07979ec8c7a4b0948d1fc80f2207dc5.mp3?hdnea=exp=1787253067~acl=/api/1/1/f/0/7/0/f07979ec8c7a4b0948d1fc80f2207dc5.mp3*~data=user_id=0,application_id=42~hmac=d2ceb827bf68c73af3e8cb182f4bb4d0770afb4a47bed8533f8eb7fa3a136b8b",
+   "deezerUrl": "https://www.deezer.com/track/3413835761",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ecac8811bbbb8b29a5b947244ea0623/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "This Is Music",
+   "artist": "Stand High Patrol",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/0/0/5f04231cc230befb838ec379c655e0aa.mp3?hdnea=exp=1787253067~acl=/api/1/1/5/f/0/0/5f04231cc230befb838ec379c655e0aa.mp3*~data=user_id=0,application_id=42~hmac=eed7db21bf3209b2eeb7bbbd992392f39ecec3dd488517318b0ac29cdc2a5843",
+   "deezerUrl": "https://www.deezer.com/track/3938687221",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b452a2fa091e96c46235619c6d72a39/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "Musichat",
+   "artist": "Somba",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/1/0/9114d4de16e4168a235014119f9ce4f8.mp3?hdnea=exp=1787253067~acl=/api/1/1/9/1/1/0/9114d4de16e4168a235014119f9ce4f8.mp3*~data=user_id=0,application_id=42~hmac=5d01630aad980f0f048fb0a298afa5515d1363ad2b04ff1a278354ac4ba1b08b",
+   "deezerUrl": "https://www.deezer.com/track/84267039",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad96b15ecf41a1c354c7dd8a61b8fae0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "Jai Ma - Jai Maa - Jai Mata - Mother Earth - Gratitude Mother Mantra - Sanskrit Chant - Yoga Music - Kundalini Music",
+   "artist": "Freedom and Leela",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/d/8/0/cd8aa5aff9c0b5205fcb8f659fa8a709.mp3?hdnea=exp=1787253067~acl=/api/1/1/c/d/8/0/cd8aa5aff9c0b5205fcb8f659fa8a709.mp3*~data=user_id=0,application_id=42~hmac=33b14aeed58a4130cf38b0d98052e5a5852689f2cdf6bd300638aec9c19361a5",
+   "deezerUrl": "https://www.deezer.com/track/24086191",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff46f2fd16936736cec382d0171815a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "About The Music (Seb Skalski Mix)",
+   "artist": "The Lost Tapes",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/d/1/0/7d114d8f8bac4755dff09c1947cab48d.mp3?hdnea=exp=1787253067~acl=/api/1/1/7/d/1/0/7d114d8f8bac4755dff09c1947cab48d.mp3*~data=user_id=0,application_id=42~hmac=4cfda5e40680698edca83c48b625052cf121feafb761becd7b18847324e60005",
+   "deezerUrl": "https://www.deezer.com/track/3654422212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/361dcc4376e13abed92309b495b35e60/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "Martyr Music (Prod by Kyo Itachi)",
+   "artist": "Skanks",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/2/3/0/723513ad3c9441a06671d7a5e36670f3.mp3?hdnea=exp=1787253067~acl=/api/1/1/7/2/3/0/723513ad3c9441a06671d7a5e36670f3.mp3*~data=user_id=0,application_id=42~hmac=a08b9645ad813e5cd507a9e0a4e8ab557325edb0c939f4aeee359241813d1cc9",
+   "deezerUrl": "https://www.deezer.com/track/78190136",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d9005594df34cfbdd7a41a8d3fee5d4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "SANAKACHOFÉ",
+   "artist": "Guy2bezbar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/f/4/0/cf4c28f1aa2d0dfb4ab400b5ebfbc0dc.mp3?hdnea=exp=1787253067~acl=/api/1/1/c/f/4/0/cf4c28f1aa2d0dfb4ab400b5ebfbc0dc.mp3*~data=user_id=0,application_id=42~hmac=26d9e7e1fd02ab9e7f751f464d7fac39e8f49e8634e7866da5881bc76b703231",
+   "deezerUrl": "https://www.deezer.com/track/4048059511",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/109909dd4e5ff50fb8da7e851018bd7b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "skanskmusik",
+   "why": "search"
+  },
+  {
+   "title": "Nacido y Criado En La Sierra",
+   "artist": "Isaac Maldonado y Su Banda Pura Raza India",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/5/1/0/9517738ffd625b070408cf1701418245.mp3?hdnea=exp=1787253068~acl=/api/1/1/9/5/1/0/9517738ffd625b070408cf1701418245.mp3*~data=user_id=0,application_id=42~hmac=6f864bb7e7f9dd35f2adf7b1b3e01f34d98601dc9715c58630b9648172b384d0",
+   "deezerUrl": "https://www.deezer.com/track/1343895512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ca55254938cc3acf2eca4ab59fb370e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Émotionnellement indisponible",
+   "artist": "Malko",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/a/0/20a28220011b3d36ed71b62419be8e7e.mp3?hdnea=exp=1787253068~acl=/api/1/1/2/0/a/0/20a28220011b3d36ed71b62419be8e7e.mp3*~data=user_id=0,application_id=42~hmac=f68114c0f89a8ae5fd67404b301266580435e817b4bf8a6e85e3e6926eed3fad",
+   "deezerUrl": "https://www.deezer.com/track/2983266261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f5884191e97e79f3e292dd3802e68e47/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Flowers in the Basement",
+   "artist": "Mammoth Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/1/0/3919192ce190c0b4a10bf2ab24986ff4.mp3?hdnea=exp=1787253068~acl=/api/1/1/3/9/1/0/3919192ce190c0b4a10bf2ab24986ff4.mp3*~data=user_id=0,application_id=42~hmac=cdc7ec56ff8d5cd9104d84b91990aa03de2f31004c18cf9d8a19966ca6b2628d",
+   "deezerUrl": "https://www.deezer.com/track/466151122",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c44b451cead22f126ca4e119878cb56/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Vivo a vida na boa",
+   "artist": "India Malhoa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/8/2/0/f820c11c493686739d43c229e89c0f1a.mp3?hdnea=exp=1787253068~acl=/api/1/1/f/8/2/0/f820c11c493686739d43c229e89c0f1a.mp3*~data=user_id=0,application_id=42~hmac=f9894c5aae4ddf3ea500d09d0f5cf58521ab7c740bbf26fa9a3e3b95866a9bfd",
+   "deezerUrl": "https://www.deezer.com/track/8163488",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da17455e3552d4de0cfc22da532fba30/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Bla Bla Bla Boy",
+   "artist": "India Malhoa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/7/0/c576988fdead5c3627d2737baa5d9bdb.mp3?hdnea=exp=1787253068~acl=/api/1/1/c/5/7/0/c576988fdead5c3627d2737baa5d9bdb.mp3*~data=user_id=0,application_id=42~hmac=1e4e393bca4222e3b26d71428765f572de5186fd50586f8e6a6abc06f86674f0",
+   "deezerUrl": "https://www.deezer.com/track/62023873",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a320f9af1de1874a80700c7e609f15d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Atmosfear",
+   "artist": "Mammoth Indigo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/3/0/473e48c48e8530b20847310d9962306d.mp3?hdnea=exp=1787253068~acl=/api/1/1/4/7/3/0/473e48c48e8530b20847310d9962306d.mp3*~data=user_id=0,application_id=42~hmac=eaa926fdfff5fadd5e7bbc77f0f23bb2b361fc45cda4868773d508b42fc404cb",
+   "deezerUrl": "https://www.deezer.com/track/1194463902",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a660ed42bd9dfcc5f6bc5830c6ff04c9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Serás Tu o Futuro",
+   "artist": "Ana Malhoa",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/7/0/a373da1df84eb60dbd95e25734a3dcb9.mp3?hdnea=exp=1787253068~acl=/api/1/1/a/3/7/0/a373da1df84eb60dbd95e25734a3dcb9.mp3*~data=user_id=0,application_id=42~hmac=091d62e60b1c2ae9c3213aef15699b301e7ec05c6c05d2f33a65ca278f34e655",
+   "deezerUrl": "https://www.deezer.com/track/104327432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/480468050e54d1d3f748d0e07074a05f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "Tetey Malkootah",
+   "artist": "Indigenous Soul Earth",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/3/0/c73b756b9ae10130b7b17a8ad5534365.mp3?hdnea=exp=1787253068~acl=/api/1/1/c/7/3/0/c73b756b9ae10130b7b17a8ad5534365.mp3*~data=user_id=0,application_id=42~hmac=2ce15ab4a9e9e88d18e55b3be25a15dc5a82317aea4717e3aa9aec778388d60d",
+   "deezerUrl": "https://www.deezer.com/track/2324900775",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0f9b2dfba2f76305b8a76653560d042b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  },
+  {
+   "title": "WEST iNDIES",
+   "artist": "Malcolm'",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/6/0/9f6255052d8f5adaf1e43aa9484c7bea.mp3?hdnea=exp=1787253068~acl=/api/1/1/9/f/6/0/9f6255052d8f5adaf1e43aa9484c7bea.mp3*~data=user_id=0,application_id=42~hmac=9cf4e41876450c5ddf3b0d7da3bdc0c104096513e1424a3aede1ecb30fce2cdf",
+   "deezerUrl": "https://www.deezer.com/track/3389567321",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d00aa8d882759c434afaf5a6521304a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "malmoindie",
+   "why": "search"
+  }
+ ]
+}

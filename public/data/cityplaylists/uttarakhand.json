@@ -1,0 +1,24 @@
+{
+ "citySlug": "uttarakhand",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "La Ventanita (En Vivo)",
+   "artist": "90´s Pop Tour",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/f/4/0/5f41d4fe2958925b900cc9824e8dacaa.mp3?hdnea=exp=1787253117~acl=/api/1/1/5/f/4/0/5f41d4fe2958925b900cc9824e8dacaa.mp3*~data=user_id=0,application_id=42~hmac=dafc35fd048da1eebf22a7b1cf62849e396b5c74f248586951090d3bf0b11bf8",
+   "deezerUrl": "https://www.deezer.com/track/3261186981",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe23ee677f2f9492ef198173a85a075c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "garhwalipop",
+   "why": "search"
+  },
+  {
+   "title": "Que Te la Pongo (En Vivo)",
+   "artist": "Garibaldi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/2/b/0/42b31b8655af6535508ba9d13fa440b5.mp3?hdnea=exp=1787253117~acl=/api/1/1/4/2/b/0/42b31b8655af6535508ba9d13fa440b5.mp3*~data=user_id=0,application_id=42~hmac=e6c5c382904b47c5804e60795e4b31af87b920c440c40939733f7eafa7231a44",
+   "deezerUrl": "https://www.deezer.com/track/3261186961",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe23ee677f2f9492ef198173a85a075c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "garhwalipop",
+   "why": "search"
+  }
+ ]
+}

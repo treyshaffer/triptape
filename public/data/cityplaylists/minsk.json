@@ -1,0 +1,159 @@
+{
+ "citySlug": "minsk",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Lost In Time (Slowed)",
+   "artist": "Otnicka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/b/0/4db5cbfdb1e086854b4865921423c089.mp3?hdnea=exp=1787253075~acl=/api/1/1/4/d/b/0/4db5cbfdb1e086854b4865921423c089.mp3*~data=user_id=0,application_id=42~hmac=4e961d63b9b074d776946bdaecaa0e70efa7d97094092ff703f31a8defa03e01",
+   "deezerUrl": "https://www.deezer.com/track/4009676691",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/553820d169cf502052ef6e7f346e70d3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Alone Again",
+   "artist": "Otnicka",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/e/2/0/7e245862fbae2358aa5473d36fd113ca.mp3?hdnea=exp=1787253075~acl=/api/1/1/7/e/2/0/7e245862fbae2358aa5473d36fd113ca.mp3*~data=user_id=0,application_id=42~hmac=37bfc0ad5cc5d22bc62f32ad90578141ad940fe50291c9d7c3d942e7481d352c",
+   "deezerUrl": "https://www.deezer.com/track/2818747012",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc23f1cf72ba92e0e07593e0edc8547c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "exemplar"
+  },
+  {
+   "title": "Another Dream",
+   "artist": "Furkan Sert",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/0/0/fa09f7c14a2b92eeef13fc4356172d99.mp3?hdnea=exp=1787253076~acl=/api/1/1/f/a/0/0/fa09f7c14a2b92eeef13fc4356172d99.mp3*~data=user_id=0,application_id=42~hmac=ea1670504f91b6069370ce6107017ee519bdff11bafc60784bad33423b59f35d",
+   "deezerUrl": "https://www.deezer.com/track/3354873381",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3fd05952eaefadd9034c64c2fdbbb0da/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Enamorado",
+   "artist": "Corandcrank",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/1/3/0/813f41aa5c5708149f3975052b0176a4.mp3?hdnea=exp=1787253076~acl=/api/1/1/8/1/3/0/813f41aa5c5708149f3975052b0176a4.mp3*~data=user_id=0,application_id=42~hmac=4e9a0a77325dfd52834c806cdc20673def62438b31674372cfdc80d7688d55d1",
+   "deezerUrl": "https://www.deezer.com/track/766516032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0757eb38dbd734bf45172458adbb7348/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Sad",
+   "artist": "Furkan Sert",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/1/0/c5148619514b71d0cbe7ca91d8623ff5.mp3?hdnea=exp=1787253076~acl=/api/1/1/c/5/1/0/c5148619514b71d0cbe7ca91d8623ff5.mp3*~data=user_id=0,application_id=42~hmac=0b3442733d9242dd8ca4e4b4d4b0a0fc253af3fe8f8eceb0a3a0cd4b02dcacf3",
+   "deezerUrl": "https://www.deezer.com/track/1406506132",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b07fd39ddcf54cd89db092f8e872d8de/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Almaty",
+   "artist": "Osman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/4/0/8a4cdbc84106b742e429484593f445b3.mp3?hdnea=exp=1787253076~acl=/api/1/1/8/a/4/0/8a4cdbc84106b742e429484593f445b3.mp3*~data=user_id=0,application_id=42~hmac=4dd77451f8b4e362e5397533bc3ac63e0a921b40e7d6e0f33447ffff2b12e5ab",
+   "deezerUrl": "https://www.deezer.com/track/2830332342",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0d1e731104ed8a3e457738690d429a3f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Look At The Sky",
+   "artist": "Osman",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/4/0/9a4cf734382109befaa9f2fa96b074b7.mp3?hdnea=exp=1787253076~acl=/api/1/1/9/a/4/0/9a4cf734382109befaa9f2fa96b074b7.mp3*~data=user_id=0,application_id=42~hmac=fb9cad78b319238ad1eb0ed82bcc7a0ab981143bc6957a846349a931f5e6ef3c",
+   "deezerUrl": "https://www.deezer.com/track/1358649582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0614a689e41bd4173e77849532e0a5b6/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Diva 2",
+   "artist": "Corandcrank",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/3/1/0/031643feb3647b0d5d95141c8873f4e2.mp3?hdnea=exp=1787253076~acl=/api/1/1/0/3/1/0/031643feb3647b0d5d95141c8873f4e2.mp3*~data=user_id=0,application_id=42~hmac=56298d243b933a3056c90211cdb677850e86a9504efe4e7a15d72b0a9493159b",
+   "deezerUrl": "https://www.deezer.com/track/3415551351",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9973277971168cf1444e8ca54064ed53/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Diva",
+   "artist": "Jay Aliyev",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/7/0/8779737fb76f97cef5d4af30238a7da2.mp3?hdnea=exp=1787253076~acl=/api/1/1/8/7/7/0/8779737fb76f97cef5d4af30238a7da2.mp3*~data=user_id=0,application_id=42~hmac=c642380695473596f13153c7cd048f5a23617c81db72a09b54291b9fd448d980",
+   "deezerUrl": "https://www.deezer.com/track/1360758462",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7db51858770716a1b40787580f8c3b8c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "related"
+  },
+  {
+   "title": "Rikud Bemitbar",
+   "artist": "Schmoltz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/9/8/0/398f81d4467d4616c07a05a4ab21bb40.mp3?hdnea=exp=1787253076~acl=/api/1/1/3/9/8/0/398f81d4467d4616c07a05a4ab21bb40.mp3*~data=user_id=0,application_id=42~hmac=09206ba5b41cf35e6f7ee03bae1cd1bb43297ce4d7d9bef274bab7fd659f19c3",
+   "deezerUrl": "https://www.deezer.com/track/1573243162",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Klatz",
+   "artist": "Stereobeaver",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/f/0/6df3ab70fff3bb102d245a39acfdd3b3.mp3?hdnea=exp=1787253076~acl=/api/1/1/6/d/f/0/6df3ab70fff3bb102d245a39acfdd3b3.mp3*~data=user_id=0,application_id=42~hmac=c80e79c4382b0101cd3bac7992b15624e28792a0e99e4fed009a4be926935848",
+   "deezerUrl": "https://www.deezer.com/track/1573243152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "J Beat",
+   "artist": "Gip Gipz",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/d/8/0/2d8bc1df75552019db6b24cffc411718.mp3?hdnea=exp=1787253076~acl=/api/1/1/2/d/8/0/2d8bc1df75552019db6b24cffc411718.mp3*~data=user_id=0,application_id=42~hmac=da77d6d2467a06676b1753f3ca1ec6de27d35c7dfd7b60c73b00222500ff0f2a",
+   "deezerUrl": "https://www.deezer.com/track/1573243192",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Kurka",
+   "artist": "Rik Tomito",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/c/0/02c5f69076b5e66dadd0105e29015dac.mp3?hdnea=exp=1787253076~acl=/api/1/1/0/2/c/0/02c5f69076b5e66dadd0105e29015dac.mp3*~data=user_id=0,application_id=42~hmac=36080f738ce6a103691ab4f70ee404113e9c40e9bc272d117f93d916d357df27",
+   "deezerUrl": "https://www.deezer.com/track/1573243202",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Tzila",
+   "artist": "Ilya Gurin-Babayeu",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/4/7/0/f47fe612f247f87ebeb2a7ba0892d7ef.mp3?hdnea=exp=1787253076~acl=/api/1/1/f/4/7/0/f47fe612f247f87ebeb2a7ba0892d7ef.mp3*~data=user_id=0,application_id=42~hmac=91648032da095ffc7e73e23c17d4f1ed6d38982bb04deeca54e442024cdd71fe",
+   "deezerUrl": "https://www.deezer.com/track/1573243212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Nigun Bet",
+   "artist": "Lipski",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/5/0/635b5a151dd6c0a9d9fb974df056e0c9.mp3?hdnea=exp=1787253076~acl=/api/1/1/6/3/5/0/635b5a151dd6c0a9d9fb974df056e0c9.mp3*~data=user_id=0,application_id=42~hmac=67fa15a0bdb7a3352ee10d276828d04575b5b260ed65e39a18a740531180c735",
+   "deezerUrl": "https://www.deezer.com/track/1573243172",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Wisdom Jew Guy",
+   "artist": "Stroppy Pie",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/c/0/a1cbecbba844ec57e3226c8e98d706ce.mp3?hdnea=exp=1787253076~acl=/api/1/1/a/1/c/0/a1cbecbba844ec57e3226c8e98d706ce.mp3*~data=user_id=0,application_id=42~hmac=e97cee3108dad19705c44fe69eb07bc1639a68946fc5f45cc6bda9ab83f66a70",
+   "deezerUrl": "https://www.deezer.com/track/1573243142",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  },
+  {
+   "title": "Ghostly Waltz (The Minsker Niggun)",
+   "artist": "SK.EIN",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/c/0/8accf9f9f1f3a542fe9047586d2179ca.mp3?hdnea=exp=1787253076~acl=/api/1/1/8/a/c/0/8accf9f9f1f3a542fe9047586d2179ca.mp3*~data=user_id=0,application_id=42~hmac=0a986cd55e04d49ce778696b6a2041d6ff86b31b16f8bd6ce73bf3ab9d5210d4",
+   "deezerUrl": "https://www.deezer.com/track/1573243182",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31def0f5e5393be459ec23f99b815f71/250x250-000000-80-0-0.jpg",
+   "genreSlug": "belarusianelectronic",
+   "why": "search"
+  }
+ ]
+}

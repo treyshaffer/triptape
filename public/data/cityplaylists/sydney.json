@@ -1,0 +1,186 @@
+{
+ "citySlug": "sydney",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Unnecessary Pressure",
+   "artist": "Crocodylus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/c/0/58c6587f9b56f09c4c0de78807c7ad7b.mp3?hdnea=exp=1787252233~acl=/api/1/1/5/8/c/0/58c6587f9b56f09c4c0de78807c7ad7b.mp3*~data=user_id=0,application_id=42~hmac=d2a66d7f17982bbf5f627153af99c0d5491889d0ed3201fa9109547c88f30155",
+   "deezerUrl": "https://www.deezer.com/track/1805427357",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34eadb818c35738a185ff7eda7cdc8a0/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sydneyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Social Climber",
+   "artist": "Crocodylus",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/8/0/fa8e71881c5420da98fa7ae3ab61cefe.mp3?hdnea=exp=1787252233~acl=/api/1/1/f/a/8/0/fa8e71881c5420da98fa7ae3ab61cefe.mp3*~data=user_id=0,application_id=42~hmac=296100fd122a5c59626076a0dfd2610fb5e14d779d6b01f262e940613ce56636",
+   "deezerUrl": "https://www.deezer.com/track/1017471492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/856bbff3486648ebcde7107ed5f52aad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sydneyindie",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sober",
+   "artist": "FIDLAR",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/1/0/29180d4ce0934695a456d5c3e2e6fb01.mp3?hdnea=exp=1787252233~acl=/api/1/1/2/9/1/0/29180d4ce0934695a456d5c3e2e6fb01.mp3*~data=user_id=0,application_id=42~hmac=2afee33070d12f4b0765b03d75be78ebeeb12cbdd34975599a1cb6de3b87d603",
+   "deezerUrl": "https://www.deezer.com/track/3879336121",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d62cfe50854d4259ba2b9729e29b8496/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sydneyindie",
+   "why": "related"
+  },
+  {
+   "title": "Backwaters",
+   "artist": "Drenge",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/0/0/9002eff8aa7495eea0e4a14c3ecaf42c.mp3?hdnea=exp=1787252234~acl=/api/1/1/9/0/0/0/9002eff8aa7495eea0e4a14c3ecaf42c.mp3*~data=user_id=0,application_id=42~hmac=78f4324d2b50df5800599fa274009c98bec0117c33f5230459346a1bea64d874",
+   "deezerUrl": "https://www.deezer.com/track/3788318942",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/deef0f2ea247bbbd40ad7c912d84d52f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "sydneyindie",
+   "why": "related"
+  },
+  {
+   "title": "South Australia",
+   "artist": "The Celtic Tramps",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/1/0/55194d5b247a2da1315567bd51862d32.mp3?hdnea=exp=1787252235~acl=/api/1/1/5/5/1/0/55194d5b247a2da1315567bd51862d32.mp3*~data=user_id=0,application_id=42~hmac=6f455a495d66a049b0fffcd783017895ad65962a937eb558eebca57464e3e490",
+   "deezerUrl": "https://www.deezer.com/track/1738458797",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d26e33eb9d6ecd9637a9c53d3305ca1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiantrap",
+   "why": "search"
+  },
+  {
+   "title": "Australia - Traditional Didgeridoo Australian Music Didjeridu Sounds and Sounds of Nature Bird Sounds and Bush Stream Tropical Sto",
+   "artist": "Didgeridoo Aboriginal Dreamtime",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/c/0/40cb189c90f95135728a24c989aef6c7.mp3?hdnea=exp=1787252235~acl=/api/1/1/4/0/c/0/40cb189c90f95135728a24c989aef6c7.mp3*~data=user_id=0,application_id=42~hmac=22c2fb7ed445cecf3fef426b3267c283425d6bdfa27a8fdab7a27775bc1af562",
+   "deezerUrl": "https://www.deezer.com/track/12301950",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/100be15f953c3d0474aecaa64060b56c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiantrap",
+   "why": "search"
+  },
+  {
+   "title": "Tranquil Tides – Natural Mix of Silver with on Shelly Beach - With Distant Surf, Manly, Australia",
+   "artist": "Clive Williamson",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/9/0/d19de33b6bbf0d5f5592157416aa0153.mp3?hdnea=exp=1787252235~acl=/api/1/1/d/1/9/0/d19de33b6bbf0d5f5592157416aa0153.mp3*~data=user_id=0,application_id=42~hmac=d94f4b91fcff8e80d61d107ab1fca6c84d01affa596fa6fad270affdea65f503",
+   "deezerUrl": "https://www.deezer.com/track/3893123541",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b31109d3013646cd22fb08552c4f2a1f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australiantrap",
+   "why": "search"
+  },
+  {
+   "title": "Drill",
+   "artist": "Chew Chewy Entertainment",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/b/0/5dbce693d896067f418bc4cb6783894a.mp3?hdnea=exp=1787252235~acl=/api/1/1/5/d/b/0/5dbce693d896067f418bc4cb6783894a.mp3*~data=user_id=0,application_id=42~hmac=027ab0b6a855f00455b5e987073d8fe33af0644aa9c77ad37f76f7cde3b820b4",
+   "deezerUrl": "https://www.deezer.com/track/2118552827",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb19e6cd7a6f3ec7bf984e31f927e4f1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussiedrill",
+   "why": "search"
+  },
+  {
+   "title": "Cigano",
+   "artist": "Criolo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/f/0/faf0b264af3ca917a22ef5fbc78950cf.mp3?hdnea=exp=1787252235~acl=/api/1/1/f/a/f/0/faf0b264af3ca917a22ef5fbc78950cf.mp3*~data=user_id=0,application_id=42~hmac=c3d3b3bb9606853bda0fbbfc3072d7c151e8b3a6b3272b30c97f41522efc08be",
+   "deezerUrl": "https://www.deezer.com/track/595192152",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/165d5bbc699d354b21157291522c6534/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussiedrill",
+   "why": "search"
+  },
+  {
+   "title": "Aussie Carnival (Amapiano x Drill 01)",
+   "artist": "HDSE Studio",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/6/0/9a62cd0f806c339f6c9552b2c5da401e.mp3?hdnea=exp=1787252235~acl=/api/1/1/9/a/6/0/9a62cd0f806c339f6c9552b2c5da401e.mp3*~data=user_id=0,application_id=42~hmac=d253d8ab726b1c7ec00314e4811eeb8261ff9bd8d53155c7a63c2cd044ceff04",
+   "deezerUrl": "https://www.deezer.com/track/3468818071",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7254f8fae20defb00f159f99617f46f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussiedrill",
+   "why": "search"
+  },
+  {
+   "title": "Hot Hot Heat",
+   "artist": "Pat Capocci",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/6/0/e66b385b6effee7d329aaf5467994d48.mp3?hdnea=exp=1787252236~acl=/api/1/1/e/6/6/0/e66b385b6effee7d329aaf5467994d48.mp3*~data=user_id=0,application_id=42~hmac=153f9b2ad3b4eee47a50021a53d37483588b02bf39cad73b8e9058d989b32fc2",
+   "deezerUrl": "https://www.deezer.com/track/3246580521",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0eec424fb114efd8fd5f9e1035e2502/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianrockabilly",
+   "why": "exemplar"
+  },
+  {
+   "title": "Baby Sue",
+   "artist": "Pat Capocci",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/0/0/c002a5f868a9117343a98afe34b8334a.mp3?hdnea=exp=1787252236~acl=/api/1/1/c/0/0/0/c002a5f868a9117343a98afe34b8334a.mp3*~data=user_id=0,application_id=42~hmac=74bd72f5c3407e0ef0dc48ce1ec3f67b17a1fe28424753a6883aeed5485433eb",
+   "deezerUrl": "https://www.deezer.com/track/562521242",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/639367437d59a9b0c6b1cc7b1717c73b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianrockabilly",
+   "why": "exemplar"
+  },
+  {
+   "title": "Lullaby for Nick",
+   "artist": "Elena Kats-Chernin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/3/0/b03989a497e99772ac64876452ec289f.mp3?hdnea=exp=1787252236~acl=/api/1/1/b/0/3/0/b03989a497e99772ac64876452ec289f.mp3*~data=user_id=0,application_id=42~hmac=5a429303fa933fb060820a6a9282ab39166970fc7bcafcfb9e638e83ca58ac7d",
+   "deezerUrl": "https://www.deezer.com/track/1477724752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d60f80954887fb604c08a433b26a4640/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "Gilbert's Magic",
+   "artist": "Elena Kats-Chernin",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/0/0/f102e007cb24fa555041cd6242cdfdf2.mp3?hdnea=exp=1787252236~acl=/api/1/1/f/1/0/0/f102e007cb24fa555041cd6242cdfdf2.mp3*~data=user_id=0,application_id=42~hmac=f834fb9b99069fc981ad2d383f354f2e721d51dc5f1de79ebaad3badb7d9e1b0",
+   "deezerUrl": "https://www.deezer.com/track/2991126421",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/268b3eb072eb428d85122070b0734aa1/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianclassicalpiano",
+   "why": "exemplar"
+  },
+  {
+   "title": "I'm Here Now",
+   "artist": "Sycco",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/9/9/0/299867343ffcb58bec4a2152df3d7d71.mp3?hdnea=exp=1787252237~acl=/api/1/1/2/9/9/0/299867343ffcb58bec4a2152df3d7d71.mp3*~data=user_id=0,application_id=42~hmac=05bcb12f3f1eb0e7eceec095aadd56952de277c4cb45b2187cf19c8c980c9d2d",
+   "deezerUrl": "https://www.deezer.com/track/2845100712",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/297579b9dc705f32a54a81c4735ae47f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianalternativepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Weakness",
+   "artist": "Alice Ivy",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/a/0/17a926176239562013ab18463ec2c632.mp3?hdnea=exp=1787252237~acl=/api/1/1/1/7/a/0/17a926176239562013ab18463ec2c632.mp3*~data=user_id=0,application_id=42~hmac=d71a400cfbab9ed4a6667430d8b8751ea0752067db603146eb354d9f8bc72e65",
+   "deezerUrl": "https://www.deezer.com/track/1876887817",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f68714129926343460a3e4c6cff74e2f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianalternativepop",
+   "why": "exemplar"
+  },
+  {
+   "title": "My Hands",
+   "artist": "Running Touch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/4/f/0/a4f636a0d255df41ffebbb30d25ea50f.mp3?hdnea=exp=1787252239~acl=/api/1/1/a/4/f/0/a4f636a0d255df41ffebbb30d25ea50f.mp3*~data=user_id=0,application_id=42~hmac=3cb8058f9baf8fb962f3cab476b960fc31ed3c4bf60f4116139a5cdae6d93afd",
+   "deezerUrl": "https://www.deezer.com/track/1383148492",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b9ff0a0d8bb70bd5f340ddb65f5707d/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussietronica",
+   "why": "exemplar"
+  },
+  {
+   "title": "Why Do I",
+   "artist": "Running Touch",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/8/0/d28f2dbd2656c223b3b80adced2ff29d.mp3?hdnea=exp=1787252239~acl=/api/1/1/d/2/8/0/d28f2dbd2656c223b3b80adced2ff29d.mp3*~data=user_id=0,application_id=42~hmac=c859f0914f9dde9ff9a747125245699dc5c4a08adabea65498284261fa23698d",
+   "deezerUrl": "https://www.deezer.com/track/1711716297",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2900fee4127ea529301c9cadc6902732/250x250-000000-80-0-0.jpg",
+   "genreSlug": "aussietronica",
+   "why": "exemplar"
+  },
+  {
+   "title": "Sleep When I'm Dead (LO'99 Remix)",
+   "artist": "Torren Foot",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/c/0/87c3bbf68d66d37713b1a7ecf218d364.mp3?hdnea=exp=1787252240~acl=/api/1/1/8/7/c/0/87c3bbf68d66d37713b1a7ecf218d364.mp3*~data=user_id=0,application_id=42~hmac=841e329305b0d98cf8494e6fe4775fc2605ab65eadc9d35fee5e2ef3c20f0c4c",
+   "deezerUrl": "https://www.deezer.com/track/2741564001",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4bca77d021b065a1e376dafcd63a0a3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianhouse",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bad Boy (feat. bbno$) (Torren Foot Remix)",
+   "artist": "Yung Bae",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/0/0/86035828f68b5eb5d52567ee465d1d6c.mp3?hdnea=exp=1787252240~acl=/api/1/1/8/6/0/0/86035828f68b5eb5d52567ee465d1d6c.mp3*~data=user_id=0,application_id=42~hmac=efbb220a8fb21e2ab033f043d64828897926c19cae73b212e34e445e3faf0dc6",
+   "deezerUrl": "https://www.deezer.com/track/953759982",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d185302963fb6cb029dc56f90b4799ad/250x250-000000-80-0-0.jpg",
+   "genreSlug": "australianhouse",
+   "why": "exemplar"
+  }
+ ]
+}

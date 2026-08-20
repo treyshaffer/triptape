@@ -1,0 +1,186 @@
+{
+ "citySlug": "buenosaires",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Ser Guitarra",
+   "artist": "Natalie Pérez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/c/0/d0cbf58050beff7fdf3d1094dec5624b.mp3?hdnea=exp=1787252208~acl=/api/1/1/d/0/c/0/d0cbf58050beff7fdf3d1094dec5624b.mp3*~data=user_id=0,application_id=42~hmac=f2b691f0f605da0f4337bc52e2e6574d7601c739593860e0e35eee3383d55245",
+   "deezerUrl": "https://www.deezer.com/track/1973454907",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6c324d36e552fbfc80eec34832781a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popargentino",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tus Besos",
+   "artist": "Natalie Pérez",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/e/8/0/1e8932a2bddc392f8d84552f58af7727.mp3?hdnea=exp=1787252208~acl=/api/1/1/1/e/8/0/1e8932a2bddc392f8d84552f58af7727.mp3*~data=user_id=0,application_id=42~hmac=ecfc45973c79b8ceffb4c7324b9cdf1132a8b60f59aa1fd8a9e5ba684a214070",
+   "deezerUrl": "https://www.deezer.com/track/1490043442",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f5a3150c840226b837f556bc42198f9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popargentino",
+   "why": "exemplar"
+  },
+  {
+   "title": "BORRACHO Y LOCO",
+   "artist": "Emanero",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/1/4/0/7142203677eb189a595b1c2c5b8e789d.mp3?hdnea=exp=1787252209~acl=/api/1/1/7/1/4/0/7142203677eb189a595b1c2c5b8e789d.mp3*~data=user_id=0,application_id=42~hmac=14627ec3c547ecd0fbc21270f022d7dc9b5ac0a0d201bf5c644bce840580e8f7",
+   "deezerUrl": "https://www.deezer.com/track/3014157771",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d065810bf8fa0ce948d50582b373ef4/250x250-000000-80-0-0.jpg",
+   "genreSlug": "popargentino",
+   "why": "related"
+  },
+  {
+   "title": "Que Tiempo Aquel",
+   "artist": "Francisco Lomuto y su orquesta tipica",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/5/4/0/e540c5e6cfc9774a4314c64b48822aad.mp3?hdnea=exp=1787252210~acl=/api/1/1/e/5/4/0/e540c5e6cfc9774a4314c64b48822aad.mp3*~data=user_id=0,application_id=42~hmac=dd76fcf96c3e434fe5fce89b824fe8d1aa2492fb5028ada47e57ad67252405ef",
+   "deezerUrl": "https://www.deezer.com/track/13099347",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/461c21b4902c5c425585d50761314c2b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orquestatipica",
+   "why": "exemplar"
+  },
+  {
+   "title": "Que Falta Que Me Haces",
+   "artist": "Miguel Calo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/9/0/c1943a58a158fa021ea735542d1c6fca.mp3?hdnea=exp=1787252210~acl=/api/1/1/c/1/9/0/c1943a58a158fa021ea735542d1c6fca.mp3*~data=user_id=0,application_id=42~hmac=183b7ec92ea422dbc230a040443f62f53bdf3d6bc251d25dd92cf8033f3f1141",
+   "deezerUrl": "https://www.deezer.com/track/10418946",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84b7db51c504be587717ab53484c7be3/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orquestatipica",
+   "why": "related"
+  },
+  {
+   "title": "Porque Tú Me Lo Pides (Remastered)",
+   "artist": "Juan D'Arienzo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/f/0/f6fd9d8240498fff9b0a107dd0921dfd.mp3?hdnea=exp=1787252210~acl=/api/1/1/f/6/f/0/f6fd9d8240498fff9b0a107dd0921dfd.mp3*~data=user_id=0,application_id=42~hmac=be2c9cd97e0e91da94989c0b2a67bbc8d4756aee6ec3ae069a2117df64454e95",
+   "deezerUrl": "https://www.deezer.com/track/778914912",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17bc8bef6e5779762ce20e673ac6fc11/250x250-000000-80-0-0.jpg",
+   "genreSlug": "orquestatipica",
+   "why": "related"
+  },
+  {
+   "title": "SUPERELEGANTE",
+   "artist": "Bhavi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/5/0/0/c50bce48486f654da7e11f8892cce1cf.mp3?hdnea=exp=1787252211~acl=/api/1/1/c/5/0/0/c50bce48486f654da7e11f8892cce1cf.mp3*~data=user_id=0,application_id=42~hmac=ff7dbbcdda7dc354796e0b8e2fb7c44fea0c636f60024ce5373576777cc59e0a",
+   "deezerUrl": "https://www.deezer.com/track/3618204752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35ec45049d94b846303e3e2e097c8ae7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapargentino",
+   "why": "exemplar"
+  },
+  {
+   "title": "OJALA",
+   "artist": "Milo j",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/7/0/f/0/70f6d7a4cf8477db7ae86fe3ef794f4c.mp3?hdnea=exp=1787252211~acl=/api/1/1/7/0/f/0/70f6d7a4cf8477db7ae86fe3ef794f4c.mp3*~data=user_id=0,application_id=42~hmac=0ffe3e9204c6b6d0b0a38e67bf6f6d62a7cbf166b22596ad8ee24848b3c68c4b",
+   "deezerUrl": "https://www.deezer.com/track/3227161751",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ce1f86d9d3ab7bf05bf9a8f5fba3c0e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapargentino",
+   "why": "exemplar"
+  },
+  {
+   "title": "FLECHAZO EN EL CENTRO",
+   "artist": "YSY A",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/2/1/0/f217d431f54cd3c678839df316b741eb.mp3?hdnea=exp=1787252211~acl=/api/1/1/f/2/1/0/f217d431f54cd3c678839df316b741eb.mp3*~data=user_id=0,application_id=42~hmac=ec08aaa98f0301dd874ebd1d81edc2354c670116352f24238163f614b25db9ed",
+   "deezerUrl": "https://www.deezer.com/track/2432816425",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/15a616d004c9c4967723dd7f20590a38/250x250-000000-80-0-0.jpg",
+   "genreSlug": "trapargentino",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tumbando el Club (feat. C.R.O, Obiewanshot, YSY A, Cazzu, KHEA, Lucho SSJ, Coqeéin Montana, Marcianos Crew & Duki)",
+   "artist": "Neo Pistea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/f/0/4af7aa4e3401cd972bed8ff2693b9d86.mp3?hdnea=exp=1787252212~acl=/api/1/1/4/a/f/0/4af7aa4e3401cd972bed8ff2693b9d86.mp3*~data=user_id=0,application_id=42~hmac=a1439c2a6eeecd0d7e060a9a8869429acc7e0b755b56458c9ed1f98302e9487f",
+   "deezerUrl": "https://www.deezer.com/track/653333582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/50b6caad11c789025061007a5374461e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "argentinehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "100oMIL",
+   "artist": "KHEA",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/e/0/feeb819a5aa44e302ce70c785adf8e46.mp3?hdnea=exp=1787252212~acl=/api/1/1/f/e/e/0/feeb819a5aa44e302ce70c785adf8e46.mp3*~data=user_id=0,application_id=42~hmac=ccb1b6573e974cc1bc0457b05c5bcf57de3b0fdaa768ad23e7b01bd8b170e3fc",
+   "deezerUrl": "https://www.deezer.com/track/2704404732",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/99acc70db7ec6edc02d82bee2d30ade9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "argentinehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "LUNA",
+   "artist": "Neo Pistea",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/f/0/e0fa61ca86dadf82419733d40bc291b4.mp3?hdnea=exp=1787252212~acl=/api/1/1/e/0/f/0/e0fa61ca86dadf82419733d40bc291b4.mp3*~data=user_id=0,application_id=42~hmac=4daeab0ee28ffc57586cbdfa623deb0ae8e58b99e8c03f778844e9a5148fcf20",
+   "deezerUrl": "https://www.deezer.com/track/3048645831",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/797218cf26bfd920fd158755ff88ec9f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "argentinehiphop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Mi Vieja",
+   "artist": "Pappo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/3/0/ea316b5823b8a038f1e1feb5d86d567a.mp3?hdnea=exp=1787252214~acl=/api/1/1/e/a/3/0/ea316b5823b8a038f1e1feb5d86d567a.mp3*~data=user_id=0,application_id=42~hmac=be5e495465db7cee9cb4dd7cf5cdbe975e34012ef5d0b414af9568d6de44c732",
+   "deezerUrl": "https://www.deezer.com/track/1626837832",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/554a9087e5f8e1dacedd69a52b1baeab/250x250-000000-80-0-0.jpg",
+   "genreSlug": "argentinerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vamos a Buscar la Luz",
+   "artist": "Pappo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/9/4/0/b941ad84f75b9dd4bf67f0127eb647d1.mp3?hdnea=exp=1787252214~acl=/api/1/1/b/9/4/0/b941ad84f75b9dd4bf67f0127eb647d1.mp3*~data=user_id=0,application_id=42~hmac=07fd39b192d5c67e8ad35c540e93b609f8967a82ccfd2674b53789812d39ff69",
+   "deezerUrl": "https://www.deezer.com/track/622454582",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/682782139370f6f80f8a2bd8cdc0a875/250x250-000000-80-0-0.jpg",
+   "genreSlug": "argentinerock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Oigo Tu Voz",
+   "artist": "Ricardo Tanturi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/f/0/1ff2b28261694e1b65e92e8977b35108.mp3?hdnea=exp=1787252215~acl=/api/1/1/1/f/f/0/1ff2b28261694e1b65e92e8977b35108.mp3*~data=user_id=0,application_id=42~hmac=fe8047b731313a7d5f69c7b92fe7307defadad4f6f13889886e32b5852b7c7d3",
+   "deezerUrl": "https://www.deezer.com/track/1648473512",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e874952c32818eee01a4451795cc213f/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagetango",
+   "why": "exemplar"
+  },
+  {
+   "title": "Luna Nueva",
+   "artist": "Enrique Campos",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/8/0/38889c67664c1ab00764d351b4b13e80.mp3?hdnea=exp=1787252215~acl=/api/1/1/3/8/8/0/38889c67664c1ab00764d351b4b13e80.mp3*~data=user_id=0,application_id=42~hmac=c57c938bb6cabe892837385f8d3fae10f1ce13264c48341ef26bd7d5c974b53b",
+   "deezerUrl": "https://www.deezer.com/track/633209432",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/581184f2d431eb0654720366ce7088e5/250x250-000000-80-0-0.jpg",
+   "genreSlug": "vintagetango",
+   "why": "exemplar"
+  },
+  {
+   "title": "Pedacito de cielo",
+   "artist": "Lidia Borda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/3/0/bb31ecf0b483c1300240e1d74977e274.mp3?hdnea=exp=1787252216~acl=/api/1/1/b/b/3/0/bb31ecf0b483c1300240e1d74977e274.mp3*~data=user_id=0,application_id=42~hmac=3297548c40939297a9f5bfd5cbf21d923b93753329a274f8369b2af705b662f2",
+   "deezerUrl": "https://www.deezer.com/track/3722414032",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59ebaf02ff61219c1b681aafa3c3f74c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tangocancion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Vida mía",
+   "artist": "Lidia Borda",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/2/b/4/0/2b49abcfbe1be12919227bc4a1f50ab9.mp3?hdnea=exp=1787252216~acl=/api/1/1/2/b/4/0/2b49abcfbe1be12919227bc4a1f50ab9.mp3*~data=user_id=0,application_id=42~hmac=cafac5266078e61895ae694240ebe1f31b1311cc63bdf90c74f89859de0a1c8d",
+   "deezerUrl": "https://www.deezer.com/track/85293158",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a0736b660fbdb937cfee3fe0feb8126/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tangocancion",
+   "why": "exemplar"
+  },
+  {
+   "title": "Desde el Alma",
+   "artist": "Sexteto Mayor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/a/0/abae100062ea25cb3c4db5a4f6962fc7.mp3?hdnea=exp=1787252217~acl=/api/1/1/a/b/a/0/abae100062ea25cb3c4db5a4f6962fc7.mp3*~data=user_id=0,application_id=42~hmac=20f0398080087a07dfc074748de3d939865d8862a11da5e74b5b42ab4b735beb",
+   "deezerUrl": "https://www.deezer.com/track/12073856",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/794db2b195d584e501a7016be1ef0c36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tango",
+   "why": "exemplar"
+  },
+  {
+   "title": "Romance de Tango",
+   "artist": "Sexteto Mayor",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/e/2/0/3e2fdcd95e46d9e93a02f8ae472f4049.mp3?hdnea=exp=1787252217~acl=/api/1/1/3/e/2/0/3e2fdcd95e46d9e93a02f8ae472f4049.mp3*~data=user_id=0,application_id=42~hmac=3bd9e51f53da300ed8341057b911f9385804ff314823a3eb2f0da6b94c978484",
+   "deezerUrl": "https://www.deezer.com/track/12073866",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/794db2b195d584e501a7016be1ef0c36/250x250-000000-80-0-0.jpg",
+   "genreSlug": "tango",
+   "why": "exemplar"
+  }
+ ]
+}

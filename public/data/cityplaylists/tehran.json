@@ -1,0 +1,186 @@
+{
+ "citySlug": "tehran",
+ "seed": 1,
+ "tracks": [
+  {
+   "title": "Mask",
+   "artist": "B-Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/2/0/c2269c0622ed8573b0ccb22a8eb5833b.mp3?hdnea=exp=1787252898~acl=/api/1/1/c/2/2/0/c2269c0622ed8573b0ccb22a8eb5833b.mp3*~data=user_id=0,application_id=42~hmac=f07ddee49afa4d5d1a2189591c6ef0defc9244114a42525dad8fa44fcacbda92",
+   "deezerUrl": "https://www.deezer.com/track/675308312",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3ce2e73f8530ea2694749e0dd4a4893/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "Kavire Del",
+   "artist": "B-Band",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/4/0/fc4a5bc9f10c3b52156f8bd340b36e30.mp3?hdnea=exp=1787252898~acl=/api/1/1/f/c/4/0/fc4a5bc9f10c3b52156f8bd340b36e30.mp3*~data=user_id=0,application_id=42~hmac=73453051bf99bfb4f0a4a55921db7c5f06d9e352e2d4cec503a1785b0f89159b",
+   "deezerUrl": "https://www.deezer.com/track/76934929",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d19ff22e5f8b9c73a2b2d33593495dac/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "exemplar"
+  },
+  {
+   "title": "NIMEH SHABAN",
+   "artist": "Sharif and The Nomads",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/e/0/a2ea4de967a9f1ff804f2a639942a9d6.mp3?hdnea=exp=1787252898~acl=/api/1/1/a/2/e/0/a2ea4de967a9f1ff804f2a639942a9d6.mp3*~data=user_id=0,application_id=42~hmac=1d7a1f8ad9e79079f6267ff43b9ae68ef4bdd788273007e1e1295f27f7a8eb28",
+   "deezerUrl": "https://www.deezer.com/track/3580004261",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f051ef1247e3f0ae15336299508977a7/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "search"
+  },
+  {
+   "title": "Só Rock",
+   "artist": "Xavier2bit",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/4/f/4/0/4f4e1617c00169088579ec2da31b9f48.mp3?hdnea=exp=1787252898~acl=/api/1/1/4/f/4/0/4f4e1617c00169088579ec2da31b9f48.mp3*~data=user_id=0,application_id=42~hmac=2069ae4bfc457259738f80b585e34bffad136c9fdb43182eb5577bffc557bc67",
+   "deezerUrl": "https://www.deezer.com/track/1750169127",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5e5c104f57c0638e8c10b57e26c397cc/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "search"
+  },
+  {
+   "title": "Parisian Rock",
+   "artist": "Ray Ventura",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/8/0/1f8f0f76ad234288afbe2ceb8fbd3a4f.mp3?hdnea=exp=1787252898~acl=/api/1/1/1/f/8/0/1f8f0f76ad234288afbe2ceb8fbd3a4f.mp3*~data=user_id=0,application_id=42~hmac=aa871b7126fb18d6bdb304ac2209f6a4b54061b85ab335783cfcedb482074b6b",
+   "deezerUrl": "https://www.deezer.com/track/383706271",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b29b061df7d73781b39a287c068eea9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "search"
+  },
+  {
+   "title": "Es Sólo Punk Rock",
+   "artist": "Seguimos Perdiendo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/8/0/e3835439167f28cedc3153a978822c80.mp3?hdnea=exp=1787252898~acl=/api/1/1/e/3/8/0/e3835439167f28cedc3153a978822c80.mp3*~data=user_id=0,application_id=42~hmac=ac31e0560f8600bbc9375df3205dee68ff7fe7078630d49b56d71d1944912679",
+   "deezerUrl": "https://www.deezer.com/track/135073944",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d351c5ef845c09e5146f7d8456fda0ce/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "search"
+  },
+  {
+   "title": "Wrong (feat. A$AP Rocky & A$AP Ferg)",
+   "artist": "A$AP Mob",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/c/9/8/0/c9818b3e59be3b4b805ffa250d4dd1d7.mp3?hdnea=exp=1787252898~acl=/api/1/1/c/9/8/0/c9818b3e59be3b4b805ffa250d4dd1d7.mp3*~data=user_id=0,application_id=42~hmac=92b7ac14e66b1a3f9cd11c85b4034fc3949373fe072f9b5286475efcf1725590",
+   "deezerUrl": "https://www.deezer.com/track/354291211",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8441706e0589c130a1090b03e14c2655/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianrock",
+   "why": "search"
+  },
+  {
+   "title": "Tak Khal",
+   "artist": "Sattar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/1/a/0/f1a863c40b239b0d8cc86496b60cc338.mp3?hdnea=exp=1787252899~acl=/api/1/1/f/1/a/0/f1a863c40b239b0d8cc86496b60cc338.mp3*~data=user_id=0,application_id=42~hmac=6921712dc45717be5cb75696499c8893253da8f29b00f5d046c42c34f16d5453",
+   "deezerUrl": "https://www.deezer.com/track/12481396",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7cced7b2597833dc380a0f44ec5559d9/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpersianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Ashegheh Khejalaty",
+   "artist": "Sattar",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/4/0/854005a5e44962dadf72977caf8b2daa.mp3?hdnea=exp=1787252899~acl=/api/1/1/8/5/4/0/854005a5e44962dadf72977caf8b2daa.mp3*~data=user_id=0,application_id=42~hmac=251c2f3c01041aef7e3231dc4ad0e466e3c6fded0ac042024cf0490236a46b51",
+   "deezerUrl": "https://www.deezer.com/track/11004049",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e44e7340a8d4d52ec2ef8a5f4b9cfd09/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpersianpop",
+   "why": "exemplar"
+  },
+  {
+   "title": "Benevis",
+   "artist": "Mahasti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/0/3/0/903bbb600d0da7a83117297c725b7747.mp3?hdnea=exp=1787252899~acl=/api/1/1/9/0/3/0/903bbb600d0da7a83117297c725b7747.mp3*~data=user_id=0,application_id=42~hmac=e2b9a1d2acbf9eb3690cc19b469457fb4576e1aa673c902f4e0b364900db4870",
+   "deezerUrl": "https://www.deezer.com/track/12593373",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/503ac65e965d39d112b17a4c339c1c0b/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpersianpop",
+   "why": "related"
+  },
+  {
+   "title": "Bia Benevisim",
+   "artist": "Mahasti",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/b/0/b5b42cc238eacb6016d29f9d9fadda04.mp3?hdnea=exp=1787252899~acl=/api/1/1/b/5/b/0/b5b42cc238eacb6016d29f9d9fadda04.mp3*~data=user_id=0,application_id=42~hmac=3e118e9ee56118f2e0ec4bb202eb20d932855795ada7a9278dc8a8f2e3ea2192",
+   "deezerUrl": "https://www.deezer.com/track/10872711",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1d65dc10e91f51592dc6b96f537a796/250x250-000000-80-0-0.jpg",
+   "genreSlug": "classicpersianpop",
+   "why": "related"
+  },
+  {
+   "title": "Shabhaye Rooz",
+   "artist": "Damahi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/c/0/12c0b4376ca8155245eff47488937623.mp3?hdnea=exp=1787252900~acl=/api/1/1/1/2/c/0/12c0b4376ca8155245eff47488937623.mp3*~data=user_id=0,application_id=42~hmac=c11475e79837eb5b78e140b96bb98f21772bd4fa6951185f14c2957d980ff167",
+   "deezerUrl": "https://www.deezer.com/track/141333625",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3edfb8d5913495d088b480304c23c81e/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianalternative",
+   "why": "exemplar"
+  },
+  {
+   "title": "Divaneh",
+   "artist": "Damahi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/8/0/f58be677c93b7cbbfdbc33fc3da411a8.mp3?hdnea=exp=1787252900~acl=/api/1/1/f/5/8/0/f58be677c93b7cbbfdbc33fc3da411a8.mp3*~data=user_id=0,application_id=42~hmac=95616739666829139cc8608163d34bc206fd62cee65f80b0401ec42f881a70a6",
+   "deezerUrl": "https://www.deezer.com/track/141420355",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7aceafd0bb7e0766402c3d51a408466c/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianalternative",
+   "why": "exemplar"
+  },
+  {
+   "title": "Monge",
+   "artist": "Heydoo Hedayati",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/3/0/fa36027811f6b2383f075a4dba7f111e.mp3?hdnea=exp=1787252900~acl=/api/1/1/f/a/3/0/fa36027811f6b2383f075a4dba7f111e.mp3*~data=user_id=0,application_id=42~hmac=2022ae8171974c3055a4936702562a1d1b38143f4ed4c00d73053fe13043e0f6",
+   "deezerUrl": "https://www.deezer.com/track/1285993212",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fe1a430c6399844ffc2678511ed9f10/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianalternative",
+   "why": "related"
+  },
+  {
+   "title": "Hamin Lahzeh",
+   "artist": "Eendo",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/e/0/96ee1dfa20696e46360513fdb00dd80f.mp3?hdnea=exp=1787252900~acl=/api/1/1/9/6/e/0/96ee1dfa20696e46360513fdb00dd80f.mp3*~data=user_id=0,application_id=42~hmac=23f27c258f70e2821152e649a670650e42d7c983d3a6035b4a96e0252ec7885c",
+   "deezerUrl": "https://www.deezer.com/track/134019522",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffc9bf550018757aca364445722b9d74/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianalternative",
+   "why": "related"
+  },
+  {
+   "title": "Tar o Violin",
+   "artist": "Parviz Yahaghi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/1/0/f01eb3464c9602b0da72833d8adf8f10.mp3?hdnea=exp=1787252901~acl=/api/1/1/f/0/1/0/f01eb3464c9602b0da72833d8adf8f10.mp3*~data=user_id=0,application_id=42~hmac=611d3577ac93ee389d855d82b2c30e71608111ca2a9d3d37d152f086a8d85fd3",
+   "deezerUrl": "https://www.deezer.com/track/10935052",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e75289b5b998756674754876c450b382/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persiantraditional",
+   "why": "exemplar"
+  },
+  {
+   "title": "Tamanaye Vesal",
+   "artist": "Abdolhosein Mokhtabad",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/a/d/f/0/adf4035390dbf3c0d846ca7025bac8bc.mp3?hdnea=exp=1787252901~acl=/api/1/1/a/d/f/0/adf4035390dbf3c0d846ca7025bac8bc.mp3*~data=user_id=0,application_id=42~hmac=f75e4279ab791526387a3ae33c25b73d9e6e06fdefcba6f55fbdd29250632854",
+   "deezerUrl": "https://www.deezer.com/track/132908120",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9573cb127f7cb59570f8cb9189ca152/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persiantraditional",
+   "why": "exemplar"
+  },
+  {
+   "title": "Chahargah",
+   "artist": "Parviz Yahaghi",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/d/0/8cd070de7fb9656edd46ec306f0ee2b4.mp3?hdnea=exp=1787252901~acl=/api/1/1/8/c/d/0/8cd070de7fb9656edd46ec306f0ee2b4.mp3*~data=user_id=0,application_id=42~hmac=d3dfc48212108f6246ad645b91bc32d1680b5069348b338cdf06c71949040b33",
+   "deezerUrl": "https://www.deezer.com/track/10935054",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e75289b5b998756674754876c450b382/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persiantraditional",
+   "why": "exemplar"
+  },
+  {
+   "title": "Bekhand",
+   "artist": "Ragheb",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/3/6/a/0/36ae19fcb9e0e24ffafaed881ef7ea4e.mp3?hdnea=exp=1787252903~acl=/api/1/1/3/6/a/0/36ae19fcb9e0e24ffafaed881ef7ea4e.mp3*~data=user_id=0,application_id=42~hmac=d79cc867e68e1ccedb939f5131a57ddad09e1edcb691f9e2c0b1f9b6976958b9",
+   "deezerUrl": "https://www.deezer.com/track/2540551791",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/206d8105aaf03f492a4e502a4cdb7f6a/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianpop",
+   "why": "related"
+  },
+  {
+   "title": "Hamine Eshgh",
+   "artist": "Ragheb",
+   "previewUrl": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/f/0/d1f5cf3ca215e1ac94e5e1d70e6af81c.mp3?hdnea=exp=1787252903~acl=/api/1/1/d/1/f/0/d1f5cf3ca215e1ac94e5e1d70e6af81c.mp3*~data=user_id=0,application_id=42~hmac=bdca852337176d682e4c508356cf274b07107dae33867cbb725bb0850b9bf4b0",
+   "deezerUrl": "https://www.deezer.com/track/1505649752",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc0c6838175e9ca1bfb89db6190a9c61/250x250-000000-80-0-0.jpg",
+   "genreSlug": "persianpop",
+   "why": "related"
+  }
+ ]
+}

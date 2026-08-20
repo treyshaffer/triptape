@@ -50,7 +50,10 @@ export default function App() {
         // returns null when a tape's signed Deezer urls have expired.
         const generated = await loadCityTape(slug);
         const city = data?.cityBySlug.get(slug);
-        return [slug, generated ?? (city ? cityTapeFromGenres(city) : null)] as const;
+        const fallback = city ? cityTapeFromGenres(city) : null;
+        // An empty tape would render an empty panel; null lets CityCard show
+        // the Spotify playlist tab instead.
+        return [slug, generated ?? (fallback?.tracks.length ? fallback : null)] as const;
       }),
     ).then(entries => {
       if (alive) setTapes(new Map(entries));

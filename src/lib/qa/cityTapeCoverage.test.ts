@@ -191,3 +191,32 @@ describe('cityTapeFromGenres', () => {
     }
   });
 });
+
+describe('UI contract: every provenance channel has a label', () => {
+  it('CityTapePanel labels every `why` value the type allows', () => {
+    // A new channel added to TapeTrack['why'] without a WHY_LABEL entry renders
+    // `undefined` in the badge — cheap to miss, and only visible on the rows
+    // that use the new channel.
+    const types = readFileSync('src/lib/types.ts', 'utf8');
+    const union = /why:\s*([^;]+);/.exec(types)?.[1] ?? '';
+    const whys = [...union.matchAll(/'([a-z]+)'/g)].map(m => m[1]);
+    expect(whys.length, 'could not read the why union from types.ts').toBeGreaterThan(1);
+
+    const panel = readFileSync('src/components/CityTapePanel.tsx', 'utf8');
+    const labels = /const WHY_LABEL = \{([^}]*)\}/.exec(panel)?.[1] ?? '';
+    for (const why of whys) {
+      expect(labels, `CityTapePanel has no WHY_LABEL entry for '${why}'`).toContain(`${why}:`);
+    }
+  });
+
+  it('uses only `why` values the type allows in every bundled tape', () => {
+    const types = readFileSync('src/lib/types.ts', 'utf8');
+    const union = /why:\s*([^;]+);/.exec(types)?.[1] ?? '';
+    const allowed = new Set([...union.matchAll(/'([a-z]+)'/g)].map(m => m[1]));
+    for (const city of cities) {
+      for (const t of effectiveTape(city).tracks) {
+        expect(allowed.has(t.why), `${city.slug}: unknown why "${t.why}"`).toBe(true);
+      }
+    }
+  });
+});

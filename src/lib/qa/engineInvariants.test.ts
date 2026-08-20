@@ -381,3 +381,48 @@ describe('buildTripMix — remix and robustness', () => {
     });
   });
 });
+
+describe('buildTripMix — "The Sound of <city>" sampler (one-leg reuse, App.tsx)', () => {
+  // App.tsx builds a per-city sampler as `buildTripMix([city], …, { perLegLimit: 8 })`,
+  // so every one of the 314 cities is now a possible engine input on its own.
+  const SAMPLER = { perLegLimit: 8 } as const;
+
+  it('produces a non-empty, bridge-free, deduped sampler for every city', () => {
+    for (const city of cities) {
+      const stops = mix([city], { seed: 1, ...SAMPLER });
+      expect(stops.length, `${city.slug} sampler is empty`).toBe(Math.min(8, city.genres.length));
+      expect(stops.every(s => s.legIndex === 0), city.slug).toBe(true);
+      expect(stops.some(s => s.isBridge), `${city.slug} flagged a bridge on a one-leg mix`).toBe(false);
+      expect(new Set(stops.map(s => s.genre.slug)).size, `${city.slug} repeats a genre`).toBe(stops.length);
+    }
+  });
+
+  it('gives every city sampler at least one playable preview', () => {
+    for (const city of cities) {
+      const stops = mix([city], { seed: 1, ...SAMPLER });
+      expect(stops.some(s => s.genre.previewUrl), `${city.slug} has nothing to play`).toBe(true);
+      // playAll() queues on previewUrl, so a repeat inside one sampler would
+      // make the radio and the chip highlighting ambiguous.
+      const urls = stops.map(s => s.genre.previewUrl).filter(Boolean);
+      expect(new Set(urls).size, `${city.slug} repeats a preview url`).toBe(urls.length);
+    }
+  });
+
+  it('is reproducible per city and per seed', () => {
+    for (const city of [by('paris'), by('amsterdam'), by('berlin'), by('tokyo'), cities[200]]) {
+      for (const seed of [1, 2, 3]) {
+        expect(mix([city], { seed, ...SAMPLER }), `${city.slug} seed ${seed}`)
+          .toEqual(mix([city], { seed, ...SAMPLER }));
+      }
+    }
+  });
+
+  it('matches the trip mix on genre ownership for a single-city trip', () => {
+    // With one leg there is nothing to dedup against, so the sampler may draw
+    // from the city's whole catalogue.
+    for (const city of [by('paris'), by('berlin')]) {
+      const stops = mix([city], { seed: 5, ...SAMPLER });
+      for (const s of stops) expect(city.genres.some(g => g.slug === s.genre.slug)).toBe(true);
+    }
+  });
+});

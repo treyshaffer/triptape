@@ -30,43 +30,60 @@ describe('classifySuperGenres', () => {
   });
 });
 
-// ---- Taste Lens in the Trip Mix ----
+// ---- Taste Lens + taste translation in the Trip Mix ----
 const genre = (slug: string, score: number): CityGenre => ({
   slug, name: slug, score, color: '#888888', previewUrl: `https://p/${slug}`, example: null, popularity: null,
 });
 const city = (slug: string, genres: CityGenre[]): City => ({
   name: slug, slug, fullName: slug, region: '', country: 'X', genres,
 });
+// rock cluster near origin; electronic genres marching away from it.
 const G: Record<string, GenreInfo> = Object.fromEntries(
-  ['r1', 'r2', 'r3', 'e1', 'e2'].map((s, i) => [s, { name: s, color: '#888888', x: i, y: 0, popularity: 1, previewUrl: `https://p/${s}`, example: '' }]),
+  Object.entries({ r1: 0, r2: 10, e1: 100, e2: 200, e3: 300 }).map(([s, x]) => [
+    s, { name: s, color: '#888888', x, y: 0, popularity: 1, previewUrl: `https://p/${s}`, example: '' },
+  ]),
 );
-const TOY_SUPERS = { r1: 'rock', r2: 'rock', r3: 'rock', e1: 'electronic', e2: 'electronic' };
-const mixed = city('mixed', [genre('e1', 0.9), genre('r1', 0.8), genre('e2', 0.7), genre('r2', 0.6), genre('r3', 0.5)]);
-const electroOnly = city('electro', [genre('e1', 0.9), genre('e2', 0.7)]);
+const TOY_SUPERS = { r1: 'rock', r2: 'rock', e1: 'electronic', e2: 'electronic', e3: 'electronic' };
+const electroOnly = city('electro', [genre('e3', 0.9), genre('e2', 0.7), genre('e1', 0.5)]);
+const mixed = city('mixed', [genre('r1', 0.9), genre('e1', 0.8), genre('e2', 0.6)]);
 
-describe('ComboOptions.lens', () => {
-  it('keeps only in-lens genres when a leg has enough of them', () => {
-    const stops = buildTripMix([mixed], G, {}, { seed: 1, lens: ['rock'], supers: TOY_SUPERS });
-    expect(stops.length).toBeGreaterThan(0);
-    expect(stops.every(s => TOY_SUPERS[s.genre.slug as keyof typeof TOY_SUPERS] === 'rock')).toBe(true);
+describe('ComboOptions.lens with taste translation', () => {
+  it('a city with zero native matches still fills a full chapter, all translated, closest-first', () => {
+    const stops = buildTripMix([electroOnly], G, {}, { seed: 1, perLegLimit: 3, lens: ['rock'], supers: TOY_SUPERS });
+    expect(stops).toHaveLength(3);
+    expect(stops.every(s => s.via === 'translated')).toBe(true);
+    // lensDistance order e1 < e2 < e3 beats the city's own score order (e3 highest).
+    expect(stops.map(s => s.genre.slug)).toEqual(['e1', 'e2', 'e3']);
   });
 
-  it('falls back to the full pool when <2 candidates match — never an empty chapter', () => {
-    const stops = buildTripMix([electroOnly], G, {}, { seed: 1, lens: ['rock'], supers: TOY_SUPERS });
-    expect(stops.length).toBeGreaterThan(0); // electro city still plays, unlensed
-    expect(stops.some(s => s.genre.slug.startsWith('e'))).toBe(true);
+  it('mixed case: native picks first (sampled as before), gaps translated', () => {
+    const stops = buildTripMix([mixed], G, {}, { seed: 1, perLegLimit: 3, lens: ['rock'], supers: TOY_SUPERS });
+    expect(stops.map(s => s.genre.slug)).toEqual(['r1', 'e1', 'e2']);
+    expect(stops[0].via).toBeUndefined();
+    expect(stops.slice(1).every(s => s.via === 'translated')).toBe(true);
   });
 
-  it('undefined and empty lens are bit-for-bit identical to no lens', () => {
+  it('is deterministic under (seed, lens)', () => {
+    const a = buildTripMix([mixed, electroOnly], G, {}, { seed: 4, lens: ['rock'], supers: TOY_SUPERS });
+    const b = buildTripMix([mixed, electroOnly], G, {}, { seed: 4, lens: ['rock'], supers: TOY_SUPERS });
+    expect(a).toEqual(b);
+  });
+
+  it('undefined and empty lens are bit-for-bit identical to no lens, with no via flags', () => {
     const base = buildTripMix([mixed, electroOnly], G, {}, { seed: 9 });
+    expect(base.every(s => !('via' in s))).toBe(true);
     expect(buildTripMix([mixed, electroOnly], G, {}, { seed: 9, lens: undefined, supers: TOY_SUPERS })).toEqual(base);
     expect(buildTripMix([mixed, electroOnly], G, {}, { seed: 9, lens: [], supers: TOY_SUPERS })).toEqual(base);
     expect(buildTripMix([mixed, electroOnly], G, {}, { seed: 9, lens: ['rock'] })).toEqual(base); // no supers -> lens inert
   });
+});
 
-  it('is deterministic under (seed, lens)', () => {
-    const a = buildTripMix([mixed], G, {}, { seed: 4, lens: ['rock'], supers: TOY_SUPERS });
-    const b = buildTripMix([mixed], G, {}, { seed: 4, lens: ['rock'], supers: TOY_SUPERS });
-    expect(a).toEqual(b);
+describe('lensDistance', () => {
+  it('is 0 for in-lens genres and nearest-member distance otherwise', async () => {
+    const { lensDistance, lensMembers } = await import('./superGenres');
+    const members = lensMembers(['rock'], TOY_SUPERS, G);
+    expect(lensDistance('r1', ['rock'], TOY_SUPERS, G, members)).toBe(0);
+    expect(lensDistance('e1', ['rock'], TOY_SUPERS, G, members)).toBe(90); // e1(100) -> r2(10)
+    expect(lensDistance('e1', ['jazz'], TOY_SUPERS, G)).toBe(Infinity); // no members
   });
 });

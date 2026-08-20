@@ -81,3 +81,38 @@ export function classifySuperGenres(genres: Record<string, GenreInfo>, k = 7): R
   }
   return supers;
 }
+
+/** Embedding positions of every genre classified into a selected super. */
+export function lensMembers(
+  lens: string[],
+  supers: Record<string, string>,
+  genres: Record<string, GenreInfo>,
+): Array<{ x: number; y: number }> {
+  const chosen = new Set(lens);
+  const out: Array<{ x: number; y: number }> = [];
+  for (const [slug, g] of Object.entries(genres)) if (chosen.has(supers[slug])) out.push({ x: g.x, y: g.y });
+  return out;
+}
+
+/**
+ * How far a genre sits from the chosen taste: 0 if it IS in a selected super,
+ * else Euclidean distance to the nearest genre that is. Pass `members`
+ * (from lensMembers) at real call sites — precompute once, not per genre.
+ */
+export function lensDistance(
+  slug: string,
+  lens: string[],
+  supers: Record<string, string>,
+  genres: Record<string, GenreInfo>,
+  members: Array<{ x: number; y: number }> = lensMembers(lens, supers, genres),
+): number {
+  if (lens.includes(supers[slug])) return 0;
+  const g = genres[slug];
+  if (!g || members.length === 0) return Infinity;
+  let best = Infinity;
+  for (const m of members) {
+    const d = (m.x - g.x) ** 2 + (m.y - g.y) ** 2;
+    if (d < best) best = d;
+  }
+  return Math.sqrt(best);
+}

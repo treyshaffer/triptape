@@ -1,8 +1,5 @@
 import type { JourneyItem } from '../lib/types';
-import { alpha, lift } from './tint';
-
-const LEG_COLORS = ['#34d399', '#38bdf8', '#a78bfa', '#fbbf24', '#fb7185', '#2dd4bf'];
-const legColor = (i: number) => LEG_COLORS[i % LEG_COLORS.length];
+import { alpha, Badge, Button, legColor, lift, PlayButton, Section } from '../ui';
 
 export interface JourneyViewProps {
   items: JourneyItem[];
@@ -50,65 +47,44 @@ export default function JourneyView({ items, seed, playingUrl, onPlay, onPlayAll
     const playing = !!url && url === playingUrl;
     return (
       <li key={key} className="flex items-center gap-3 py-1.5" style={playing ? { background: alpha(color, 0.08) } : undefined}>
-        <button
-          type="button"
-          onClick={() => onPlay(playing ? null : url)}
+        <PlayButton
+          playing={playing}
+          color={color}
+          size="md"
           disabled={!url}
-          aria-label={`${playing ? 'Stop' : 'Play'} ${name}`}
-          className="flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-full border text-[10px] transition duration-200 disabled:cursor-not-allowed disabled:opacity-30"
-          style={{ borderColor: alpha(color, playing ? 0.9 : 0.4), background: alpha(color, playing ? 0.28 : 0.1), color: lift(color) }}
-        >
-          <span aria-hidden="true">{playing ? '⏸' : '▶'}</span>
-        </button>
+          label={`${playing ? 'Stop' : 'Play'} ${name}`}
+          onClick={() => onPlay(playing ? null : url)}
+        />
         <div className="min-w-0 flex-1">
           <span className="truncate text-sm font-medium" style={{ color: lift(color) }}>{name}</span>
           {sub && <p className="truncate text-xs text-slate-500">{sub}</p>}
         </div>
         {translated && (
-          <span
-            className="shrink-0 cursor-help rounded-full border border-slate-700 bg-slate-950/60 px-1.5 py-px text-[9px] tracking-wide text-slate-400"
-            title="no native match for your lens — the city's closest genre stands in"
-          >
+          <Badge size="xs" title="no native match for your lens — the city's closest genre stands in">
             ≈ closest match here
-          </span>
+          </Badge>
         )}
-        <span className="shrink-0 rounded-full border border-slate-700 px-1.5 py-px text-[9px] tracking-wide text-slate-500 uppercase">
+        <Badge size="xs" tone="faint" uppercase>
           {tag}
-        </span>
+        </Badge>
       </li>
     );
   };
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
-      <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b border-slate-800 bg-gradient-to-r from-emerald-500/10 via-transparent to-transparent px-5 py-4 sm:px-6">
-        <div className="min-w-0">
-          <h2 className="text-xl font-semibold tracking-tight">
-            Journey
-            <span className="ml-2 font-mono text-xs font-normal tracking-wide text-slate-500">· seed {seed}</span>
-          </h2>
-          <p className="mt-0.5 text-sm text-slate-400">
-            The mix with its seams made audible — transit stops walk the genre map between cities.
-          </p>
-        </div>
-        <div className="flex shrink-0 gap-2">
-          <button
-            type="button"
-            onClick={onRemix}
-            className="cursor-pointer rounded-full border border-slate-700 px-4 py-2 text-sm font-medium text-slate-300 transition duration-200 hover:border-slate-500 hover:bg-slate-800 hover:text-slate-100"
-          >
-            <span aria-hidden="true">🎲</span> Remix
-          </button>
-          <button
-            type="button"
-            onClick={onPlayAll}
-            className="cursor-pointer rounded-full bg-emerald-500 px-4 py-2 text-sm font-semibold text-emerald-950 transition duration-200 hover:bg-emerald-400"
-          >
+    <Section
+      title="Journey"
+      kicker={`seed ${seed}`}
+      subtitle="The mix with its seams made audible — transit stops walk the genre map between cities."
+      actions={
+        <>
+          <Button onClick={onRemix}>Remix</Button>
+          <Button variant="primary" onClick={onPlayAll}>
             <span aria-hidden="true">▶</span> Play journey
-          </button>
-        </div>
-      </header>
-
+          </Button>
+        </>
+      }
+    >
       <div className="space-y-1 px-4 py-4 sm:px-6">
         {blocks.map((b, bi) =>
           b.kind === 'city' ? (
@@ -157,6 +133,6 @@ export default function JourneyView({ items, seed, playingUrl, onPlay, onPlayAll
           ),
         )}
       </div>
-    </section>
+    </Section>
   );
 }

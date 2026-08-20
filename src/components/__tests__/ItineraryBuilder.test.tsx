@@ -24,7 +24,7 @@ describe('ItineraryBuilder', () => {
     await user.type(input, 'amst');
     const options = within(screen.getByRole('listbox')).getAllByRole('option');
     expect(options.length).toBeGreaterThan(0);
-    expect(options.length).toBeLessThanOrEqual(8);
+    expect(options.length).toBeLessThanOrEqual(7);
     expect(options[0].textContent).toContain('Amsterdam');
     for (const o of options) {
       expect(o.textContent!.toLowerCase()).toContain('amst');
@@ -44,7 +44,7 @@ describe('ItineraryBuilder', () => {
     const user = userEvent.setup();
     const { input } = renderBuilder();
     await user.type(input, 'zzzznotacity');
-    expect(screen.getByText(/No city matches/)).toBeTruthy();
+    expect(screen.getByText(/Nothing matches/)).toBeTruthy();
     expect(within(screen.getByRole('listbox')).queryAllByRole('option')).toHaveLength(0);
   });
 
@@ -87,17 +87,10 @@ describe('ItineraryBuilder', () => {
     ).toBe(true);
   });
 
-  test('Clear all empties the itinerary', async () => {
-    const user = userEvent.setup();
-    const { onChange } = renderBuilder(['paris']);
-    await user.click(screen.getByRole('button', { name: 'Clear all' }));
-    expect(onChange).toHaveBeenCalledWith([]);
-  });
-
   test('empty itinerary offers the Paris → Amsterdam → Berlin suggestion', async () => {
     const user = userEvent.setup();
     const { onChange } = renderBuilder([]);
-    const suggest = screen.getByRole('button', { name: /Paris → Amsterdam → Berlin/ });
+    const suggest = screen.getByRole('button', { name: 'Paris → Amsterdam → Berlin' });
     await user.click(suggest);
     expect(onChange).toHaveBeenCalledWith(['paris', 'amsterdam', 'berlin']);
   });

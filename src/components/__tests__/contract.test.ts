@@ -18,7 +18,11 @@ const files = Object.entries(sources).map(([path, text]) => ({
   text,
 }));
 
-const COMPONENTS = [
+/**
+ * Props-driven leaves: they render what they are handed and call back. Nothing
+ * here may own data, I/O, or a media element.
+ */
+const LEAVES = [
   'CityCard.tsx',
   'ComboPlaylistView.tsx',
   'GenreChip.tsx',
@@ -26,14 +30,31 @@ const COMPONENTS = [
   'NowPlayingBar.tsx',
   'SpotifyEmbed.tsx',
   'TripCarousel.tsx',
+  'cityPlaylist.ts',
   'tint.ts',
 ];
+
+/**
+ * The app shell. It owns trip state and (today) the preview <audio> element —
+ * see the qa-ui 14:41 QA-BUGS entry: main already ships `src/lib/audio.ts`, so
+ * this is a deliberate, documented duplicate the integrator has to collapse.
+ * Exempted from the no-globals rule rather than silently passing it.
+ */
+const SHELL = 'TripTape.tsx';
+
+const COMPONENTS = [...LEAVES, SHELL];
 
 describe('component contract', () => {
   test('the expected component set is present', () => {
     for (const c of COMPONENTS) {
       expect(files.map(f => f.name)).toContain(c);
     }
+  });
+
+  test('nothing new appeared in src/components without a contract decision', () => {
+    // If this fails, a component was added — classify it as a leaf or the shell
+    // above, do not just extend the list.
+    expect(files.map(f => f.name).sort()).toEqual([...COMPONENTS].sort());
   });
 
   test('components import only React, sibling components, and ../lib/types', () => {
@@ -49,7 +70,7 @@ describe('component contract', () => {
     }
   });
 
-  test('no component reaches for data or globals it was not handed', () => {
+  test('no props-driven leaf reaches for data or globals it was not handed', () => {
     const banned = [
       [/\bfetch\s*\(/, 'fetch()'],
       [/\bXMLHttpRequest\b/, 'XMLHttpRequest'],
@@ -59,11 +80,16 @@ describe('component contract', () => {
       [/\bimport\s*\(/, 'dynamic import()'],
       [/\.json['"]/, 'a .json import'],
     ] as const;
-    for (const { name, text } of files) {
+    for (const { name, text } of files.filter(f => LEAVES.includes(f.name))) {
       for (const [re, label] of banned) {
         expect(re.test(text), `${name} uses ${label}`).toBe(false);
       }
     }
+  });
+
+  test('the shell is the only place that owns an audio element', () => {
+    const owners = files.filter(f => /new Audio\s*\(/.test(f.text)).map(f => f.name);
+    expect(owners).toEqual([SHELL]);
   });
 
   test('every component default-exports a function', () => {

@@ -11,7 +11,7 @@ import CityCard from '../CityCard';
 import ComboPlaylistView from '../ComboPlaylistView';
 import GenreChip from '../GenreChip';
 import ItineraryBuilder from '../ItineraryBuilder';
-import { city, itineraryCities, playlistIdFor, stop } from './fixtures';
+import { city, cityPlaylistFor, itineraryCities, stop } from './fixtures';
 import type { City, CityGenre } from '../../lib/types';
 
 afterEach(cleanup);
@@ -38,7 +38,7 @@ describe('long names', () => {
     const genre = withName(base, LONGEST_REAL_GENRE);
 
     const { unmount } = render(
-      <GenreChip genre={genre} selected={false} playing={false} onSelect={noop} onPlay={noop} />,
+      <GenreChip genre={genre} playing={false} onPlay={noop} />,
     );
     expect(screen.getByText(LONGEST_REAL_GENRE).className).toContain('truncate');
     unmount();
@@ -58,17 +58,27 @@ describe('long names', () => {
 
   test('a 300-char genre name does not throw anywhere', () => {
     const genre = withName(city('paris').genres[0], ABSURD);
-    render(<GenreChip genre={genre} selected playing={false} onSelect={noop} onPlay={noop} />);
+    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
     expect(screen.getByText(ABSURD)).toBeTruthy();
     // The a11y labels interpolate the name — they must still be well-formed.
-    expect(screen.getByRole('button', { name: `Play 30 second preview of ${ABSURD}` })).toBeTruthy();
+    expect(screen.getByRole('button', { name: `Play a preview of ${ABSURD}` })).toBeTruthy();
   });
 
-  test('the longest real city name renders truncating in the card header', () => {
+  test('the longest real city name renders in the card header', () => {
     const c: City = { ...city('paris'), name: LONGEST_REAL_CITY };
-    render(<CityCard city={c} playingUrl={null} onPlay={noop} playlistIdFor={playlistIdFor} />);
-    const h = screen.getByRole('heading', { name: LONGEST_REAL_CITY });
-    expect(h.className).toContain('truncate');
+    const { playlistId, label } = cityPlaylistFor(c);
+    render(
+      <CityCard
+        city={c}
+        playlistId={playlistId}
+        playlistLabel={label}
+        playingUrl={null}
+        onPlay={noop}
+      />,
+    );
+    // The redesigned header wraps rather than truncates; 19 chars is the real
+    // ceiling in cities.json, so this is about it not throwing or clipping.
+    expect(screen.getByRole('heading', { name: LONGEST_REAL_CITY })).toBeTruthy();
   });
 
   test('a 300-char city name in an itinerary leg renders with a width cap', () => {
@@ -81,33 +91,40 @@ describe('long names', () => {
     );
     const chip = screen.getByText(ABSURD);
     expect(chip.className).toContain('truncate');
-    expect(chip.className).toContain('max-w-40');
+    expect(chip.className).toContain('max-w-44');
   });
 });
 
 describe('degenerate scores', () => {
-  test('a zero-score genre still draws a visible bar and reads as 0/100', () => {
+  // The redesign dropped score bars and the numeric score from both GenreChip and
+  // ComboPlaylistView, so there is no longer a width to clamp — these just pin
+  // that out-of-range scores from the engine cannot crash a render.
+  test('a zero score renders', () => {
     const genre: CityGenre = { ...city('paris').genres[0], score: 0 };
-    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} onPlay={noop} />);
-    expect(screen.getByLabelText('Affinity score 0 out of 100')).toBeTruthy();
-    const bar = screen.getByLabelText('Affinity score 0 out of 100').firstElementChild as HTMLElement;
-    expect(bar.style.width).toBe('2%');
-    expect(screen.getByText('0.00')).toBeTruthy();
+    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    expect(screen.getByText(genre.name)).toBeTruthy();
   });
 
-  test('a score above 1 clamps to a full bar rather than overflowing', () => {
-    const genre: CityGenre = { ...city('paris').genres[0], score: 4 };
-    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} onPlay={noop} />);
-    const bar = screen.getByLabelText('Affinity score 400 out of 100').firstElementChild as HTMLElement;
-    expect(bar.style.width).toBe('100%');
-  });
-
-  test('a genre with a null example just omits the line', () => {
-    const genre: CityGenre = { ...city('paris').genres[0], example: null };
-    const { container } = render(
-      <GenreChip genre={genre} selected={false} playing={false} onSelect={noop} onPlay={noop} />,
+  test('a score above 1 renders', () => {
+    const paris = city('paris');
+    const genre: CityGenre = { ...paris.genres[0], score: 4 };
+    render(
+      <ComboPlaylistView
+        stops={[{ ...stop(paris, 0, 0), genre }]}
+        seed={1}
+        playingUrl={null}
+        onPlay={noop}
+        onRemix={noop}
+        onPlayAll={noop}
+      />,
     );
-    expect(container.querySelectorAll('p')).toHaveLength(0);
+    expect(screen.getByText(genre.name)).toBeTruthy();
+  });
+
+  test('a genre with a null example omits the tooltip and the example line', () => {
+    const genre: CityGenre = { ...city('paris').genres[0], example: null };
+    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
+    expect(screen.getByRole('button').hasAttribute('title')).toBe(false);
   });
 });
 
@@ -173,25 +190,38 @@ describe('trip shapes the engine can emit', () => {
 });
 
 describe('CityCard prop churn', () => {
-  test('swapping the city prop re-seeds the selection instead of showing a stale genre', async () => {
-    const user = userEvent.setup();
+  test('swapping the city prop swaps the tags and the playlist', () => {
     const paris = city('paris');
     const berlin = city('berlin');
-    const onPlay = vi.fn();
+    const p = cityPlaylistFor(paris);
+    const b = cityPlaylistFor(berlin);
+    expect(p.playlistId).not.toBe(b.playlistId);
 
     const { rerender } = render(
-      <CityCard city={paris} playingUrl={null} onPlay={onPlay} playlistIdFor={playlistIdFor} />,
+      <CityCard
+        city={paris}
+        playlistId={p.playlistId}
+        playlistLabel={p.label}
+        playingUrl={null}
+        onPlay={noop}
+      />,
     );
-    // Select something other than the default so the stale-state path is exercised.
-    await user.click(screen.getByText(paris.genres[3].name).closest('button')!);
-    expect(screen.getByTitle(`Spotify playlist — the sound of ${paris.genres[3].name}`)).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
 
     rerender(
-      <CityCard city={berlin} playingUrl={null} onPlay={onPlay} playlistIdFor={playlistIdFor} />,
+      <CityCard
+        city={berlin}
+        playlistId={b.playlistId}
+        playlistLabel={b.label}
+        playingUrl={null}
+        onPlay={noop}
+      />,
     );
-    expect(
-      screen.getByTitle(`Spotify playlist — the sound of ${berlin.genres[0].name}`),
-    ).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Berlin' })).toBeTruthy();
+    expect(screen.queryByText(paris.genres[0].name)).toBeNull();
+    expect((screen.getByTitle(`Spotify playlist — ${b.label}`) as HTMLIFrameElement).src).toBe(
+      `https://open.spotify.com/embed/playlist/${b.playlistId}`,
+    );
   });
 });
 
@@ -252,8 +282,8 @@ describe('ItineraryBuilder edges', () => {
     render(<ItineraryBuilder cities={[]} legs={[]} onChange={noop} />);
     expect(screen.getByRole('combobox')).toBeTruthy();
     // No suggested trip: the three cities are not in the (empty) data.
-    expect(screen.queryByText(/^Try:/)).toBeNull();
-    expect(screen.getByText('No stops yet.')).toBeTruthy();
+    expect(screen.queryByText(/Paris → Amsterdam → Berlin/)).toBeNull();
+    expect(screen.queryByRole('listbox')).toBeNull();
   });
 
   test('arrow keys wrap around the suggestion list', async () => {

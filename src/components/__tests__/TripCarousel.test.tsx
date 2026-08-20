@@ -25,26 +25,28 @@ function legs(n: number) {
 }
 
 describe('TripCarousel', () => {
-  test('renders a boarding-pass stub and body per leg', () => {
+  test('renders one labelled section per leg', () => {
     render(<TripCarousel legLabels={LABELS}>{legs(3)}</TripCarousel>);
-    for (const l of LABELS) expect(screen.getByText(l.city)).toBeTruthy();
+    for (const [i, l] of LABELS.entries()) {
+      expect(screen.getByRole('region', { name: `Leg ${i + 1}: ${l.city}` })).toBeTruthy();
+    }
     expect(screen.getByText('leg body 3')).toBeTruthy();
-    expect(screen.getByText(/Leg 01 of 03/)).toBeTruthy();
+    expect(screen.getByText('01 / 03')).toBeTruthy();
   });
 
   test('nav dots move the active leg, and the arrows bound at the ends', async () => {
     const user = userEvent.setup();
     render(<TripCarousel legLabels={LABELS}>{legs(3)}</TripCarousel>);
 
-    expect(screen.getByRole('button', { name: 'Previous leg' }).hasAttribute('disabled')).toBe(true);
+    expect(screen.getByRole('button', { name: 'Previous city' }).hasAttribute('disabled')).toBe(true);
 
     await user.click(screen.getByRole('button', { name: 'Go to leg 3: Berlin' }));
-    expect(screen.getByText(/Leg 03 of 03/)).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'Next leg' }).hasAttribute('disabled')).toBe(true);
-    expect(screen.getByRole('button', { name: 'Previous leg' }).hasAttribute('disabled')).toBe(false);
+    expect(screen.getByText('03 / 03')).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Next city' }).hasAttribute('disabled')).toBe(true);
+    expect(screen.getByRole('button', { name: 'Previous city' }).hasAttribute('disabled')).toBe(false);
 
-    await user.click(screen.getByRole('button', { name: 'Previous leg' }));
-    expect(screen.getByText(/Leg 02 of 03/)).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: 'Previous city' }));
+    expect(screen.getByText('02 / 03')).toBeTruthy();
   });
 
   test('arrow keys move between legs', async () => {
@@ -53,9 +55,9 @@ describe('TripCarousel', () => {
     const track = screen.getByRole('group', { name: 'Trip legs' });
     track.focus();
     await user.keyboard('{ArrowRight}');
-    expect(screen.getByText(/Leg 02 of 03/)).toBeTruthy();
+    expect(screen.getByText('02 / 03')).toBeTruthy();
     await user.keyboard('{ArrowLeft}');
-    expect(screen.getByText(/Leg 01 of 03/)).toBeTruthy();
+    expect(screen.getByText('01 / 03')).toBeTruthy();
   });
 
   test('renders nothing for an empty trip', () => {
@@ -65,8 +67,8 @@ describe('TripCarousel', () => {
 
   test('a single leg renders with both arrows disabled', () => {
     render(<TripCarousel legLabels={[LABELS[0]]}>{legs(1)}</TripCarousel>);
-    expect(screen.getByRole('button', { name: 'Previous leg' }).hasAttribute('disabled')).toBe(true);
-    expect(screen.getByRole('button', { name: 'Next leg' }).hasAttribute('disabled')).toBe(true);
+    expect(screen.getByRole('button', { name: 'Previous city' }).hasAttribute('disabled')).toBe(true);
+    expect(screen.getByRole('button', { name: 'Next city' }).hasAttribute('disabled')).toBe(true);
   });
 
   test('more legs than labels still renders (labels are best-effort)', () => {
@@ -78,6 +80,6 @@ describe('TripCarousel', () => {
   test('dropping to fewer legs clamps the active index instead of going blank', () => {
     const { rerender } = render(<TripCarousel legLabels={LABELS}>{legs(3)}</TripCarousel>);
     rerender(<TripCarousel legLabels={[LABELS[0]]}>{legs(1)}</TripCarousel>);
-    expect(screen.getByText(/Leg 01 of 01/)).toBeTruthy();
+    expect(screen.getByText('01 / 01')).toBeTruthy();
   });
 });

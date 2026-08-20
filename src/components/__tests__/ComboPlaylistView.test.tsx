@@ -32,6 +32,7 @@ describe('ComboPlaylistView', () => {
   test('displays the seed so a mix is reproducible', () => {
     renderView();
     expect(screen.getByText(/seed 42/)).toBeTruthy();
+    expect(screen.getByText(/6 stops/)).toBeTruthy();
   });
 
   test('bridge badge renders only for isBridge stops', () => {
@@ -72,7 +73,7 @@ describe('ComboPlaylistView', () => {
     expect(lastOnPlay).toHaveBeenCalledWith(null);
   });
 
-  test('"N with previews" appears only when some stops lack a preview, and counts correctly', () => {
+  test('unplayable stops are still listed, and only their transport is disabled', () => {
     const paris = city('paris');
     const mixed = [
       stop(paris, 0, 0),
@@ -81,13 +82,15 @@ describe('ComboPlaylistView', () => {
       stop(paris, 0, 3),
     ];
     renderView({ stops: mixed });
-    expect(screen.getByText('4 stops')).toBeTruthy();
-    expect(screen.getByText(/2 with previews/)).toBeTruthy();
-  });
-
-  test('no "with previews" line when every stop is playable', () => {
-    renderView();
-    expect(screen.queryByText(/with previews/)).toBeNull();
+    expect(screen.getByText(/4 stops/)).toBeTruthy();
+    expect(screen.getAllByRole('listitem')).toHaveLength(4);
+    const disabled = screen
+      .getAllByRole('button')
+      .filter(b => /^(Play|Stop) /.test(b.getAttribute('aria-label') ?? '') && b.hasAttribute('disabled'));
+    expect(disabled).toHaveLength(2);
+    // The redesign dropped the header's "N with previews" count; Play all
+    // staying enabled is what now tells you the mix is playable at all.
+    expect(screen.getByRole('button', { name: 'Play all' }).hasAttribute('disabled')).toBe(false);
   });
 
   test('Play all is disabled when nothing is playable', () => {
@@ -98,7 +101,6 @@ describe('ComboPlaylistView', () => {
     }));
     renderView({ stops: none });
     expect(screen.getByRole('button', { name: /Play all/ }).hasAttribute('disabled')).toBe(true);
-    expect(screen.getByText(/0 with previews/)).toBeTruthy();
   });
 
   test('a stop without a preview has a disabled play affordance', () => {

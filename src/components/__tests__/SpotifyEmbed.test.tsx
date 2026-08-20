@@ -2,17 +2,17 @@
 import { afterEach, describe, test, expect } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
 import SpotifyEmbed from '../SpotifyEmbed';
-import { playlistIdFor, playlists } from './fixtures';
+import { playlists, soundOf } from './fixtures';
 
 afterEach(cleanup);
 
 describe('SpotifyEmbed', () => {
   test('renders a no-auth iframe with the exact embed url shape', () => {
-    const id = playlistIdFor('rbfrancais')!;
+    const id = soundOf['rbfrancais'];
     expect(id).toBeTruthy();
     render(<SpotifyEmbed playlistId={id} genreName="r&b francais" />);
 
-    const frame = screen.getByTitle('Spotify playlist — the sound of r&b francais') as HTMLIFrameElement;
+    const frame = screen.getByTitle('Spotify playlist — r&b francais') as HTMLIFrameElement;
     expect(frame.tagName).toBe('IFRAME');
     expect(frame.getAttribute('src')).toBe(`https://open.spotify.com/embed/playlist/${id}`);
     expect(frame.getAttribute('width')).toBe('100%');
@@ -26,7 +26,7 @@ describe('SpotifyEmbed', () => {
     const ids = Object.values(playlists).slice(0, 50).map(p => p.sound);
     for (const id of ids) {
       const { unmount } = render(<SpotifyEmbed playlistId={id} genreName="g" />);
-      const src = (screen.getByTitle('Spotify playlist — the sound of g') as HTMLIFrameElement).src;
+      const src = (screen.getByTitle('Spotify playlist — g') as HTMLIFrameElement).src;
       expect(src).toMatch(/^https:\/\/open\.spotify\.com\/embed\/playlist\/[A-Za-z0-9]{22}$/);
       unmount();
     }
@@ -35,7 +35,7 @@ describe('SpotifyEmbed', () => {
   test('playlistId null falls back to a Spotify search link, no iframe', () => {
     render(<SpotifyEmbed playlistId={null} genreName="cantonese worship" />);
     expect(screen.queryByTitle(/Spotify playlist/)).toBeNull();
-    const link = screen.getByRole('link', { name: /Search Spotify for/ });
+    const link = screen.getByRole('link', { name: /Find it on Spotify/ });
     expect(link.getAttribute('href')).toBe(
       'https://open.spotify.com/search/cantonese%20worship',
     );

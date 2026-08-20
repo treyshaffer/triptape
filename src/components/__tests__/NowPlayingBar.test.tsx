@@ -24,11 +24,10 @@ describe('NowPlayingBar', () => {
     expect(bar.getAttribute('aria-hidden')).toBe('true');
     expect(bar.className).toContain('pointer-events-none');
     expect(bar.className).toContain('opacity-0');
-    // Content stays mounted so the bar can animate in/out — but it must be out of
-    // the a11y tree AND out of the tab order while it is invisible.
-    expect(screen.getByText('Now playing').closest('[aria-hidden="true"]')).toBe(bar);
-    // tabIndex -1, or a keyboard user tabs onto an invisible "Stop" button that
-    // sits inside aria-hidden="true".
+    // Content stays mounted so the bar can animate in/out — the label just empties.
+    expect(bar.querySelector('p')!.textContent).toBe('');
+    // ...but it must be out of the a11y tree AND out of the tab order while it is
+    // invisible, or a keyboard user tabs onto an off-screen "Stop".
     expect(bar.querySelector('button')!.tabIndex).toBe(-1);
   });
 

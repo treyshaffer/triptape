@@ -21,14 +21,16 @@ export const playlists = data['../../../public/data/playlists.json'] as Record<
   { sound: string; all: string[] }
 >;
 
+/** playlists.json shape flattened to the `Record<slug, id>` cityPlaylist.ts wants. */
+export const soundOf: Record<string, string> = Object.fromEntries(
+  Object.entries(playlists).map(([slug, p]) => [slug, p.sound]),
+);
+
 export function city(slug: string): City {
   const found = cities.find(c => c.slug === slug);
   if (!found) throw new Error(`fixture city "${slug}" missing from cities.json`);
   return found;
 }
-
-/** playlistIdFor as the integrator is told to wire it (keyed by GENRE slug). */
-export const playlistIdFor = (slug: string): string | null => playlists[slug]?.sound ?? null;
 
 /** A real genre with previewUrl forced to null — the data has none, the type allows it. */
 export function withoutPreview(genre: CityGenre): CityGenre {
@@ -47,7 +49,7 @@ export function stop(
     citySlug: c.slug,
     cityName: c.name,
     genre,
-    playlistId: playlists[genre.slug]?.sound ?? null,
+    playlistId: soundOf[genre.slug] ?? null,
     isBridge: false,
     ...extra,
   };
@@ -72,3 +74,11 @@ export const itineraryCities = cities.map(c => ({
   country: c.country,
   genreCount: c.genres.length,
 }));
+
+/** The `cityPlaylist` prop TripTape takes, wired the way the app wires it. */
+export function cityPlaylistFor(c: City): { playlistId: string | null; label: string } {
+  const hit = c.genres.find(g => soundOf[g.slug]);
+  return hit
+    ? { playlistId: soundOf[hit.slug], label: `the sound of ${hit.name}` }
+    : { playlistId: null, label: `the sound of ${c.name}` };
+}

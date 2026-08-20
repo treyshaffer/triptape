@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { alpha, hexToRgb, lift, luminance } from '../tint';
+import { alpha, hexToRgb, ink, luminance } from '../tint';
 import { cities, genres } from './fixtures';
 
 describe('tint', () => {
@@ -19,24 +19,29 @@ describe('tint', () => {
     }
   });
 
-  test('lift() clears the legibility floor for every real color', () => {
-    const dark = cities
+  test('ink() clears the legibility ceiling for every real color', () => {
+    const pale = cities
       .flatMap(c => c.genres.map(g => g.color))
-      .filter(c => luminance(c) < 0.62);
-    expect(dark.length).toBeGreaterThan(0);
-    for (const c of dark) {
-      const m = /^rgb\((\d+), (\d+), (\d+)\)$/.exec(lift(c))!;
+      .filter(c => luminance(c) > 0.5);
+    expect(pale.length).toBeGreaterThan(0);
+    for (const c of pale) {
+      const m = /^rgb\((\d+), (\d+), (\d+)\)$/.exec(ink(c))!;
       expect(m).toBeTruthy();
       const hex =
         '#' + [1, 2, 3].map(i => Number(m[i]).toString(16).padStart(2, '0')).join('');
-      // Rounding can land a hair under; a 1/255 tolerance keeps this about the
+      // Rounding can land a hair over; a 1/255 tolerance keeps this about the
       // guarantee rather than about float noise.
-      expect(luminance(hex)).toBeGreaterThan(0.62 - 1 / 255);
+      expect(luminance(hex)).toBeLessThan(0.5 + 1 / 255);
     }
   });
 
-  test('lift() leaves already-bright colors alone', () => {
-    expect(lift('#ffffff')).toBe('rgb(255, 255, 255)');
+  test('ink() leaves already-dark colors alone', () => {
+    expect(ink('#000000')).toBe('rgb(0, 0, 0)');
+    expect(ink('#1B0F5C')).toBe('rgb(27, 15, 92)');
+  });
+
+  test('ink() does not divide by zero on pure black', () => {
+    expect(ink('#000000', 0)).toBe('rgb(0, 0, 0)');
   });
 
   test('3-digit hex and missing "#" both parse', () => {
@@ -44,11 +49,11 @@ describe('tint', () => {
     expect(hexToRgb('aabbcc')).toEqual([170, 187, 204]);
   });
 
-  test('garbage colors fall back to slate-400 rather than NaN', () => {
+  test('garbage colors fall back to slate-500 rather than NaN', () => {
     for (const bad of ['', 'not-a-color', '#12', '#1234567', 'rgb(1,2,3)']) {
-      expect(hexToRgb(bad)).toEqual([148, 163, 184]);
+      expect(hexToRgb(bad)).toEqual([100, 116, 139]);
     }
-    expect(alpha('nope', 0.5)).toBe('rgba(148, 163, 184, 0.5)');
+    expect(alpha('nope', 0.5)).toBe('rgba(100, 116, 139, 0.5)');
     expect(Number.isNaN(luminance('nope'))).toBe(false);
   });
 

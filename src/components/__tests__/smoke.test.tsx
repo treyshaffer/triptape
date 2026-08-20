@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 /** Every component renders without throwing given props shaped like production's. */
-import { afterEach, describe, test, expect } from 'vitest';
+import { afterEach, beforeAll, describe, test, expect } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
 import CityCard from '../CityCard';
 import ComboPlaylistView from '../ComboPlaylistView';
@@ -9,31 +9,52 @@ import ItineraryBuilder from '../ItineraryBuilder';
 import NowPlayingBar from '../NowPlayingBar';
 import SpotifyEmbed from '../SpotifyEmbed';
 import TripCarousel from '../TripCarousel';
+import TripTape from '../TripTape';
 import {
+  cities,
   city,
+  cityPlaylistFor,
   itineraryCities,
   parisAmsterdamBerlinStops,
-  playlistIdFor,
+  soundOf,
 } from './fixtures';
 
 afterEach(cleanup);
 
+// jsdom ships no scrolling and no media pipeline; every real browser has both.
+beforeAll(() => {
+  Element.prototype.scrollTo = function scrollTo() {};
+  Element.prototype.scrollIntoView = function scrollIntoView() {};
+  HTMLMediaElement.prototype.play = function play() {
+    return Promise.resolve();
+  };
+  HTMLMediaElement.prototype.pause = function pause() {};
+});
+
 const noop = () => {};
 
 describe('render smoke', () => {
-  test('CityCard renders a real city', () => {
+  test('CityCard renders a real city with its one playlist', () => {
+    const paris = city('paris');
+    const { playlistId, label } = cityPlaylistFor(paris);
     render(
-      <CityCard city={city('paris')} playingUrl={null} onPlay={noop} playlistIdFor={playlistIdFor} />,
+      <CityCard
+        city={paris}
+        playlistId={playlistId}
+        playlistLabel={label}
+        playingUrl={null}
+        onPlay={noop}
+      />,
     );
     expect(screen.getByRole('heading', { name: 'Paris' })).toBeTruthy();
-    expect(screen.getByText('53 genres')).toBeTruthy();
+    expect(screen.getByText('France')).toBeTruthy();
+    expect(screen.getAllByText(label)).not.toHaveLength(0);
   });
 
   test('GenreChip renders a real CityGenre', () => {
     const genre = city('paris').genres[0];
-    render(<GenreChip genre={genre} selected={false} playing={false} onSelect={noop} onPlay={noop} />);
+    render(<GenreChip genre={genre} playing={false} onPlay={noop} />);
     expect(screen.getByText(genre.name)).toBeTruthy();
-    expect(screen.getByText(genre.score.toFixed(2))).toBeTruthy();
   });
 
   test('ComboPlaylistView renders a real trip', () => {
@@ -70,8 +91,8 @@ describe('render smoke', () => {
   });
 
   test('SpotifyEmbed renders for a real playlist id', () => {
-    render(<SpotifyEmbed playlistId={playlistIdFor('rbfrancais')} genreName="r&b francais" />);
-    expect(screen.getByTitle('Spotify playlist — the sound of r&b francais')).toBeTruthy();
+    render(<SpotifyEmbed playlistId={soundOf['rbfrancais']} genreName="r&b francais" />);
+    expect(screen.getByTitle('Spotify playlist — r&b francais')).toBeTruthy();
   });
 
   test('TripCarousel renders one section per leg', () => {
@@ -87,6 +108,14 @@ describe('render smoke', () => {
     );
     expect(screen.getByText('leg one')).toBeTruthy();
     expect(screen.getByText('leg two')).toBeTruthy();
-    expect(screen.getByText(/Leg 01 of 02/)).toBeTruthy();
+    expect(screen.getByText('01 / 02')).toBeTruthy();
+  });
+
+  test('TripTape renders the landing state with the real city list', () => {
+    render(<TripTape cities={cities} cityPlaylist={cityPlaylistFor} />);
+    expect(screen.getByRole('heading', { name: 'TripTape' })).toBeTruthy();
+    expect(screen.getByRole('combobox')).toBeTruthy();
+    // Nothing preloaded: no trip, so no Go.
+    expect(screen.queryByRole('button', { name: 'Go' })).toBeNull();
   });
 });

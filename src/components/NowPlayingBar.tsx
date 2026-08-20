@@ -67,12 +67,10 @@ export default function NowPlayingBar({
 }: NowPlayingBarProps) {
   const open = Boolean(label);
   const progress = useProgress(audio, open);
-  const [queueOpen, setQueueOpen] = useState(false);
-
-  // A closed bar must not leave the queue panel hanging open behind it.
-  useEffect(() => {
-    if (!open) setQueueOpen(false);
-  }, [open]);
+  const [queueRequested, setQueueOpen] = useState(false);
+  // Derived, not an effect: a closed bar must not leave the queue panel hanging
+  // open behind it, and clamping during render avoids a second pass.
+  const queueOpen = queueRequested && open;
 
   const accent = color ?? '#0f172a';
   const hasQueue = Boolean(queue && queue.length > 0 && onPlayQueueItem);

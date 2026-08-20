@@ -200,7 +200,11 @@ export const player = {
   /** Pause/resume the current preview without losing the queue. */
   pauseResume() {
     if (!el || !currentUrl) return;
-    el.paused ? el.play().catch(() => {}) : el.pause();
+    if (el.paused) {
+      void el.play().catch(() => {});
+    } else {
+      el.pause();
+    }
   },
   stop() {
     loadToken++; // stale failure handlers must not advance after a stop

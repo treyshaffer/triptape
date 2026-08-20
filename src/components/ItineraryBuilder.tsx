@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ink } from './tint';
 
 /** Slim projection of `City` — the builder never needs the full genre arrays. */
 export interface ItineraryCity {
@@ -124,7 +123,7 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                 <span className="relative flex w-2 shrink-0 justify-center" aria-hidden="true">
                   <span
                     className="size-2 rounded-full bg-slate-900"
-                    style={c?.color ? { background: ink(c.color) } : undefined}
+                    style={c?.color ? { background: c.color } : undefined}
                   />
                   <span className="absolute top-2 left-1/2 h-[calc(100%+0.75rem)] w-px -translate-x-1/2 bg-slate-200" />
                 </span>
@@ -261,10 +260,17 @@ export default function ItineraryBuilder({ cities, legs, onChange }: ItineraryBu
                     onMouseDown={e => e.preventDefault()}
                     onMouseEnter={() => setHighlight(i)}
                     onClick={() => add(c.slug)}
-                    className={`flex w-full cursor-pointer items-baseline gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
+                    className={`flex w-full cursor-pointer items-center gap-2 rounded-xl px-4 py-2.5 text-left transition duration-200 ${
                       i === highlight ? 'bg-slate-50' : ''
                     }`}
                   >
+                    {/* Same colour the city will wear once added, so the search
+                        result and the rail dot are recognisably one thing. */}
+                    <span
+                      aria-hidden="true"
+                      className="size-2 shrink-0 rounded-full"
+                      style={{ background: c.color ?? '#cbd5e1' }}
+                    />
                     <span className="truncate text-slate-900">{c.name}</span>
                     <span className="shrink-0 text-sm text-slate-400">{c.country}</span>
                     {legs.includes(c.slug) && (

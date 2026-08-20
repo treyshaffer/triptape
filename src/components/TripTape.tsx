@@ -11,7 +11,7 @@ import NowPlayingBar from './NowPlayingBar';
 import LensPicker, { type Lens } from './LensPicker';
 import { toggleLens } from './lens';
 import { player } from '../lib/audio';
-import { ink, spectrum } from './tint';
+import { cityColor, ink, spectrum } from './tint';
 
 export interface TripTapeProps {
   cities: City[];
@@ -103,7 +103,7 @@ export default function TripTape({
         name: c.name,
         country: c.country,
         genreCount: c.genres.length,
-        color: c.genres[0]?.color,
+        color: cityColor(c.slug),
       })),
     [cities],
   );
@@ -256,7 +256,7 @@ export default function TripTape({
               legLabels={stops.map(c => ({
                 city: c.name,
                 country: c.country,
-                color: c.genres[0]?.color,
+                color: cityColor(c.slug),
               }))}
             >
               {stops.map(city => (

@@ -87,3 +87,50 @@ export function spectrum(hexes: string[], softness = 0.35): string {
   });
   return `linear-gradient(90deg, ${stops.join(', ')})`;
 }
+
+/* ── City colour ─────────────────────────────────────────────────────────
+ * One colour per city, used everywhere that city appears: the itinerary rail,
+ * the search results, the card wash, the map pin, the drawer edge.
+ *
+ * It is an IDENTITY colour, not a genre colour, and that distinction is load
+ * bearing. Two attempts came before this one:
+ *
+ *  1. Use the top genre's everynoise hex directly. Unusable — half the dataset
+ *     is muddy olive and contrast against white swings wildly.
+ *  2. Keep the genre's hue, pin lightness and chroma in OKLCH. Contrast came
+ *     out even, but a contrast-safe yellow on white does not exist, so Paris
+ *     landed on rgb(122, 106, 0). Worse, genre hues CLUSTER: Paris, London and
+ *     Lagos all reduce to the same olive, so a trip through them drew three
+ *     identical dots and the map could not tell its own stops apart.
+ *
+ * So the colour is drawn from a curated palette by hashing the slug. Every
+ * member was picked to look good beside the others and clears 4.5:1 on white,
+ * and the spread means stops in one trip rarely collide. Genre colour still
+ * carries meaning where it IS the subject — tags, the palette strip, the
+ * playhead, the transport tint. City colour just says "this city".
+ */
+
+/** Hand-picked, harmonious, all past 4.5:1 on white. */
+const CITY_PALETTE = [
+  '#B45309', '#C2410C', '#9A3412', '#BE123C',
+  '#9F1239', '#A21CAF', '#7E22CE', '#6D28D9',
+  '#4338CA', '#1D4ED8', '#0369A1', '#0E7490',
+  '#0F766E', '#047857', '#15803D', '#4D7C0F',
+];
+
+/**
+ * The city's colour, keyed by slug. Stable across reloads and surfaces, so the
+ * same city is the same colour in the itinerary, the list, the map and the
+ * drawer. Returns a hex, so it composes with `alpha()` for washes.
+ */
+export function cityColor(slug: string | undefined): string {
+  if (!slug) return '#475569'; // slate-600
+  // FNV-1a: cheap, well-spread, and stable — the colour must not drift between
+  // sessions or a shared trip would come back wearing different colours.
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < slug.length; i++) {
+    hash ^= slug.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return CITY_PALETTE[hash % CITY_PALETTE.length];
+}

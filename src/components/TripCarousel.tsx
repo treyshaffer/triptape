@@ -1,6 +1,5 @@
 import { Children, useCallback, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import { ink } from './tint';
 
 export interface TripCarouselProps {
   /** One node per leg — index-aligned with `legLabels`. */
@@ -89,7 +88,7 @@ export default function TripCarousel({ children, legLabels }: TripCarouselProps)
               // reads as decoration, one reads as "you are here".
               style={
                 i === active && legLabels[i]?.color
-                  ? { background: ink(legLabels[i].color) }
+                  ? { background: legLabels[i].color }
                   : undefined
               }
             />
